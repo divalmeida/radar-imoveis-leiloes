@@ -45,8 +45,8 @@
   },
   "João Emílio / Leilão Prime / Tudo Leilão": {
    "ok": true,
-   "lotes": 166,
-   "dados_de": "2026-12-01 08:15",
+   "lotes": 240,
+   "dados_de": "2026-12-01 20:10",
    "local": true,
    "novos_pendentes": [
     "joaoemilio-212903",
@@ -56,6 +56,61 @@
     "joaoemilio-212908",
     "joaoemilio-212909",
     "joaoemilio-212910",
+    "joaoemilio-213011",
+    "joaoemilio-213014",
+    "joaoemilio-213015",
+    "joaoemilio-213016",
+    "joaoemilio-213017",
+    "joaoemilio-213018",
+    "joaoemilio-213019",
+    "joaoemilio-213020",
+    "joaoemilio-213021",
+    "joaoemilio-213022",
+    "joaoemilio-213023",
+    "joaoemilio-213024",
+    "joaoemilio-213025",
+    "joaoemilio-213026",
+    "joaoemilio-213027",
+    "joaoemilio-213028",
+    "joaoemilio-213029",
+    "joaoemilio-213030",
+    "joaoemilio-213031",
+    "joaoemilio-213032",
+    "joaoemilio-213038",
+    "joaoemilio-213039",
+    "joaoemilio-213040",
+    "joaoemilio-213041",
+    "joaoemilio-213042",
+    "joaoemilio-213043",
+    "joaoemilio-213044",
+    "joaoemilio-213045",
+    "joaoemilio-213046",
+    "joaoemilio-213047",
+    "joaoemilio-213048",
+    "joaoemilio-213049",
+    "joaoemilio-213050",
+    "joaoemilio-213051",
+    "joaoemilio-213052",
+    "joaoemilio-213053",
+    "joaoemilio-213054",
+    "joaoemilio-213055",
+    "joaoemilio-213056",
+    "joaoemilio-213057",
+    "joaoemilio-213058",
+    "joaoemilio-213059",
+    "joaoemilio-213060",
+    "joaoemilio-213064",
+    "joaoemilio-213065",
+    "joaoemilio-213067",
+    "joaoemilio-213069",
+    "joaoemilio-213070",
+    "joaoemilio-213072",
+    "joaoemilio-213073",
+    "joaoemilio-213074",
+    "joaoemilio-213075",
+    "joaoemilio-213079",
+    "joaoemilio-213080",
+    "joaoemilio-213081",
     "tudoleilao-19992",
     "tudoleilao-20086",
     "tudoleilao-20087",
@@ -72,13 +127,33 @@
     "tudoleilao-20116",
     "tudoleilao-20117",
     "tudoleilao-20118",
-    "tudoleilao-20145"
+    "tudoleilao-20145",
+    "tudoleilao-20170",
+    "tudoleilao-20175",
+    "tudoleilao-20176",
+    "tudoleilao-20177",
+    "tudoleilao-20178",
+    "tudoleilao-20179",
+    "tudoleilao-20180",
+    "tudoleilao-20181",
+    "tudoleilao-20182",
+    "tudoleilao-20183",
+    "tudoleilao-20184",
+    "tudoleilao-20185",
+    "tudoleilao-20186",
+    "tudoleilao-20187",
+    "tudoleilao-20188",
+    "tudoleilao-20189",
+    "tudoleilao-20190",
+    "tudoleilao-20191",
+    "tudoleilao-20192"
    ],
    "precos_pendentes": {
     "joaoemilio-212606": 3200.0,
     "leilaoprime-4474": 64.0,
     "leilaoprime-4557": 197.0,
-    "leilaoprime-4597": 740.28
+    "leilaoprime-4597": 740.28,
+    "leilaoprime-4503": 270.0
    }
   },
   "Bolsa de Leilões / Hisa": {
@@ -98805,6 +98880,1876 @@
    "subiu_preco": false
   },
   {
+   "fonte": "João Emílio",
+   "id": "joaoemilio-213011",
+   "titulo": "01 MONITOR AOC HDMI 42 POLEGADAS, 01 TELEVISOR AOC 42 POLEGADAS, PRODUTO NO ESTADO.",
+   "categoria": "Eletrônicos e eletrodomésticos",
+   "lance_atual": 640.0,
+   "encerramento": "2026-12-16 13:30",
+   "cidade": "Rio de Janeiro",
+   "uf": "RJ",
+   "publico": "PF e PJ",
+   "link": "https://www.joaoemilio.com.br/item/213011/detalhes",
+   "valor_avaliacao": null,
+   "imagem": "https://d8ed0d6197eff01b.cdn.gocache.net/bens/0000345079/img-345079-6b0ee8e952523.jpg",
+   "observacoes": [
+    "Comissão do leiloeiro: 5%"
+   ],
+   "detalhes": {},
+   "prioridade": false,
+   "destaque": true,
+   "coletor": "João Emílio / Leilão Prime / Tudo Leilão",
+   "primeiro_visto": "2026-12-01",
+   "historico_precos": [
+    {
+     "data": "2026-12-01",
+     "preco": 640.0
+    }
+   ],
+   "preco_anterior": null,
+   "variacao": null,
+   "variacao_pct": null,
+   "variacao_em": null,
+   "baixou_preco": false,
+   "subiu_preco": false
+  },
+  {
+   "fonte": "João Emílio",
+   "id": "joaoemilio-213014",
+   "titulo": "01 DESKTOP DELL OPTIPLEX 790 CORE I3 4GB 320GB (MONITOR E ACESSORIOS NÃO ICLUSO, APENAS PARA TESTES), PRODUTO NO ESTADO.",
+   "categoria": "Eletrônicos e eletrodomésticos",
+   "lance_atual": 240.0,
+   "encerramento": "2026-12-16 13:30",
+   "cidade": "Rio de Janeiro",
+   "uf": "RJ",
+   "publico": "PF e PJ",
+   "link": "https://www.joaoemilio.com.br/item/213014/detalhes",
+   "valor_avaliacao": null,
+   "imagem": "https://d8ed0d6197eff01b.cdn.gocache.net/bens/0000345082/img-345082-6b0ee8ffefb0c.jpg",
+   "observacoes": [
+    "Comissão do leiloeiro: 5%"
+   ],
+   "detalhes": {},
+   "prioridade": false,
+   "destaque": true,
+   "coletor": "João Emílio / Leilão Prime / Tudo Leilão",
+   "primeiro_visto": "2026-12-01",
+   "historico_precos": [
+    {
+     "data": "2026-12-01",
+     "preco": 240.0
+    }
+   ],
+   "preco_anterior": null,
+   "variacao": null,
+   "variacao_pct": null,
+   "variacao_em": null,
+   "baixou_preco": false,
+   "subiu_preco": false
+  },
+  {
+   "fonte": "João Emílio",
+   "id": "joaoemilio-213015",
+   "titulo": "01 DESKTOP DELL OPTIPLEX 790 CORE I3 4GB 320GB (MONITOR E ACESSORIOS NÃO ICLUSO, APENAS PARA TESTES), PRODUTO NO ESTADO.",
+   "categoria": "Eletrônicos e eletrodomésticos",
+   "lance_atual": 240.0,
+   "encerramento": "2026-12-16 13:30",
+   "cidade": "Rio de Janeiro",
+   "uf": "RJ",
+   "publico": "PF e PJ",
+   "link": "https://www.joaoemilio.com.br/item/213015/detalhes",
+   "valor_avaliacao": null,
+   "imagem": "https://d8ed0d6197eff01b.cdn.gocache.net/bens/0000345083/img-345083-6b0ee90656c42.jpg",
+   "observacoes": [
+    "Comissão do leiloeiro: 5%"
+   ],
+   "detalhes": {},
+   "prioridade": false,
+   "destaque": true,
+   "coletor": "João Emílio / Leilão Prime / Tudo Leilão",
+   "primeiro_visto": "2026-12-01",
+   "historico_precos": [
+    {
+     "data": "2026-12-01",
+     "preco": 240.0
+    }
+   ],
+   "preco_anterior": null,
+   "variacao": null,
+   "variacao_pct": null,
+   "variacao_em": null,
+   "baixou_preco": false,
+   "subiu_preco": false
+  },
+  {
+   "fonte": "João Emílio",
+   "id": "joaoemilio-213016",
+   "titulo": "01 DESKTOP DELL OPTIPLEX 790 CORE I3 4GB 320GB (MONITOR E ACESSORIOS NÃO ICLUSO, APENAS PARA TESTES), PRODUTO NO ESTADO.",
+   "categoria": "Eletrônicos e eletrodomésticos",
+   "lance_atual": 240.0,
+   "encerramento": "2026-12-16 13:30",
+   "cidade": "Rio de Janeiro",
+   "uf": "RJ",
+   "publico": "PF e PJ",
+   "link": "https://www.joaoemilio.com.br/item/213016/detalhes",
+   "valor_avaliacao": null,
+   "imagem": "https://d8ed0d6197eff01b.cdn.gocache.net/bens/0000345084/img-345084-6b0ee90c5c7d0.jpg",
+   "observacoes": [
+    "Comissão do leiloeiro: 5%"
+   ],
+   "detalhes": {},
+   "prioridade": false,
+   "destaque": true,
+   "coletor": "João Emílio / Leilão Prime / Tudo Leilão",
+   "primeiro_visto": "2026-12-01",
+   "historico_precos": [
+    {
+     "data": "2026-12-01",
+     "preco": 240.0
+    }
+   ],
+   "preco_anterior": null,
+   "variacao": null,
+   "variacao_pct": null,
+   "variacao_em": null,
+   "baixou_preco": false,
+   "subiu_preco": false
+  },
+  {
+   "fonte": "João Emílio",
+   "id": "joaoemilio-213017",
+   "titulo": "01 DESKTOP DELL OPTIPLEX 790 CORE I3 4GB 320GB (MONITOR E ACESSORIOS NÃO ICLUSO, APENAS PARA TESTES), PRODUTO NO ESTADO.",
+   "categoria": "Eletrônicos e eletrodomésticos",
+   "lance_atual": 240.0,
+   "encerramento": "2026-12-16 13:30",
+   "cidade": "Rio de Janeiro",
+   "uf": "RJ",
+   "publico": "PF e PJ",
+   "link": "https://www.joaoemilio.com.br/item/213017/detalhes",
+   "valor_avaliacao": null,
+   "imagem": "https://d8ed0d6197eff01b.cdn.gocache.net/bens/0000345085/img-345085-6b0ee911ef5d3.jpg",
+   "observacoes": [
+    "Comissão do leiloeiro: 5%"
+   ],
+   "detalhes": {},
+   "prioridade": false,
+   "destaque": true,
+   "coletor": "João Emílio / Leilão Prime / Tudo Leilão",
+   "primeiro_visto": "2026-12-01",
+   "historico_precos": [
+    {
+     "data": "2026-12-01",
+     "preco": 240.0
+    }
+   ],
+   "preco_anterior": null,
+   "variacao": null,
+   "variacao_pct": null,
+   "variacao_em": null,
+   "baixou_preco": false,
+   "subiu_preco": false
+  },
+  {
+   "fonte": "João Emílio",
+   "id": "joaoemilio-213018",
+   "titulo": "01 DESKTOP DELL OPTIPLEX 790 CORE I3 4GB 320GB (MONITOR E ACESSORIOS NÃO ICLUSO, APENAS PARA TESTES), PRODUTO NO ESTADO.",
+   "categoria": "Eletrônicos e eletrodomésticos",
+   "lance_atual": 240.0,
+   "encerramento": "2026-12-16 13:30",
+   "cidade": "Rio de Janeiro",
+   "uf": "RJ",
+   "publico": "PF e PJ",
+   "link": "https://www.joaoemilio.com.br/item/213018/detalhes",
+   "valor_avaliacao": null,
+   "imagem": "https://d8ed0d6197eff01b.cdn.gocache.net/bens/0000345086/img-345086-6b0ee918867aa.jpg",
+   "observacoes": [
+    "Comissão do leiloeiro: 5%"
+   ],
+   "detalhes": {},
+   "prioridade": false,
+   "destaque": true,
+   "coletor": "João Emílio / Leilão Prime / Tudo Leilão",
+   "primeiro_visto": "2026-12-01",
+   "historico_precos": [
+    {
+     "data": "2026-12-01",
+     "preco": 240.0
+    }
+   ],
+   "preco_anterior": null,
+   "variacao": null,
+   "variacao_pct": null,
+   "variacao_em": null,
+   "baixou_preco": false,
+   "subiu_preco": false
+  },
+  {
+   "fonte": "João Emílio",
+   "id": "joaoemilio-213019",
+   "titulo": "03 DESKTOP DELL OPTIPLEX 790 CORE I3 4GB 320GB (MONITOR E ACESSORIOS NÃO ICLUSO, APENAS PARA TESTES), PRODUTO NO ESTADO.",
+   "categoria": "Eletrônicos e eletrodomésticos",
+   "lance_atual": 720.0,
+   "encerramento": "2026-12-16 13:30",
+   "cidade": "Rio de Janeiro",
+   "uf": "RJ",
+   "publico": "PF e PJ",
+   "link": "https://www.joaoemilio.com.br/item/213019/detalhes",
+   "valor_avaliacao": null,
+   "imagem": "https://d8ed0d6197eff01b.cdn.gocache.net/bens/0000345087/img-345087-6b0ee91e88b92.jpg",
+   "observacoes": [
+    "Comissão do leiloeiro: 5%"
+   ],
+   "detalhes": {},
+   "prioridade": false,
+   "destaque": true,
+   "coletor": "João Emílio / Leilão Prime / Tudo Leilão",
+   "primeiro_visto": "2026-12-01",
+   "historico_precos": [
+    {
+     "data": "2026-12-01",
+     "preco": 720.0
+    }
+   ],
+   "preco_anterior": null,
+   "variacao": null,
+   "variacao_pct": null,
+   "variacao_em": null,
+   "baixou_preco": false,
+   "subiu_preco": false
+  },
+  {
+   "fonte": "João Emílio",
+   "id": "joaoemilio-213020",
+   "titulo": "03 DESKTOP DELL OPTIPLEX 790 CORE I3 4GB 320GB (MONITOR E ACESSORIOS NÃO ICLUSO, APENAS PARA TESTES), PRODUTO NO ESTADO.",
+   "categoria": "Eletrônicos e eletrodomésticos",
+   "lance_atual": 720.0,
+   "encerramento": "2026-12-16 13:30",
+   "cidade": "Rio de Janeiro",
+   "uf": "RJ",
+   "publico": "PF e PJ",
+   "link": "https://www.joaoemilio.com.br/item/213020/detalhes",
+   "valor_avaliacao": null,
+   "imagem": "https://d8ed0d6197eff01b.cdn.gocache.net/bens/0000345088/img-345088-6b0ee924cad5f.jpg",
+   "observacoes": [
+    "Comissão do leiloeiro: 5%"
+   ],
+   "detalhes": {},
+   "prioridade": false,
+   "destaque": true,
+   "coletor": "João Emílio / Leilão Prime / Tudo Leilão",
+   "primeiro_visto": "2026-12-01",
+   "historico_precos": [
+    {
+     "data": "2026-12-01",
+     "preco": 720.0
+    }
+   ],
+   "preco_anterior": null,
+   "variacao": null,
+   "variacao_pct": null,
+   "variacao_em": null,
+   "baixou_preco": false,
+   "subiu_preco": false
+  },
+  {
+   "fonte": "João Emílio",
+   "id": "joaoemilio-213021",
+   "titulo": "05 DESKTOP DELL OPTIPLEX 790 CORE I3 4GB 320GB (MONITOR E ACESSORIOS NÃO ICLUSO, APENAS PARA TESTES), PRODUTO NO ESTADO.",
+   "categoria": "Eletrônicos e eletrodomésticos",
+   "lance_atual": 1200.0,
+   "encerramento": "2026-12-16 13:30",
+   "cidade": "Rio de Janeiro",
+   "uf": "RJ",
+   "publico": "PF e PJ",
+   "link": "https://www.joaoemilio.com.br/item/213021/detalhes",
+   "valor_avaliacao": null,
+   "imagem": "https://d8ed0d6197eff01b.cdn.gocache.net/bens/0000345089/img-345089-6b0ee92f2b3c1.jpg",
+   "observacoes": [
+    "Comissão do leiloeiro: 5%"
+   ],
+   "detalhes": {},
+   "prioridade": false,
+   "destaque": true,
+   "coletor": "João Emílio / Leilão Prime / Tudo Leilão",
+   "primeiro_visto": "2026-12-01",
+   "historico_precos": [
+    {
+     "data": "2026-12-01",
+     "preco": 1200.0
+    }
+   ],
+   "preco_anterior": null,
+   "variacao": null,
+   "variacao_pct": null,
+   "variacao_em": null,
+   "baixou_preco": false,
+   "subiu_preco": false
+  },
+  {
+   "fonte": "João Emílio",
+   "id": "joaoemilio-213022",
+   "titulo": "05 DESKTOP DELL OPTIPLEX 790 CORE I3 4GB 320GB (MONITOR E ACESSORIOS NÃO ICLUSO, APENAS PARA TESTES), PRODUTO NO ESTADO.",
+   "categoria": "Eletrônicos e eletrodomésticos",
+   "lance_atual": 1200.0,
+   "encerramento": "2026-12-16 13:30",
+   "cidade": "Rio de Janeiro",
+   "uf": "RJ",
+   "publico": "PF e PJ",
+   "link": "https://www.joaoemilio.com.br/item/213022/detalhes",
+   "valor_avaliacao": null,
+   "imagem": "https://d8ed0d6197eff01b.cdn.gocache.net/bens/0000345090/img-345090-6b0ee93610073.jpg",
+   "observacoes": [
+    "Comissão do leiloeiro: 5%"
+   ],
+   "detalhes": {},
+   "prioridade": false,
+   "destaque": true,
+   "coletor": "João Emílio / Leilão Prime / Tudo Leilão",
+   "primeiro_visto": "2026-12-01",
+   "historico_precos": [
+    {
+     "data": "2026-12-01",
+     "preco": 1200.0
+    }
+   ],
+   "preco_anterior": null,
+   "variacao": null,
+   "variacao_pct": null,
+   "variacao_em": null,
+   "baixou_preco": false,
+   "subiu_preco": false
+  },
+  {
+   "fonte": "João Emílio",
+   "id": "joaoemilio-213023",
+   "titulo": "05 DESKTOP DELL OPTIPLEX 790 CORE I3 4GB 320GB (MONITOR E ACESSORIOS NÃO ICLUSO, APENAS PARA TESTES), PRODUTO NO ESTADO.",
+   "categoria": "Eletrônicos e eletrodomésticos",
+   "lance_atual": 1200.0,
+   "encerramento": "2026-12-16 13:30",
+   "cidade": "Rio de Janeiro",
+   "uf": "RJ",
+   "publico": "PF e PJ",
+   "link": "https://www.joaoemilio.com.br/item/213023/detalhes",
+   "valor_avaliacao": null,
+   "imagem": "https://d8ed0d6197eff01b.cdn.gocache.net/bens/0000345091/img-345091-6b0ee9401972d.jpg",
+   "observacoes": [
+    "Comissão do leiloeiro: 5%"
+   ],
+   "detalhes": {},
+   "prioridade": false,
+   "destaque": true,
+   "coletor": "João Emílio / Leilão Prime / Tudo Leilão",
+   "primeiro_visto": "2026-12-01",
+   "historico_precos": [
+    {
+     "data": "2026-12-01",
+     "preco": 1200.0
+    }
+   ],
+   "preco_anterior": null,
+   "variacao": null,
+   "variacao_pct": null,
+   "variacao_em": null,
+   "baixou_preco": false,
+   "subiu_preco": false
+  },
+  {
+   "fonte": "João Emílio",
+   "id": "joaoemilio-213024",
+   "titulo": "05 DESKTOP DELL OPTIPLEX 790 CORE I3 4GB 320GB (MONITOR E ACESSORIOS NÃO ICLUSO, APENAS PARA TESTES), PRODUTO NO ESTADO.",
+   "categoria": "Eletrônicos e eletrodomésticos",
+   "lance_atual": 1200.0,
+   "encerramento": "2026-12-16 13:30",
+   "cidade": "Rio de Janeiro",
+   "uf": "RJ",
+   "publico": "PF e PJ",
+   "link": "https://www.joaoemilio.com.br/item/213024/detalhes",
+   "valor_avaliacao": null,
+   "imagem": "https://d8ed0d6197eff01b.cdn.gocache.net/bens/0000345092/img-345092-6b0ee946ddddd.jpg",
+   "observacoes": [
+    "Comissão do leiloeiro: 5%"
+   ],
+   "detalhes": {},
+   "prioridade": false,
+   "destaque": true,
+   "coletor": "João Emílio / Leilão Prime / Tudo Leilão",
+   "primeiro_visto": "2026-12-01",
+   "historico_precos": [
+    {
+     "data": "2026-12-01",
+     "preco": 1200.0
+    }
+   ],
+   "preco_anterior": null,
+   "variacao": null,
+   "variacao_pct": null,
+   "variacao_em": null,
+   "baixou_preco": false,
+   "subiu_preco": false
+  },
+  {
+   "fonte": "João Emílio",
+   "id": "joaoemilio-213025",
+   "titulo": "05 DESKTOP DELL OPTIPLEX 790 CORE I3 4GB 320GB (MONITOR E ACESSORIOS NÃO ICLUSO, APENAS PARA TESTES), PRODUTO NO ESTADO.",
+   "categoria": "Eletrônicos e eletrodomésticos",
+   "lance_atual": 1200.0,
+   "encerramento": "2026-12-16 13:30",
+   "cidade": "Rio de Janeiro",
+   "uf": "RJ",
+   "publico": "PF e PJ",
+   "link": "https://www.joaoemilio.com.br/item/213025/detalhes",
+   "valor_avaliacao": null,
+   "imagem": "https://d8ed0d6197eff01b.cdn.gocache.net/bens/0000345093/img-345093-6b0ee94f25ad2.jpg",
+   "observacoes": [
+    "Comissão do leiloeiro: 5%"
+   ],
+   "detalhes": {},
+   "prioridade": false,
+   "destaque": true,
+   "coletor": "João Emílio / Leilão Prime / Tudo Leilão",
+   "primeiro_visto": "2026-12-01",
+   "historico_precos": [
+    {
+     "data": "2026-12-01",
+     "preco": 1200.0
+    }
+   ],
+   "preco_anterior": null,
+   "variacao": null,
+   "variacao_pct": null,
+   "variacao_em": null,
+   "baixou_preco": false,
+   "subiu_preco": false
+  },
+  {
+   "fonte": "João Emílio",
+   "id": "joaoemilio-213026",
+   "titulo": "04 SUCATAS MRICRO DESKTOP DATEN DC5A-S AMD, PRODUTO NO ESTADO.",
+   "categoria": "Eletrônicos e eletrodomésticos",
+   "lance_atual": 800.0,
+   "encerramento": "2026-12-16 13:30",
+   "cidade": "Rio de Janeiro",
+   "uf": "RJ",
+   "publico": "PF e PJ",
+   "link": "https://www.joaoemilio.com.br/item/213026/detalhes",
+   "valor_avaliacao": null,
+   "imagem": "https://d8ed0d6197eff01b.cdn.gocache.net/bens/0000345100/img-345100-6b0ee955711f8.jpg",
+   "observacoes": [
+    "Comissão do leiloeiro: 5%"
+   ],
+   "detalhes": {},
+   "prioridade": false,
+   "destaque": true,
+   "coletor": "João Emílio / Leilão Prime / Tudo Leilão",
+   "primeiro_visto": "2026-12-01",
+   "historico_precos": [
+    {
+     "data": "2026-12-01",
+     "preco": 800.0
+    }
+   ],
+   "preco_anterior": null,
+   "variacao": null,
+   "variacao_pct": null,
+   "variacao_em": null,
+   "baixou_preco": false,
+   "subiu_preco": false
+  },
+  {
+   "fonte": "João Emílio",
+   "id": "joaoemilio-213027",
+   "titulo": "05 SUCATAS MICRO DESKTOP DATEN DC5A-S AMD, PRODUTO NO ESTADO.",
+   "categoria": "Eletrônicos e eletrodomésticos",
+   "lance_atual": 1000.0,
+   "encerramento": "2026-12-16 13:30",
+   "cidade": "Rio de Janeiro",
+   "uf": "RJ",
+   "publico": "PF e PJ",
+   "link": "https://www.joaoemilio.com.br/item/213027/detalhes",
+   "valor_avaliacao": null,
+   "imagem": "https://d8ed0d6197eff01b.cdn.gocache.net/bens/0000345101/img-345101-6b0ee95c90ab1.jpg",
+   "observacoes": [
+    "Comissão do leiloeiro: 5%"
+   ],
+   "detalhes": {},
+   "prioridade": false,
+   "destaque": true,
+   "coletor": "João Emílio / Leilão Prime / Tudo Leilão",
+   "primeiro_visto": "2026-12-01",
+   "historico_precos": [
+    {
+     "data": "2026-12-01",
+     "preco": 1000.0
+    }
+   ],
+   "preco_anterior": null,
+   "variacao": null,
+   "variacao_pct": null,
+   "variacao_em": null,
+   "baixou_preco": false,
+   "subiu_preco": false
+  },
+  {
+   "fonte": "João Emílio",
+   "id": "joaoemilio-213028",
+   "titulo": "05 MICRO PC POSITIVO CORE I5 4GB HD500GB WINDOWS 11 (MONITOR E ACESSORIOS NÃO ICLUSO APENAS PARA TESTES), PRODUTO NO ESTADO.",
+   "categoria": "Eletrônicos e eletrodomésticos",
+   "lance_atual": 800.0,
+   "encerramento": "2026-12-16 13:30",
+   "cidade": "Rio de Janeiro",
+   "uf": "RJ",
+   "publico": "PF e PJ",
+   "link": "https://www.joaoemilio.com.br/item/213028/detalhes",
+   "valor_avaliacao": null,
+   "imagem": "https://d8ed0d6197eff01b.cdn.gocache.net/bens/0000345102/img-345102-6b0ee9643898e.jpg",
+   "observacoes": [
+    "Comissão do leiloeiro: 5%"
+   ],
+   "detalhes": {},
+   "prioridade": false,
+   "destaque": true,
+   "coletor": "João Emílio / Leilão Prime / Tudo Leilão",
+   "primeiro_visto": "2026-12-01",
+   "historico_precos": [
+    {
+     "data": "2026-12-01",
+     "preco": 800.0
+    }
+   ],
+   "preco_anterior": null,
+   "variacao": null,
+   "variacao_pct": null,
+   "variacao_em": null,
+   "baixou_preco": false,
+   "subiu_preco": false
+  },
+  {
+   "fonte": "João Emílio",
+   "id": "joaoemilio-213029",
+   "titulo": "05 MICRO PC POSITIVO CORE I5 4GB HD500GB WINDOWS 11 (MONITOR E ACESSORIOS NÃO ICLUSO, APENAS PARA TESTES), PRODUTO NO ESTADO.",
+   "categoria": "Eletrônicos e eletrodomésticos",
+   "lance_atual": 800.0,
+   "encerramento": "2026-12-16 13:30",
+   "cidade": "Rio de Janeiro",
+   "uf": "RJ",
+   "publico": "PF e PJ",
+   "link": "https://www.joaoemilio.com.br/item/213029/detalhes",
+   "valor_avaliacao": null,
+   "imagem": "https://d8ed0d6197eff01b.cdn.gocache.net/bens/0000345103/img-345103-6b0ee96b919a3.jpg",
+   "observacoes": [
+    "Comissão do leiloeiro: 5%"
+   ],
+   "detalhes": {},
+   "prioridade": false,
+   "destaque": true,
+   "coletor": "João Emílio / Leilão Prime / Tudo Leilão",
+   "primeiro_visto": "2026-12-01",
+   "historico_precos": [
+    {
+     "data": "2026-12-01",
+     "preco": 800.0
+    }
+   ],
+   "preco_anterior": null,
+   "variacao": null,
+   "variacao_pct": null,
+   "variacao_em": null,
+   "baixou_preco": false,
+   "subiu_preco": false
+  },
+  {
+   "fonte": "João Emílio",
+   "id": "joaoemilio-213030",
+   "titulo": "05 MICRO PC POSITIVO CORE I5 4GB HD500GB WINDOWS 11 (MONITOR E ACESSORIOS NÃO ICLUSO, APENAS PARA TESTES), PRODUTO NO ESTADO.",
+   "categoria": "Eletrônicos e eletrodomésticos",
+   "lance_atual": 800.0,
+   "encerramento": "2026-12-16 13:30",
+   "cidade": "Rio de Janeiro",
+   "uf": "RJ",
+   "publico": "PF e PJ",
+   "link": "https://www.joaoemilio.com.br/item/213030/detalhes",
+   "valor_avaliacao": null,
+   "imagem": "https://d8ed0d6197eff01b.cdn.gocache.net/bens/0000345104/img-345104-6b0ee970bbad3.jpg",
+   "observacoes": [
+    "Comissão do leiloeiro: 5%"
+   ],
+   "detalhes": {},
+   "prioridade": false,
+   "destaque": true,
+   "coletor": "João Emílio / Leilão Prime / Tudo Leilão",
+   "primeiro_visto": "2026-12-01",
+   "historico_precos": [
+    {
+     "data": "2026-12-01",
+     "preco": 800.0
+    }
+   ],
+   "preco_anterior": null,
+   "variacao": null,
+   "variacao_pct": null,
+   "variacao_em": null,
+   "baixou_preco": false,
+   "subiu_preco": false
+  },
+  {
+   "fonte": "João Emílio",
+   "id": "joaoemilio-213031",
+   "titulo": "05 MICRO PC POSITIVO CORE I5 4GB HD500GB WINDOWS 11 (MONITOR E ACESSORIOS NÃO ICLUSO, APENAS PARA TESTES), PRODUTO NO ESTADO.",
+   "categoria": "Eletrônicos e eletrodomésticos",
+   "lance_atual": 800.0,
+   "encerramento": "2026-12-16 13:30",
+   "cidade": "Rio de Janeiro",
+   "uf": "RJ",
+   "publico": "PF e PJ",
+   "link": "https://www.joaoemilio.com.br/item/213031/detalhes",
+   "valor_avaliacao": null,
+   "imagem": "https://d8ed0d6197eff01b.cdn.gocache.net/bens/0000345105/img-345105-6b0ee9779e679.jpg",
+   "observacoes": [
+    "Comissão do leiloeiro: 5%"
+   ],
+   "detalhes": {},
+   "prioridade": false,
+   "destaque": true,
+   "coletor": "João Emílio / Leilão Prime / Tudo Leilão",
+   "primeiro_visto": "2026-12-01",
+   "historico_precos": [
+    {
+     "data": "2026-12-01",
+     "preco": 800.0
+    }
+   ],
+   "preco_anterior": null,
+   "variacao": null,
+   "variacao_pct": null,
+   "variacao_em": null,
+   "baixou_preco": false,
+   "subiu_preco": false
+  },
+  {
+   "fonte": "João Emílio",
+   "id": "joaoemilio-213032",
+   "titulo": "05 MICRO PC POSITIVO CORE I5 4GB HD500GB WINDOWS 11 (MONITOR E ACESSORIOS NÃO ICLUSO, APENAS PARA TESTES), PRODUTO NO ESTADO.",
+   "categoria": "Eletrônicos e eletrodomésticos",
+   "lance_atual": 800.0,
+   "encerramento": "2026-12-16 13:30",
+   "cidade": "Rio de Janeiro",
+   "uf": "RJ",
+   "publico": "PF e PJ",
+   "link": "https://www.joaoemilio.com.br/item/213032/detalhes",
+   "valor_avaliacao": null,
+   "imagem": "https://d8ed0d6197eff01b.cdn.gocache.net/bens/0000345106/img-345106-6b0ee97eacef6.jpg",
+   "observacoes": [
+    "Comissão do leiloeiro: 5%"
+   ],
+   "detalhes": {},
+   "prioridade": false,
+   "destaque": true,
+   "coletor": "João Emílio / Leilão Prime / Tudo Leilão",
+   "primeiro_visto": "2026-12-01",
+   "historico_precos": [
+    {
+     "data": "2026-12-01",
+     "preco": 800.0
+    }
+   ],
+   "preco_anterior": null,
+   "variacao": null,
+   "variacao_pct": null,
+   "variacao_em": null,
+   "baixou_preco": false,
+   "subiu_preco": false
+  },
+  {
+   "fonte": "João Emílio",
+   "id": "joaoemilio-213038",
+   "titulo": "01 COMPUTADOR INTEL CORE I5 4GB 300GB WINDOWS (MONITOR E ACESSÓRIOS NÃO INCLUSO, APENAS PARA TESTES), PRODUTO NO ESTADO.",
+   "categoria": "Eletrônicos e eletrodomésticos",
+   "lance_atual": 280.0,
+   "encerramento": "2026-12-16 13:30",
+   "cidade": "Rio de Janeiro",
+   "uf": "RJ",
+   "publico": "PF e PJ",
+   "link": "https://www.joaoemilio.com.br/item/213038/detalhes",
+   "valor_avaliacao": null,
+   "imagem": "https://d8ed0d6197eff01b.cdn.gocache.net/bens/0000345113/img-345113-6b0eea852a7b9.jpg",
+   "observacoes": [
+    "Comissão do leiloeiro: 5%"
+   ],
+   "detalhes": {},
+   "prioridade": false,
+   "destaque": true,
+   "coletor": "João Emílio / Leilão Prime / Tudo Leilão",
+   "primeiro_visto": "2026-12-01",
+   "historico_precos": [
+    {
+     "data": "2026-12-01",
+     "preco": 280.0
+    }
+   ],
+   "preco_anterior": null,
+   "variacao": null,
+   "variacao_pct": null,
+   "variacao_em": null,
+   "baixou_preco": false,
+   "subiu_preco": false
+  },
+  {
+   "fonte": "João Emílio",
+   "id": "joaoemilio-213039",
+   "titulo": "01 MICRO DESKTOP DATEN CORE I3 10 GERAÇÃO DDR4 8GB SSD 500GB (MONITOR NÃO INCLUSO, APENAS APRA TESTES), PRODUTO NO ESTADO.",
+   "categoria": "Eletrônicos e eletrodomésticos",
+   "lance_atual": 1600.0,
+   "encerramento": "2026-12-16 13:30",
+   "cidade": "Rio de Janeiro",
+   "uf": "RJ",
+   "publico": "PF e PJ",
+   "link": "https://www.joaoemilio.com.br/item/213039/detalhes",
+   "valor_avaliacao": null,
+   "imagem": "https://d8ed0d6197eff01b.cdn.gocache.net/bens/0000345117/img-345117-6b0eea8c9d0c8.jpg",
+   "observacoes": [
+    "Comissão do leiloeiro: 5%"
+   ],
+   "detalhes": {},
+   "prioridade": false,
+   "destaque": true,
+   "coletor": "João Emílio / Leilão Prime / Tudo Leilão",
+   "primeiro_visto": "2026-12-01",
+   "historico_precos": [
+    {
+     "data": "2026-12-01",
+     "preco": 1600.0
+    }
+   ],
+   "preco_anterior": null,
+   "variacao": null,
+   "variacao_pct": null,
+   "variacao_em": null,
+   "baixou_preco": false,
+   "subiu_preco": false
+  },
+  {
+   "fonte": "João Emílio",
+   "id": "joaoemilio-213040",
+   "titulo": "05 DESKTOP DELL VOSTRO CORE I3 4GB 300GB PLACA WINF INTEGRADA WINDOS 11 (MONITOR E ACESSÓRIOS NÃO INCLUSO, APENAS PARA TESTES), PRODUTO NO ESTADO.",
+   "categoria": "Eletrônicos e eletrodomésticos",
+   "lance_atual": 1200.0,
+   "encerramento": "2026-12-16 13:30",
+   "cidade": "Rio de Janeiro",
+   "uf": "RJ",
+   "publico": "PF e PJ",
+   "link": "https://www.joaoemilio.com.br/item/213040/detalhes",
+   "valor_avaliacao": null,
+   "imagem": "https://d8ed0d6197eff01b.cdn.gocache.net/bens/0000345118/img-345118-6b0eea932caf0.jpg",
+   "observacoes": [
+    "Comissão do leiloeiro: 5%"
+   ],
+   "detalhes": {},
+   "prioridade": false,
+   "destaque": true,
+   "coletor": "João Emílio / Leilão Prime / Tudo Leilão",
+   "primeiro_visto": "2026-12-01",
+   "historico_precos": [
+    {
+     "data": "2026-12-01",
+     "preco": 1200.0
+    }
+   ],
+   "preco_anterior": null,
+   "variacao": null,
+   "variacao_pct": null,
+   "variacao_em": null,
+   "baixou_preco": false,
+   "subiu_preco": false
+  },
+  {
+   "fonte": "João Emílio",
+   "id": "joaoemilio-213041",
+   "titulo": "05 DESKTOP DELL VOSTRO CORE I3 4GB 300GB PLACA WINF INTEGRADA WINDOS 11 (MONITOR E ACESSÓRIOS NÃO INCLUSO, APENAS PARA TESTES), PRODUTO NO ESTADO.",
+   "categoria": "Eletrônicos e eletrodomésticos",
+   "lance_atual": 1200.0,
+   "encerramento": "2026-12-16 13:30",
+   "cidade": "Rio de Janeiro",
+   "uf": "RJ",
+   "publico": "PF e PJ",
+   "link": "https://www.joaoemilio.com.br/item/213041/detalhes",
+   "valor_avaliacao": null,
+   "imagem": "https://d8ed0d6197eff01b.cdn.gocache.net/bens/0000345119/img-345119-6b0eea98e5317.jpg",
+   "observacoes": [
+    "Comissão do leiloeiro: 5%"
+   ],
+   "detalhes": {},
+   "prioridade": false,
+   "destaque": true,
+   "coletor": "João Emílio / Leilão Prime / Tudo Leilão",
+   "primeiro_visto": "2026-12-01",
+   "historico_precos": [
+    {
+     "data": "2026-12-01",
+     "preco": 1200.0
+    }
+   ],
+   "preco_anterior": null,
+   "variacao": null,
+   "variacao_pct": null,
+   "variacao_em": null,
+   "baixou_preco": false,
+   "subiu_preco": false
+  },
+  {
+   "fonte": "João Emílio",
+   "id": "joaoemilio-213042",
+   "titulo": "05 DESKTOP DELL VOSTRO CORE I3 4GB 300GB PLACA WINF INTEGRADA WINDOS 11 (MONITOR E ACESSÓRIOS NÃO INCLUSO, APENAS PARA TESTES), PRODUTO NO ESTADO.",
+   "categoria": "Eletrônicos e eletrodomésticos",
+   "lance_atual": 1200.0,
+   "encerramento": "2026-12-16 13:30",
+   "cidade": "Rio de Janeiro",
+   "uf": "RJ",
+   "publico": "PF e PJ",
+   "link": "https://www.joaoemilio.com.br/item/213042/detalhes",
+   "valor_avaliacao": null,
+   "imagem": "https://d8ed0d6197eff01b.cdn.gocache.net/bens/0000345128/img-345128-6b0eea9f43003.jpg",
+   "observacoes": [
+    "Comissão do leiloeiro: 5%"
+   ],
+   "detalhes": {},
+   "prioridade": false,
+   "destaque": true,
+   "coletor": "João Emílio / Leilão Prime / Tudo Leilão",
+   "primeiro_visto": "2026-12-01",
+   "historico_precos": [
+    {
+     "data": "2026-12-01",
+     "preco": 1200.0
+    }
+   ],
+   "preco_anterior": null,
+   "variacao": null,
+   "variacao_pct": null,
+   "variacao_em": null,
+   "baixou_preco": false,
+   "subiu_preco": false
+  },
+  {
+   "fonte": "João Emílio",
+   "id": "joaoemilio-213043",
+   "titulo": "05 DESKTOP DELL VOSTRO INTEL CORE 2 DUO 3GB 300GB WINDOWS 11 (MONITOR E ACESSÓRIOS NÃO INCLUSO, APENAS PARA TESTES), PRODUTO NO ESTADO.",
+   "categoria": "Eletrônicos e eletrodomésticos",
+   "lance_atual": 800.0,
+   "encerramento": "2026-12-16 13:30",
+   "cidade": "Rio de Janeiro",
+   "uf": "RJ",
+   "publico": "PF e PJ",
+   "link": "https://www.joaoemilio.com.br/item/213043/detalhes",
+   "valor_avaliacao": null,
+   "imagem": "https://d8ed0d6197eff01b.cdn.gocache.net/bens/0000345129/img-345129-6b0eeaa7a37fb.jpg",
+   "observacoes": [
+    "Comissão do leiloeiro: 5%"
+   ],
+   "detalhes": {},
+   "prioridade": false,
+   "destaque": true,
+   "coletor": "João Emílio / Leilão Prime / Tudo Leilão",
+   "primeiro_visto": "2026-12-01",
+   "historico_precos": [
+    {
+     "data": "2026-12-01",
+     "preco": 800.0
+    }
+   ],
+   "preco_anterior": null,
+   "variacao": null,
+   "variacao_pct": null,
+   "variacao_em": null,
+   "baixou_preco": false,
+   "subiu_preco": false
+  },
+  {
+   "fonte": "João Emílio",
+   "id": "joaoemilio-213044",
+   "titulo": "05 DESKTOP DELL VOSTRO INTEL CORE 2 DUO 3GB 300GB WINDOWS 11 (MONITOR E ACESSÓRIOS NÃO INCLUSO, APENAS PARA TESTES), PRODUTO NO ESTADO.",
+   "categoria": "Eletrônicos e eletrodomésticos",
+   "lance_atual": 800.0,
+   "encerramento": "2026-12-16 13:30",
+   "cidade": "Rio de Janeiro",
+   "uf": "RJ",
+   "publico": "PF e PJ",
+   "link": "https://www.joaoemilio.com.br/item/213044/detalhes",
+   "valor_avaliacao": null,
+   "imagem": "https://d8ed0d6197eff01b.cdn.gocache.net/bens/0000345130/img-345130-6b0eeaad4ed10.jpg",
+   "observacoes": [
+    "Comissão do leiloeiro: 5%"
+   ],
+   "detalhes": {},
+   "prioridade": false,
+   "destaque": true,
+   "coletor": "João Emílio / Leilão Prime / Tudo Leilão",
+   "primeiro_visto": "2026-12-01",
+   "historico_precos": [
+    {
+     "data": "2026-12-01",
+     "preco": 800.0
+    }
+   ],
+   "preco_anterior": null,
+   "variacao": null,
+   "variacao_pct": null,
+   "variacao_em": null,
+   "baixou_preco": false,
+   "subiu_preco": false
+  },
+  {
+   "fonte": "João Emílio",
+   "id": "joaoemilio-213045",
+   "titulo": "05 DESKTOP DELL VOSTRO INTEL CORE 2 DUO 3GB 300GB WINDOWS 11 (MONITOR E ACESSÓRIOS NÃO INCLUSO, APENAS PARA TESTES), PRODUTO NO ESTADO.",
+   "categoria": "Eletrônicos e eletrodomésticos",
+   "lance_atual": 800.0,
+   "encerramento": "2026-12-16 13:30",
+   "cidade": "Rio de Janeiro",
+   "uf": "RJ",
+   "publico": "PF e PJ",
+   "link": "https://www.joaoemilio.com.br/item/213045/detalhes",
+   "valor_avaliacao": null,
+   "imagem": "https://d8ed0d6197eff01b.cdn.gocache.net/bens/0000345131/img-345131-6b0eeab2c2d8c.jpg",
+   "observacoes": [
+    "Comissão do leiloeiro: 5%"
+   ],
+   "detalhes": {},
+   "prioridade": false,
+   "destaque": true,
+   "coletor": "João Emílio / Leilão Prime / Tudo Leilão",
+   "primeiro_visto": "2026-12-01",
+   "historico_precos": [
+    {
+     "data": "2026-12-01",
+     "preco": 800.0
+    }
+   ],
+   "preco_anterior": null,
+   "variacao": null,
+   "variacao_pct": null,
+   "variacao_em": null,
+   "baixou_preco": false,
+   "subiu_preco": false
+  },
+  {
+   "fonte": "João Emílio",
+   "id": "joaoemilio-213046",
+   "titulo": "05 DESKTOP DELL VOSTRO INTEL CORE 2 DUO 3GB 300GB WINDOWS 11 (MONITOR E ACESSÓRIOS NÃO INCLUSO, APENAS PARA TESTES), PRODUTO NO ESTADO.",
+   "categoria": "Eletrônicos e eletrodomésticos",
+   "lance_atual": 800.0,
+   "encerramento": "2026-12-16 13:30",
+   "cidade": "Rio de Janeiro",
+   "uf": "RJ",
+   "publico": "PF e PJ",
+   "link": "https://www.joaoemilio.com.br/item/213046/detalhes",
+   "valor_avaliacao": null,
+   "imagem": "https://d8ed0d6197eff01b.cdn.gocache.net/bens/0000345132/img-345132-6b0eeab93741d.jpg",
+   "observacoes": [
+    "Comissão do leiloeiro: 5%"
+   ],
+   "detalhes": {},
+   "prioridade": false,
+   "destaque": true,
+   "coletor": "João Emílio / Leilão Prime / Tudo Leilão",
+   "primeiro_visto": "2026-12-01",
+   "historico_precos": [
+    {
+     "data": "2026-12-01",
+     "preco": 800.0
+    }
+   ],
+   "preco_anterior": null,
+   "variacao": null,
+   "variacao_pct": null,
+   "variacao_em": null,
+   "baixou_preco": false,
+   "subiu_preco": false
+  },
+  {
+   "fonte": "João Emílio",
+   "id": "joaoemilio-213047",
+   "titulo": "05 DESKTOP DELL VOSTRO INTEL CORE 2 DUO 3GB 300GB WINDOWS 11 (MONITOR E ACESSÓRIOS NÃO INCLUSO, APENAS PARA TESTES), PRODUTO NO ESTADO.",
+   "categoria": "Eletrônicos e eletrodomésticos",
+   "lance_atual": 800.0,
+   "encerramento": "2026-12-16 13:30",
+   "cidade": "Rio de Janeiro",
+   "uf": "RJ",
+   "publico": "PF e PJ",
+   "link": "https://www.joaoemilio.com.br/item/213047/detalhes",
+   "valor_avaliacao": null,
+   "imagem": "https://d8ed0d6197eff01b.cdn.gocache.net/bens/0000345133/img-345133-6b0eeac3a7948.jpg",
+   "observacoes": [
+    "Comissão do leiloeiro: 5%"
+   ],
+   "detalhes": {},
+   "prioridade": false,
+   "destaque": true,
+   "coletor": "João Emílio / Leilão Prime / Tudo Leilão",
+   "primeiro_visto": "2026-12-01",
+   "historico_precos": [
+    {
+     "data": "2026-12-01",
+     "preco": 800.0
+    }
+   ],
+   "preco_anterior": null,
+   "variacao": null,
+   "variacao_pct": null,
+   "variacao_em": null,
+   "baixou_preco": false,
+   "subiu_preco": false
+  },
+  {
+   "fonte": "João Emílio",
+   "id": "joaoemilio-213048",
+   "titulo": "05 DESKTOP STI CELERON G530 2GB 300GB WINDOWS 11 (MONITOR E ACESSÓRIOS NÃO INCLUSO, APENAS PARA TESTES), PRODUTO NO ESTADO.",
+   "categoria": "Eletrônicos e eletrodomésticos",
+   "lance_atual": 800.0,
+   "encerramento": "2026-12-16 13:30",
+   "cidade": "Rio de Janeiro",
+   "uf": "RJ",
+   "publico": "PF e PJ",
+   "link": "https://www.joaoemilio.com.br/item/213048/detalhes",
+   "valor_avaliacao": null,
+   "imagem": "https://d8ed0d6197eff01b.cdn.gocache.net/bens/0000345134/img-345134-6b0eeacb12d1f.jpg",
+   "observacoes": [
+    "Comissão do leiloeiro: 5%"
+   ],
+   "detalhes": {},
+   "prioridade": false,
+   "destaque": true,
+   "coletor": "João Emílio / Leilão Prime / Tudo Leilão",
+   "primeiro_visto": "2026-12-01",
+   "historico_precos": [
+    {
+     "data": "2026-12-01",
+     "preco": 800.0
+    }
+   ],
+   "preco_anterior": null,
+   "variacao": null,
+   "variacao_pct": null,
+   "variacao_em": null,
+   "baixou_preco": false,
+   "subiu_preco": false
+  },
+  {
+   "fonte": "João Emílio",
+   "id": "joaoemilio-213049",
+   "titulo": "05 DESKTOP STI CELERON G530 2GB 300GB WINDOWS 11 (MONITOR E ACESSÓRIOS NÃO INCLUSO, APENAS PARA TESTES), PRODUTO NO ESTADO.",
+   "categoria": "Eletrônicos e eletrodomésticos",
+   "lance_atual": 800.0,
+   "encerramento": "2026-12-16 13:30",
+   "cidade": "Rio de Janeiro",
+   "uf": "RJ",
+   "publico": "PF e PJ",
+   "link": "https://www.joaoemilio.com.br/item/213049/detalhes",
+   "valor_avaliacao": null,
+   "imagem": "https://d8ed0d6197eff01b.cdn.gocache.net/bens/0000345135/img-345135-6b0eead18b92a.jpg",
+   "observacoes": [
+    "Comissão do leiloeiro: 5%"
+   ],
+   "detalhes": {},
+   "prioridade": false,
+   "destaque": true,
+   "coletor": "João Emílio / Leilão Prime / Tudo Leilão",
+   "primeiro_visto": "2026-12-01",
+   "historico_precos": [
+    {
+     "data": "2026-12-01",
+     "preco": 800.0
+    }
+   ],
+   "preco_anterior": null,
+   "variacao": null,
+   "variacao_pct": null,
+   "variacao_em": null,
+   "baixou_preco": false,
+   "subiu_preco": false
+  },
+  {
+   "fonte": "João Emílio",
+   "id": "joaoemilio-213050",
+   "titulo": "05 DESKTOP STI CELERON G530 2GB 300GB WINDOWS 11 (MONITOR E ACESSÓRIOS NÃO INCLUSO, APENAS PARA TESTES), PRODUTO NO ESTADO.",
+   "categoria": "Eletrônicos e eletrodomésticos",
+   "lance_atual": 800.0,
+   "encerramento": "2026-12-16 13:30",
+   "cidade": "Rio de Janeiro",
+   "uf": "RJ",
+   "publico": "PF e PJ",
+   "link": "https://www.joaoemilio.com.br/item/213050/detalhes",
+   "valor_avaliacao": null,
+   "imagem": "https://d8ed0d6197eff01b.cdn.gocache.net/bens/0000345136/img-345136-6b0eead788385.jpg",
+   "observacoes": [
+    "Comissão do leiloeiro: 5%"
+   ],
+   "detalhes": {},
+   "prioridade": false,
+   "destaque": true,
+   "coletor": "João Emílio / Leilão Prime / Tudo Leilão",
+   "primeiro_visto": "2026-12-01",
+   "historico_precos": [
+    {
+     "data": "2026-12-01",
+     "preco": 800.0
+    }
+   ],
+   "preco_anterior": null,
+   "variacao": null,
+   "variacao_pct": null,
+   "variacao_em": null,
+   "baixou_preco": false,
+   "subiu_preco": false
+  },
+  {
+   "fonte": "João Emílio",
+   "id": "joaoemilio-213051",
+   "titulo": "05 DESKTOP STI CELERON G530 2GB 300GB WINDOWS 11 (MONITOR E ACESSÓRIOS NÃO INCLUSO, APENAS PARA TESTES), PRODUTO NO ESTADO.",
+   "categoria": "Eletrônicos e eletrodomésticos",
+   "lance_atual": 800.0,
+   "encerramento": "2026-12-16 13:30",
+   "cidade": "Rio de Janeiro",
+   "uf": "RJ",
+   "publico": "PF e PJ",
+   "link": "https://www.joaoemilio.com.br/item/213051/detalhes",
+   "valor_avaliacao": null,
+   "imagem": "https://d8ed0d6197eff01b.cdn.gocache.net/bens/0000345137/img-345137-6b0eeadd6875b.jpg",
+   "observacoes": [
+    "Comissão do leiloeiro: 5%"
+   ],
+   "detalhes": {},
+   "prioridade": false,
+   "destaque": true,
+   "coletor": "João Emílio / Leilão Prime / Tudo Leilão",
+   "primeiro_visto": "2026-12-01",
+   "historico_precos": [
+    {
+     "data": "2026-12-01",
+     "preco": 800.0
+    }
+   ],
+   "preco_anterior": null,
+   "variacao": null,
+   "variacao_pct": null,
+   "variacao_em": null,
+   "baixou_preco": false,
+   "subiu_preco": false
+  },
+  {
+   "fonte": "João Emílio",
+   "id": "joaoemilio-213052",
+   "titulo": "05 DESKTOP STI CELERON G530 2GB 300GB WINDOWS 11 (MONITOR E ACESSÓRIOS NÃO INCLUSO, APENAS PARA TESTES), PRODUTO NO ESTADO.",
+   "categoria": "Eletrônicos e eletrodomésticos",
+   "lance_atual": 800.0,
+   "encerramento": "2026-12-16 13:30",
+   "cidade": "Rio de Janeiro",
+   "uf": "RJ",
+   "publico": "PF e PJ",
+   "link": "https://www.joaoemilio.com.br/item/213052/detalhes",
+   "valor_avaliacao": null,
+   "imagem": "https://d8ed0d6197eff01b.cdn.gocache.net/bens/0000345138/img-345138-6b0eeae3450ca.jpg",
+   "observacoes": [
+    "Comissão do leiloeiro: 5%"
+   ],
+   "detalhes": {},
+   "prioridade": false,
+   "destaque": true,
+   "coletor": "João Emílio / Leilão Prime / Tudo Leilão",
+   "primeiro_visto": "2026-12-01",
+   "historico_precos": [
+    {
+     "data": "2026-12-01",
+     "preco": 800.0
+    }
+   ],
+   "preco_anterior": null,
+   "variacao": null,
+   "variacao_pct": null,
+   "variacao_em": null,
+   "baixou_preco": false,
+   "subiu_preco": false
+  },
+  {
+   "fonte": "João Emílio",
+   "id": "joaoemilio-213053",
+   "titulo": "05 DESKTOP SEMP TOSHIBA CORE I5 4GB HD 500GB WINDOWS 11 (MONITOR E ACESSÓRIOS NÃO INCLUSO, APENAS PARA TESTES), PRODUTO NO ESTADO.",
+   "categoria": "Eletrônicos e eletrodomésticos",
+   "lance_atual": 1200.0,
+   "encerramento": "2026-12-16 13:30",
+   "cidade": "Rio de Janeiro",
+   "uf": "RJ",
+   "publico": "PF e PJ",
+   "link": "https://www.joaoemilio.com.br/item/213053/detalhes",
+   "valor_avaliacao": null,
+   "imagem": "https://d8ed0d6197eff01b.cdn.gocache.net/bens/0000345139/img-345139-6b0eeaea0605b.jpg",
+   "observacoes": [
+    "Comissão do leiloeiro: 5%"
+   ],
+   "detalhes": {},
+   "prioridade": false,
+   "destaque": true,
+   "coletor": "João Emílio / Leilão Prime / Tudo Leilão",
+   "primeiro_visto": "2026-12-01",
+   "historico_precos": [
+    {
+     "data": "2026-12-01",
+     "preco": 1200.0
+    }
+   ],
+   "preco_anterior": null,
+   "variacao": null,
+   "variacao_pct": null,
+   "variacao_em": null,
+   "baixou_preco": false,
+   "subiu_preco": false
+  },
+  {
+   "fonte": "João Emílio",
+   "id": "joaoemilio-213054",
+   "titulo": "05 DESKTOP SEMP TOSHIBA CORE I5 4GB HD 500GB WINDOWS 11 (MONITOR E ACESSÓRIOS NÃO INCLUSO, APENAS PARA TESTES), PRODUTO NO ESTADO.",
+   "categoria": "Eletrônicos e eletrodomésticos",
+   "lance_atual": 1200.0,
+   "encerramento": "2026-12-16 13:30",
+   "cidade": "Rio de Janeiro",
+   "uf": "RJ",
+   "publico": "PF e PJ",
+   "link": "https://www.joaoemilio.com.br/item/213054/detalhes",
+   "valor_avaliacao": null,
+   "imagem": "https://d8ed0d6197eff01b.cdn.gocache.net/bens/0000345140/img-345140-6b0eeaf1636d3.jpg",
+   "observacoes": [
+    "Comissão do leiloeiro: 5%"
+   ],
+   "detalhes": {},
+   "prioridade": false,
+   "destaque": true,
+   "coletor": "João Emílio / Leilão Prime / Tudo Leilão",
+   "primeiro_visto": "2026-12-01",
+   "historico_precos": [
+    {
+     "data": "2026-12-01",
+     "preco": 1200.0
+    }
+   ],
+   "preco_anterior": null,
+   "variacao": null,
+   "variacao_pct": null,
+   "variacao_em": null,
+   "baixou_preco": false,
+   "subiu_preco": false
+  },
+  {
+   "fonte": "João Emílio",
+   "id": "joaoemilio-213055",
+   "titulo": "05 DESKTOP SEMP TOSHIBA CORE I5 4GB HD 500GB WINDOWS 11 (MONITOR E ACESSÓRIOS NÃO INCLUSO, APENAS PARA TESTES), PRODUTO NO ESTADO.",
+   "categoria": "Eletrônicos e eletrodomésticos",
+   "lance_atual": 1200.0,
+   "encerramento": "2026-12-16 13:30",
+   "cidade": "Rio de Janeiro",
+   "uf": "RJ",
+   "publico": "PF e PJ",
+   "link": "https://www.joaoemilio.com.br/item/213055/detalhes",
+   "valor_avaliacao": null,
+   "imagem": "https://d8ed0d6197eff01b.cdn.gocache.net/bens/0000345141/img-345141-6b0eeaf80b867.jpg",
+   "observacoes": [
+    "Comissão do leiloeiro: 5%"
+   ],
+   "detalhes": {},
+   "prioridade": false,
+   "destaque": true,
+   "coletor": "João Emílio / Leilão Prime / Tudo Leilão",
+   "primeiro_visto": "2026-12-01",
+   "historico_precos": [
+    {
+     "data": "2026-12-01",
+     "preco": 1200.0
+    }
+   ],
+   "preco_anterior": null,
+   "variacao": null,
+   "variacao_pct": null,
+   "variacao_em": null,
+   "baixou_preco": false,
+   "subiu_preco": false
+  },
+  {
+   "fonte": "João Emílio",
+   "id": "joaoemilio-213056",
+   "titulo": "05 DESKTOP SEMP TOSHIBA CORE I5 4GB HD 500GB WINDOWS 11 (MONITOR E ACESSÓRIOS NÃO INCLUSO, APENAS PARA TESTES), PRODUTO NO ESTADO.",
+   "categoria": "Eletrônicos e eletrodomésticos",
+   "lance_atual": 1200.0,
+   "encerramento": "2026-12-16 13:30",
+   "cidade": "Rio de Janeiro",
+   "uf": "RJ",
+   "publico": "PF e PJ",
+   "link": "https://www.joaoemilio.com.br/item/213056/detalhes",
+   "valor_avaliacao": null,
+   "imagem": "https://d8ed0d6197eff01b.cdn.gocache.net/bens/0000345142/img-345142-6b0eeafe5e3d3.jpg",
+   "observacoes": [
+    "Comissão do leiloeiro: 5%"
+   ],
+   "detalhes": {},
+   "prioridade": false,
+   "destaque": true,
+   "coletor": "João Emílio / Leilão Prime / Tudo Leilão",
+   "primeiro_visto": "2026-12-01",
+   "historico_precos": [
+    {
+     "data": "2026-12-01",
+     "preco": 1200.0
+    }
+   ],
+   "preco_anterior": null,
+   "variacao": null,
+   "variacao_pct": null,
+   "variacao_em": null,
+   "baixou_preco": false,
+   "subiu_preco": false
+  },
+  {
+   "fonte": "João Emílio",
+   "id": "joaoemilio-213057",
+   "titulo": "05 DESKTOP SEMP TOSHIBA CORE I5 4GB HD 500GB WINDOWS 11 (MONITOR E ACESSÓRIOS NÃO INCLUSO, APENAS PARA TESTES), PRODUTO NO ESTADO.",
+   "categoria": "Eletrônicos e eletrodomésticos",
+   "lance_atual": 1200.0,
+   "encerramento": "2026-12-16 13:30",
+   "cidade": "Rio de Janeiro",
+   "uf": "RJ",
+   "publico": "PF e PJ",
+   "link": "https://www.joaoemilio.com.br/item/213057/detalhes",
+   "valor_avaliacao": null,
+   "imagem": "https://d8ed0d6197eff01b.cdn.gocache.net/bens/0000345144/img-345144-6b0eeb047ff08.jpg",
+   "observacoes": [
+    "Comissão do leiloeiro: 5%"
+   ],
+   "detalhes": {},
+   "prioridade": false,
+   "destaque": true,
+   "coletor": "João Emílio / Leilão Prime / Tudo Leilão",
+   "primeiro_visto": "2026-12-01",
+   "historico_precos": [
+    {
+     "data": "2026-12-01",
+     "preco": 1200.0
+    }
+   ],
+   "preco_anterior": null,
+   "variacao": null,
+   "variacao_pct": null,
+   "variacao_em": null,
+   "baixou_preco": false,
+   "subiu_preco": false
+  },
+  {
+   "fonte": "João Emílio",
+   "id": "joaoemilio-213058",
+   "titulo": "01 DESKTOP ELITEDESK 800 CORE I7 VPRO 8GB HD 500 WINDOWS 11 (MONITOR E ACESSÓRIOS NÃO INCLUSO, APENAS PARA TESTES), PRODUTO NO ESTADO.",
+   "categoria": "Eletrônicos e eletrodomésticos",
+   "lance_atual": 960.0,
+   "encerramento": "2026-12-16 13:30",
+   "cidade": "Rio de Janeiro",
+   "uf": "RJ",
+   "publico": "PF e PJ",
+   "link": "https://www.joaoemilio.com.br/item/213058/detalhes",
+   "valor_avaliacao": null,
+   "imagem": "https://d8ed0d6197eff01b.cdn.gocache.net/bens/0000345145/img-345145-6b0eeb0a6ef6c.jpg",
+   "observacoes": [
+    "Comissão do leiloeiro: 5%"
+   ],
+   "detalhes": {},
+   "prioridade": false,
+   "destaque": true,
+   "coletor": "João Emílio / Leilão Prime / Tudo Leilão",
+   "primeiro_visto": "2026-12-01",
+   "historico_precos": [
+    {
+     "data": "2026-12-01",
+     "preco": 960.0
+    }
+   ],
+   "preco_anterior": null,
+   "variacao": null,
+   "variacao_pct": null,
+   "variacao_em": null,
+   "baixou_preco": false,
+   "subiu_preco": false
+  },
+  {
+   "fonte": "João Emílio",
+   "id": "joaoemilio-213059",
+   "titulo": "01 DESKTOP ELITEDESK 800 CORE I7 VPRO 8GB HD 500 WINDOWS 11 (MONITOR E ACESSÓRIOS NÃO INCLUSO, APENAS PARA TESTES), PRODUTO NO ESTADO.",
+   "categoria": "Eletrônicos e eletrodomésticos",
+   "lance_atual": 960.0,
+   "encerramento": "2026-12-16 13:30",
+   "cidade": "Rio de Janeiro",
+   "uf": "RJ",
+   "publico": "PF e PJ",
+   "link": "https://www.joaoemilio.com.br/item/213059/detalhes",
+   "valor_avaliacao": null,
+   "imagem": "https://d8ed0d6197eff01b.cdn.gocache.net/bens/0000345146/img-345146-6b0eeb10d7f30.jpg",
+   "observacoes": [
+    "Comissão do leiloeiro: 5%"
+   ],
+   "detalhes": {},
+   "prioridade": false,
+   "destaque": true,
+   "coletor": "João Emílio / Leilão Prime / Tudo Leilão",
+   "primeiro_visto": "2026-12-01",
+   "historico_precos": [
+    {
+     "data": "2026-12-01",
+     "preco": 960.0
+    }
+   ],
+   "preco_anterior": null,
+   "variacao": null,
+   "variacao_pct": null,
+   "variacao_em": null,
+   "baixou_preco": false,
+   "subiu_preco": false
+  },
+  {
+   "fonte": "João Emílio",
+   "id": "joaoemilio-213060",
+   "titulo": "01 DESKTOP LENOVO THINKCENTRE INTEL CORE I3 6GB 500GB (MONITOR E ACESSÓRIOS NÃO INCLUSO, APENAS PARA TESTES), PRODUTO NO ESTADO.",
+   "categoria": "Eletrônicos e eletrodomésticos",
+   "lance_atual": 320.0,
+   "encerramento": "2026-12-16 13:30",
+   "cidade": "Rio de Janeiro",
+   "uf": "RJ",
+   "publico": "PF e PJ",
+   "link": "https://www.joaoemilio.com.br/item/213060/detalhes",
+   "valor_avaliacao": null,
+   "imagem": "https://d8ed0d6197eff01b.cdn.gocache.net/bens/0000345148/img-345148-6b0eeb17966bd.jpg",
+   "observacoes": [
+    "Comissão do leiloeiro: 5%"
+   ],
+   "detalhes": {},
+   "prioridade": false,
+   "destaque": true,
+   "coletor": "João Emílio / Leilão Prime / Tudo Leilão",
+   "primeiro_visto": "2026-12-01",
+   "historico_precos": [
+    {
+     "data": "2026-12-01",
+     "preco": 320.0
+    }
+   ],
+   "preco_anterior": null,
+   "variacao": null,
+   "variacao_pct": null,
+   "variacao_em": null,
+   "baixou_preco": false,
+   "subiu_preco": false
+  },
+  {
+   "fonte": "João Emílio",
+   "id": "joaoemilio-213064",
+   "titulo": "01 IMPRESSORA 3D HICTOP, PRODUTO NO ESTADO.",
+   "categoria": "Eletrônicos e eletrodomésticos",
+   "lance_atual": 1200.0,
+   "encerramento": "2026-12-16 13:30",
+   "cidade": "Rio de Janeiro",
+   "uf": "RJ",
+   "publico": "PF e PJ",
+   "link": "https://www.joaoemilio.com.br/item/213064/detalhes",
+   "valor_avaliacao": null,
+   "imagem": "https://d8ed0d6197eff01b.cdn.gocache.net/bens/0000345152/img-345152-6b0eebc73e8b2.jpg",
+   "observacoes": [
+    "Comissão do leiloeiro: 5%"
+   ],
+   "detalhes": {},
+   "prioridade": false,
+   "destaque": true,
+   "coletor": "João Emílio / Leilão Prime / Tudo Leilão",
+   "primeiro_visto": "2026-12-01",
+   "historico_precos": [
+    {
+     "data": "2026-12-01",
+     "preco": 1200.0
+    }
+   ],
+   "preco_anterior": null,
+   "variacao": null,
+   "variacao_pct": null,
+   "variacao_em": null,
+   "baixou_preco": false,
+   "subiu_preco": false
+  },
+  {
+   "fonte": "João Emílio",
+   "id": "joaoemilio-213065",
+   "titulo": "01 LIMPADOR A VAPOR PORTÁTIL, 01 ASPIRADOR DE PÓ BRITÂNIA ASP 1380, 01 CIRCULADOR DE AR ARNO, 01 VENTILADOR FAET, PRODUTO NO ESTADO.",
+   "categoria": "Eletrônicos e eletrodomésticos",
+   "lance_atual": 520.0,
+   "encerramento": "2026-12-16 13:30",
+   "cidade": "Rio de Janeiro",
+   "uf": "RJ",
+   "publico": "PF e PJ",
+   "link": "https://www.joaoemilio.com.br/item/213065/detalhes",
+   "valor_avaliacao": null,
+   "imagem": "https://d8ed0d6197eff01b.cdn.gocache.net/bens/0000345153/img-345153-6b0eebd3086f5.jpg",
+   "observacoes": [
+    "Comissão do leiloeiro: 5%"
+   ],
+   "detalhes": {},
+   "prioridade": false,
+   "destaque": true,
+   "coletor": "João Emílio / Leilão Prime / Tudo Leilão",
+   "primeiro_visto": "2026-12-01",
+   "historico_precos": [
+    {
+     "data": "2026-12-01",
+     "preco": 520.0
+    }
+   ],
+   "preco_anterior": null,
+   "variacao": null,
+   "variacao_pct": null,
+   "variacao_em": null,
+   "baixou_preco": false,
+   "subiu_preco": false
+  },
+  {
+   "fonte": "João Emílio",
+   "id": "joaoemilio-213067",
+   "titulo": "01 AR CONDICIONADO SPRINTER DAIKIN 9000 BTUS, PRODUTO NO ESTADO.",
+   "categoria": "Eletrônicos e eletrodomésticos",
+   "lance_atual": 1600.0,
+   "encerramento": "2026-12-16 13:30",
+   "cidade": "Rio de Janeiro",
+   "uf": "RJ",
+   "publico": "PF e PJ",
+   "link": "https://www.joaoemilio.com.br/item/213067/detalhes",
+   "valor_avaliacao": null,
+   "imagem": "https://d8ed0d6197eff01b.cdn.gocache.net/bens/0000345167/img-345167-6b0eebe06e75b.jpg",
+   "observacoes": [
+    "Comissão do leiloeiro: 5%"
+   ],
+   "detalhes": {},
+   "prioridade": false,
+   "destaque": true,
+   "coletor": "João Emílio / Leilão Prime / Tudo Leilão",
+   "primeiro_visto": "2026-12-01",
+   "historico_precos": [
+    {
+     "data": "2026-12-01",
+     "preco": 1600.0
+    }
+   ],
+   "preco_anterior": null,
+   "variacao": null,
+   "variacao_pct": null,
+   "variacao_em": null,
+   "baixou_preco": false,
+   "subiu_preco": false
+  },
+  {
+   "fonte": "João Emílio",
+   "id": "joaoemilio-213069",
+   "titulo": "01 MICRO SYSTEM PHILIPS MCM285, 01 TV 42 POLEGADAS LG, PRODUTO NO ESTADO.",
+   "categoria": "Eletrônicos e eletrodomésticos",
+   "lance_atual": 480.0,
+   "encerramento": "2026-12-16 13:30",
+   "cidade": "Rio de Janeiro",
+   "uf": "RJ",
+   "publico": "PF e PJ",
+   "link": "https://www.joaoemilio.com.br/item/213069/detalhes",
+   "valor_avaliacao": null,
+   "imagem": "https://d8ed0d6197eff01b.cdn.gocache.net/bens/0000345169/img-345169-6b0eebf991c1b.jpg",
+   "observacoes": [
+    "Comissão do leiloeiro: 5%"
+   ],
+   "detalhes": {},
+   "prioridade": false,
+   "destaque": true,
+   "coletor": "João Emílio / Leilão Prime / Tudo Leilão",
+   "primeiro_visto": "2026-12-01",
+   "historico_precos": [
+    {
+     "data": "2026-12-01",
+     "preco": 480.0
+    }
+   ],
+   "preco_anterior": null,
+   "variacao": null,
+   "variacao_pct": null,
+   "variacao_em": null,
+   "baixou_preco": false,
+   "subiu_preco": false
+  },
+  {
+   "fonte": "João Emílio",
+   "id": "joaoemilio-213070",
+   "titulo": "01 NOTEBOOK ACSER ASPIRE V3 571 CORE I7 6GB SSD 240, PRODUTO NO ESTADO.",
+   "categoria": "Eletrônicos e eletrodomésticos",
+   "lance_atual": 1040.0,
+   "encerramento": "2026-12-16 13:30",
+   "cidade": "Rio de Janeiro",
+   "uf": "RJ",
+   "publico": "PF e PJ",
+   "link": "https://www.joaoemilio.com.br/item/213070/detalhes",
+   "valor_avaliacao": null,
+   "imagem": "https://d8ed0d6197eff01b.cdn.gocache.net/bens/0000345171/img-345171-6b0eec00124f7.jpg",
+   "observacoes": [
+    "Comissão do leiloeiro: 5%"
+   ],
+   "detalhes": {},
+   "prioridade": false,
+   "destaque": true,
+   "coletor": "João Emílio / Leilão Prime / Tudo Leilão",
+   "primeiro_visto": "2026-12-01",
+   "historico_precos": [
+    {
+     "data": "2026-12-01",
+     "preco": 1040.0
+    }
+   ],
+   "preco_anterior": null,
+   "variacao": null,
+   "variacao_pct": null,
+   "variacao_em": null,
+   "baixou_preco": false,
+   "subiu_preco": false
+  },
+  {
+   "fonte": "João Emílio",
+   "id": "joaoemilio-213072",
+   "titulo": "01 NOTEBOOK DELL VOSTRO 3458 CORE I3 4GB 500GB WINDOWS 10 PRO (FONTE NÃO INCLUSA, APENAS PRA TESTES), PRODUTO NO ESTADO.",
+   "categoria": "Eletrônicos e eletrodomésticos",
+   "lance_atual": 800.0,
+   "encerramento": "2026-12-16 13:30",
+   "cidade": "Rio de Janeiro",
+   "uf": "RJ",
+   "publico": "PF e PJ",
+   "link": "https://www.joaoemilio.com.br/item/213072/detalhes",
+   "valor_avaliacao": null,
+   "imagem": "https://d8ed0d6197eff01b.cdn.gocache.net/bens/0000345173/img-345173-6b0eec124f8a8.jpg",
+   "observacoes": [
+    "Comissão do leiloeiro: 5%"
+   ],
+   "detalhes": {},
+   "prioridade": false,
+   "destaque": true,
+   "coletor": "João Emílio / Leilão Prime / Tudo Leilão",
+   "primeiro_visto": "2026-12-01",
+   "historico_precos": [
+    {
+     "data": "2026-12-01",
+     "preco": 800.0
+    }
+   ],
+   "preco_anterior": null,
+   "variacao": null,
+   "variacao_pct": null,
+   "variacao_em": null,
+   "baixou_preco": false,
+   "subiu_preco": false
+  },
+  {
+   "fonte": "João Emílio",
+   "id": "joaoemilio-213073",
+   "titulo": "01 NOTEBOOK DELL VOSTRO 3458 INTEL CORE I3 4GB 500GB WINDOWS 10 PRO, PRODUTO NO ESTADO.",
+   "categoria": "Eletrônicos e eletrodomésticos",
+   "lance_atual": 800.0,
+   "encerramento": "2026-12-16 13:30",
+   "cidade": "Rio de Janeiro",
+   "uf": "RJ",
+   "publico": "PF e PJ",
+   "link": "https://www.joaoemilio.com.br/item/213073/detalhes",
+   "valor_avaliacao": null,
+   "imagem": "https://d8ed0d6197eff01b.cdn.gocache.net/bens/0000345174/img-345174-6b0eec18e8cf1.jpg",
+   "observacoes": [
+    "Comissão do leiloeiro: 5%"
+   ],
+   "detalhes": {},
+   "prioridade": false,
+   "destaque": true,
+   "coletor": "João Emílio / Leilão Prime / Tudo Leilão",
+   "primeiro_visto": "2026-12-01",
+   "historico_precos": [
+    {
+     "data": "2026-12-01",
+     "preco": 800.0
+    }
+   ],
+   "preco_anterior": null,
+   "variacao": null,
+   "variacao_pct": null,
+   "variacao_em": null,
+   "baixou_preco": false,
+   "subiu_preco": false
+  },
+  {
+   "fonte": "João Emílio",
+   "id": "joaoemilio-213074",
+   "titulo": "01 NOTEBOOK DELL VOSTRO 3458 INTEL CORE I3 4GB 500GB WINDOWS 11 (FONTE NÃO INCLUSA, APENAS PRA TESTES), PRODUTO NO ESTADO.",
+   "categoria": "Eletrônicos e eletrodomésticos",
+   "lance_atual": 680.0,
+   "encerramento": "2026-12-16 13:30",
+   "cidade": "Rio de Janeiro",
+   "uf": "RJ",
+   "publico": "PF e PJ",
+   "link": "https://www.joaoemilio.com.br/item/213074/detalhes",
+   "valor_avaliacao": null,
+   "imagem": "https://d8ed0d6197eff01b.cdn.gocache.net/bens/0000345175/img-345175-6b0eec1edc919.jpg",
+   "observacoes": [
+    "Comissão do leiloeiro: 5%"
+   ],
+   "detalhes": {},
+   "prioridade": false,
+   "destaque": true,
+   "coletor": "João Emílio / Leilão Prime / Tudo Leilão",
+   "primeiro_visto": "2026-12-01",
+   "historico_precos": [
+    {
+     "data": "2026-12-01",
+     "preco": 680.0
+    }
+   ],
+   "preco_anterior": null,
+   "variacao": null,
+   "variacao_pct": null,
+   "variacao_em": null,
+   "baixou_preco": false,
+   "subiu_preco": false
+  },
+  {
+   "fonte": "João Emílio",
+   "id": "joaoemilio-213075",
+   "titulo": "01 NOTEBOOK LG INTEL 4GB HD480GB (CARREGADOR NÃO INCLUSO), 01 RECEPTOR SATÉLITE CISCO, PRODUTO NO ESTADO.",
+   "categoria": "Eletrônicos e eletrodomésticos",
+   "lance_atual": 600.0,
+   "encerramento": "2026-12-16 13:30",
+   "cidade": "Rio de Janeiro",
+   "uf": "RJ",
+   "publico": "PF e PJ",
+   "link": "https://www.joaoemilio.com.br/item/213075/detalhes",
+   "valor_avaliacao": null,
+   "imagem": "https://d8ed0d6197eff01b.cdn.gocache.net/bens/0000345176/img-345176-6b0eec2819923.jpg",
+   "observacoes": [
+    "Comissão do leiloeiro: 5%"
+   ],
+   "detalhes": {},
+   "prioridade": false,
+   "destaque": true,
+   "coletor": "João Emílio / Leilão Prime / Tudo Leilão",
+   "primeiro_visto": "2026-12-01",
+   "historico_precos": [
+    {
+     "data": "2026-12-01",
+     "preco": 600.0
+    }
+   ],
+   "preco_anterior": null,
+   "variacao": null,
+   "variacao_pct": null,
+   "variacao_em": null,
+   "baixou_preco": false,
+   "subiu_preco": false
+  },
+  {
+   "fonte": "João Emílio",
+   "id": "joaoemilio-213079",
+   "titulo": "01 CAFETEIRA INDUSTRIAL 5L, PRODUTO NO ESTADO.",
+   "categoria": "Eletrônicos e eletrodomésticos",
+   "lance_atual": 360.0,
+   "encerramento": "2026-12-16 13:30",
+   "cidade": "Rio de Janeiro",
+   "uf": "RJ",
+   "publico": "PF e PJ",
+   "link": "https://www.joaoemilio.com.br/item/213079/detalhes",
+   "valor_avaliacao": null,
+   "imagem": "https://d8ed0d6197eff01b.cdn.gocache.net/bens/0000345185/img-345185-6b0eec50de293.jpg",
+   "observacoes": [
+    "Comissão do leiloeiro: 5%"
+   ],
+   "detalhes": {},
+   "prioridade": false,
+   "destaque": true,
+   "coletor": "João Emílio / Leilão Prime / Tudo Leilão",
+   "primeiro_visto": "2026-12-01",
+   "historico_precos": [
+    {
+     "data": "2026-12-01",
+     "preco": 360.0
+    }
+   ],
+   "preco_anterior": null,
+   "variacao": null,
+   "variacao_pct": null,
+   "variacao_em": null,
+   "baixou_preco": false,
+   "subiu_preco": false
+  },
+  {
+   "fonte": "João Emílio",
+   "id": "joaoemilio-213080",
+   "titulo": "01 SERVIDOR DELL 820 32GB, 01 MONITOR LG FLATON 19 POLEGADAS, PRODUTO NO ESTADO.",
+   "categoria": "Eletrônicos e eletrodomésticos",
+   "lance_atual": 1600.0,
+   "encerramento": "2026-12-16 13:30",
+   "cidade": "Rio de Janeiro",
+   "uf": "RJ",
+   "publico": "PF e PJ",
+   "link": "https://www.joaoemilio.com.br/item/213080/detalhes",
+   "valor_avaliacao": null,
+   "imagem": "https://d8ed0d6197eff01b.cdn.gocache.net/bens/0000345186/img-345186-6b0eec5222e2e.jpg",
+   "observacoes": [
+    "Comissão do leiloeiro: 5%"
+   ],
+   "detalhes": {},
+   "prioridade": false,
+   "destaque": true,
+   "coletor": "João Emílio / Leilão Prime / Tudo Leilão",
+   "primeiro_visto": "2026-12-01",
+   "historico_precos": [
+    {
+     "data": "2026-12-01",
+     "preco": 1600.0
+    }
+   ],
+   "preco_anterior": null,
+   "variacao": null,
+   "variacao_pct": null,
+   "variacao_em": null,
+   "baixou_preco": false,
+   "subiu_preco": false
+  },
+  {
+   "fonte": "João Emílio",
+   "id": "joaoemilio-213081",
+   "titulo": "01 BEBEDOURO IBBL INOX 127V MODELO PURI-RESS40, PRODUTO NO ESTADO.",
+   "categoria": "Eletrônicos e eletrodomésticos",
+   "lance_atual": 640.0,
+   "encerramento": "2026-12-16 13:30",
+   "cidade": "Rio de Janeiro",
+   "uf": "RJ",
+   "publico": "PF e PJ",
+   "link": "https://www.joaoemilio.com.br/item/213081/detalhes",
+   "valor_avaliacao": null,
+   "imagem": "https://d8ed0d6197eff01b.cdn.gocache.net/bens/0000345188/img-345188-6b0eec5a18925.jpg",
+   "observacoes": [
+    "Comissão do leiloeiro: 5%"
+   ],
+   "detalhes": {},
+   "prioridade": false,
+   "destaque": true,
+   "coletor": "João Emílio / Leilão Prime / Tudo Leilão",
+   "primeiro_visto": "2026-12-01",
+   "historico_precos": [
+    {
+     "data": "2026-12-01",
+     "preco": 640.0
+    }
+   ],
+   "preco_anterior": null,
+   "variacao": null,
+   "variacao_pct": null,
+   "variacao_em": null,
+   "baixou_preco": false,
+   "subiu_preco": false
+  },
+  {
    "fonte": "Leilão Prime",
    "id": "leilaoprime-4463",
    "titulo": "Cafeteira Expresso Oster BVSTEM7400 Voltagem:127V",
@@ -99239,7 +101184,7 @@
    "id": "leilaoprime-4503",
    "titulo": "Air Fryer Britânia 4,2L Dura Mais 1500W BFR38 1 Fritadeira Elétrica Airfryer 4l 1500w Preta Multi Go201 Cor Preto 1 Fritadeira Sem Óleo Air Fryer 4L Mondial 1500W - AFN-40-BI 1 Panela De Arroz 10 Xícaras Mantem Aquecido Multi Go005 Cor Inox/preto 2 P",
    "categoria": "Eletrônicos e eletrodomésticos",
-   "lance_atual": 270.0,
+   "lance_atual": 300.0,
    "encerramento": null,
    "cidade": "São Paulo",
    "uf": "SP",
@@ -99259,14 +101204,19 @@
     {
      "data": "2026-11-19",
      "preco": 270.0
+    },
+    {
+     "data": "2026-12-01",
+     "preco": 300.0
     }
    ],
-   "preco_anterior": null,
-   "variacao": null,
-   "variacao_pct": null,
-   "variacao_em": null,
+   "preco_anterior": 270.0,
+   "variacao": 30.0,
+   "variacao_pct": 11.1,
+   "variacao_em": "2026-12-01",
+   "variacao_total_pct": 11.1,
    "baixou_preco": false,
-   "subiu_preco": false
+   "subiu_preco": true
   },
   {
    "fonte": "Leilão Prime",
@@ -100133,7 +102083,7 @@
    "id": "leilaoprime-4597",
    "titulo": "Caixa de som Bluetooth JBL Boombox 4 azul",
    "categoria": "Eletrônicos e eletrodomésticos",
-   "lance_atual": 830.28,
+   "lance_atual": 1070.28,
    "encerramento": null,
    "cidade": "Vargem Grande Paulista",
    "uf": "SP",
@@ -100157,13 +102107,17 @@
     {
      "data": "2026-12-01",
      "preco": 830.28
+    },
+    {
+     "data": "2026-12-01",
+     "preco": 1070.28
     }
    ],
-   "preco_anterior": 740.28,
-   "variacao": 90.0,
-   "variacao_pct": 12.2,
+   "preco_anterior": 830.28,
+   "variacao": 240.0,
+   "variacao_pct": 28.9,
    "variacao_em": "2026-12-01",
-   "variacao_total_pct": 12.2,
+   "variacao_total_pct": 44.6,
    "baixou_preco": false,
    "subiu_preco": true
   },
@@ -100616,6 +102570,40 @@
   },
   {
    "fonte": "Tudo Leilão",
+   "id": "tudoleilao-20170",
+   "titulo": "LOTE 3888. 1 MÁQUINA DE LAVAR 13KG BRASTEMP BWK13AB 220V BRANCA Itens provenientes de logística reversa. PRODUTOS NÃO TESTADOS, podendo apresentar avarias, falta de peças, acessórios e/ou componentes,NÃO ENTREGAMOS.",
+   "categoria": "Eletrônicos e eletrodomésticos",
+   "lance_atual": 853.83,
+   "encerramento": "2026-12-03 11:00",
+   "cidade": "Jundiaí",
+   "uf": "SP",
+   "publico": "PF e PJ",
+   "link": "https://www.tudoleilao.com.br/item/20170/detalhes",
+   "valor_avaliacao": null,
+   "imagem": "https://d2hmn75ryniytp.cloudfront.net/bens/0000017392/img-17392-6b0ed47a1c0fd.jpg",
+   "observacoes": [
+    "Comissão do leiloeiro: 5%"
+   ],
+   "detalhes": {},
+   "prioridade": false,
+   "destaque": true,
+   "coletor": "João Emílio / Leilão Prime / Tudo Leilão",
+   "primeiro_visto": "2026-12-01",
+   "historico_precos": [
+    {
+     "data": "2026-12-01",
+     "preco": 853.83
+    }
+   ],
+   "preco_anterior": null,
+   "variacao": null,
+   "variacao_pct": null,
+   "variacao_em": null,
+   "baixou_preco": false,
+   "subiu_preco": false
+  },
+  {
+   "fonte": "Tudo Leilão",
    "id": "tudoleilao-19904",
    "titulo": "LOTE. 6488 1 - GELADEIRA FF 455L CONSUL CRM53MB BRANCA 220V. Itens provenientes de logística reversa. PRODUTOS NÃO TESTADOS, podendo apresentar avarias, falta de peças, acessórios e/ou componentes,NÃO ENTREGAMOS.",
    "categoria": "Eletrônicos e eletrodomésticos",
@@ -101013,6 +103001,618 @@
     {
      "data": "2026-11-24",
      "preco": 280.98
+    }
+   ],
+   "preco_anterior": null,
+   "variacao": null,
+   "variacao_pct": null,
+   "variacao_em": null,
+   "baixou_preco": false,
+   "subiu_preco": false
+  },
+  {
+   "fonte": "Tudo Leilão",
+   "id": "tudoleilao-20175",
+   "titulo": "LOTE. 42 1 PALETE LACRADO — Eletrônicos, Eletros e Diversos de Plataforma Digital Líder de Mercado ( Premium ). Itens provenientes de logística reversa. Produtos não testados. Leia o edital para mais informações.",
+   "categoria": "Eletrônicos e eletrodomésticos",
+   "lance_atual": 4800.0,
+   "encerramento": "2026-12-05 11:00",
+   "cidade": "Cotia",
+   "uf": "SP",
+   "publico": "PF e PJ",
+   "link": "https://www.tudoleilao.com.br/item/20175/detalhes",
+   "valor_avaliacao": null,
+   "imagem": "https://d2hmn75ryniytp.cloudfront.net/bens/0000016998/img-16998-6b04bc28d784e.jpeg",
+   "observacoes": [
+    "Comissão do leiloeiro: 5%"
+   ],
+   "detalhes": {},
+   "prioridade": false,
+   "destaque": true,
+   "coletor": "João Emílio / Leilão Prime / Tudo Leilão",
+   "primeiro_visto": "2026-12-01",
+   "historico_precos": [
+    {
+     "data": "2026-12-01",
+     "preco": 4800.0
+    }
+   ],
+   "preco_anterior": null,
+   "variacao": null,
+   "variacao_pct": null,
+   "variacao_em": null,
+   "baixou_preco": false,
+   "subiu_preco": false
+  },
+  {
+   "fonte": "Tudo Leilão",
+   "id": "tudoleilao-20176",
+   "titulo": "LOTE. 45 1 PALETE LACRADO — Eletrônicos, Eletros e Diversos de Plataforma Digital Líder de Mercado ( Premium ). Itens provenientes de logística reversa. Produtos não testados. Leia o edital para mais informações.",
+   "categoria": "Eletrônicos e eletrodomésticos",
+   "lance_atual": 4800.0,
+   "encerramento": "2026-12-05 11:00",
+   "cidade": "Cotia",
+   "uf": "SP",
+   "publico": "PF e PJ",
+   "link": "https://www.tudoleilao.com.br/item/20176/detalhes",
+   "valor_avaliacao": null,
+   "imagem": "https://d2hmn75ryniytp.cloudfront.net/bens/0000017001/img-17001-6b04bc5d278bc.jpeg",
+   "observacoes": [
+    "Comissão do leiloeiro: 5%"
+   ],
+   "detalhes": {},
+   "prioridade": false,
+   "destaque": true,
+   "coletor": "João Emílio / Leilão Prime / Tudo Leilão",
+   "primeiro_visto": "2026-12-01",
+   "historico_precos": [
+    {
+     "data": "2026-12-01",
+     "preco": 4800.0
+    }
+   ],
+   "preco_anterior": null,
+   "variacao": null,
+   "variacao_pct": null,
+   "variacao_em": null,
+   "baixou_preco": false,
+   "subiu_preco": false
+  },
+  {
+   "fonte": "Tudo Leilão",
+   "id": "tudoleilao-20177",
+   "titulo": "LOTE. 46 1 PALETE LACRADO — Eletrônicos, Eletros e Diversos de Plataforma Digital Líder de Mercado ( Premium ). Itens provenientes de logística reversa. Produtos não testados. Leia o edital para mais informações.",
+   "categoria": "Eletrônicos e eletrodomésticos",
+   "lance_atual": 4800.0,
+   "encerramento": "2026-12-05 11:00",
+   "cidade": "Cotia",
+   "uf": "SP",
+   "publico": "PF e PJ",
+   "link": "https://www.tudoleilao.com.br/item/20177/detalhes",
+   "valor_avaliacao": null,
+   "imagem": "https://d2hmn75ryniytp.cloudfront.net/bens/0000017002/img-17002-6b04bc790d253.jpeg",
+   "observacoes": [
+    "Comissão do leiloeiro: 5%"
+   ],
+   "detalhes": {},
+   "prioridade": false,
+   "destaque": true,
+   "coletor": "João Emílio / Leilão Prime / Tudo Leilão",
+   "primeiro_visto": "2026-12-01",
+   "historico_precos": [
+    {
+     "data": "2026-12-01",
+     "preco": 4800.0
+    }
+   ],
+   "preco_anterior": null,
+   "variacao": null,
+   "variacao_pct": null,
+   "variacao_em": null,
+   "baixou_preco": false,
+   "subiu_preco": false
+  },
+  {
+   "fonte": "Tudo Leilão",
+   "id": "tudoleilao-20178",
+   "titulo": "LOTE. 47 1 PALETE LACRADO — Eletrônicos, Eletros e Diversos de Plataforma Digital Líder de Mercado ( Premium ). Itens provenientes de logística reversa. Produtos não testados. Leia o edital para mais informações.",
+   "categoria": "Eletrônicos e eletrodomésticos",
+   "lance_atual": 4800.0,
+   "encerramento": "2026-12-05 11:00",
+   "cidade": "Cotia",
+   "uf": "SP",
+   "publico": "PF e PJ",
+   "link": "https://www.tudoleilao.com.br/item/20178/detalhes",
+   "valor_avaliacao": null,
+   "imagem": "https://d2hmn75ryniytp.cloudfront.net/bens/0000017003/img-17003-6b04bc92e2bb6.jpeg",
+   "observacoes": [
+    "Comissão do leiloeiro: 5%"
+   ],
+   "detalhes": {},
+   "prioridade": false,
+   "destaque": true,
+   "coletor": "João Emílio / Leilão Prime / Tudo Leilão",
+   "primeiro_visto": "2026-12-01",
+   "historico_precos": [
+    {
+     "data": "2026-12-01",
+     "preco": 4800.0
+    }
+   ],
+   "preco_anterior": null,
+   "variacao": null,
+   "variacao_pct": null,
+   "variacao_em": null,
+   "baixou_preco": false,
+   "subiu_preco": false
+  },
+  {
+   "fonte": "Tudo Leilão",
+   "id": "tudoleilao-20179",
+   "titulo": "LOTE. 48 1 PALETE LACRADO — Eletrônicos, Eletros e Diversos de Plataforma Digital Líder de Mercado ( Premium ). Itens provenientes de logística reversa. Produtos não testados. Leia o edital para mais informações.",
+   "categoria": "Eletrônicos e eletrodomésticos",
+   "lance_atual": 4800.0,
+   "encerramento": "2026-12-05 11:00",
+   "cidade": "Cotia",
+   "uf": "SP",
+   "publico": "PF e PJ",
+   "link": "https://www.tudoleilao.com.br/item/20179/detalhes",
+   "valor_avaliacao": null,
+   "imagem": "https://d2hmn75ryniytp.cloudfront.net/bens/0000017004/img-17004-6b04bcb0aa321.jpeg",
+   "observacoes": [
+    "Comissão do leiloeiro: 5%"
+   ],
+   "detalhes": {},
+   "prioridade": false,
+   "destaque": true,
+   "coletor": "João Emílio / Leilão Prime / Tudo Leilão",
+   "primeiro_visto": "2026-12-01",
+   "historico_precos": [
+    {
+     "data": "2026-12-01",
+     "preco": 4800.0
+    }
+   ],
+   "preco_anterior": null,
+   "variacao": null,
+   "variacao_pct": null,
+   "variacao_em": null,
+   "baixou_preco": false,
+   "subiu_preco": false
+  },
+  {
+   "fonte": "Tudo Leilão",
+   "id": "tudoleilao-20180",
+   "titulo": "LOTE. 49 1 PALETE LACRADO — Eletrônicos, Eletros e Diversos de Plataforma Digital Líder de Mercado ( Premium ). Itens provenientes de logística reversa. Produtos não testados. Leia o edital para mais informações.",
+   "categoria": "Eletrônicos e eletrodomésticos",
+   "lance_atual": 4800.0,
+   "encerramento": "2026-12-05 11:00",
+   "cidade": "Cotia",
+   "uf": "SP",
+   "publico": "PF e PJ",
+   "link": "https://www.tudoleilao.com.br/item/20180/detalhes",
+   "valor_avaliacao": null,
+   "imagem": "https://d2hmn75ryniytp.cloudfront.net/bens/0000017005/img-17005-6b04bcc044e3f.jpeg",
+   "observacoes": [
+    "Comissão do leiloeiro: 5%"
+   ],
+   "detalhes": {},
+   "prioridade": false,
+   "destaque": true,
+   "coletor": "João Emílio / Leilão Prime / Tudo Leilão",
+   "primeiro_visto": "2026-12-01",
+   "historico_precos": [
+    {
+     "data": "2026-12-01",
+     "preco": 4800.0
+    }
+   ],
+   "preco_anterior": null,
+   "variacao": null,
+   "variacao_pct": null,
+   "variacao_em": null,
+   "baixou_preco": false,
+   "subiu_preco": false
+  },
+  {
+   "fonte": "Tudo Leilão",
+   "id": "tudoleilao-20181",
+   "titulo": "LOTE. 51 1 PALETE LACRADO — Eletrônicos, Eletros e Diversos de Plataforma Digital Líder de Mercado ( Premium ). Itens Itens provenientes de logística reversa. Produtos não testados. Leia o edital para mais informações.",
+   "categoria": "Eletrônicos e eletrodomésticos",
+   "lance_atual": 4800.0,
+   "encerramento": "2026-12-05 11:00",
+   "cidade": "Cotia",
+   "uf": "SP",
+   "publico": "PF e PJ",
+   "link": "https://www.tudoleilao.com.br/item/20181/detalhes",
+   "valor_avaliacao": null,
+   "imagem": "https://d2hmn75ryniytp.cloudfront.net/bens/0000017007/img-17007-6b04bd01983aa.jpeg",
+   "observacoes": [
+    "Comissão do leiloeiro: 5%"
+   ],
+   "detalhes": {},
+   "prioridade": false,
+   "destaque": true,
+   "coletor": "João Emílio / Leilão Prime / Tudo Leilão",
+   "primeiro_visto": "2026-12-01",
+   "historico_precos": [
+    {
+     "data": "2026-12-01",
+     "preco": 4800.0
+    }
+   ],
+   "preco_anterior": null,
+   "variacao": null,
+   "variacao_pct": null,
+   "variacao_em": null,
+   "baixou_preco": false,
+   "subiu_preco": false
+  },
+  {
+   "fonte": "Tudo Leilão",
+   "id": "tudoleilao-20182",
+   "titulo": "LOTE. 53 1 PALETE LACRADO — Eletrônicos, Eletros e Diversos de Plataforma Digital Líder de Mercado ( Premium ). Itens provenientes de logística reversa. Produtos não testados. Leia o edital para mais informações.",
+   "categoria": "Eletrônicos e eletrodomésticos",
+   "lance_atual": 4800.0,
+   "encerramento": "2026-12-05 11:00",
+   "cidade": "Cotia",
+   "uf": "SP",
+   "publico": "PF e PJ",
+   "link": "https://www.tudoleilao.com.br/item/20182/detalhes",
+   "valor_avaliacao": null,
+   "imagem": "https://d2hmn75ryniytp.cloudfront.net/bens/0000017009/img-17009-6b04bd24316be.jpeg",
+   "observacoes": [
+    "Comissão do leiloeiro: 5%"
+   ],
+   "detalhes": {},
+   "prioridade": false,
+   "destaque": true,
+   "coletor": "João Emílio / Leilão Prime / Tudo Leilão",
+   "primeiro_visto": "2026-12-01",
+   "historico_precos": [
+    {
+     "data": "2026-12-01",
+     "preco": 4800.0
+    }
+   ],
+   "preco_anterior": null,
+   "variacao": null,
+   "variacao_pct": null,
+   "variacao_em": null,
+   "baixou_preco": false,
+   "subiu_preco": false
+  },
+  {
+   "fonte": "Tudo Leilão",
+   "id": "tudoleilao-20183",
+   "titulo": "LOTE. 54 1 PALETE LACRADO — Eletrônicos, Eletros e Diversos de Plataforma Digital Líder de Mercado ( Premium ). Itens provenientes de logística reversa. Produtos não testados. Leia o edital para mais informações.",
+   "categoria": "Eletrônicos e eletrodomésticos",
+   "lance_atual": 4800.0,
+   "encerramento": "2026-12-05 11:00",
+   "cidade": "Cotia",
+   "uf": "SP",
+   "publico": "PF e PJ",
+   "link": "https://www.tudoleilao.com.br/item/20183/detalhes",
+   "valor_avaliacao": null,
+   "imagem": "https://d2hmn75ryniytp.cloudfront.net/bens/0000017010/img-17010-6b04bd35aec4e.jpeg",
+   "observacoes": [
+    "Comissão do leiloeiro: 5%"
+   ],
+   "detalhes": {},
+   "prioridade": false,
+   "destaque": true,
+   "coletor": "João Emílio / Leilão Prime / Tudo Leilão",
+   "primeiro_visto": "2026-12-01",
+   "historico_precos": [
+    {
+     "data": "2026-12-01",
+     "preco": 4800.0
+    }
+   ],
+   "preco_anterior": null,
+   "variacao": null,
+   "variacao_pct": null,
+   "variacao_em": null,
+   "baixou_preco": false,
+   "subiu_preco": false
+  },
+  {
+   "fonte": "Tudo Leilão",
+   "id": "tudoleilao-20184",
+   "titulo": "LOTE. 56 1 PALETE LACRADO — Eletrônicos, Eletros e Diversos de Plataforma Digital Líder de Mercado ( Premium ). Itens provenientes de logística reversa. Produtos não testados. Leia o edital para mais informações.",
+   "categoria": "Eletrônicos e eletrodomésticos",
+   "lance_atual": 4800.0,
+   "encerramento": "2026-12-05 11:00",
+   "cidade": "Cotia",
+   "uf": "SP",
+   "publico": "PF e PJ",
+   "link": "https://www.tudoleilao.com.br/item/20184/detalhes",
+   "valor_avaliacao": null,
+   "imagem": "https://d2hmn75ryniytp.cloudfront.net/bens/0000017012/img-17012-6b04bd68e5e35.jpeg",
+   "observacoes": [
+    "Comissão do leiloeiro: 5%"
+   ],
+   "detalhes": {},
+   "prioridade": false,
+   "destaque": true,
+   "coletor": "João Emílio / Leilão Prime / Tudo Leilão",
+   "primeiro_visto": "2026-12-01",
+   "historico_precos": [
+    {
+     "data": "2026-12-01",
+     "preco": 4800.0
+    }
+   ],
+   "preco_anterior": null,
+   "variacao": null,
+   "variacao_pct": null,
+   "variacao_em": null,
+   "baixou_preco": false,
+   "subiu_preco": false
+  },
+  {
+   "fonte": "Tudo Leilão",
+   "id": "tudoleilao-20185",
+   "titulo": "LOTE. 58 1 PALETE LACRADO — Eletrônicos, Eletros e Diversos de Plataforma Digital Líder de Mercado ( Premium ). Itens provenientes de logística reversa. Produtos não testados. Leia o edital para mais informações.",
+   "categoria": "Eletrônicos e eletrodomésticos",
+   "lance_atual": 4800.0,
+   "encerramento": "2026-12-05 11:00",
+   "cidade": "Cotia",
+   "uf": "SP",
+   "publico": "PF e PJ",
+   "link": "https://www.tudoleilao.com.br/item/20185/detalhes",
+   "valor_avaliacao": null,
+   "imagem": "https://d2hmn75ryniytp.cloudfront.net/bens/0000017014/img-17014-6b04bda66a910.jpeg",
+   "observacoes": [
+    "Comissão do leiloeiro: 5%"
+   ],
+   "detalhes": {},
+   "prioridade": false,
+   "destaque": true,
+   "coletor": "João Emílio / Leilão Prime / Tudo Leilão",
+   "primeiro_visto": "2026-12-01",
+   "historico_precos": [
+    {
+     "data": "2026-12-01",
+     "preco": 4800.0
+    }
+   ],
+   "preco_anterior": null,
+   "variacao": null,
+   "variacao_pct": null,
+   "variacao_em": null,
+   "baixou_preco": false,
+   "subiu_preco": false
+  },
+  {
+   "fonte": "Tudo Leilão",
+   "id": "tudoleilao-20186",
+   "titulo": "LOTE. 59 1 PALETE LACRADO — Eletrônicos, Eletros e Diversos de Plataforma Digital Líder de Mercado ( Premium ). Itens provenientes de logística reversa. Produtos não testados. Leia o edital para mais informações.",
+   "categoria": "Eletrônicos e eletrodomésticos",
+   "lance_atual": 4800.0,
+   "encerramento": "2026-12-05 11:00",
+   "cidade": "Cotia",
+   "uf": "SP",
+   "publico": "PF e PJ",
+   "link": "https://www.tudoleilao.com.br/item/20186/detalhes",
+   "valor_avaliacao": null,
+   "imagem": "https://d2hmn75ryniytp.cloudfront.net/bens/0000017015/img-17015-6b04bdb958e60.jpeg",
+   "observacoes": [
+    "Comissão do leiloeiro: 5%"
+   ],
+   "detalhes": {},
+   "prioridade": false,
+   "destaque": true,
+   "coletor": "João Emílio / Leilão Prime / Tudo Leilão",
+   "primeiro_visto": "2026-12-01",
+   "historico_precos": [
+    {
+     "data": "2026-12-01",
+     "preco": 4800.0
+    }
+   ],
+   "preco_anterior": null,
+   "variacao": null,
+   "variacao_pct": null,
+   "variacao_em": null,
+   "baixou_preco": false,
+   "subiu_preco": false
+  },
+  {
+   "fonte": "Tudo Leilão",
+   "id": "tudoleilao-20187",
+   "titulo": "LOTE. 60 1 PALETE LACRADO — Eletrônicos, Eletros e Diversos de Plataforma Digital Líder de Mercado ( Premium ). Itens provenientes de logística reversa. Produtos não testados. Leia o edital para mais informações.",
+   "categoria": "Eletrônicos e eletrodomésticos",
+   "lance_atual": 4800.0,
+   "encerramento": "2026-12-05 11:00",
+   "cidade": "Cotia",
+   "uf": "SP",
+   "publico": "PF e PJ",
+   "link": "https://www.tudoleilao.com.br/item/20187/detalhes",
+   "valor_avaliacao": null,
+   "imagem": "https://d2hmn75ryniytp.cloudfront.net/bens/0000017016/img-17016-6b04be1d19a0b.jpeg",
+   "observacoes": [
+    "Comissão do leiloeiro: 5%"
+   ],
+   "detalhes": {},
+   "prioridade": false,
+   "destaque": true,
+   "coletor": "João Emílio / Leilão Prime / Tudo Leilão",
+   "primeiro_visto": "2026-12-01",
+   "historico_precos": [
+    {
+     "data": "2026-12-01",
+     "preco": 4800.0
+    }
+   ],
+   "preco_anterior": null,
+   "variacao": null,
+   "variacao_pct": null,
+   "variacao_em": null,
+   "baixou_preco": false,
+   "subiu_preco": false
+  },
+  {
+   "fonte": "Tudo Leilão",
+   "id": "tudoleilao-20188",
+   "titulo": "LOTE. 63 1 PALETE LACRADO — Eletrônicos, Eletros e Diversos de Plataforma Digital Líder de Mercado ( Premium ). Itens provenientes de logística reversa. Produtos não testados. Leia o edital para mais informações.",
+   "categoria": "Eletrônicos e eletrodomésticos",
+   "lance_atual": 4800.0,
+   "encerramento": "2026-12-05 11:00",
+   "cidade": "Cotia",
+   "uf": "SP",
+   "publico": "PF e PJ",
+   "link": "https://www.tudoleilao.com.br/item/20188/detalhes",
+   "valor_avaliacao": null,
+   "imagem": "https://d2hmn75ryniytp.cloudfront.net/bens/0000017019/img-17019-6b04be56c93e0.jpeg",
+   "observacoes": [
+    "Comissão do leiloeiro: 5%"
+   ],
+   "detalhes": {},
+   "prioridade": false,
+   "destaque": true,
+   "coletor": "João Emílio / Leilão Prime / Tudo Leilão",
+   "primeiro_visto": "2026-12-01",
+   "historico_precos": [
+    {
+     "data": "2026-12-01",
+     "preco": 4800.0
+    }
+   ],
+   "preco_anterior": null,
+   "variacao": null,
+   "variacao_pct": null,
+   "variacao_em": null,
+   "baixou_preco": false,
+   "subiu_preco": false
+  },
+  {
+   "fonte": "Tudo Leilão",
+   "id": "tudoleilao-20189",
+   "titulo": "LOTE. 65 1 PALETE LACRADO — Eletrônicos, Eletros e Diversos de Plataforma Digital Líder de Mercado ( Premium ). Itens provenientes de logística reversa. Produtos não testados. Leia o edital para mais informações.",
+   "categoria": "Eletrônicos e eletrodomésticos",
+   "lance_atual": 4800.0,
+   "encerramento": "2026-12-05 11:00",
+   "cidade": "Cotia",
+   "uf": "SP",
+   "publico": "PF e PJ",
+   "link": "https://www.tudoleilao.com.br/item/20189/detalhes",
+   "valor_avaliacao": null,
+   "imagem": "https://d2hmn75ryniytp.cloudfront.net/bens/0000017021/img-17021-6b04bea896c74.jpeg",
+   "observacoes": [
+    "Comissão do leiloeiro: 5%"
+   ],
+   "detalhes": {},
+   "prioridade": false,
+   "destaque": true,
+   "coletor": "João Emílio / Leilão Prime / Tudo Leilão",
+   "primeiro_visto": "2026-12-01",
+   "historico_precos": [
+    {
+     "data": "2026-12-01",
+     "preco": 4800.0
+    }
+   ],
+   "preco_anterior": null,
+   "variacao": null,
+   "variacao_pct": null,
+   "variacao_em": null,
+   "baixou_preco": false,
+   "subiu_preco": false
+  },
+  {
+   "fonte": "Tudo Leilão",
+   "id": "tudoleilao-20190",
+   "titulo": "LOTE. 66 1 PALETE LACRADO — Eletrônicos, Eletros e Diversos de Plataforma Digital Líder de Mercado ( Premium ). Itens provenientes de logística reversa. Produtos não testados. Leia o edital para mais informações.",
+   "categoria": "Eletrônicos e eletrodomésticos",
+   "lance_atual": 4800.0,
+   "encerramento": "2026-12-05 11:00",
+   "cidade": "Cotia",
+   "uf": "SP",
+   "publico": "PF e PJ",
+   "link": "https://www.tudoleilao.com.br/item/20190/detalhes",
+   "valor_avaliacao": null,
+   "imagem": "https://d2hmn75ryniytp.cloudfront.net/bens/0000017022/img-17022-6b04beeceb6ad.jpeg",
+   "observacoes": [
+    "Comissão do leiloeiro: 5%"
+   ],
+   "detalhes": {},
+   "prioridade": false,
+   "destaque": true,
+   "coletor": "João Emílio / Leilão Prime / Tudo Leilão",
+   "primeiro_visto": "2026-12-01",
+   "historico_precos": [
+    {
+     "data": "2026-12-01",
+     "preco": 4800.0
+    }
+   ],
+   "preco_anterior": null,
+   "variacao": null,
+   "variacao_pct": null,
+   "variacao_em": null,
+   "baixou_preco": false,
+   "subiu_preco": false
+  },
+  {
+   "fonte": "Tudo Leilão",
+   "id": "tudoleilao-20191",
+   "titulo": "LOTE. 67 1 PALETE LACRADO — Eletrônicos, Eletros e Diversos de Plataforma Digital Líder de Mercado ( Premium ). Itens provenientes de logística reversa. Produtos não testados. Leia o edital para mais informações.",
+   "categoria": "Eletrônicos e eletrodomésticos",
+   "lance_atual": 4800.0,
+   "encerramento": "2026-12-05 11:00",
+   "cidade": "Cotia",
+   "uf": "SP",
+   "publico": "PF e PJ",
+   "link": "https://www.tudoleilao.com.br/item/20191/detalhes",
+   "valor_avaliacao": null,
+   "imagem": "https://d2hmn75ryniytp.cloudfront.net/bens/0000017023/img-17023-6b04bf00a7d9e.jpeg",
+   "observacoes": [
+    "Comissão do leiloeiro: 5%"
+   ],
+   "detalhes": {},
+   "prioridade": false,
+   "destaque": true,
+   "coletor": "João Emílio / Leilão Prime / Tudo Leilão",
+   "primeiro_visto": "2026-12-01",
+   "historico_precos": [
+    {
+     "data": "2026-12-01",
+     "preco": 4800.0
+    }
+   ],
+   "preco_anterior": null,
+   "variacao": null,
+   "variacao_pct": null,
+   "variacao_em": null,
+   "baixou_preco": false,
+   "subiu_preco": false
+  },
+  {
+   "fonte": "Tudo Leilão",
+   "id": "tudoleilao-20192",
+   "titulo": "LOTE. 69 1 PALETE LACRADO — Eletrônicos, Eletros e Diversos de Plataforma Digital Líder de Mercado ( Premium ). Itens provenientes de logística reversa. Produtos não testados. Leia o edital para mais informações.",
+   "categoria": "Eletrônicos e eletrodomésticos",
+   "lance_atual": 4800.0,
+   "encerramento": "2026-12-05 11:00",
+   "cidade": "Cotia",
+   "uf": "SP",
+   "publico": "PF e PJ",
+   "link": "https://www.tudoleilao.com.br/item/20192/detalhes",
+   "valor_avaliacao": null,
+   "imagem": "https://d2hmn75ryniytp.cloudfront.net/bens/0000017025/img-17025-6b04bf2f519f4.jpeg",
+   "observacoes": [
+    "Comissão do leiloeiro: 5%"
+   ],
+   "detalhes": {},
+   "prioridade": false,
+   "destaque": true,
+   "coletor": "João Emílio / Leilão Prime / Tudo Leilão",
+   "primeiro_visto": "2026-12-01",
+   "historico_precos": [
+    {
+     "data": "2026-12-01",
+     "preco": 4800.0
     }
    ],
    "preco_anterior": null,
