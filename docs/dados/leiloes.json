@@ -46,9 +46,13 @@
   "João Emílio / Leilão Prime / Tudo Leilão": {
    "ok": true,
    "lotes": 240,
-   "dados_de": "2026-12-01 20:10",
+   "dados_de": "2026-12-02 09:05",
    "local": true,
-   "segundos": 502
+   "novos_pendentes": [],
+   "precos_pendentes": {
+    "leilaoprime-4597": 1070.28,
+    "leilaoprime-4604": 1025.73
+   }
   },
   "Bolsa de Leilões / Hisa": {
    "ok": true,
@@ -108170,7 +108174,7 @@
    "id": "leilaoprime-4597",
    "titulo": "Caixa de som Bluetooth JBL Boombox 4 azul",
    "categoria": "Eletrônicos e eletrodomésticos",
-   "lance_atual": 1070.28,
+   "lance_atual": 1160.28,
    "encerramento": null,
    "cidade": "Vargem Grande Paulista",
    "uf": "SP",
@@ -108198,13 +108202,17 @@
     {
      "data": "2026-12-01",
      "preco": 1070.28
+    },
+    {
+     "data": "2026-12-02",
+     "preco": 1160.28
     }
    ],
-   "preco_anterior": 830.28,
-   "variacao": 240.0,
-   "variacao_pct": 28.9,
-   "variacao_em": "2026-12-01",
-   "variacao_total_pct": 44.6,
+   "preco_anterior": 1070.28,
+   "variacao": 90.0,
+   "variacao_pct": 8.4,
+   "variacao_em": "2026-12-02",
+   "variacao_total_pct": 56.7,
    "baixou_preco": false,
    "subiu_preco": true
   },
@@ -108281,7 +108289,7 @@
    "id": "leilaoprime-4604",
    "titulo": "Smart TV TCL 65 polegadas QLED 4K P7K Google TV",
    "categoria": "Eletrônicos e eletrodomésticos",
-   "lance_atual": 1025.73,
+   "lance_atual": 1085.73,
    "encerramento": null,
    "cidade": "Vargem Grande Paulista",
    "uf": "SP",
@@ -108301,14 +108309,19 @@
     {
      "data": "2026-11-26",
      "preco": 1025.73
+    },
+    {
+     "data": "2026-12-02",
+     "preco": 1085.73
     }
    ],
-   "preco_anterior": null,
-   "variacao": null,
-   "variacao_pct": null,
-   "variacao_em": null,
+   "preco_anterior": 1025.73,
+   "variacao": 60.0,
+   "variacao_pct": 5.8,
+   "variacao_em": "2026-12-02",
+   "variacao_total_pct": 5.8,
    "baixou_preco": false,
-   "subiu_preco": false
+   "subiu_preco": true
   },
   {
    "fonte": "Leilão Prime",
