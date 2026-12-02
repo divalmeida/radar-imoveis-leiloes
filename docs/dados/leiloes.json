@@ -45,10 +45,18 @@
   },
   "João Emílio / Leilão Prime / Tudo Leilão": {
    "ok": true,
-   "lotes": 240,
-   "dados_de": "2026-12-02 09:05",
+   "lotes": 174,
+   "dados_de": "2026-12-02 19:10",
    "local": true,
-   "novos_pendentes": [],
+   "novos_pendentes": [
+    "joaoemilio-213143",
+    "leilaoprime-4643",
+    "leilaoprime-4644",
+    "leilaoprime-4645",
+    "leilaoprime-4647",
+    "leilaoprime-4648",
+    "leilaoprime-4649"
+   ],
    "precos_pendentes": {
     "leilaoprime-4597": 1070.28,
     "leilaoprime-4604": 1025.73
@@ -102247,2493 +102255,6 @@
   },
   {
    "fonte": "João Emílio",
-   "id": "joaoemilio-212506",
-   "titulo": "01 MACBOOK AIR APPLE I5-3317U, MOD.: MD223, 2-CORE, 4GB, ANO 2012, N/S C02JP4S9DRV6 (OBS: BATERIA ESTUFADA), NO ESTADO.",
-   "categoria": "Eletrônicos e eletrodomésticos",
-   "lance_atual": 840.0,
-   "encerramento": "2026-12-02 11:00",
-   "cidade": "Rio de Janeiro",
-   "uf": "RJ",
-   "publico": "PF e PJ",
-   "link": "https://www.joaoemilio.com.br/item/212506/detalhes",
-   "valor_avaliacao": null,
-   "imagem": "https://d8ed0d6197eff01b.cdn.gocache.net/bens/0000350199/img-350199-6aee1b5d3068f.jpeg",
-   "observacoes": [
-    "Comissão do leiloeiro: 5%"
-   ],
-   "detalhes": {},
-   "prioridade": false,
-   "destaque": true,
-   "coletor": "João Emílio / Leilão Prime / Tudo Leilão",
-   "primeiro_visto": "2026-11-24",
-   "historico_precos": [
-    {
-     "data": "2026-11-24",
-     "preco": 840.0
-    }
-   ],
-   "preco_anterior": null,
-   "variacao": null,
-   "variacao_pct": null,
-   "variacao_em": null,
-   "baixou_preco": false,
-   "subiu_preco": false
-  },
-  {
-   "fonte": "João Emílio",
-   "id": "joaoemilio-212507",
-   "titulo": "01 MACBOOK PRO APPLE I5-4278U, MOD.: MGX72, 2-CORE, 8GB, ANO 2014, N/S C02N54VCG3QH (OBS: BATERIA ESTUFADA), NO ESTADO.",
-   "categoria": "Eletrônicos e eletrodomésticos",
-   "lance_atual": 950.0,
-   "encerramento": "2026-12-02 11:00",
-   "cidade": "Rio de Janeiro",
-   "uf": "RJ",
-   "publico": "PF e PJ",
-   "link": "https://www.joaoemilio.com.br/item/212507/detalhes",
-   "valor_avaliacao": null,
-   "imagem": "https://d8ed0d6197eff01b.cdn.gocache.net/bens/0000350200/img-350200-6aee1b66255d0.jpeg",
-   "observacoes": [
-    "Comissão do leiloeiro: 5%"
-   ],
-   "detalhes": {},
-   "prioridade": false,
-   "destaque": true,
-   "coletor": "João Emílio / Leilão Prime / Tudo Leilão",
-   "primeiro_visto": "2026-11-24",
-   "historico_precos": [
-    {
-     "data": "2026-11-24",
-     "preco": 950.0
-    }
-   ],
-   "preco_anterior": null,
-   "variacao": null,
-   "variacao_pct": null,
-   "variacao_em": null,
-   "baixou_preco": false,
-   "subiu_preco": false
-  },
-  {
-   "fonte": "João Emílio",
-   "id": "joaoemilio-212508",
-   "titulo": "01 MACBOOK AIR APPLE I5-5250U, MOD.: MMGG2, 2-CORE, 8GB, ANO 2015, N/S C1MSY8RFH3QF (OBS: BATERIA ESTUFADA), NO ESTADO.",
-   "categoria": "Eletrônicos e eletrodomésticos",
-   "lance_atual": 950.0,
-   "encerramento": "2026-12-02 11:00",
-   "cidade": "Rio de Janeiro",
-   "uf": "RJ",
-   "publico": "PF e PJ",
-   "link": "https://www.joaoemilio.com.br/item/212508/detalhes",
-   "valor_avaliacao": null,
-   "imagem": "https://d8ed0d6197eff01b.cdn.gocache.net/bens/0000350201/img-350201-6aee1b74c4515.jpeg",
-   "observacoes": [
-    "Comissão do leiloeiro: 5%"
-   ],
-   "detalhes": {},
-   "prioridade": false,
-   "destaque": true,
-   "coletor": "João Emílio / Leilão Prime / Tudo Leilão",
-   "primeiro_visto": "2026-11-24",
-   "historico_precos": [
-    {
-     "data": "2026-11-24",
-     "preco": 950.0
-    }
-   ],
-   "preco_anterior": null,
-   "variacao": null,
-   "variacao_pct": null,
-   "variacao_em": null,
-   "baixou_preco": false,
-   "subiu_preco": false
-  },
-  {
-   "fonte": "João Emílio",
-   "id": "joaoemilio-212509",
-   "titulo": "01 MACBOOK PRO APPLE I7-4770HQ, MOD.: MJLQ2, 4-CORE, 16GB, ANO 2015, N/S C02W63CDG8WN (OBS: BATERIA ESTUFADA, NÃO GERA IMAGEM NO DISPLAY), NO ESTADO.",
-   "categoria": "Eletrônicos e eletrodomésticos",
-   "lance_atual": 1000.0,
-   "encerramento": "2026-12-02 11:00",
-   "cidade": "Rio de Janeiro",
-   "uf": "RJ",
-   "publico": "PF e PJ",
-   "link": "https://www.joaoemilio.com.br/item/212509/detalhes",
-   "valor_avaliacao": null,
-   "imagem": "https://d8ed0d6197eff01b.cdn.gocache.net/bens/0000350202/img-350202-6aee1b7953ce2.jpeg",
-   "observacoes": [
-    "Comissão do leiloeiro: 5%"
-   ],
-   "detalhes": {},
-   "prioridade": false,
-   "destaque": true,
-   "coletor": "João Emílio / Leilão Prime / Tudo Leilão",
-   "primeiro_visto": "2026-11-24",
-   "historico_precos": [
-    {
-     "data": "2026-11-24",
-     "preco": 1000.0
-    }
-   ],
-   "preco_anterior": null,
-   "variacao": null,
-   "variacao_pct": null,
-   "variacao_em": null,
-   "baixou_preco": false,
-   "subiu_preco": false
-  },
-  {
-   "fonte": "João Emílio",
-   "id": "joaoemilio-212510",
-   "titulo": "01 MACBOOK PRO APPLEI7-4770HQ, MOD.: MJLQ2, 4-CORE, 16GB, ANO 2015, N/S C02VX1C1G8WN (OBS: BATERIA ESTUFADA E SEM SSD), NO ESTADO.",
-   "categoria": "Eletrônicos e eletrodomésticos",
-   "lance_atual": 1000.0,
-   "encerramento": "2026-12-02 11:00",
-   "cidade": "Rio de Janeiro",
-   "uf": "RJ",
-   "publico": "PF e PJ",
-   "link": "https://www.joaoemilio.com.br/item/212510/detalhes",
-   "valor_avaliacao": null,
-   "imagem": "https://d8ed0d6197eff01b.cdn.gocache.net/bens/0000350203/img-350203-6aee1b8412897.jpeg",
-   "observacoes": [
-    "Comissão do leiloeiro: 5%"
-   ],
-   "detalhes": {},
-   "prioridade": false,
-   "destaque": true,
-   "coletor": "João Emílio / Leilão Prime / Tudo Leilão",
-   "primeiro_visto": "2026-11-24",
-   "historico_precos": [
-    {
-     "data": "2026-11-24",
-     "preco": 1000.0
-    }
-   ],
-   "preco_anterior": null,
-   "variacao": null,
-   "variacao_pct": null,
-   "variacao_em": null,
-   "baixou_preco": false,
-   "subiu_preco": false
-  },
-  {
-   "fonte": "João Emílio",
-   "id": "joaoemilio-212511",
-   "titulo": "01 MACBOOK PRO APPLEI7-4770HQ, MOD.: MJLQ2, 4-CORE, 16GB, ANO 2015, N/S C02WQ3WPG8WN (OBS: BATERIA ESTUFADA), NO ESTADO.",
-   "categoria": "Eletrônicos e eletrodomésticos",
-   "lance_atual": 1300.0,
-   "encerramento": "2026-12-02 11:00",
-   "cidade": "Rio de Janeiro",
-   "uf": "RJ",
-   "publico": "PF e PJ",
-   "link": "https://www.joaoemilio.com.br/item/212511/detalhes",
-   "valor_avaliacao": null,
-   "imagem": "https://d8ed0d6197eff01b.cdn.gocache.net/bens/0000350204/img-350204-6aee1b876c3f5.jpeg",
-   "observacoes": [
-    "Comissão do leiloeiro: 5%"
-   ],
-   "detalhes": {},
-   "prioridade": false,
-   "destaque": true,
-   "coletor": "João Emílio / Leilão Prime / Tudo Leilão",
-   "primeiro_visto": "2026-11-24",
-   "historico_precos": [
-    {
-     "data": "2026-11-24",
-     "preco": 1300.0
-    }
-   ],
-   "preco_anterior": null,
-   "variacao": null,
-   "variacao_pct": null,
-   "variacao_em": null,
-   "baixou_preco": false,
-   "subiu_preco": false
-  },
-  {
-   "fonte": "João Emílio",
-   "id": "joaoemilio-212512",
-   "titulo": "01 MACBOOK PRO APPLE I7-4770HQ, MOD.: MJLQ2, 4-CORE, 16GB, ANO 2015, N/S C02W929NG8WN (OBS: BATERIA ESTUFADA), NO ESTADO.",
-   "categoria": "Eletrônicos e eletrodomésticos",
-   "lance_atual": 1300.0,
-   "encerramento": "2026-12-02 11:00",
-   "cidade": "Rio de Janeiro",
-   "uf": "RJ",
-   "publico": "PF e PJ",
-   "link": "https://www.joaoemilio.com.br/item/212512/detalhes",
-   "valor_avaliacao": null,
-   "imagem": "https://d8ed0d6197eff01b.cdn.gocache.net/bens/0000350206/img-350206-6aee1b9106f79.jpeg",
-   "observacoes": [
-    "Comissão do leiloeiro: 5%"
-   ],
-   "detalhes": {},
-   "prioridade": false,
-   "destaque": true,
-   "coletor": "João Emílio / Leilão Prime / Tudo Leilão",
-   "primeiro_visto": "2026-11-24",
-   "historico_precos": [
-    {
-     "data": "2026-11-24",
-     "preco": 1300.0
-    }
-   ],
-   "preco_anterior": null,
-   "variacao": null,
-   "variacao_pct": null,
-   "variacao_em": null,
-   "baixou_preco": false,
-   "subiu_preco": false
-  },
-  {
-   "fonte": "João Emílio",
-   "id": "joaoemilio-212513",
-   "titulo": "01 MACBOOK PRO APPLE I7-4770HQ, MOD.: MJLQ2, 4-CORE, 16GB, ANO 2015, N/S C02S59SYG8WN (OBS: BATERIA ESTUFADA), NO ESTADO.",
-   "categoria": "Eletrônicos e eletrodomésticos",
-   "lance_atual": 1300.0,
-   "encerramento": "2026-12-02 11:00",
-   "cidade": "Rio de Janeiro",
-   "uf": "RJ",
-   "publico": "PF e PJ",
-   "link": "https://www.joaoemilio.com.br/item/212513/detalhes",
-   "valor_avaliacao": null,
-   "imagem": "https://d8ed0d6197eff01b.cdn.gocache.net/bens/0000350207/img-350207-6aee1b96a9f0e.jpeg",
-   "observacoes": [
-    "Comissão do leiloeiro: 5%"
-   ],
-   "detalhes": {},
-   "prioridade": false,
-   "destaque": true,
-   "coletor": "João Emílio / Leilão Prime / Tudo Leilão",
-   "primeiro_visto": "2026-11-24",
-   "historico_precos": [
-    {
-     "data": "2026-11-24",
-     "preco": 1300.0
-    }
-   ],
-   "preco_anterior": null,
-   "variacao": null,
-   "variacao_pct": null,
-   "variacao_em": null,
-   "baixou_preco": false,
-   "subiu_preco": false
-  },
-  {
-   "fonte": "João Emílio",
-   "id": "joaoemilio-212514",
-   "titulo": "01 MACBOOK PRO APPLE I7-4770HQ, MOD.: MJLQ2, 4-CORE, 16GB, ANO 2015, N/S C02WT3ZGG8WN (OBS: BATERIA ESTUFADA), NO ESTADO.",
-   "categoria": "Eletrônicos e eletrodomésticos",
-   "lance_atual": 1300.0,
-   "encerramento": "2026-12-02 11:00",
-   "cidade": "Rio de Janeiro",
-   "uf": "RJ",
-   "publico": "PF e PJ",
-   "link": "https://www.joaoemilio.com.br/item/212514/detalhes",
-   "valor_avaliacao": null,
-   "imagem": "https://d8ed0d6197eff01b.cdn.gocache.net/bens/0000350209/img-350209-6aee1ba3816b6.jpeg",
-   "observacoes": [
-    "Comissão do leiloeiro: 5%"
-   ],
-   "detalhes": {},
-   "prioridade": false,
-   "destaque": true,
-   "coletor": "João Emílio / Leilão Prime / Tudo Leilão",
-   "primeiro_visto": "2026-11-24",
-   "historico_precos": [
-    {
-     "data": "2026-11-24",
-     "preco": 1300.0
-    }
-   ],
-   "preco_anterior": null,
-   "variacao": null,
-   "variacao_pct": null,
-   "variacao_em": null,
-   "baixou_preco": false,
-   "subiu_preco": false
-  },
-  {
-   "fonte": "João Emílio",
-   "id": "joaoemilio-212515",
-   "titulo": "01 MACBOOK PRO APPLE I7-4770HQ, MOD.: MJLQ2, 4-CORE, 16GB, ANO 2015, N/S C02WQ1DYG8WN (OBS: BATERIA ESTUFADA), NO ESTADO.",
-   "categoria": "Eletrônicos e eletrodomésticos",
-   "lance_atual": 1300.0,
-   "encerramento": "2026-12-02 11:00",
-   "cidade": "Rio de Janeiro",
-   "uf": "RJ",
-   "publico": "PF e PJ",
-   "link": "https://www.joaoemilio.com.br/item/212515/detalhes",
-   "valor_avaliacao": null,
-   "imagem": "https://d8ed0d6197eff01b.cdn.gocache.net/bens/0000350210/img-350210-6aee1ba9a7f39.jpeg",
-   "observacoes": [
-    "Comissão do leiloeiro: 5%"
-   ],
-   "detalhes": {},
-   "prioridade": false,
-   "destaque": true,
-   "coletor": "João Emílio / Leilão Prime / Tudo Leilão",
-   "primeiro_visto": "2026-11-24",
-   "historico_precos": [
-    {
-     "data": "2026-11-24",
-     "preco": 1300.0
-    }
-   ],
-   "preco_anterior": null,
-   "variacao": null,
-   "variacao_pct": null,
-   "variacao_em": null,
-   "baixou_preco": false,
-   "subiu_preco": false
-  },
-  {
-   "fonte": "João Emílio",
-   "id": "joaoemilio-212516",
-   "titulo": "01 MONITOR DELL SE2216H HDMI N/S D0F8253, 01 MONITOR DELL SE2216H HDMI N/S DW58253 (OBS: NÃO LIGA), NO ESTADO.",
-   "categoria": "Eletrônicos e eletrodomésticos",
-   "lance_atual": 400.0,
-   "encerramento": "2026-12-02 11:00",
-   "cidade": "Rio de Janeiro",
-   "uf": "RJ",
-   "publico": "PF e PJ",
-   "link": "https://www.joaoemilio.com.br/item/212516/detalhes",
-   "valor_avaliacao": null,
-   "imagem": "https://d8ed0d6197eff01b.cdn.gocache.net/bens/0000350217/img-350217-6aee1bd4a9e98.jpeg",
-   "observacoes": [
-    "Comissão do leiloeiro: 5%"
-   ],
-   "detalhes": {},
-   "prioridade": false,
-   "destaque": true,
-   "coletor": "João Emílio / Leilão Prime / Tudo Leilão",
-   "primeiro_visto": "2026-11-24",
-   "historico_precos": [
-    {
-     "data": "2026-11-24",
-     "preco": 400.0
-    }
-   ],
-   "preco_anterior": null,
-   "variacao": null,
-   "variacao_pct": null,
-   "variacao_em": null,
-   "baixou_preco": false,
-   "subiu_preco": false
-  },
-  {
-   "fonte": "João Emílio",
-   "id": "joaoemilio-212517",
-   "titulo": "01 MONITOR DELL SE2216H HDMI N/S DWM8253, NO ESTADO.",
-   "categoria": "Eletrônicos e eletrodomésticos",
-   "lance_atual": 350.0,
-   "encerramento": "2026-12-02 11:00",
-   "cidade": "Rio de Janeiro",
-   "uf": "RJ",
-   "publico": "PF e PJ",
-   "link": "https://www.joaoemilio.com.br/item/212517/detalhes",
-   "valor_avaliacao": null,
-   "imagem": "https://d8ed0d6197eff01b.cdn.gocache.net/bens/0000350218/img-350218-6aee1bdb1c480.jpeg",
-   "observacoes": [
-    "Comissão do leiloeiro: 5%"
-   ],
-   "detalhes": {},
-   "prioridade": false,
-   "destaque": true,
-   "coletor": "João Emílio / Leilão Prime / Tudo Leilão",
-   "primeiro_visto": "2026-11-24",
-   "historico_precos": [
-    {
-     "data": "2026-11-24",
-     "preco": 350.0
-    }
-   ],
-   "preco_anterior": null,
-   "variacao": null,
-   "variacao_pct": null,
-   "variacao_em": null,
-   "baixou_preco": false,
-   "subiu_preco": false
-  },
-  {
-   "fonte": "João Emílio",
-   "id": "joaoemilio-212518",
-   "titulo": "01 MONITOR DELL SE2216H HDMI N/S 9KFKTD2, NO ESTADO.",
-   "categoria": "Eletrônicos e eletrodomésticos",
-   "lance_atual": 350.0,
-   "encerramento": "2026-12-02 11:00",
-   "cidade": "Rio de Janeiro",
-   "uf": "RJ",
-   "publico": "PF e PJ",
-   "link": "https://www.joaoemilio.com.br/item/212518/detalhes",
-   "valor_avaliacao": null,
-   "imagem": "https://d8ed0d6197eff01b.cdn.gocache.net/bens/0000350219/img-350219-6aee1be11978b.jpg",
-   "observacoes": [
-    "Comissão do leiloeiro: 5%"
-   ],
-   "detalhes": {},
-   "prioridade": false,
-   "destaque": true,
-   "coletor": "João Emílio / Leilão Prime / Tudo Leilão",
-   "primeiro_visto": "2026-11-24",
-   "historico_precos": [
-    {
-     "data": "2026-11-24",
-     "preco": 350.0
-    }
-   ],
-   "preco_anterior": null,
-   "variacao": null,
-   "variacao_pct": null,
-   "variacao_em": null,
-   "baixou_preco": false,
-   "subiu_preco": false
-  },
-  {
-   "fonte": "João Emílio",
-   "id": "joaoemilio-212519",
-   "titulo": "01 MONITOR DELL SE2216H HDMI N/S J0F8253, NO ESTADO.",
-   "categoria": "Eletrônicos e eletrodomésticos",
-   "lance_atual": 350.0,
-   "encerramento": "2026-12-02 11:00",
-   "cidade": "Rio de Janeiro",
-   "uf": "RJ",
-   "publico": "PF e PJ",
-   "link": "https://www.joaoemilio.com.br/item/212519/detalhes",
-   "valor_avaliacao": null,
-   "imagem": "https://d8ed0d6197eff01b.cdn.gocache.net/bens/0000350220/img-350220-6aee1bec666f7.jpeg",
-   "observacoes": [
-    "Comissão do leiloeiro: 5%"
-   ],
-   "detalhes": {},
-   "prioridade": false,
-   "destaque": true,
-   "coletor": "João Emílio / Leilão Prime / Tudo Leilão",
-   "primeiro_visto": "2026-11-24",
-   "historico_precos": [
-    {
-     "data": "2026-11-24",
-     "preco": 350.0
-    }
-   ],
-   "preco_anterior": null,
-   "variacao": null,
-   "variacao_pct": null,
-   "variacao_em": null,
-   "baixou_preco": false,
-   "subiu_preco": false
-  },
-  {
-   "fonte": "João Emílio",
-   "id": "joaoemilio-212520",
-   "titulo": "01 MONITOR DELL SE2216H HDMI N/S 6XL7253, NO ESTADO.",
-   "categoria": "Eletrônicos e eletrodomésticos",
-   "lance_atual": 350.0,
-   "encerramento": "2026-12-02 11:00",
-   "cidade": "Rio de Janeiro",
-   "uf": "RJ",
-   "publico": "PF e PJ",
-   "link": "https://www.joaoemilio.com.br/item/212520/detalhes",
-   "valor_avaliacao": null,
-   "imagem": "https://d8ed0d6197eff01b.cdn.gocache.net/bens/0000350221/img-350221-6aee1bf23ae2d.jpeg",
-   "observacoes": [
-    "Comissão do leiloeiro: 5%"
-   ],
-   "detalhes": {},
-   "prioridade": false,
-   "destaque": true,
-   "coletor": "João Emílio / Leilão Prime / Tudo Leilão",
-   "primeiro_visto": "2026-11-24",
-   "historico_precos": [
-    {
-     "data": "2026-11-24",
-     "preco": 350.0
-    }
-   ],
-   "preco_anterior": null,
-   "variacao": null,
-   "variacao_pct": null,
-   "variacao_em": null,
-   "baixou_preco": false,
-   "subiu_preco": false
-  },
-  {
-   "fonte": "João Emílio",
-   "id": "joaoemilio-212521",
-   "titulo": "01 MONITOR DELL SE2216H HDMI N/S 1B2N823, NO ESTADO.",
-   "categoria": "Eletrônicos e eletrodomésticos",
-   "lance_atual": 350.0,
-   "encerramento": "2026-12-02 11:00",
-   "cidade": "Rio de Janeiro",
-   "uf": "RJ",
-   "publico": "PF e PJ",
-   "link": "https://www.joaoemilio.com.br/item/212521/detalhes",
-   "valor_avaliacao": null,
-   "imagem": "https://d8ed0d6197eff01b.cdn.gocache.net/bens/0000350222/img-350222-6aee1bf7c3137.jpeg",
-   "observacoes": [
-    "Comissão do leiloeiro: 5%"
-   ],
-   "detalhes": {},
-   "prioridade": false,
-   "destaque": true,
-   "coletor": "João Emílio / Leilão Prime / Tudo Leilão",
-   "primeiro_visto": "2026-11-24",
-   "historico_precos": [
-    {
-     "data": "2026-11-24",
-     "preco": 350.0
-    }
-   ],
-   "preco_anterior": null,
-   "variacao": null,
-   "variacao_pct": null,
-   "variacao_em": null,
-   "baixou_preco": false,
-   "subiu_preco": false
-  },
-  {
-   "fonte": "João Emílio",
-   "id": "joaoemilio-212522",
-   "titulo": "01 MONITOR DELL SE2216H HDMI N/S DXG7253, NO ESTADO.",
-   "categoria": "Eletrônicos e eletrodomésticos",
-   "lance_atual": 350.0,
-   "encerramento": "2026-12-02 11:00",
-   "cidade": "Rio de Janeiro",
-   "uf": "RJ",
-   "publico": "PF e PJ",
-   "link": "https://www.joaoemilio.com.br/item/212522/detalhes",
-   "valor_avaliacao": null,
-   "imagem": "https://d8ed0d6197eff01b.cdn.gocache.net/bens/0000350223/img-350223-6aee1bfe0e0a0.jpeg",
-   "observacoes": [
-    "Comissão do leiloeiro: 5%"
-   ],
-   "detalhes": {},
-   "prioridade": false,
-   "destaque": true,
-   "coletor": "João Emílio / Leilão Prime / Tudo Leilão",
-   "primeiro_visto": "2026-11-24",
-   "historico_precos": [
-    {
-     "data": "2026-11-24",
-     "preco": 350.0
-    }
-   ],
-   "preco_anterior": null,
-   "variacao": null,
-   "variacao_pct": null,
-   "variacao_em": null,
-   "baixou_preco": false,
-   "subiu_preco": false
-  },
-  {
-   "fonte": "João Emílio",
-   "id": "joaoemilio-212523",
-   "titulo": "01 MONITOR DELL SE2216H HDMI N/S J9P7253, NO ESTADO.",
-   "categoria": "Eletrônicos e eletrodomésticos",
-   "lance_atual": 350.0,
-   "encerramento": "2026-12-02 11:00",
-   "cidade": "Rio de Janeiro",
-   "uf": "RJ",
-   "publico": "PF e PJ",
-   "link": "https://www.joaoemilio.com.br/item/212523/detalhes",
-   "valor_avaliacao": null,
-   "imagem": "https://d8ed0d6197eff01b.cdn.gocache.net/bens/0000350224/img-350224-6aee1fd0a4585.jpeg",
-   "observacoes": [
-    "Comissão do leiloeiro: 5%"
-   ],
-   "detalhes": {},
-   "prioridade": false,
-   "destaque": true,
-   "coletor": "João Emílio / Leilão Prime / Tudo Leilão",
-   "primeiro_visto": "2026-11-24",
-   "historico_precos": [
-    {
-     "data": "2026-11-24",
-     "preco": 350.0
-    }
-   ],
-   "preco_anterior": null,
-   "variacao": null,
-   "variacao_pct": null,
-   "variacao_em": null,
-   "baixou_preco": false,
-   "subiu_preco": false
-  },
-  {
-   "fonte": "João Emílio",
-   "id": "joaoemilio-212524",
-   "titulo": "01 MONITOR SAMSUNG S22E310HY HDMI N/S Y29WHX5JA01273Z, NO ESTADO.",
-   "categoria": "Eletrônicos e eletrodomésticos",
-   "lance_atual": 330.0,
-   "encerramento": "2026-12-02 11:00",
-   "cidade": "Rio de Janeiro",
-   "uf": "RJ",
-   "publico": "PF e PJ",
-   "link": "https://www.joaoemilio.com.br/item/212524/detalhes",
-   "valor_avaliacao": null,
-   "imagem": "https://d8ed0d6197eff01b.cdn.gocache.net/bens/0000350225/img-350225-6aee1fdba068f.jpeg",
-   "observacoes": [
-    "Comissão do leiloeiro: 5%"
-   ],
-   "detalhes": {},
-   "prioridade": false,
-   "destaque": true,
-   "coletor": "João Emílio / Leilão Prime / Tudo Leilão",
-   "primeiro_visto": "2026-11-24",
-   "historico_precos": [
-    {
-     "data": "2026-11-24",
-     "preco": 330.0
-    }
-   ],
-   "preco_anterior": null,
-   "variacao": null,
-   "variacao_pct": null,
-   "variacao_em": null,
-   "baixou_preco": false,
-   "subiu_preco": false
-  },
-  {
-   "fonte": "João Emílio",
-   "id": "joaoemilio-212525",
-   "titulo": "01 MONITOR SAMSUNG S22E310HY HDMI N/S Y29WHXAJ101129B, NO ESTADO.",
-   "categoria": "Eletrônicos e eletrodomésticos",
-   "lance_atual": 330.0,
-   "encerramento": "2026-12-02 11:00",
-   "cidade": "Rio de Janeiro",
-   "uf": "RJ",
-   "publico": "PF e PJ",
-   "link": "https://www.joaoemilio.com.br/item/212525/detalhes",
-   "valor_avaliacao": null,
-   "imagem": "https://d8ed0d6197eff01b.cdn.gocache.net/bens/0000350226/img-350226-6aee1fe4f193d.jpg",
-   "observacoes": [
-    "Comissão do leiloeiro: 5%"
-   ],
-   "detalhes": {},
-   "prioridade": false,
-   "destaque": true,
-   "coletor": "João Emílio / Leilão Prime / Tudo Leilão",
-   "primeiro_visto": "2026-11-24",
-   "historico_precos": [
-    {
-     "data": "2026-11-24",
-     "preco": 330.0
-    }
-   ],
-   "preco_anterior": null,
-   "variacao": null,
-   "variacao_pct": null,
-   "variacao_em": null,
-   "baixou_preco": false,
-   "subiu_preco": false
-  },
-  {
-   "fonte": "João Emílio",
-   "id": "joaoemilio-212526",
-   "titulo": "01 MONITOR SAMSUNG S22E310HY HDMI N/S Y29WHXAJ102574J, NO ESTADO.",
-   "categoria": "Eletrônicos e eletrodomésticos",
-   "lance_atual": 330.0,
-   "encerramento": "2026-12-02 11:00",
-   "cidade": "Rio de Janeiro",
-   "uf": "RJ",
-   "publico": "PF e PJ",
-   "link": "https://www.joaoemilio.com.br/item/212526/detalhes",
-   "valor_avaliacao": null,
-   "imagem": "https://d8ed0d6197eff01b.cdn.gocache.net/bens/0000350227/img-350227-6aee1fec1000b.jpeg",
-   "observacoes": [
-    "Comissão do leiloeiro: 5%"
-   ],
-   "detalhes": {},
-   "prioridade": false,
-   "destaque": true,
-   "coletor": "João Emílio / Leilão Prime / Tudo Leilão",
-   "primeiro_visto": "2026-11-24",
-   "historico_precos": [
-    {
-     "data": "2026-11-24",
-     "preco": 330.0
-    }
-   ],
-   "preco_anterior": null,
-   "variacao": null,
-   "variacao_pct": null,
-   "variacao_em": null,
-   "baixou_preco": false,
-   "subiu_preco": false
-  },
-  {
-   "fonte": "João Emílio",
-   "id": "joaoemilio-212527",
-   "titulo": "01 MONITOR SAMSUNG S22E310HY HDMI N/S Y29WHXHH300546J, NO ESTADO.",
-   "categoria": "Eletrônicos e eletrodomésticos",
-   "lance_atual": 330.0,
-   "encerramento": "2026-12-02 11:00",
-   "cidade": "Rio de Janeiro",
-   "uf": "RJ",
-   "publico": "PF e PJ",
-   "link": "https://www.joaoemilio.com.br/item/212527/detalhes",
-   "valor_avaliacao": null,
-   "imagem": "https://d8ed0d6197eff01b.cdn.gocache.net/bens/0000350228/img-350228-6aee1ff27e4f1.jpeg",
-   "observacoes": [
-    "Comissão do leiloeiro: 5%"
-   ],
-   "detalhes": {},
-   "prioridade": false,
-   "destaque": true,
-   "coletor": "João Emílio / Leilão Prime / Tudo Leilão",
-   "primeiro_visto": "2026-11-24",
-   "historico_precos": [
-    {
-     "data": "2026-11-24",
-     "preco": 330.0
-    }
-   ],
-   "preco_anterior": null,
-   "variacao": null,
-   "variacao_pct": null,
-   "variacao_em": null,
-   "baixou_preco": false,
-   "subiu_preco": false
-  },
-  {
-   "fonte": "João Emílio",
-   "id": "joaoemilio-212528",
-   "titulo": "01 MONITOR SAMSUNG S22E310HY HDMI N/S Y29WHXAJ101305N, NO ESTADO.",
-   "categoria": "Eletrônicos e eletrodomésticos",
-   "lance_atual": 330.0,
-   "encerramento": "2026-12-02 11:00",
-   "cidade": "Rio de Janeiro",
-   "uf": "RJ",
-   "publico": "PF e PJ",
-   "link": "https://www.joaoemilio.com.br/item/212528/detalhes",
-   "valor_avaliacao": null,
-   "imagem": "https://d8ed0d6197eff01b.cdn.gocache.net/bens/0000350229/img-350229-6aee1ff869943.jpg",
-   "observacoes": [
-    "Comissão do leiloeiro: 5%"
-   ],
-   "detalhes": {},
-   "prioridade": false,
-   "destaque": true,
-   "coletor": "João Emílio / Leilão Prime / Tudo Leilão",
-   "primeiro_visto": "2026-11-24",
-   "historico_precos": [
-    {
-     "data": "2026-11-24",
-     "preco": 330.0
-    }
-   ],
-   "preco_anterior": null,
-   "variacao": null,
-   "variacao_pct": null,
-   "variacao_em": null,
-   "baixou_preco": false,
-   "subiu_preco": false
-  },
-  {
-   "fonte": "João Emílio",
-   "id": "joaoemilio-212529",
-   "titulo": "01 MONITOR SAMSUNG S22E310HY HDMI N/S Y29WHXHH200516B, NO ESTADO.",
-   "categoria": "Eletrônicos e eletrodomésticos",
-   "lance_atual": 330.0,
-   "encerramento": "2026-12-02 11:00",
-   "cidade": "Rio de Janeiro",
-   "uf": "RJ",
-   "publico": "PF e PJ",
-   "link": "https://www.joaoemilio.com.br/item/212529/detalhes",
-   "valor_avaliacao": null,
-   "imagem": "https://d8ed0d6197eff01b.cdn.gocache.net/bens/0000350230/img-350230-6aee20057e283.jpeg",
-   "observacoes": [
-    "Comissão do leiloeiro: 5%"
-   ],
-   "detalhes": {},
-   "prioridade": false,
-   "destaque": true,
-   "coletor": "João Emílio / Leilão Prime / Tudo Leilão",
-   "primeiro_visto": "2026-11-24",
-   "historico_precos": [
-    {
-     "data": "2026-11-24",
-     "preco": 330.0
-    }
-   ],
-   "preco_anterior": null,
-   "variacao": null,
-   "variacao_pct": null,
-   "variacao_em": null,
-   "baixou_preco": false,
-   "subiu_preco": false
-  },
-  {
-   "fonte": "João Emílio",
-   "id": "joaoemilio-212530",
-   "titulo": "01 MONITOR SAMSUNG S22E310HY HDMI N/S Y29WHXHH100674A, NO ESTADO.",
-   "categoria": "Eletrônicos e eletrodomésticos",
-   "lance_atual": 330.0,
-   "encerramento": "2026-12-02 11:00",
-   "cidade": "Rio de Janeiro",
-   "uf": "RJ",
-   "publico": "PF e PJ",
-   "link": "https://www.joaoemilio.com.br/item/212530/detalhes",
-   "valor_avaliacao": null,
-   "imagem": "https://d8ed0d6197eff01b.cdn.gocache.net/bens/0000350231/img-350231-6aee200d828b5.jpeg",
-   "observacoes": [
-    "Comissão do leiloeiro: 5%"
-   ],
-   "detalhes": {},
-   "prioridade": false,
-   "destaque": true,
-   "coletor": "João Emílio / Leilão Prime / Tudo Leilão",
-   "primeiro_visto": "2026-11-24",
-   "historico_precos": [
-    {
-     "data": "2026-11-24",
-     "preco": 330.0
-    }
-   ],
-   "preco_anterior": null,
-   "variacao": null,
-   "variacao_pct": null,
-   "variacao_em": null,
-   "baixou_preco": false,
-   "subiu_preco": false
-  },
-  {
-   "fonte": "João Emílio",
-   "id": "joaoemilio-212531",
-   "titulo": "01 MONITOR SAMSUNG S22E310HY HDMI N/S Y29WHXAJ101306D, NO ESTADO.",
-   "categoria": "Eletrônicos e eletrodomésticos",
-   "lance_atual": 330.0,
-   "encerramento": "2026-12-02 11:00",
-   "cidade": "Rio de Janeiro",
-   "uf": "RJ",
-   "publico": "PF e PJ",
-   "link": "https://www.joaoemilio.com.br/item/212531/detalhes",
-   "valor_avaliacao": null,
-   "imagem": "https://d8ed0d6197eff01b.cdn.gocache.net/bens/0000350232/img-350232-6aee215f076ca.jpeg",
-   "observacoes": [
-    "Comissão do leiloeiro: 5%"
-   ],
-   "detalhes": {},
-   "prioridade": false,
-   "destaque": true,
-   "coletor": "João Emílio / Leilão Prime / Tudo Leilão",
-   "primeiro_visto": "2026-11-24",
-   "historico_precos": [
-    {
-     "data": "2026-11-24",
-     "preco": 330.0
-    }
-   ],
-   "preco_anterior": null,
-   "variacao": null,
-   "variacao_pct": null,
-   "variacao_em": null,
-   "baixou_preco": false,
-   "subiu_preco": false
-  },
-  {
-   "fonte": "João Emílio",
-   "id": "joaoemilio-212532",
-   "titulo": "01 MONITOR SAMSUNG S22B300B DVI / VGA N/S Y3B8HXFCB00541W, NO ESTADO.",
-   "categoria": "Eletrônicos e eletrodomésticos",
-   "lance_atual": 210.0,
-   "encerramento": "2026-12-02 11:00",
-   "cidade": "Rio de Janeiro",
-   "uf": "RJ",
-   "publico": "PF e PJ",
-   "link": "https://www.joaoemilio.com.br/item/212532/detalhes",
-   "valor_avaliacao": null,
-   "imagem": "https://d8ed0d6197eff01b.cdn.gocache.net/bens/0000350233/img-350233-6aee20912f9d0.jpeg",
-   "observacoes": [
-    "Comissão do leiloeiro: 5%"
-   ],
-   "detalhes": {},
-   "prioridade": false,
-   "destaque": true,
-   "coletor": "João Emílio / Leilão Prime / Tudo Leilão",
-   "primeiro_visto": "2026-11-24",
-   "historico_precos": [
-    {
-     "data": "2026-11-24",
-     "preco": 210.0
-    }
-   ],
-   "preco_anterior": null,
-   "variacao": null,
-   "variacao_pct": null,
-   "variacao_em": null,
-   "baixou_preco": false,
-   "subiu_preco": false
-  },
-  {
-   "fonte": "João Emílio",
-   "id": "joaoemilio-212533",
-   "titulo": "01 MONITOR SAMSUNG S22C300F DVI / VGA N/S Y1VUHXFDB03934D, NO ESTADO.",
-   "categoria": "Eletrônicos e eletrodomésticos",
-   "lance_atual": 210.0,
-   "encerramento": "2026-12-02 11:00",
-   "cidade": "Rio de Janeiro",
-   "uf": "RJ",
-   "publico": "PF e PJ",
-   "link": "https://www.joaoemilio.com.br/item/212533/detalhes",
-   "valor_avaliacao": null,
-   "imagem": "https://d8ed0d6197eff01b.cdn.gocache.net/bens/0000350234/img-350234-6aee2096ec99a.jpeg",
-   "observacoes": [
-    "Comissão do leiloeiro: 5%"
-   ],
-   "detalhes": {},
-   "prioridade": false,
-   "destaque": true,
-   "coletor": "João Emílio / Leilão Prime / Tudo Leilão",
-   "primeiro_visto": "2026-11-24",
-   "historico_precos": [
-    {
-     "data": "2026-11-24",
-     "preco": 210.0
-    }
-   ],
-   "preco_anterior": null,
-   "variacao": null,
-   "variacao_pct": null,
-   "variacao_em": null,
-   "baixou_preco": false,
-   "subiu_preco": false
-  },
-  {
-   "fonte": "João Emílio",
-   "id": "joaoemilio-212534",
-   "titulo": "01 MONITOR SAMSUNG S22C300F DVI / VGA N/S Y1VUHXFDC00697Z, NO ESTADO.",
-   "categoria": "Eletrônicos e eletrodomésticos",
-   "lance_atual": 210.0,
-   "encerramento": "2026-12-02 11:00",
-   "cidade": "Rio de Janeiro",
-   "uf": "RJ",
-   "publico": "PF e PJ",
-   "link": "https://www.joaoemilio.com.br/item/212534/detalhes",
-   "valor_avaliacao": null,
-   "imagem": "https://d8ed0d6197eff01b.cdn.gocache.net/bens/0000350235/img-350235-6aee209d32b89.jpeg",
-   "observacoes": [
-    "Comissão do leiloeiro: 5%"
-   ],
-   "detalhes": {},
-   "prioridade": false,
-   "destaque": true,
-   "coletor": "João Emílio / Leilão Prime / Tudo Leilão",
-   "primeiro_visto": "2026-11-24",
-   "historico_precos": [
-    {
-     "data": "2026-11-24",
-     "preco": 210.0
-    }
-   ],
-   "preco_anterior": null,
-   "variacao": null,
-   "variacao_pct": null,
-   "variacao_em": null,
-   "baixou_preco": false,
-   "subiu_preco": false
-  },
-  {
-   "fonte": "João Emílio",
-   "id": "joaoemilio-212535",
-   "titulo": "01 MONITOR SAMSUNG S22C300F DVI / VGA N/S Y1VUHXFDB03690X, NO ESTADO.",
-   "categoria": "Eletrônicos e eletrodomésticos",
-   "lance_atual": 210.0,
-   "encerramento": "2026-12-02 11:00",
-   "cidade": "Rio de Janeiro",
-   "uf": "RJ",
-   "publico": "PF e PJ",
-   "link": "https://www.joaoemilio.com.br/item/212535/detalhes",
-   "valor_avaliacao": null,
-   "imagem": "https://d8ed0d6197eff01b.cdn.gocache.net/bens/0000350236/img-350236-6aee20a3ee3dc.jpeg",
-   "observacoes": [
-    "Comissão do leiloeiro: 5%"
-   ],
-   "detalhes": {},
-   "prioridade": false,
-   "destaque": true,
-   "coletor": "João Emílio / Leilão Prime / Tudo Leilão",
-   "primeiro_visto": "2026-11-24",
-   "historico_precos": [
-    {
-     "data": "2026-11-24",
-     "preco": 210.0
-    }
-   ],
-   "preco_anterior": null,
-   "variacao": null,
-   "variacao_pct": null,
-   "variacao_em": null,
-   "baixou_preco": false,
-   "subiu_preco": false
-  },
-  {
-   "fonte": "João Emílio",
-   "id": "joaoemilio-212536",
-   "titulo": "01 AR CONDICIONADO SPLIT LG 11.000 BTUS, 01 AR CONDICIONADO SPLIT ELGIN 12.000 BTUS (ITEM Nº 1), NO ESTADO.",
-   "categoria": "Eletrônicos e eletrodomésticos",
-   "lance_atual": 1000.0,
-   "encerramento": "2026-12-02 11:00",
-   "cidade": "Barra da Tijuca",
-   "uf": "RJ",
-   "publico": "PF e PJ",
-   "link": "https://www.joaoemilio.com.br/item/212536/detalhes",
-   "valor_avaliacao": null,
-   "imagem": "https://d8ed0d6197eff01b.cdn.gocache.net/bens/0000349855/img-349855-6adb723f12a0b.jpeg",
-   "observacoes": [
-    "Comissão do leiloeiro: 5%"
-   ],
-   "detalhes": {},
-   "prioridade": false,
-   "destaque": true,
-   "coletor": "João Emílio / Leilão Prime / Tudo Leilão",
-   "primeiro_visto": "2026-11-24",
-   "historico_precos": [
-    {
-     "data": "2026-11-24",
-     "preco": 1000.0
-    }
-   ],
-   "preco_anterior": null,
-   "variacao": null,
-   "variacao_pct": null,
-   "variacao_em": null,
-   "baixou_preco": false,
-   "subiu_preco": false
-  },
-  {
-   "fonte": "João Emílio",
-   "id": "joaoemilio-212612",
-   "titulo": "01 ADEGA CLIMATIZADA DE VINHOS MODELO JC 65G, P/ 24 GARRAFAS C/ 54 CM PROFUNDIDADE, 46 CM LARGURA, 73 CM ALTURA, NECESSITA REPARO (ITEM Nº 5), NO ESTADO.",
-   "categoria": "Eletrônicos e eletrodomésticos",
-   "lance_atual": 400.0,
-   "encerramento": "2026-12-02 11:00",
-   "cidade": "Barra da Tijuca",
-   "uf": "RJ",
-   "publico": "PF e PJ",
-   "link": "https://www.joaoemilio.com.br/item/212612/detalhes",
-   "valor_avaliacao": null,
-   "imagem": "https://d8ed0d6197eff01b.cdn.gocache.net/bens/0000349858/img-349858-6adb725419c85.jpeg",
-   "observacoes": [
-    "Comissão do leiloeiro: 5%"
-   ],
-   "detalhes": {},
-   "prioridade": false,
-   "destaque": true,
-   "coletor": "João Emílio / Leilão Prime / Tudo Leilão",
-   "primeiro_visto": "2026-11-24",
-   "historico_precos": [
-    {
-     "data": "2026-11-24",
-     "preco": 400.0
-    }
-   ],
-   "preco_anterior": null,
-   "variacao": null,
-   "variacao_pct": null,
-   "variacao_em": null,
-   "baixou_preco": false,
-   "subiu_preco": false
-  },
-  {
-   "fonte": "João Emílio",
-   "id": "joaoemilio-212539",
-   "titulo": "01 MÁQUINA/ CAFETEIRA DE CAFÉ EXPRESSO CUISINART EM-200 - SEMI-AUTOMÁTICA EM AÇO INOX (ITEM Nº 18), NO ESTADO.",
-   "categoria": "Eletrônicos e eletrodomésticos",
-   "lance_atual": 800.0,
-   "encerramento": "2026-12-02 11:00",
-   "cidade": "Barra da Tijuca",
-   "uf": "RJ",
-   "publico": "PF e PJ",
-   "link": "https://www.joaoemilio.com.br/item/212539/detalhes",
-   "valor_avaliacao": null,
-   "imagem": "https://d8ed0d6197eff01b.cdn.gocache.net/bens/0000349866/img-349866-6adb72af49ca0.jpeg",
-   "observacoes": [
-    "Comissão do leiloeiro: 5%"
-   ],
-   "detalhes": {},
-   "prioridade": false,
-   "destaque": true,
-   "coletor": "João Emílio / Leilão Prime / Tudo Leilão",
-   "primeiro_visto": "2026-11-24",
-   "historico_precos": [
-    {
-     "data": "2026-11-24",
-     "preco": 800.0
-    }
-   ],
-   "preco_anterior": null,
-   "variacao": null,
-   "variacao_pct": null,
-   "variacao_em": null,
-   "baixou_preco": false,
-   "subiu_preco": false
-  },
-  {
-   "fonte": "João Emílio",
-   "id": "joaoemilio-212540",
-   "titulo": "LOTE DE INFORMATICA COMPOSTO DE: 08 TALABARTES, NO ESTADO.",
-   "categoria": "Eletrônicos e eletrodomésticos",
-   "lance_atual": 150.0,
-   "encerramento": "2026-12-02 11:00",
-   "cidade": "Rio de Janeiro",
-   "uf": "RJ",
-   "publico": "PF e PJ",
-   "link": "https://www.joaoemilio.com.br/item/212540/detalhes",
-   "valor_avaliacao": null,
-   "imagem": "https://d8ed0d6197eff01b.cdn.gocache.net/bens/0000350186/img-350186-6aee3a4eae411.jpg",
-   "observacoes": [
-    "Comissão do leiloeiro: 5%"
-   ],
-   "detalhes": {},
-   "prioridade": false,
-   "destaque": true,
-   "coletor": "João Emílio / Leilão Prime / Tudo Leilão",
-   "primeiro_visto": "2026-11-24",
-   "historico_precos": [
-    {
-     "data": "2026-11-24",
-     "preco": 150.0
-    }
-   ],
-   "preco_anterior": null,
-   "variacao": null,
-   "variacao_pct": null,
-   "variacao_em": null,
-   "baixou_preco": false,
-   "subiu_preco": false
-  },
-  {
-   "fonte": "João Emílio",
-   "id": "joaoemilio-212541",
-   "titulo": "LOTE DE INFORMATICA COMPOSTO DE: 10 TALABARTES, NO ESTADO.",
-   "categoria": "Eletrônicos e eletrodomésticos",
-   "lance_atual": 180.0,
-   "encerramento": "2026-12-02 11:00",
-   "cidade": "Rio de Janeiro",
-   "uf": "RJ",
-   "publico": "PF e PJ",
-   "link": "https://www.joaoemilio.com.br/item/212541/detalhes",
-   "valor_avaliacao": null,
-   "imagem": "https://d8ed0d6197eff01b.cdn.gocache.net/bens/0000350187/img-350187-6aee3a5451330.jpg",
-   "observacoes": [
-    "Comissão do leiloeiro: 5%"
-   ],
-   "detalhes": {},
-   "prioridade": false,
-   "destaque": true,
-   "coletor": "João Emílio / Leilão Prime / Tudo Leilão",
-   "primeiro_visto": "2026-11-24",
-   "historico_precos": [
-    {
-     "data": "2026-11-24",
-     "preco": 180.0
-    }
-   ],
-   "preco_anterior": null,
-   "variacao": null,
-   "variacao_pct": null,
-   "variacao_em": null,
-   "baixou_preco": false,
-   "subiu_preco": false
-  },
-  {
-   "fonte": "João Emílio",
-   "id": "joaoemilio-212542",
-   "titulo": "LOTE DE INFORMATICA COMPOSTO DE: 08 PACOTES DE 10 MICRO PLACAS DE ELISA 96 FUROS, NO ESTADO.",
-   "categoria": "Eletrônicos e eletrodomésticos",
-   "lance_atual": 250.0,
-   "encerramento": "2026-12-02 11:00",
-   "cidade": "Rio de Janeiro",
-   "uf": "RJ",
-   "publico": "PF e PJ",
-   "link": "https://www.joaoemilio.com.br/item/212542/detalhes",
-   "valor_avaliacao": null,
-   "imagem": "https://d8ed0d6197eff01b.cdn.gocache.net/bens/0000350190/img-350190-6aee3a6b89903.jpg",
-   "observacoes": [
-    "Comissão do leiloeiro: 5%"
-   ],
-   "detalhes": {},
-   "prioridade": false,
-   "destaque": true,
-   "coletor": "João Emílio / Leilão Prime / Tudo Leilão",
-   "primeiro_visto": "2026-11-24",
-   "historico_precos": [
-    {
-     "data": "2026-11-24",
-     "preco": 250.0
-    }
-   ],
-   "preco_anterior": null,
-   "variacao": null,
-   "variacao_pct": null,
-   "variacao_em": null,
-   "baixou_preco": false,
-   "subiu_preco": false
-  },
-  {
-   "fonte": "João Emílio",
-   "id": "joaoemilio-212543",
-   "titulo": "LOTE DE INFORMATICA COMPOSTO DE: 36 PACOTES DE 100 UN DE TUBO DE COLETA 16X100MM SÉRUM FILTRER SYSTEM, NO ESTADO.",
-   "categoria": "Eletrônicos e eletrodomésticos",
-   "lance_atual": 390.0,
-   "encerramento": "2026-12-02 11:00",
-   "cidade": "Rio de Janeiro",
-   "uf": "RJ",
-   "publico": "PF e PJ",
-   "link": "https://www.joaoemilio.com.br/item/212543/detalhes",
-   "valor_avaliacao": null,
-   "imagem": "https://d8ed0d6197eff01b.cdn.gocache.net/bens/0000350191/img-350191-6aee3a745507f.jpg",
-   "observacoes": [
-    "Comissão do leiloeiro: 5%"
-   ],
-   "detalhes": {},
-   "prioridade": false,
-   "destaque": true,
-   "coletor": "João Emílio / Leilão Prime / Tudo Leilão",
-   "primeiro_visto": "2026-11-24",
-   "historico_precos": [
-    {
-     "data": "2026-11-24",
-     "preco": 390.0
-    }
-   ],
-   "preco_anterior": null,
-   "variacao": null,
-   "variacao_pct": null,
-   "variacao_em": null,
-   "baixou_preco": false,
-   "subiu_preco": false
-  },
-  {
-   "fonte": "João Emílio",
-   "id": "joaoemilio-212544",
-   "titulo": "LOTE DE INFORMATICA COMPOSTO DE: 25 UNIDADES DE SUPORTE PARA PONTEIRA 96 FUROS, 02 CAIXAS COM PONTEIRAS 96 FUROS , NO ESTADO.",
-   "categoria": "Eletrônicos e eletrodomésticos",
-   "lance_atual": 190.0,
-   "encerramento": "2026-12-02 11:00",
-   "cidade": "Rio de Janeiro",
-   "uf": "RJ",
-   "publico": "PF e PJ",
-   "link": "https://www.joaoemilio.com.br/item/212544/detalhes",
-   "valor_avaliacao": null,
-   "imagem": "https://d8ed0d6197eff01b.cdn.gocache.net/bens/0000350192/img-350192-6aee3a7a3ad49.jpg",
-   "observacoes": [
-    "Comissão do leiloeiro: 5%"
-   ],
-   "detalhes": {},
-   "prioridade": false,
-   "destaque": true,
-   "coletor": "João Emílio / Leilão Prime / Tudo Leilão",
-   "primeiro_visto": "2026-11-24",
-   "historico_precos": [
-    {
-     "data": "2026-11-24",
-     "preco": 190.0
-    }
-   ],
-   "preco_anterior": null,
-   "variacao": null,
-   "variacao_pct": null,
-   "variacao_em": null,
-   "baixou_preco": false,
-   "subiu_preco": false
-  },
-  {
-   "fonte": "João Emílio",
-   "id": "joaoemilio-212545",
-   "titulo": "LOTE DE INFORMATICA COMPOSTO DE: 03 CAIXAS COM PONTEIRAS PARA MICRO PLACAS NO FORMATO 384 DA THERMO SCIENTIFIC, NO ESTADO.",
-   "categoria": "Eletrônicos e eletrodomésticos",
-   "lance_atual": 260.0,
-   "encerramento": "2026-12-02 11:00",
-   "cidade": "Rio de Janeiro",
-   "uf": "RJ",
-   "publico": "PF e PJ",
-   "link": "https://www.joaoemilio.com.br/item/212545/detalhes",
-   "valor_avaliacao": null,
-   "imagem": "https://d8ed0d6197eff01b.cdn.gocache.net/bens/0000350193/img-350193-6aee3a809a9ea.jpg",
-   "observacoes": [
-    "Comissão do leiloeiro: 5%"
-   ],
-   "detalhes": {},
-   "prioridade": false,
-   "destaque": true,
-   "coletor": "João Emílio / Leilão Prime / Tudo Leilão",
-   "primeiro_visto": "2026-11-24",
-   "historico_precos": [
-    {
-     "data": "2026-11-24",
-     "preco": 260.0
-    }
-   ],
-   "preco_anterior": null,
-   "variacao": null,
-   "variacao_pct": null,
-   "variacao_em": null,
-   "baixou_preco": false,
-   "subiu_preco": false
-  },
-  {
-   "fonte": "João Emílio",
-   "id": "joaoemilio-212546",
-   "titulo": "LOTE DE INFORMATICA COMPOSTO DE: 01 CAIXA C/05 RESERVATÓRIOS DE REAGENTE ESTÉRIL 19ML, NO ESTADO.",
-   "categoria": "Eletrônicos e eletrodomésticos",
-   "lance_atual": 110.0,
-   "encerramento": "2026-12-02 11:00",
-   "cidade": "Rio de Janeiro",
-   "uf": "RJ",
-   "publico": "PF e PJ",
-   "link": "https://www.joaoemilio.com.br/item/212546/detalhes",
-   "valor_avaliacao": null,
-   "imagem": "https://d8ed0d6197eff01b.cdn.gocache.net/bens/0000350194/img-350194-6aee3a86d44cf.jpg",
-   "observacoes": [
-    "Comissão do leiloeiro: 5%"
-   ],
-   "detalhes": {},
-   "prioridade": false,
-   "destaque": true,
-   "coletor": "João Emílio / Leilão Prime / Tudo Leilão",
-   "primeiro_visto": "2026-11-24",
-   "historico_precos": [
-    {
-     "data": "2026-11-24",
-     "preco": 110.0
-    }
-   ],
-   "preco_anterior": null,
-   "variacao": null,
-   "variacao_pct": null,
-   "variacao_em": null,
-   "baixou_preco": false,
-   "subiu_preco": false
-  },
-  {
-   "fonte": "João Emílio",
-   "id": "joaoemilio-212547",
-   "titulo": "LOTE DE INFORMATICA COMPOSTO DE: 04 PACOTES COM 10 UNIDADES DE RECIPIENTE DE MANIPULAÇÃO LÍQUIDO MATRIX, NO ESTADO.",
-   "categoria": "Eletrônicos e eletrodomésticos",
-   "lance_atual": 150.0,
-   "encerramento": "2026-12-02 11:00",
-   "cidade": "Rio de Janeiro",
-   "uf": "RJ",
-   "publico": "PF e PJ",
-   "link": "https://www.joaoemilio.com.br/item/212547/detalhes",
-   "valor_avaliacao": null,
-   "imagem": "https://d8ed0d6197eff01b.cdn.gocache.net/bens/0000350195/img-350195-6aee3a8d242e1.jpg",
-   "observacoes": [
-    "Comissão do leiloeiro: 5%"
-   ],
-   "detalhes": {},
-   "prioridade": false,
-   "destaque": true,
-   "coletor": "João Emílio / Leilão Prime / Tudo Leilão",
-   "primeiro_visto": "2026-11-24",
-   "historico_precos": [
-    {
-     "data": "2026-11-24",
-     "preco": 150.0
-    }
-   ],
-   "preco_anterior": null,
-   "variacao": null,
-   "variacao_pct": null,
-   "variacao_em": null,
-   "baixou_preco": false,
-   "subiu_preco": false
-  },
-  {
-   "fonte": "João Emílio",
-   "id": "joaoemilio-212548",
-   "titulo": "LOTE DE INFORMATICA COMPOSTO DE: 03 PACOTES COM 500 UNIDADES DE TUBO COM BASE REDONDA 16,5 101MM 13ML PP, NO ESTADO.",
-   "categoria": "Eletrônicos e eletrodomésticos",
-   "lance_atual": 320.0,
-   "encerramento": "2026-12-02 11:00",
-   "cidade": "Rio de Janeiro",
-   "uf": "RJ",
-   "publico": "PF e PJ",
-   "link": "https://www.joaoemilio.com.br/item/212548/detalhes",
-   "valor_avaliacao": null,
-   "imagem": "https://d8ed0d6197eff01b.cdn.gocache.net/bens/0000350197/img-350197-6aee3a93a76c2.jpg",
-   "observacoes": [
-    "Comissão do leiloeiro: 5%"
-   ],
-   "detalhes": {},
-   "prioridade": false,
-   "destaque": true,
-   "coletor": "João Emílio / Leilão Prime / Tudo Leilão",
-   "primeiro_visto": "2026-11-24",
-   "historico_precos": [
-    {
-     "data": "2026-11-24",
-     "preco": 320.0
-    }
-   ],
-   "preco_anterior": null,
-   "variacao": null,
-   "variacao_pct": null,
-   "variacao_em": null,
-   "baixou_preco": false,
-   "subiu_preco": false
-  },
-  {
-   "fonte": "João Emílio",
-   "id": "joaoemilio-212549",
-   "titulo": "LOTE DE INFORMATICA COMPOSTO DE: 50 RESERVATÓRIOS DE REAGENTE ESTÉRIL DE POLIESTIRENO 50ML, NO ESTADO.",
-   "categoria": "Eletrônicos e eletrodomésticos",
-   "lance_atual": 350.0,
-   "encerramento": "2026-12-02 11:00",
-   "cidade": "Rio de Janeiro",
-   "uf": "RJ",
-   "publico": "PF e PJ",
-   "link": "https://www.joaoemilio.com.br/item/212549/detalhes",
-   "valor_avaliacao": null,
-   "imagem": "https://d8ed0d6197eff01b.cdn.gocache.net/bens/0000350198/img-350198-6aee3a99b94ee.jpg",
-   "observacoes": [
-    "Comissão do leiloeiro: 5%"
-   ],
-   "detalhes": {},
-   "prioridade": false,
-   "destaque": true,
-   "coletor": "João Emílio / Leilão Prime / Tudo Leilão",
-   "primeiro_visto": "2026-11-24",
-   "historico_precos": [
-    {
-     "data": "2026-11-24",
-     "preco": 350.0
-    }
-   ],
-   "preco_anterior": null,
-   "variacao": null,
-   "variacao_pct": null,
-   "variacao_em": null,
-   "baixou_preco": false,
-   "subiu_preco": false
-  },
-  {
-   "fonte": "João Emílio",
-   "id": "joaoemilio-212555",
-   "titulo": "LOTE COMPOSTO DE: 01 PURIFICADOR DE ÁGUA OSMOSE REVERSA ELGA PURILAB PULSE, 03 REFIL DE COLUNA PARA PURIFICADOR DE ÁGUA, NO ESTADO.",
-   "categoria": "Eletrônicos e eletrodomésticos",
-   "lance_atual": 600.0,
-   "encerramento": "2026-12-02 11:00",
-   "cidade": "Rio de Janeiro",
-   "uf": "RJ",
-   "publico": "PF e PJ",
-   "link": "https://www.joaoemilio.com.br/item/212555/detalhes",
-   "valor_avaliacao": null,
-   "imagem": "https://d8ed0d6197eff01b.cdn.gocache.net/bens/0000349679/img-349679-6acfa5c678cb9.jpg",
-   "observacoes": [
-    "Comissão do leiloeiro: 5%"
-   ],
-   "detalhes": {},
-   "prioridade": false,
-   "destaque": true,
-   "coletor": "João Emílio / Leilão Prime / Tudo Leilão",
-   "primeiro_visto": "2026-11-24",
-   "historico_precos": [
-    {
-     "data": "2026-11-24",
-     "preco": 600.0
-    }
-   ],
-   "preco_anterior": null,
-   "variacao": null,
-   "variacao_pct": null,
-   "variacao_em": null,
-   "baixou_preco": false,
-   "subiu_preco": false
-  },
-  {
-   "fonte": "João Emílio",
-   "id": "joaoemilio-212564",
-   "titulo": "LOTE COMPOSTO DE: 300 CARREGADORES DE CELULAR INOVA V8, 2.1A CAR 8201 COM CABO EMBUTIDO, BIVOLT, NO ESTADO.",
-   "categoria": "Eletrônicos e eletrodomésticos",
-   "lance_atual": 750.0,
-   "encerramento": "2026-12-02 11:00",
-   "cidade": "Rio de Janeiro",
-   "uf": "RJ",
-   "publico": "PF e PJ",
-   "link": "https://www.joaoemilio.com.br/item/212564/detalhes",
-   "valor_avaliacao": null,
-   "imagem": "https://d8ed0d6197eff01b.cdn.gocache.net/bens/0000346089/img-346089-6a358ecc4e811.jpeg",
-   "observacoes": [
-    "Comissão do leiloeiro: 5%"
-   ],
-   "detalhes": {},
-   "prioridade": false,
-   "destaque": true,
-   "coletor": "João Emílio / Leilão Prime / Tudo Leilão",
-   "primeiro_visto": "2026-11-24",
-   "historico_precos": [
-    {
-     "data": "2026-11-24",
-     "preco": 750.0
-    }
-   ],
-   "preco_anterior": null,
-   "variacao": null,
-   "variacao_pct": null,
-   "variacao_em": null,
-   "baixou_preco": false,
-   "subiu_preco": false
-  },
-  {
-   "fonte": "João Emílio",
-   "id": "joaoemilio-212565",
-   "titulo": "LOTE COMPOSTO DE: 200 CARREGADORES DE CELULAR INOVA V8, 2.1A CAR 8201 COM CABO EMBUTIDO, BIVOLT, NO ESTADO.",
-   "categoria": "Eletrônicos e eletrodomésticos",
-   "lance_atual": 500.0,
-   "encerramento": "2026-12-02 11:00",
-   "cidade": "Rio de Janeiro",
-   "uf": "RJ",
-   "publico": "PF e PJ",
-   "link": "https://www.joaoemilio.com.br/item/212565/detalhes",
-   "valor_avaliacao": null,
-   "imagem": "https://d8ed0d6197eff01b.cdn.gocache.net/bens/0000346088/img-346088-6a358ec4ae45c.jpg",
-   "observacoes": [
-    "Comissão do leiloeiro: 5%"
-   ],
-   "detalhes": {},
-   "prioridade": false,
-   "destaque": true,
-   "coletor": "João Emílio / Leilão Prime / Tudo Leilão",
-   "primeiro_visto": "2026-11-24",
-   "historico_precos": [
-    {
-     "data": "2026-11-24",
-     "preco": 500.0
-    }
-   ],
-   "preco_anterior": null,
-   "variacao": null,
-   "variacao_pct": null,
-   "variacao_em": null,
-   "baixou_preco": false,
-   "subiu_preco": false
-  },
-  {
-   "fonte": "João Emílio",
-   "id": "joaoemilio-212566",
-   "titulo": "LOTE COMPOSTO DE: 100 CARREGADORES DE CELULAR INOVA V8, 2.1A CAR 8201 COM CABO EMBUTIDO, BIVOLT, NO ESTADO.",
-   "categoria": "Eletrônicos e eletrodomésticos",
-   "lance_atual": 250.0,
-   "encerramento": "2026-12-02 11:00",
-   "cidade": "Rio de Janeiro",
-   "uf": "RJ",
-   "publico": "PF e PJ",
-   "link": "https://www.joaoemilio.com.br/item/212566/detalhes",
-   "valor_avaliacao": null,
-   "imagem": "https://d8ed0d6197eff01b.cdn.gocache.net/bens/0000349272/img-349272-6ab66c7747883.jpg",
-   "observacoes": [
-    "Comissão do leiloeiro: 5%"
-   ],
-   "detalhes": {},
-   "prioridade": false,
-   "destaque": true,
-   "coletor": "João Emílio / Leilão Prime / Tudo Leilão",
-   "primeiro_visto": "2026-11-24",
-   "historico_precos": [
-    {
-     "data": "2026-11-24",
-     "preco": 250.0
-    }
-   ],
-   "preco_anterior": null,
-   "variacao": null,
-   "variacao_pct": null,
-   "variacao_em": null,
-   "baixou_preco": false,
-   "subiu_preco": false
-  },
-  {
-   "fonte": "João Emílio",
-   "id": "joaoemilio-212567",
-   "titulo": "LOTE COMPOSTO DE: 100 CARREGADORES DE CELULAR INOVA V8, 2.1A CAR 8201 COM CABO EMBUTIDO, BIVOLT, NO ESTADO.",
-   "categoria": "Eletrônicos e eletrodomésticos",
-   "lance_atual": 250.0,
-   "encerramento": "2026-12-02 11:00",
-   "cidade": "Rio de Janeiro",
-   "uf": "RJ",
-   "publico": "PF e PJ",
-   "link": "https://www.joaoemilio.com.br/item/212567/detalhes",
-   "valor_avaliacao": null,
-   "imagem": "https://d8ed0d6197eff01b.cdn.gocache.net/bens/0000349273/img-349273-6ab66c753d375.jpeg",
-   "observacoes": [
-    "Comissão do leiloeiro: 5%"
-   ],
-   "detalhes": {},
-   "prioridade": false,
-   "destaque": true,
-   "coletor": "João Emílio / Leilão Prime / Tudo Leilão",
-   "primeiro_visto": "2026-11-24",
-   "historico_precos": [
-    {
-     "data": "2026-11-24",
-     "preco": 250.0
-    }
-   ],
-   "preco_anterior": null,
-   "variacao": null,
-   "variacao_pct": null,
-   "variacao_em": null,
-   "baixou_preco": false,
-   "subiu_preco": false
-  },
-  {
-   "fonte": "João Emílio",
-   "id": "joaoemilio-212568",
-   "titulo": "LOTE COMPOSTO DE: 100 CARREGADORES DE CELULAR INOVA V8, 2.1A CAR 8201 COM CABO EMBUTIDO, BIVOLT, NO ESTADO.",
-   "categoria": "Eletrônicos e eletrodomésticos",
-   "lance_atual": 250.0,
-   "encerramento": "2026-12-02 11:00",
-   "cidade": "Rio de Janeiro",
-   "uf": "RJ",
-   "publico": "PF e PJ",
-   "link": "https://www.joaoemilio.com.br/item/212568/detalhes",
-   "valor_avaliacao": null,
-   "imagem": "https://d8ed0d6197eff01b.cdn.gocache.net/bens/0000349274/img-349274-6ab66c6f04d23.jpg",
-   "observacoes": [
-    "Comissão do leiloeiro: 5%"
-   ],
-   "detalhes": {},
-   "prioridade": false,
-   "destaque": true,
-   "coletor": "João Emílio / Leilão Prime / Tudo Leilão",
-   "primeiro_visto": "2026-11-24",
-   "historico_precos": [
-    {
-     "data": "2026-11-24",
-     "preco": 250.0
-    }
-   ],
-   "preco_anterior": null,
-   "variacao": null,
-   "variacao_pct": null,
-   "variacao_em": null,
-   "baixou_preco": false,
-   "subiu_preco": false
-  },
-  {
-   "fonte": "João Emílio",
-   "id": "joaoemilio-212569",
-   "titulo": "LOTE COMPOSTO DE: 100 CARREGADORES DE CELULAR INOVA V8, 2.1A CAR 8201 COM CABO EMBUTIDO, BIVOLT, NO ESTADO.",
-   "categoria": "Eletrônicos e eletrodomésticos",
-   "lance_atual": 250.0,
-   "encerramento": "2026-12-02 11:00",
-   "cidade": "Rio de Janeiro",
-   "uf": "RJ",
-   "publico": "PF e PJ",
-   "link": "https://www.joaoemilio.com.br/item/212569/detalhes",
-   "valor_avaliacao": null,
-   "imagem": "https://d8ed0d6197eff01b.cdn.gocache.net/bens/0000346091/img-346091-6a358ed663aa9.jpeg",
-   "observacoes": [
-    "Comissão do leiloeiro: 5%"
-   ],
-   "detalhes": {},
-   "prioridade": false,
-   "destaque": true,
-   "coletor": "João Emílio / Leilão Prime / Tudo Leilão",
-   "primeiro_visto": "2026-11-24",
-   "historico_precos": [
-    {
-     "data": "2026-11-24",
-     "preco": 250.0
-    }
-   ],
-   "preco_anterior": null,
-   "variacao": null,
-   "variacao_pct": null,
-   "variacao_em": null,
-   "baixou_preco": false,
-   "subiu_preco": false
-  },
-  {
-   "fonte": "João Emílio",
-   "id": "joaoemilio-212570",
-   "titulo": "LOTE COMPOSTO DE: 100 CARREGADORES DE CELULAR INOVA V8, 2.1A CAR 8201 COM CABO EMBUTIDO, BIVOLT, NO ESTADO.",
-   "categoria": "Eletrônicos e eletrodomésticos",
-   "lance_atual": 250.0,
-   "encerramento": "2026-12-02 11:00",
-   "cidade": "Rio de Janeiro",
-   "uf": "RJ",
-   "publico": "PF e PJ",
-   "link": "https://www.joaoemilio.com.br/item/212570/detalhes",
-   "valor_avaliacao": null,
-   "imagem": "https://d8ed0d6197eff01b.cdn.gocache.net/bens/0000349275/img-349275-6ab66c6872e89.jpg",
-   "observacoes": [
-    "Comissão do leiloeiro: 5%"
-   ],
-   "detalhes": {},
-   "prioridade": false,
-   "destaque": true,
-   "coletor": "João Emílio / Leilão Prime / Tudo Leilão",
-   "primeiro_visto": "2026-11-24",
-   "historico_precos": [
-    {
-     "data": "2026-11-24",
-     "preco": 250.0
-    }
-   ],
-   "preco_anterior": null,
-   "variacao": null,
-   "variacao_pct": null,
-   "variacao_em": null,
-   "baixou_preco": false,
-   "subiu_preco": false
-  },
-  {
-   "fonte": "João Emílio",
-   "id": "joaoemilio-212571",
-   "titulo": "LOTE COMPOSTO DE: 100 CARREGADORES DE CELULAR INOVA V8, 2.1A CAR 8201 COM CABO EMBUTIDO, BIVOLT, NO ESTADO.",
-   "categoria": "Eletrônicos e eletrodomésticos",
-   "lance_atual": 250.0,
-   "encerramento": "2026-12-02 11:00",
-   "cidade": "Rio de Janeiro",
-   "uf": "RJ",
-   "publico": "PF e PJ",
-   "link": "https://www.joaoemilio.com.br/item/212571/detalhes",
-   "valor_avaliacao": null,
-   "imagem": "https://d8ed0d6197eff01b.cdn.gocache.net/bens/0000349276/img-349276-6ab66c66aedc8.jpeg",
-   "observacoes": [
-    "Comissão do leiloeiro: 5%"
-   ],
-   "detalhes": {},
-   "prioridade": false,
-   "destaque": true,
-   "coletor": "João Emílio / Leilão Prime / Tudo Leilão",
-   "primeiro_visto": "2026-11-24",
-   "historico_precos": [
-    {
-     "data": "2026-11-24",
-     "preco": 250.0
-    }
-   ],
-   "preco_anterior": null,
-   "variacao": null,
-   "variacao_pct": null,
-   "variacao_em": null,
-   "baixou_preco": false,
-   "subiu_preco": false
-  },
-  {
-   "fonte": "João Emílio",
-   "id": "joaoemilio-212572",
-   "titulo": "LOTE COMPOSTO DE: 200 CARREGADORES DE CELULAR INOVA V8, 2.1A CAR 8201 COM CABO EMBUTIDO, BIVOLT, NO ESTADO.",
-   "categoria": "Eletrônicos e eletrodomésticos",
-   "lance_atual": 500.0,
-   "encerramento": "2026-12-02 11:00",
-   "cidade": "Rio de Janeiro",
-   "uf": "RJ",
-   "publico": "PF e PJ",
-   "link": "https://www.joaoemilio.com.br/item/212572/detalhes",
-   "valor_avaliacao": null,
-   "imagem": "https://d8ed0d6197eff01b.cdn.gocache.net/bens/0000346093/img-346093-6a358ee425fff.jpeg",
-   "observacoes": [
-    "Comissão do leiloeiro: 5%"
-   ],
-   "detalhes": {},
-   "prioridade": false,
-   "destaque": true,
-   "coletor": "João Emílio / Leilão Prime / Tudo Leilão",
-   "primeiro_visto": "2026-11-24",
-   "historico_precos": [
-    {
-     "data": "2026-11-24",
-     "preco": 500.0
-    }
-   ],
-   "preco_anterior": null,
-   "variacao": null,
-   "variacao_pct": null,
-   "variacao_em": null,
-   "baixou_preco": false,
-   "subiu_preco": false
-  },
-  {
-   "fonte": "João Emílio",
-   "id": "joaoemilio-212573",
-   "titulo": "LOTE COMPOSTO DE: 200 CARREGADORES DE CELULAR INOVA V8, 2.1A CAR 8201 COM CABO EMBUTIDO, BIVOLT, NO ESTADO.",
-   "categoria": "Eletrônicos e eletrodomésticos",
-   "lance_atual": 500.0,
-   "encerramento": "2026-12-02 11:00",
-   "cidade": "Rio de Janeiro",
-   "uf": "RJ",
-   "publico": "PF e PJ",
-   "link": "https://www.joaoemilio.com.br/item/212573/detalhes",
-   "valor_avaliacao": null,
-   "imagem": "https://d8ed0d6197eff01b.cdn.gocache.net/bens/0000349278/img-349278-6ab66c5d4f15f.jpeg",
-   "observacoes": [
-    "Comissão do leiloeiro: 5%"
-   ],
-   "detalhes": {},
-   "prioridade": false,
-   "destaque": true,
-   "coletor": "João Emílio / Leilão Prime / Tudo Leilão",
-   "primeiro_visto": "2026-11-24",
-   "historico_precos": [
-    {
-     "data": "2026-11-24",
-     "preco": 500.0
-    }
-   ],
-   "preco_anterior": null,
-   "variacao": null,
-   "variacao_pct": null,
-   "variacao_em": null,
-   "baixou_preco": false,
-   "subiu_preco": false
-  },
-  {
-   "fonte": "João Emílio",
-   "id": "joaoemilio-212574",
-   "titulo": "LOTE COMPOSTO DE: 200 CARREGADORES DE CELULAR INOVA V8, 2.1A CAR 8201 COM CABO EMBUTIDO, BIVOLT, NO ESTADO.",
-   "categoria": "Eletrônicos e eletrodomésticos",
-   "lance_atual": 500.0,
-   "encerramento": "2026-12-02 11:00",
-   "cidade": "Rio de Janeiro",
-   "uf": "RJ",
-   "publico": "PF e PJ",
-   "link": "https://www.joaoemilio.com.br/item/212574/detalhes",
-   "valor_avaliacao": null,
-   "imagem": "https://d8ed0d6197eff01b.cdn.gocache.net/bens/0000346094/img-346094-6a358ef4a1782.jpeg",
-   "observacoes": [
-    "Comissão do leiloeiro: 5%"
-   ],
-   "detalhes": {},
-   "prioridade": false,
-   "destaque": true,
-   "coletor": "João Emílio / Leilão Prime / Tudo Leilão",
-   "primeiro_visto": "2026-11-24",
-   "historico_precos": [
-    {
-     "data": "2026-11-24",
-     "preco": 500.0
-    }
-   ],
-   "preco_anterior": null,
-   "variacao": null,
-   "variacao_pct": null,
-   "variacao_em": null,
-   "baixou_preco": false,
-   "subiu_preco": false
-  },
-  {
-   "fonte": "João Emílio",
-   "id": "joaoemilio-212575",
-   "titulo": "LOTE COMPOSTO DE: 200 CARREGADORES DE CELULAR INOVA V8, 2.1A CAR 8201 COM CABO EMBUTIDO, BIVOLT, NO ESTADO.",
-   "categoria": "Eletrônicos e eletrodomésticos",
-   "lance_atual": 500.0,
-   "encerramento": "2026-12-02 11:00",
-   "cidade": "Rio de Janeiro",
-   "uf": "RJ",
-   "publico": "PF e PJ",
-   "link": "https://www.joaoemilio.com.br/item/212575/detalhes",
-   "valor_avaliacao": null,
-   "imagem": "https://d8ed0d6197eff01b.cdn.gocache.net/bens/0000349279/img-349279-6ab66c557f918.jpg",
-   "observacoes": [
-    "Comissão do leiloeiro: 5%"
-   ],
-   "detalhes": {},
-   "prioridade": false,
-   "destaque": true,
-   "coletor": "João Emílio / Leilão Prime / Tudo Leilão",
-   "primeiro_visto": "2026-11-24",
-   "historico_precos": [
-    {
-     "data": "2026-11-24",
-     "preco": 500.0
-    }
-   ],
-   "preco_anterior": null,
-   "variacao": null,
-   "variacao_pct": null,
-   "variacao_em": null,
-   "baixou_preco": false,
-   "subiu_preco": false
-  },
-  {
-   "fonte": "João Emílio",
-   "id": "joaoemilio-212578",
-   "titulo": "LOTE COMPOSTO DE: 01 SMARTPHONE SAMSUNG GALAXY A3, 01 TELEFONE SEM FIO INTELBRAS, 01 CARREGADOR/ BASE DE RECARGA MAGNÉTICA 2 EM 1 BOOSTCHARGE PRO DA BELKIN, NO ESTADO.",
-   "categoria": "Eletrônicos e eletrodomésticos",
-   "lance_atual": 100.0,
-   "encerramento": "2026-12-02 11:00",
-   "cidade": "Rio de Janeiro",
-   "uf": "RJ",
-   "publico": "PF e PJ",
-   "link": "https://www.joaoemilio.com.br/item/212578/detalhes",
-   "valor_avaliacao": null,
-   "imagem": "https://d8ed0d6197eff01b.cdn.gocache.net/bens/0000346691/img-346691-6a4ead415be74.jpg",
-   "observacoes": [
-    "Comissão do leiloeiro: 5%"
-   ],
-   "detalhes": {},
-   "prioridade": false,
-   "destaque": true,
-   "coletor": "João Emílio / Leilão Prime / Tudo Leilão",
-   "primeiro_visto": "2026-11-24",
-   "historico_precos": [
-    {
-     "data": "2026-11-24",
-     "preco": 100.0
-    }
-   ],
-   "preco_anterior": null,
-   "variacao": null,
-   "variacao_pct": null,
-   "variacao_em": null,
-   "baixou_preco": false,
-   "subiu_preco": false
-  },
-  {
-   "fonte": "João Emílio",
-   "id": "joaoemilio-212580",
-   "titulo": "01 APARELHO DE ENDOSCOPIA MARCA STORZ, MOD.: TRINCAM, 01 MONITOR PARA ENDOSCOPIA MARCA KARL STORZ, NO ESTADO.",
-   "categoria": "Eletrônicos e eletrodomésticos",
-   "lance_atual": 500.0,
-   "encerramento": "2026-12-02 11:00",
-   "cidade": "Rio de Janeiro",
-   "uf": "RJ",
-   "publico": "PF e PJ",
-   "link": "https://www.joaoemilio.com.br/item/212580/detalhes",
-   "valor_avaliacao": null,
-   "imagem": "https://d8ed0d6197eff01b.cdn.gocache.net/bens/0000349030/img-349030-6aac01c1f1491.jpg",
-   "observacoes": [
-    "Comissão do leiloeiro: 5%"
-   ],
-   "detalhes": {},
-   "prioridade": false,
-   "destaque": true,
-   "coletor": "João Emílio / Leilão Prime / Tudo Leilão",
-   "primeiro_visto": "2026-11-24",
-   "historico_precos": [
-    {
-     "data": "2026-11-24",
-     "preco": 500.0
-    }
-   ],
-   "preco_anterior": null,
-   "variacao": null,
-   "variacao_pct": null,
-   "variacao_em": null,
-   "baixou_preco": false,
-   "subiu_preco": false
-  },
-  {
-   "fonte": "João Emílio",
-   "id": "joaoemilio-212582",
-   "titulo": "01 (UMA) CORTADORA AUTOMÁTICA DE BLÍSTERES DE MEDICAMENTOS MARCA OPUSPAC BC 100, 01 (UM) MONITOR MULTIPARÂMETRO, MARCA GE CARESCAPE, 01 (UM) COLPOSCÓPIO MARCA OLYMPUS, 01 (UMA) LUPA ESTEREOSCÓPICA, 01 (UM) AUDIÔMETRO MARCA INTERACOUSTICS, 1(UM) APARE",
-   "categoria": "Eletrônicos e eletrodomésticos",
-   "lance_atual": 4500.0,
-   "encerramento": "2026-12-02 11:00",
-   "cidade": "Duque de Caxias",
-   "uf": "RJ",
-   "publico": "PF e PJ",
-   "link": "https://www.joaoemilio.com.br/item/212582/detalhes",
-   "valor_avaliacao": null,
-   "imagem": "https://d8ed0d6197eff01b.cdn.gocache.net/bens/0000350240/img-350240-6af4e56e37be6.jpg",
-   "observacoes": [
-    "Comissão do leiloeiro: 5%"
-   ],
-   "detalhes": {},
-   "prioridade": false,
-   "destaque": true,
-   "coletor": "João Emílio / Leilão Prime / Tudo Leilão",
-   "primeiro_visto": "2026-11-24",
-   "historico_precos": [
-    {
-     "data": "2026-11-24",
-     "preco": 4500.0
-    }
-   ],
-   "preco_anterior": null,
-   "variacao": null,
-   "variacao_pct": null,
-   "variacao_em": null,
-   "baixou_preco": false,
-   "subiu_preco": false
-  },
-  {
-   "fonte": "João Emílio",
-   "id": "joaoemilio-212597",
-   "titulo": "1 UN. IMPRESSORA KYOCERA, COM DEFEITO, VENDA NO ESTADO DE CONSERVAÇÃO.",
-   "categoria": "Eletrônicos e eletrodomésticos",
-   "lance_atual": 90.0,
-   "encerramento": "2026-12-02 11:00",
-   "cidade": "Volta Redonda",
-   "uf": "RJ",
-   "publico": "PF e PJ",
-   "link": "https://www.joaoemilio.com.br/item/212597/detalhes",
-   "valor_avaliacao": null,
-   "imagem": "https://d8ed0d6197eff01b.cdn.gocache.net/bens/0000349753/img-349753-6ad21d1f3fdc2.jpg",
-   "observacoes": [
-    "Comissão do leiloeiro: 5%"
-   ],
-   "detalhes": {},
-   "prioridade": false,
-   "destaque": true,
-   "coletor": "João Emílio / Leilão Prime / Tudo Leilão",
-   "primeiro_visto": "2026-11-24",
-   "historico_precos": [
-    {
-     "data": "2026-11-24",
-     "preco": 90.0
-    }
-   ],
-   "preco_anterior": null,
-   "variacao": null,
-   "variacao_pct": null,
-   "variacao_em": null,
-   "baixou_preco": false,
-   "subiu_preco": false
-  },
-  {
-   "fonte": "João Emílio",
-   "id": "joaoemilio-212598",
-   "titulo": "03 SOFÁ DIVERSOS, 1 UN. DE MICROONDAS (COM DEFEITO), NO ESTADO DE CONSERVAÇÃO.",
-   "categoria": "Eletrônicos e eletrodomésticos",
-   "lance_atual": 10.0,
-   "encerramento": "2026-12-02 11:00",
-   "cidade": "Volta Redonda",
-   "uf": "RJ",
-   "publico": "PF e PJ",
-   "link": "https://www.joaoemilio.com.br/item/212598/detalhes",
-   "valor_avaliacao": null,
-   "imagem": "https://d8ed0d6197eff01b.cdn.gocache.net/bens/0000346584/img-346584-6a4bd1221e084.jpg",
-   "observacoes": [
-    "Comissão do leiloeiro: 5%"
-   ],
-   "detalhes": {},
-   "prioridade": false,
-   "destaque": true,
-   "coletor": "João Emílio / Leilão Prime / Tudo Leilão",
-   "primeiro_visto": "2026-11-24",
-   "historico_precos": [
-    {
-     "data": "2026-11-24",
-     "preco": 10.0
-    }
-   ],
-   "preco_anterior": null,
-   "variacao": null,
-   "variacao_pct": null,
-   "variacao_em": null,
-   "baixou_preco": false,
-   "subiu_preco": false
-  },
-  {
-   "fonte": "João Emílio",
-   "id": "joaoemilio-212599",
-   "titulo": "1 UN. DE IMPRESSORA DRYSTAR 5503. ITEM COM DEFEITO, VENDA NO ESTADO DE CONSERVAÇÃO.",
-   "categoria": "Eletrônicos e eletrodomésticos",
-   "lance_atual": 80.0,
-   "encerramento": "2026-12-02 11:00",
-   "cidade": "Volta Redonda",
-   "uf": "RJ",
-   "publico": "PF e PJ",
-   "link": "https://www.joaoemilio.com.br/item/212599/detalhes",
-   "valor_avaliacao": null,
-   "imagem": "https://d8ed0d6197eff01b.cdn.gocache.net/bens/0000350028/img-350028-6ae388e35ec27.jpg",
-   "observacoes": [
-    "Comissão do leiloeiro: 5%"
-   ],
-   "detalhes": {},
-   "prioridade": false,
-   "destaque": true,
-   "coletor": "João Emílio / Leilão Prime / Tudo Leilão",
-   "primeiro_visto": "2026-11-24",
-   "historico_precos": [
-    {
-     "data": "2026-11-24",
-     "preco": 80.0
-    }
-   ],
-   "preco_anterior": null,
-   "variacao": null,
-   "variacao_pct": null,
-   "variacao_em": null,
-   "baixou_preco": false,
-   "subiu_preco": false
-  },
-  {
-   "fonte": "João Emílio",
-   "id": "joaoemilio-212602",
-   "titulo": "1 UN. SUPORTE EXPOSITOR, 2 UN. CADEIRAS DE BANHO, 1 UN. ESTRUTURA DE CADEIRA DE COLETA, 1 UN. MESA DE REFEIÇÃO, 1 UN. FRIGOBAR E 1 UN. MESA DE ESCRITÓRIO. ITENS OBSOLETOS, VENDA NO ESTADO.",
-   "categoria": "Eletrônicos e eletrodomésticos",
-   "lance_atual": 90.0,
-   "encerramento": "2026-12-02 11:00",
-   "cidade": "Volta Redonda",
-   "uf": "RJ",
-   "publico": "PF e PJ",
-   "link": "https://www.joaoemilio.com.br/item/212602/detalhes",
-   "valor_avaliacao": null,
-   "imagem": "https://d8ed0d6197eff01b.cdn.gocache.net/bens/0000350032/img-350032-6ae388f619b1a.jpg",
-   "observacoes": [
-    "Comissão do leiloeiro: 5%"
-   ],
-   "detalhes": {},
-   "prioridade": false,
-   "destaque": true,
-   "coletor": "João Emílio / Leilão Prime / Tudo Leilão",
-   "primeiro_visto": "2026-11-24",
-   "historico_precos": [
-    {
-     "data": "2026-11-24",
-     "preco": 90.0
-    }
-   ],
-   "preco_anterior": null,
-   "variacao": null,
-   "variacao_pct": null,
-   "variacao_em": null,
-   "baixou_preco": false,
-   "subiu_preco": false
-  },
-  {
-   "fonte": "João Emílio",
-   "id": "joaoemilio-212603",
-   "titulo": "01 MÓDULO DE EXTENSÃO RF/IR PHILIPS - SEM USO ALCANCE RF - ATÉ 45MTS ALCANCE IR - DE 5 A 7 METROS FREQUÊNCIA COMPATÍVEL - 25 KHZ-100 KHZ INCLUI CABOS; FONTE; ANTENA E CAIXA PRODUTO RARO E COLECIONÁVEL, PERFEITO PARA ENTUSIASTAS DA LINHA PHILIPS PRONT",
-   "categoria": "Eletrônicos e eletrodomésticos",
-   "lance_atual": 160.0,
-   "encerramento": "2026-12-02 11:00",
-   "cidade": "Rio de Janeiro",
-   "uf": "RJ",
-   "publico": "PF e PJ",
-   "link": "https://www.joaoemilio.com.br/item/212603/detalhes",
-   "valor_avaliacao": null,
-   "imagem": "https://d8ed0d6197eff01b.cdn.gocache.net/bens/0000348270/img-348270-6a846b53aa8cf.jpeg",
-   "observacoes": [
-    "Comissão do leiloeiro: 5%"
-   ],
-   "detalhes": {},
-   "prioridade": false,
-   "destaque": true,
-   "coletor": "João Emílio / Leilão Prime / Tudo Leilão",
-   "primeiro_visto": "2026-11-24",
-   "historico_precos": [
-    {
-     "data": "2026-11-24",
-     "preco": 160.0
-    }
-   ],
-   "preco_anterior": null,
-   "variacao": null,
-   "variacao_pct": null,
-   "variacao_em": null,
-   "baixou_preco": false,
-   "subiu_preco": false
-  },
-  {
-   "fonte": "João Emílio",
-   "id": "joaoemilio-212681",
-   "titulo": "LOTE COMPOSTO DE: 01 BEBEDOURO DE 4 SAÍDAS, 01 BEBEDOURO DE 2 SAÍDAS, NO ESTADO.",
-   "categoria": "Eletrônicos e eletrodomésticos",
-   "lance_atual": 600.0,
-   "encerramento": "2026-12-02 11:00",
-   "cidade": "Volta Redonda",
-   "uf": "RJ",
-   "publico": "PF e PJ",
-   "link": "https://www.joaoemilio.com.br/item/212681/detalhes",
-   "valor_avaliacao": null,
-   "imagem": "https://d8ed0d6197eff01b.cdn.gocache.net/bens/0000348502/img-348502-6a919d67e58bc.jpg",
-   "observacoes": [
-    "Comissão do leiloeiro: 5%"
-   ],
-   "detalhes": {},
-   "prioridade": false,
-   "destaque": true,
-   "coletor": "João Emílio / Leilão Prime / Tudo Leilão",
-   "primeiro_visto": "2026-11-24",
-   "historico_precos": [
-    {
-     "data": "2026-11-24",
-     "preco": 600.0
-    }
-   ],
-   "preco_anterior": null,
-   "variacao": null,
-   "variacao_pct": null,
-   "variacao_em": null,
-   "baixou_preco": false,
-   "subiu_preco": false
-  },
-  {
-   "fonte": "João Emílio",
-   "id": "joaoemilio-212683",
-   "titulo": "LOTE DE EQUIPAMENTOS DE ÁUDIO E ILUMINAÇÃO COMPOSTO DE: 01 CABEÇOTE AMPLIFICADOR MULTIUSO WATTSOM 440, 01 SUPER CAIXA DE SOM AMPLIFICADA ONEAL COM 412, 01 CUBO PROFICIONAL MULTIUSO AMPLIFICADO, 01 CAIXA ACÚSTICA PASSIVA DA NCA, 01 RETORNO DE CAIXA AC",
-   "categoria": "Eletrônicos e eletrodomésticos",
-   "lance_atual": 1200.0,
-   "encerramento": "2026-12-02 11:00",
-   "cidade": "Volta Redonda",
-   "uf": "RJ",
-   "publico": "PF e PJ",
-   "link": "https://www.joaoemilio.com.br/item/212683/detalhes",
-   "valor_avaliacao": null,
-   "imagem": "https://d8ed0d6197eff01b.cdn.gocache.net/bens/0000348505/img-348505-6b05a95cb9085.jpeg",
-   "observacoes": [
-    "Comissão do leiloeiro: 5%"
-   ],
-   "detalhes": {},
-   "prioridade": false,
-   "destaque": true,
-   "coletor": "João Emílio / Leilão Prime / Tudo Leilão",
-   "primeiro_visto": "2026-11-24",
-   "historico_precos": [
-    {
-     "data": "2026-11-24",
-     "preco": 1200.0
-    }
-   ],
-   "preco_anterior": null,
-   "variacao": null,
-   "variacao_pct": null,
-   "variacao_em": null,
-   "baixou_preco": false,
-   "subiu_preco": false
-  },
-  {
-   "fonte": "João Emílio",
-   "id": "joaoemilio-212605",
-   "titulo": "LOTE DE INFORMATICA COMPOSTO DE: 05 COMPUTADORES, 01 IMPRESSORA RICOH, 16 TECLADOS POSITIVO, 08 INTERFACE CELULAR INTELBRAS ITC 4100, 13 ESTABILIZADORES, 19 UNIDADES ÓPTICAS DE DVD/CD, 2 NOBREAK INTERATIVO DA MARCA INTELBRAS, 01 GRAVADOR DIGITAL DE V",
-   "categoria": "Eletrônicos e eletrodomésticos",
-   "lance_atual": 1200.0,
-   "encerramento": "2026-12-02 11:00",
-   "cidade": "Volta Redonda",
-   "uf": "RJ",
-   "publico": "PF e PJ",
-   "link": "https://www.joaoemilio.com.br/item/212605/detalhes",
-   "valor_avaliacao": null,
-   "imagem": "https://d8ed0d6197eff01b.cdn.gocache.net/bens/0000350184/img-350184-6afd9a15e16e1.jpeg",
-   "observacoes": [
-    "Comissão do leiloeiro: 5%"
-   ],
-   "detalhes": {},
-   "prioridade": false,
-   "destaque": true,
-   "coletor": "João Emílio / Leilão Prime / Tudo Leilão",
-   "primeiro_visto": "2026-11-24",
-   "historico_precos": [
-    {
-     "data": "2026-11-24",
-     "preco": 1200.0
-    }
-   ],
-   "preco_anterior": null,
-   "variacao": null,
-   "variacao_pct": null,
-   "variacao_em": null,
-   "baixou_preco": false,
-   "subiu_preco": false
-  },
-  {
-   "fonte": "João Emílio",
-   "id": "joaoemilio-212606",
-   "titulo": "06 ULTRASSOM/ JATO DE BICARBONATO, 01 CUBA LAVADORA ULTRASSÔNICA DIGITAL BIOCLEAN 6 LITROS (GNATUS), 01 NEGATOSCÓPIO DE 1 CORPO, 01 PEDESTAL COM LUMINÁRIA DE INFRAVERMELHO TERAPÊUTICO OU FOCO CLÍNICO, NO ESTADO.",
-   "categoria": "Eletrônicos e eletrodomésticos",
-   "lance_atual": 3000.0,
-   "encerramento": "2026-12-02 11:00",
-   "cidade": "Volta Redonda",
-   "uf": "RJ",
-   "publico": "PF e PJ",
-   "link": "https://www.joaoemilio.com.br/item/212606/detalhes",
-   "valor_avaliacao": null,
-   "imagem": "https://d8ed0d6197eff01b.cdn.gocache.net/bens/0000350185/img-350185-6afd9a433e55c.jpeg",
-   "observacoes": [
-    "Comissão do leiloeiro: 5%"
-   ],
-   "detalhes": {},
-   "prioridade": false,
-   "destaque": true,
-   "coletor": "João Emílio / Leilão Prime / Tudo Leilão",
-   "primeiro_visto": "2026-11-24",
-   "historico_precos": [
-    {
-     "data": "2026-11-24",
-     "preco": 3200.0
-    },
-    {
-     "data": "2026-12-01",
-     "preco": 3000.0
-    }
-   ],
-   "preco_anterior": 3200.0,
-   "variacao": -200.0,
-   "variacao_pct": -6.2,
-   "variacao_em": "2026-12-01",
-   "variacao_total_pct": -6.2,
-   "baixou_preco": true,
-   "subiu_preco": false
-  },
-  {
-   "fonte": "João Emílio",
-   "id": "joaoemilio-212607",
-   "titulo": "LOTE COMPOSTO DE: 01 IMPRESSORA MULTFUNCIONAL HP OFFICE JET PRO 8500, 01 IMPRESSORA SAMSUNG LASER SCX 4200, 01 IMPRESSORA HP ADVANTEGE 2676, 01 IMPRESSORA PLOTER HP DESIGNER 1111, 01 IMPRESSORA MATRICIAL CANON BJC5500, 01 IMPRESSORA PLOTER HP DESIGNE",
-   "categoria": "Eletrônicos e eletrodomésticos",
-   "lance_atual": 500.0,
-   "encerramento": "2026-12-02 11:00",
-   "cidade": "Rio de Janeiro",
-   "uf": "RJ",
-   "publico": "PF e PJ",
-   "link": "https://www.joaoemilio.com.br/item/212607/detalhes",
-   "valor_avaliacao": null,
-   "imagem": "https://d8ed0d6197eff01b.cdn.gocache.net/bens/0000349268/img-349268-6acfa61030a76.jpg",
-   "observacoes": [
-    "Comissão do leiloeiro: 5%"
-   ],
-   "detalhes": {},
-   "prioridade": false,
-   "destaque": true,
-   "coletor": "João Emílio / Leilão Prime / Tudo Leilão",
-   "primeiro_visto": "2026-11-24",
-   "historico_precos": [
-    {
-     "data": "2026-11-24",
-     "preco": 500.0
-    }
-   ],
-   "preco_anterior": null,
-   "variacao": null,
-   "variacao_pct": null,
-   "variacao_em": null,
-   "baixou_preco": false,
-   "subiu_preco": false
-  },
-  {
-   "fonte": "João Emílio",
-   "id": "joaoemilio-212610",
-   "titulo": "LOTE COMPOSTO DE: 300 CARREGADORES DE CELULAR TURBO POWER 15w QUICK CHARGE 3.0 COM CABO CARREGADOR USB/ MICRO USB (UNIVERSAL), BIVOLT, NO ESTADO.",
-   "categoria": "Eletrônicos e eletrodomésticos",
-   "lance_atual": 750.0,
-   "encerramento": "2026-12-02 11:00",
-   "cidade": "Rio de Janeiro",
-   "uf": "RJ",
-   "publico": "PF e PJ",
-   "link": "https://www.joaoemilio.com.br/item/212610/detalhes",
-   "valor_avaliacao": null,
-   "imagem": "https://d8ed0d6197eff01b.cdn.gocache.net/bens/0000349789/img-349789-6ad794163d71e.jpg",
-   "observacoes": [
-    "Comissão do leiloeiro: 5%"
-   ],
-   "detalhes": {},
-   "prioridade": false,
-   "destaque": true,
-   "coletor": "João Emílio / Leilão Prime / Tudo Leilão",
-   "primeiro_visto": "2026-11-24",
-   "historico_precos": [
-    {
-     "data": "2026-11-24",
-     "preco": 750.0
-    }
-   ],
-   "preco_anterior": null,
-   "variacao": null,
-   "variacao_pct": null,
-   "variacao_em": null,
-   "baixou_preco": false,
-   "subiu_preco": false
-  },
-  {
-   "fonte": "João Emílio",
-   "id": "joaoemilio-212611",
-   "titulo": "LOTE COMPOSTO DE: 210 CARREGADORES DE CELULAR ELOGIN 2.1A COM CABO CARREGADOR USB/ TIPO C, BIVOLT, NO ESTADO.",
-   "categoria": "Eletrônicos e eletrodomésticos",
-   "lance_atual": 850.0,
-   "encerramento": "2026-12-02 11:00",
-   "cidade": "Rio de Janeiro",
-   "uf": "RJ",
-   "publico": "PF e PJ",
-   "link": "https://www.joaoemilio.com.br/item/212611/detalhes",
-   "valor_avaliacao": null,
-   "imagem": "https://d8ed0d6197eff01b.cdn.gocache.net/bens/0000349792/img-349792-6ad7944e24464.jpg",
-   "observacoes": [
-    "Comissão do leiloeiro: 5%"
-   ],
-   "detalhes": {},
-   "prioridade": false,
-   "destaque": true,
-   "coletor": "João Emílio / Leilão Prime / Tudo Leilão",
-   "primeiro_visto": "2026-11-24",
-   "historico_precos": [
-    {
-     "data": "2026-11-24",
-     "preco": 850.0
-    }
-   ],
-   "preco_anterior": null,
-   "variacao": null,
-   "variacao_pct": null,
-   "variacao_em": null,
-   "baixou_preco": false,
-   "subiu_preco": false
-  },
-  {
-   "fonte": "João Emílio",
-   "id": "joaoemilio-212608",
-   "titulo": "LOTE COMPOSTO DE: 200 CARREGADORES DE CELULAR TURBO POWER 15w QUICK CHARGE 3.0 COM CABO CARREGADOR USB/ MICRO USB (UNIVERSAL), BIVOLT, NO ESTADO.",
-   "categoria": "Eletrônicos e eletrodomésticos",
-   "lance_atual": 500.0,
-   "encerramento": "2026-12-02 11:00",
-   "cidade": "Rio de Janeiro",
-   "uf": "RJ",
-   "publico": "PF e PJ",
-   "link": "https://www.joaoemilio.com.br/item/212608/detalhes",
-   "valor_avaliacao": null,
-   "imagem": "https://d8ed0d6197eff01b.cdn.gocache.net/bens/0000349293/img-349293-6ab66b746cd63.jpeg",
-   "observacoes": [
-    "Comissão do leiloeiro: 5%"
-   ],
-   "detalhes": {},
-   "prioridade": false,
-   "destaque": true,
-   "coletor": "João Emílio / Leilão Prime / Tudo Leilão",
-   "primeiro_visto": "2026-11-24",
-   "historico_precos": [
-    {
-     "data": "2026-11-24",
-     "preco": 500.0
-    }
-   ],
-   "preco_anterior": null,
-   "variacao": null,
-   "variacao_pct": null,
-   "variacao_em": null,
-   "baixou_preco": false,
-   "subiu_preco": false
-  },
-  {
-   "fonte": "João Emílio",
-   "id": "joaoemilio-212722",
-   "titulo": "114 ITENS APROXIMADAMENTE, COMPOSTO DE: PATCH DE AUDIO, NOTEBOOK, LUMINARIA, BUFFER/REPETIDOR, MONITOR BROADCAST, ACESSORIOS E PERIFERICOS DE VIDEO, ACESSORIOS E PERIFERICOS DE ILUMINAÇÃO, TRANSMISSOR/RECEPTOR, MICROFONE, INTERCOM BASE STATION, TRANS",
-   "categoria": "Eletrônicos e eletrodomésticos",
-   "lance_atual": 3000.0,
-   "encerramento": "2026-12-02 12:55",
-   "cidade": "Rio de Janeiro",
-   "uf": "RJ",
-   "publico": "PF e PJ",
-   "link": "https://www.joaoemilio.com.br/item/212722/detalhes",
-   "valor_avaliacao": null,
-   "imagem": "https://d8ed0d6197eff01b.cdn.gocache.net/bens/0000350450/img-350450-6afc4c0f09ecf.jpg",
-   "observacoes": [
-    "Comissão do leiloeiro: 5%"
-   ],
-   "detalhes": {},
-   "prioridade": false,
-   "destaque": true,
-   "coletor": "João Emílio / Leilão Prime / Tudo Leilão",
-   "primeiro_visto": "2026-11-26",
-   "historico_precos": [
-    {
-     "data": "2026-11-26",
-     "preco": 3000.0
-    }
-   ],
-   "preco_anterior": null,
-   "variacao": null,
-   "variacao_pct": null,
-   "variacao_em": null,
-   "baixou_preco": false,
-   "subiu_preco": false
-  },
-  {
-   "fonte": "João Emílio",
    "id": "joaoemilio-212903",
    "titulo": "1 LOTE DE CAPAS DE CELULAR; 1 LOTE DE PELÍCULA PARA CELULAR; 3 CAPACETES INFANTIS (DPE: 6668-26 - PROC.: 3041727-69.2026.8.19.0001).",
    "categoria": "Eletrônicos e eletrodomésticos",
@@ -104859,6 +102380,40 @@
     {
      "data": "2026-12-01",
      "preco": 2720.0
+    }
+   ],
+   "preco_anterior": null,
+   "variacao": null,
+   "variacao_pct": null,
+   "variacao_em": null,
+   "baixou_preco": false,
+   "subiu_preco": false
+  },
+  {
+   "fonte": "João Emílio",
+   "id": "joaoemilio-213143",
+   "titulo": "1 CELULAR (DPE: 9268-24 - PROC.: 0844236-59.2024.8.19.0001).",
+   "categoria": "Eletrônicos e eletrodomésticos",
+   "lance_atual": 500.0,
+   "encerramento": "2026-12-03 11:00",
+   "cidade": "Rio de Janeiro",
+   "uf": "RJ",
+   "publico": "PF e PJ",
+   "link": "https://www.joaoemilio.com.br/item/213143/detalhes",
+   "valor_avaliacao": null,
+   "imagem": "https://d8ed0d6197eff01b.cdn.gocache.net/bens/0000350369/img-350369-6af65aba3f745.jpg",
+   "observacoes": [
+    "Comissão do leiloeiro: 5%"
+   ],
+   "detalhes": {},
+   "prioridade": false,
+   "destaque": true,
+   "coletor": "João Emílio / Leilão Prime / Tudo Leilão",
+   "primeiro_visto": "2026-12-02",
+   "historico_precos": [
+    {
+     "data": "2026-12-02",
+     "preco": 500.0
     }
    ],
    "preco_anterior": null,
@@ -108625,6 +106180,210 @@
     {
      "data": "2026-11-26",
      "preco": 4900.0
+    }
+   ],
+   "preco_anterior": null,
+   "variacao": null,
+   "variacao_pct": null,
+   "variacao_em": null,
+   "baixou_preco": false,
+   "subiu_preco": false
+  },
+  {
+   "fonte": "Leilão Prime",
+   "id": "leilaoprime-4643",
+   "titulo": "Frigobar Philco",
+   "categoria": "Eletrônicos e eletrodomésticos",
+   "lance_atual": 840.0,
+   "encerramento": "2026-12-15 14:00",
+   "cidade": "São Caetano do Sul",
+   "uf": "SP",
+   "publico": "PF e PJ",
+   "link": "https://www.leilaoprime.com.br/item/4643/detalhes",
+   "valor_avaliacao": null,
+   "imagem": "https://d14pr348cflhr7.cloudfront.net/bens/0000004443/img-4443-6ac925de88a24.jpg",
+   "observacoes": [
+    "Comissão do leiloeiro: 5%"
+   ],
+   "detalhes": {},
+   "prioridade": false,
+   "destaque": true,
+   "coletor": "João Emílio / Leilão Prime / Tudo Leilão",
+   "primeiro_visto": "2026-12-02",
+   "historico_precos": [
+    {
+     "data": "2026-12-02",
+     "preco": 840.0
+    }
+   ],
+   "preco_anterior": null,
+   "variacao": null,
+   "variacao_pct": null,
+   "variacao_em": null,
+   "baixou_preco": false,
+   "subiu_preco": false
+  },
+  {
+   "fonte": "Leilão Prime",
+   "id": "leilaoprime-4644",
+   "titulo": "Fogão 4 bocas Neo coock",
+   "categoria": "Eletrônicos e eletrodomésticos",
+   "lance_atual": 266.0,
+   "encerramento": "2026-12-15 14:00",
+   "cidade": "São Caetano do Sul",
+   "uf": "SP",
+   "publico": "PF e PJ",
+   "link": "https://www.leilaoprime.com.br/item/4644/detalhes",
+   "valor_avaliacao": null,
+   "imagem": "https://d14pr348cflhr7.cloudfront.net/bens/0000004444/img-4444-6ac925f03d82d.jpg",
+   "observacoes": [
+    "Comissão do leiloeiro: 5%"
+   ],
+   "detalhes": {},
+   "prioridade": false,
+   "destaque": true,
+   "coletor": "João Emílio / Leilão Prime / Tudo Leilão",
+   "primeiro_visto": "2026-12-02",
+   "historico_precos": [
+    {
+     "data": "2026-12-02",
+     "preco": 266.0
+    }
+   ],
+   "preco_anterior": null,
+   "variacao": null,
+   "variacao_pct": null,
+   "variacao_em": null,
+   "baixou_preco": false,
+   "subiu_preco": false
+  },
+  {
+   "fonte": "Leilão Prime",
+   "id": "leilaoprime-4645",
+   "titulo": "Fogão 4 bocas Esmaltec",
+   "categoria": "Eletrônicos e eletrodomésticos",
+   "lance_atual": 196.0,
+   "encerramento": "2026-12-15 14:00",
+   "cidade": "São Caetano do Sul",
+   "uf": "SP",
+   "publico": "PF e PJ",
+   "link": "https://www.leilaoprime.com.br/item/4645/detalhes",
+   "valor_avaliacao": null,
+   "imagem": "https://d14pr348cflhr7.cloudfront.net/bens/0000004445/img-4445-6ac9260a42bf8.jpg",
+   "observacoes": [
+    "Comissão do leiloeiro: 5%"
+   ],
+   "detalhes": {},
+   "prioridade": false,
+   "destaque": true,
+   "coletor": "João Emílio / Leilão Prime / Tudo Leilão",
+   "primeiro_visto": "2026-12-02",
+   "historico_precos": [
+    {
+     "data": "2026-12-02",
+     "preco": 196.0
+    }
+   ],
+   "preco_anterior": null,
+   "variacao": null,
+   "variacao_pct": null,
+   "variacao_em": null,
+   "baixou_preco": false,
+   "subiu_preco": false
+  },
+  {
+   "fonte": "Leilão Prime",
+   "id": "leilaoprime-4647",
+   "titulo": "Fogão 4 bocas Esmaltec",
+   "categoria": "Eletrônicos e eletrodomésticos",
+   "lance_atual": 140.0,
+   "encerramento": "2026-12-15 14:00",
+   "cidade": "São Caetano do Sul",
+   "uf": "SP",
+   "publico": "PF e PJ",
+   "link": "https://www.leilaoprime.com.br/item/4647/detalhes",
+   "valor_avaliacao": null,
+   "imagem": "https://d14pr348cflhr7.cloudfront.net/bens/0000004447/img-4447-6ac9262fd5f8e.jpg",
+   "observacoes": [
+    "Comissão do leiloeiro: 5%"
+   ],
+   "detalhes": {},
+   "prioridade": false,
+   "destaque": true,
+   "coletor": "João Emílio / Leilão Prime / Tudo Leilão",
+   "primeiro_visto": "2026-12-02",
+   "historico_precos": [
+    {
+     "data": "2026-12-02",
+     "preco": 140.0
+    }
+   ],
+   "preco_anterior": null,
+   "variacao": null,
+   "variacao_pct": null,
+   "variacao_em": null,
+   "baixou_preco": false,
+   "subiu_preco": false
+  },
+  {
+   "fonte": "Leilão Prime",
+   "id": "leilaoprime-4648",
+   "titulo": "Fogão 4 bocas Mueller",
+   "categoria": "Eletrônicos e eletrodomésticos",
+   "lance_atual": 230.0,
+   "encerramento": "2026-12-15 14:00",
+   "cidade": "São Caetano do Sul",
+   "uf": "SP",
+   "publico": "PF e PJ",
+   "link": "https://www.leilaoprime.com.br/item/4648/detalhes",
+   "valor_avaliacao": null,
+   "imagem": "https://d14pr348cflhr7.cloudfront.net/bens/0000004448/img-4448-6ac9268544c2b.jpg",
+   "observacoes": [
+    "Comissão do leiloeiro: 5%"
+   ],
+   "detalhes": {},
+   "prioridade": false,
+   "destaque": true,
+   "coletor": "João Emílio / Leilão Prime / Tudo Leilão",
+   "primeiro_visto": "2026-12-02",
+   "historico_precos": [
+    {
+     "data": "2026-12-02",
+     "preco": 230.0
+    }
+   ],
+   "preco_anterior": null,
+   "variacao": null,
+   "variacao_pct": null,
+   "variacao_em": null,
+   "baixou_preco": false,
+   "subiu_preco": false
+  },
+  {
+   "fonte": "Leilão Prime",
+   "id": "leilaoprime-4649",
+   "titulo": "Coifa Fisher de ilha em inox 90cm",
+   "categoria": "Eletrônicos e eletrodomésticos",
+   "lance_atual": 900.0,
+   "encerramento": "2026-12-15 14:00",
+   "cidade": "São Caetano do Sul",
+   "uf": "SP",
+   "publico": "PF e PJ",
+   "link": "https://www.leilaoprime.com.br/item/4649/detalhes",
+   "valor_avaliacao": null,
+   "imagem": "https://d14pr348cflhr7.cloudfront.net/bens/0000004449/img-4449-6ac9269ad4b47.jpg",
+   "observacoes": [
+    "Comissão do leiloeiro: 5%"
+   ],
+   "detalhes": {},
+   "prioridade": false,
+   "destaque": true,
+   "coletor": "João Emílio / Leilão Prime / Tudo Leilão",
+   "primeiro_visto": "2026-12-02",
+   "historico_precos": [
+    {
+     "data": "2026-12-02",
+     "preco": 900.0
     }
    ],
    "preco_anterior": null,
