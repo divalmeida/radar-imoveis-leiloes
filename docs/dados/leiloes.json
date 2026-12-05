@@ -1,89 +1,137 @@
 {
- "atualizado_em": "2026-12-05 00:03",
+ "atualizado_em": "2026-12-05 15:10",
  "fontes": {
   "Receita Federal": {
    "ok": true,
    "lotes": 398,
-   "segundos": 498
+   "segundos": 313
   },
   "Superbid": {
    "ok": true,
-   "lotes": 1257,
-   "segundos": 498
+   "lotes": 1337,
+   "segundos": 313
   },
   "Caixa": {
    "ok": true,
    "lotes": 778,
    "dados_de": "2026-11-16 08:21",
    "local": true,
-   "segundos": 498
+   "segundos": 313
   },
   "Kwara": {
    "ok": true,
    "lotes": 133,
-   "segundos": 498
+   "segundos": 313
   },
   "Mega Leilões": {
    "ok": true,
    "lotes": 22,
-   "segundos": 498
+   "segundos": 313
   },
   "Freitas": {
    "ok": true,
    "lotes": 137,
-   "segundos": 498
+   "segundos": 313
   },
   "Palácio dos Leilões": {
    "ok": true,
    "lotes": 167,
-   "segundos": 498
+   "segundos": 313
   },
   "Parque dos Leilões": {
    "ok": true,
-   "lotes": 2,
-   "segundos": 498
+   "lotes": 3,
+   "segundos": 313
   },
   "João Emílio / Leilão Prime / Tudo Leilão": {
    "ok": true,
    "lotes": 99,
    "dados_de": "2026-12-05 11:56",
    "local": true,
-   "novos_pendentes": [
-    "tudoleilao-20242",
-    "tudoleilao-20243",
-    "tudoleilao-20244",
-    "tudoleilao-20245",
-    "tudoleilao-20246",
-    "tudoleilao-20247",
-    "tudoleilao-20248",
-    "tudoleilao-20254"
-   ],
-   "precos_pendentes": {
-    "leilaoprime-4597": 1220.28,
-    "leilaoprime-4604": 1085.73,
-    "leilaoprime-4605": 1592.66,
-    "tudoleilao-20176": 4800.0,
-    "tudoleilao-20178": 4800.0,
-    "tudoleilao-20219": 2871.04,
-    "tudoleilao-20220": 1429.53,
-    "tudoleilao-20221": 2243.33,
-    "tudoleilao-20222": 913.87,
-    "tudoleilao-20226": 864.28,
-    "tudoleilao-20227": 4400.0
-   }
+   "segundos": 313
   },
   "Bolsa de Leilões / Hisa": {
    "ok": true,
    "lotes": 330,
-   "segundos": 498
+   "segundos": 313
   },
   "Zuk / Frazão (imóveis BA)": {
    "ok": true,
    "lotes": 40,
-   "segundos": 498
+   "segundos": 313
   }
  },
  "lotes": [
+  {
+   "fonte": "Frazão",
+   "id": "frazao-41358",
+   "titulo": "02 Salas comerciais com 04 vagas de garagem LOCADAS em Pituba, Salvador BA",
+   "categoria": "Imóvel (Comercial)",
+   "lance_atual": 1658828.22,
+   "encerramento": "2026-09-30 10:00",
+   "cidade": "Salvador",
+   "uf": "BA",
+   "publico": "PF e PJ",
+   "link": "https://www.frazaoleiloes.com.br/lote/41358-02-salas-comerciais-com-04-vagas-de-garagem-locadas-em-pituba-salvador-ba",
+   "valor_avaliacao": null,
+   "imagem": "https://cdn.frazaoleiloes.com.br/images/lot/18/94/350/189415.jpg",
+   "observacoes": [],
+   "detalhes": {
+    "area": 423.19,
+    "modalidade": "Leilão"
+   },
+   "prioridade": true,
+   "destaque": true,
+   "coletor": "Zuk / Frazão (imóveis BA)",
+   "primeiro_visto": "2026-11-08",
+   "historico_precos": [
+    {
+     "data": "2026-11-08",
+     "preco": 1658828.22
+    }
+   ],
+   "preco_anterior": null,
+   "variacao": null,
+   "variacao_pct": null,
+   "variacao_em": null,
+   "baixou_preco": false,
+   "subiu_preco": false
+  },
+  {
+   "fonte": "Frazão",
+   "id": "frazao-41359",
+   "titulo": "02 Salas comerciais com 04 vagas de garagem LOCADAS em Pituba, Salvador BA",
+   "categoria": "Imóvel (Comercial)",
+   "lance_atual": 1658827.98,
+   "encerramento": "2026-09-30 10:00",
+   "cidade": "Salvador",
+   "uf": "BA",
+   "publico": "PF e PJ",
+   "link": "https://www.frazaoleiloes.com.br/lote/41359-02-salas-comerciais-com-04-vagas-de-garagem-locadas-em-pituba-salvador-ba",
+   "valor_avaliacao": null,
+   "imagem": "https://cdn.frazaoleiloes.com.br/images/lot/18/94/350/189443.jpg",
+   "observacoes": [],
+   "detalhes": {
+    "area": 423.19,
+    "modalidade": "Leilão"
+   },
+   "prioridade": true,
+   "destaque": true,
+   "coletor": "Zuk / Frazão (imóveis BA)",
+   "primeiro_visto": "2026-11-08",
+   "historico_precos": [
+    {
+     "data": "2026-11-08",
+     "preco": 1658827.98
+    }
+   ],
+   "preco_anterior": null,
+   "variacao": null,
+   "variacao_pct": null,
+   "variacao_em": null,
+   "baixou_preco": false,
+   "subiu_preco": false
+  },
   {
    "fonte": "Frazão",
    "id": "frazao-41354",
@@ -215,76 +263,6 @@
     {
      "data": "2026-11-08",
      "preco": 1539648.81
-    }
-   ],
-   "preco_anterior": null,
-   "variacao": null,
-   "variacao_pct": null,
-   "variacao_em": null,
-   "baixou_preco": false,
-   "subiu_preco": false
-  },
-  {
-   "fonte": "Frazão",
-   "id": "frazao-41358",
-   "titulo": "02 Salas comerciais com 04 vagas de garagem LOCADAS em Pituba, Salvador BA",
-   "categoria": "Imóvel (Comercial)",
-   "lance_atual": 1658828.22,
-   "encerramento": "2026-09-30 10:00",
-   "cidade": "Salvador",
-   "uf": "BA",
-   "publico": "PF e PJ",
-   "link": "https://www.frazaoleiloes.com.br/lote/41358-02-salas-comerciais-com-04-vagas-de-garagem-locadas-em-pituba-salvador-ba",
-   "valor_avaliacao": null,
-   "imagem": "https://cdn.frazaoleiloes.com.br/images/lot/18/94/350/189415.jpg",
-   "observacoes": [],
-   "detalhes": {
-    "area": 423.19,
-    "modalidade": "Leilão"
-   },
-   "prioridade": true,
-   "destaque": true,
-   "coletor": "Zuk / Frazão (imóveis BA)",
-   "primeiro_visto": "2026-11-08",
-   "historico_precos": [
-    {
-     "data": "2026-11-08",
-     "preco": 1658828.22
-    }
-   ],
-   "preco_anterior": null,
-   "variacao": null,
-   "variacao_pct": null,
-   "variacao_em": null,
-   "baixou_preco": false,
-   "subiu_preco": false
-  },
-  {
-   "fonte": "Frazão",
-   "id": "frazao-41359",
-   "titulo": "02 Salas comerciais com 04 vagas de garagem LOCADAS em Pituba, Salvador BA",
-   "categoria": "Imóvel (Comercial)",
-   "lance_atual": 1658827.98,
-   "encerramento": "2026-09-30 10:00",
-   "cidade": "Salvador",
-   "uf": "BA",
-   "publico": "PF e PJ",
-   "link": "https://www.frazaoleiloes.com.br/lote/41359-02-salas-comerciais-com-04-vagas-de-garagem-locadas-em-pituba-salvador-ba",
-   "valor_avaliacao": null,
-   "imagem": "https://cdn.frazaoleiloes.com.br/images/lot/18/94/350/189443.jpg",
-   "observacoes": [],
-   "detalhes": {
-    "area": 423.19,
-    "modalidade": "Leilão"
-   },
-   "prioridade": true,
-   "destaque": true,
-   "coletor": "Zuk / Frazão (imóveis BA)",
-   "primeiro_visto": "2026-11-08",
-   "historico_precos": [
-    {
-     "data": "2026-11-08",
-     "preco": 1658827.98
     }
    ],
    "preco_anterior": null,
@@ -1026,33 +1004,6 @@
   },
   {
    "fonte": "Parque dos Leilões",
-   "id": "parque-84171",
-   "titulo": "01 APPLE VISION PRO 256GB. PAT (NO ESTADO)",
-   "categoria": "Informática",
-   "lance_atual": null,
-   "encerramento": "2026-10-16 10:00",
-   "cidade": "Brasília",
-   "uf": "DF",
-   "publico": "PF e PJ",
-   "link": "https://www.parquedosleiloes.com.br/leilao/1511/lote/84171",
-   "valor_avaliacao": null,
-   "imagem": "https://www.parquedosleiloes.com.br/assets/img/no-image.webp",
-   "observacoes": [],
-   "detalhes": {},
-   "prioridade": false,
-   "destaque": true,
-   "coletor": "Parque dos Leilões",
-   "primeiro_visto": "2026-11-08",
-   "historico_precos": [],
-   "preco_anterior": null,
-   "variacao": null,
-   "variacao_pct": null,
-   "variacao_em": null,
-   "baixou_preco": false,
-   "subiu_preco": false
-  },
-  {
-   "fonte": "Parque dos Leilões",
    "id": "parque-85187",
    "titulo": "01 CUBA AQUECIDA EM AÇO INOXIDÁVEL PARA CUBAS GASTRONÔMICAS, COM CONTROLE DE TEMPERATURA; 01 BANHO-MARIA; 01 CHAR BROILER EM AÇO INOXIDÁVEL; 01 CUBA AQUECIDA ELÉTRICA EM AÇO INOXIDÁVEL, COM CONTROLE DE TEMPERATURA; 01 EQUIPAMENTO INDUSTRIAL PARA BANH",
    "categoria": "Informática",
@@ -1128,7 +1079,7 @@
    "id": "kwara-1750754104797299824",
    "titulo": "Controlador de videoconferência Poly touch",
    "categoria": "Eletrônicos e eletrodomésticos",
-   "lance_atual": 295.0,
+   "lance_atual": 335.0,
    "encerramento": "2026-12-07 09:31",
    "cidade": "Taboão da Serra",
    "uf": "SP",
@@ -1138,7 +1089,7 @@
    "imagem": "https://cdn.kwara.com.br/lot-images/62dab4db-150a-4f16-8349-9e976f442e4c.thumbnail.jpg",
    "observacoes": [],
    "detalhes": {
-    "lances": 7,
+    "lances": 9,
     "vendedor": null
    },
    "prioridade": false,
@@ -1161,13 +1112,17 @@
     {
      "data": "2026-12-05",
      "preco": 295.0
+    },
+    {
+     "data": "2026-12-05",
+     "preco": 335.0
     }
    ],
-   "preco_anterior": 275.0,
-   "variacao": 20.0,
-   "variacao_pct": 7.3,
+   "preco_anterior": 295.0,
+   "variacao": 40.0,
+   "variacao_pct": 13.6,
    "variacao_em": "2026-12-05",
-   "variacao_total_pct": 68.6,
+   "variacao_total_pct": 91.4,
    "baixou_preco": false,
    "subiu_preco": true
   },
@@ -2719,7 +2674,7 @@
    "id": "kwara-1750754102859531936",
    "titulo": "Suporte para tv",
    "categoria": "Eletrônicos e eletrodomésticos",
-   "lance_atual": 145.0,
+   "lance_atual": 165.0,
    "encerramento": "2026-12-07 10:02",
    "cidade": "Taboão da Serra",
    "uf": "SP",
@@ -2729,7 +2684,7 @@
    "imagem": "https://cdn.kwara.com.br/lot-images/56f80e60-14b5-4c68-b080-70ef1ae2136d.thumbnail.jpg",
    "observacoes": [],
    "detalhes": {
-    "lances": 3,
+    "lances": 4,
     "vendedor": null
    },
    "prioridade": false,
@@ -2740,14 +2695,19 @@
     {
      "data": "2026-12-04",
      "preco": 145.0
+    },
+    {
+     "data": "2026-12-05",
+     "preco": 165.0
     }
    ],
-   "preco_anterior": null,
-   "variacao": null,
-   "variacao_pct": null,
-   "variacao_em": null,
+   "preco_anterior": 145.0,
+   "variacao": 20.0,
+   "variacao_pct": 13.8,
+   "variacao_em": "2026-12-05",
+   "variacao_total_pct": 13.8,
    "baixou_preco": false,
-   "subiu_preco": false
+   "subiu_preco": true
   },
   {
    "fonte": "Kwara",
@@ -3069,7 +3029,7 @@
    "id": "kwara-1750754104386258929",
    "titulo": "Aprox 70 cabos de rede diversos",
    "categoria": "Eletrônicos e eletrodomésticos",
-   "lance_atual": 82.0,
+   "lance_atual": 102.0,
    "encerramento": "2026-12-07 10:29",
    "cidade": "Taboão da Serra",
    "uf": "SP",
@@ -3079,7 +3039,7 @@
    "imagem": "https://cdn.kwara.com.br/lot-images/50cc72d7-8ea1-40d5-bb77-bef3af6fe518.thumbnail.jpg",
    "observacoes": [],
    "detalhes": {
-    "lances": 4,
+    "lances": 5,
     "vendedor": null
    },
    "prioridade": false,
@@ -3098,13 +3058,17 @@
     {
      "data": "2026-12-03",
      "preco": 82.0
+    },
+    {
+     "data": "2026-12-05",
+     "preco": 102.0
     }
    ],
-   "preco_anterior": 62.0,
+   "preco_anterior": 82.0,
    "variacao": 20.0,
-   "variacao_pct": 32.3,
-   "variacao_em": "2026-12-03",
-   "variacao_total_pct": 95.2,
+   "variacao_pct": 24.4,
+   "variacao_em": "2026-12-05",
+   "variacao_total_pct": 142.9,
    "baixou_preco": false,
    "subiu_preco": true
   },
@@ -4331,7 +4295,7 @@
    "id": "superbid-5124618",
    "titulo": "MINI ROTEADOR E KIT STARLINK MINI (03 UN) (Ref.: SB0033757)",
    "categoria": "Telefonia",
-   "lance_atual": 580,
+   "lance_atual": 680,
    "encerramento": "2026-12-07 16:08",
    "cidade": "Embu das Artes",
    "uf": "SP",
@@ -4343,7 +4307,7 @@
     "Confirme nas condições do leilão se aceita pessoa física"
    ],
    "detalhes": {
-    "lances": 3,
+    "lances": 4,
     "leiloeiro": "SOLD",
     "leilao": "Logística Reversa"
    },
@@ -4363,13 +4327,17 @@
     {
      "data": "2026-12-05",
      "preco": 580
+    },
+    {
+     "data": "2026-12-05",
+     "preco": 680
     }
    ],
-   "preco_anterior": 480,
+   "preco_anterior": 580,
    "variacao": 100,
-   "variacao_pct": 20.8,
+   "variacao_pct": 17.2,
    "variacao_em": "2026-12-05",
-   "variacao_total_pct": 52.6,
+   "variacao_total_pct": 78.9,
    "baixou_preco": false,
    "subiu_preco": true
   },
@@ -5299,7 +5267,7 @@
    "id": "bolsa-109854",
    "titulo": "Refrigerador - 1 item",
    "categoria": "Eletrônicos e eletrodomésticos",
-   "lance_atual": 1356.0,
+   "lance_atual": 1456.0,
    "encerramento": "2026-12-08 10:00",
    "cidade": "Jundiai",
    "uf": "SP",
@@ -5333,13 +5301,17 @@
     {
      "data": "2026-12-03",
      "preco": 1356.0
+    },
+    {
+     "data": "2026-12-05",
+     "preco": 1456.0
     }
    ],
-   "preco_anterior": 1256.0,
+   "preco_anterior": 1356.0,
    "variacao": 100.0,
-   "variacao_pct": 8.0,
-   "variacao_em": "2026-12-03",
-   "variacao_total_pct": 41.8,
+   "variacao_pct": 7.4,
+   "variacao_em": "2026-12-05",
+   "variacao_total_pct": 52.3,
    "baixou_preco": false,
    "subiu_preco": true
   },
@@ -7419,7 +7391,7 @@
    "id": "hisa-65192",
    "titulo": "APROXIMADAMENTE 14 ITENS DIVERSOS: MÓVEIS E ELETRODOMÉSTICOS - HS 758",
    "categoria": "Eletrônicos e eletrodomésticos",
-   "lance_atual": 610.9,
+   "lance_atual": 710.9,
    "encerramento": "2026-12-08 11:00",
    "cidade": "Sao Caetano do Sul",
    "uf": "SP",
@@ -7441,13 +7413,17 @@
     {
      "data": "2026-12-04",
      "preco": 610.9
+    },
+    {
+     "data": "2026-12-05",
+     "preco": 710.9
     }
    ],
-   "preco_anterior": 560.9,
-   "variacao": 50.0,
-   "variacao_pct": 8.9,
-   "variacao_em": "2026-12-04",
-   "variacao_total_pct": 8.9,
+   "preco_anterior": 610.9,
+   "variacao": 100.0,
+   "variacao_pct": 16.4,
+   "variacao_em": "2026-12-05",
+   "variacao_total_pct": 26.7,
    "baixou_preco": false,
    "subiu_preco": true
   },
@@ -8124,7 +8100,7 @@
    "id": "kwara-1764625307379172733",
    "titulo": "Frigobar Electrolux EM90B 90L 127V",
    "categoria": "Eletrônicos e eletrodomésticos",
-   "lance_atual": 660.0,
+   "lance_atual": 680.0,
    "encerramento": "2026-12-08 11:31",
    "cidade": "Niterói",
    "uf": "RJ",
@@ -8134,7 +8110,7 @@
    "imagem": "https://cdn.kwara.com.br/lot-images/4c076578-f470-448f-bd2f-b7f1a5684092.thumbnail.jpg",
    "observacoes": [],
    "detalhes": {
-    "lances": 29,
+    "lances": 30,
     "vendedor": "Soter Engenharia - The Grove"
    },
    "prioridade": false,
@@ -8161,13 +8137,17 @@
     {
      "data": "2026-12-04",
      "preco": 660.0
+    },
+    {
+     "data": "2026-12-05",
+     "preco": 680.0
     }
    ],
-   "preco_anterior": 640.0,
+   "preco_anterior": 660.0,
    "variacao": 20.0,
-   "variacao_pct": 3.1,
-   "variacao_em": "2026-12-04",
-   "variacao_total_pct": 312.5,
+   "variacao_pct": 3.0,
+   "variacao_em": "2026-12-05",
+   "variacao_total_pct": 325.0,
    "baixou_preco": false,
    "subiu_preco": true
   },
@@ -8362,7 +8342,7 @@
    "id": "kwara-1745569760185156929",
    "titulo": "Adega com porta de vidro",
    "categoria": "Eletrônicos e eletrodomésticos",
-   "lance_atual": 410.0,
+   "lance_atual": 430.0,
    "encerramento": "2026-12-08 14:07",
    "cidade": "São Paulo",
    "uf": "SP",
@@ -8372,7 +8352,7 @@
    "imagem": "https://cdn.kwara.com.br/lot-images/ac34e671-2c6b-490d-8927-a8e9002ac947.thumbnail.jpg",
    "observacoes": [],
    "detalhes": {
-    "lances": 8,
+    "lances": 9,
     "vendedor": "Cyrela La Galerie Moema (Gaivota)"
    },
    "prioridade": false,
@@ -8383,14 +8363,19 @@
     {
      "data": "2026-11-30",
      "preco": 410.0
+    },
+    {
+     "data": "2026-12-05",
+     "preco": 430.0
     }
    ],
-   "preco_anterior": null,
-   "variacao": null,
-   "variacao_pct": null,
-   "variacao_em": null,
+   "preco_anterior": 410.0,
+   "variacao": 20.0,
+   "variacao_pct": 4.9,
+   "variacao_em": "2026-12-05",
+   "variacao_total_pct": 4.9,
    "baixou_preco": false,
-   "subiu_preco": false
+   "subiu_preco": true
   },
   {
    "fonte": "Superbid",
@@ -8582,6 +8567,70 @@
    "subiu_preco": true
   },
   {
+   "fonte": "Parque dos Leilões",
+   "id": "parque-85548",
+   "titulo": "DOCUMENTO CRLV EM NOSSO ESCRITÓRIO. CONSTA HISTÓRICO DE ROUBO/FURTO NO PASSADO. CONSTA INDICIO DE SINISTRO, REGULARIZADO NO ESTADO DF. LUZ DA INJEÇÃO E COMPRESSÃO DOS PNEUS ACESA. FALTA COMANDO DO AR CONDICIONADO. REGULARIZAÇÕES SERÃO POR CONTA DO AR",
+   "categoria": "I/Chev Equinox 15T Pre 2023/2023 Preta",
+   "lance_atual": 80000.0,
+   "encerramento": "2026-12-09 13:00",
+   "cidade": "Brasília",
+   "uf": "DF",
+   "publico": "PF e PJ",
+   "link": "https://www.parquedosleiloes.com.br/leilao/1530/lote/85548",
+   "valor_avaliacao": null,
+   "imagem": "https://www.parquedosleiloes.com.br/storage/vehicles/36528/images/thumb-48be3e7c0f68a81b6c411052b3b6a009.webp",
+   "observacoes": [],
+   "detalhes": {},
+   "prioridade": false,
+   "destaque": true,
+   "coletor": "Parque dos Leilões",
+   "primeiro_visto": "2026-12-05",
+   "historico_precos": [
+    {
+     "data": "2026-12-05",
+     "preco": 80000.0
+    }
+   ],
+   "preco_anterior": null,
+   "variacao": null,
+   "variacao_pct": null,
+   "variacao_em": null,
+   "baixou_preco": false,
+   "subiu_preco": false
+  },
+  {
+   "fonte": "Parque dos Leilões",
+   "id": "parque-85550",
+   "titulo": "DOCUMENTO CRLV EM NOSSO ESCRITÓRIO. AR CONDICIONADO NÃO FUNCIONA, LUZ DO AIR BAG, ABS, E DA BATERIA ACESA. PARA-BRISA TRINCADO. REGULARIZAÇÕES SERÃO POR CONTA DO ARREMATANTE.",
+   "categoria": "Renault Sandero Zen10Mt 2020/2021 Preta",
+   "lance_atual": 14000.0,
+   "encerramento": "2026-12-09 13:00",
+   "cidade": "Brasília",
+   "uf": "DF",
+   "publico": "PF e PJ",
+   "link": "https://www.parquedosleiloes.com.br/leilao/1530/lote/85550",
+   "valor_avaliacao": null,
+   "imagem": "https://www.parquedosleiloes.com.br/storage/vehicles/36618/images/thumb-641a7a2e084f0e733fedfda8941b01bf.webp",
+   "observacoes": [],
+   "detalhes": {},
+   "prioridade": false,
+   "destaque": true,
+   "coletor": "Parque dos Leilões",
+   "primeiro_visto": "2026-12-05",
+   "historico_precos": [
+    {
+     "data": "2026-12-05",
+     "preco": 14000.0
+    }
+   ],
+   "preco_anterior": null,
+   "variacao": null,
+   "variacao_pct": null,
+   "variacao_em": null,
+   "baixou_preco": false,
+   "subiu_preco": false
+  },
+  {
    "fonte": "Kwara",
    "id": "kwara-1756665979296810094",
    "titulo": "Cafeteira Krups espresseria EA8250",
@@ -8644,7 +8693,7 @@
    "imagem": "https://cdn.kwara.com.br/lot-images/9dd8485f-e4b0-4ed5-8e87-4a99f050734f.thumbnail.jpg",
    "observacoes": [],
    "detalhes": {
-    "lances": 0,
+    "lances": 1,
     "vendedor": "SP2 Cozinhas"
    },
    "prioridade": false,
@@ -15985,7 +16034,7 @@
    "id": "freitas-8202-44",
    "titulo": "LOTE COM 01 APPLE IPHONE 14 MPVN3BR/A 128GB COM BATERIA LQ162JG2RN. PR...",
    "categoria": "Celulares / Tablets",
-   "lance_atual": 2160.0,
+   "lance_atual": 2240.0,
    "encerramento": "2026-12-10 16:00",
    "cidade": "Santo André",
    "uf": "SP",
@@ -16029,13 +16078,17 @@
     {
      "data": "2026-12-04",
      "preco": 2160.0
+    },
+    {
+     "data": "2026-12-05",
+     "preco": 2240.0
     }
    ],
-   "preco_anterior": 2080.0,
+   "preco_anterior": 2160.0,
    "variacao": 80.0,
-   "variacao_pct": 3.8,
-   "variacao_em": "2026-12-04",
-   "variacao_total_pct": 35.0,
+   "variacao_pct": 3.7,
+   "variacao_em": "2026-12-05",
+   "variacao_total_pct": 40.0,
    "baixou_preco": false,
    "subiu_preco": true
   },
@@ -16224,7 +16277,7 @@
    "id": "freitas-8202-50",
    "titulo": "LOTE COM 01 APPLE IPHONE 14 MPUF3BE/A 128GB COM BATERIA D22VJRDC92. PR...",
    "categoria": "Celulares / Tablets",
-   "lance_atual": 1830.0,
+   "lance_atual": 1880.0,
    "encerramento": "2026-12-10 16:00",
    "cidade": "Santo André",
    "uf": "SP",
@@ -16280,13 +16333,17 @@
     {
      "data": "2026-12-03",
      "preco": 1830.0
+    },
+    {
+     "data": "2026-12-05",
+     "preco": 1880.0
     }
    ],
-   "preco_anterior": 1780.0,
+   "preco_anterior": 1830.0,
    "variacao": 50.0,
-   "variacao_pct": 2.8,
-   "variacao_em": "2026-12-03",
-   "variacao_total_pct": 43.0,
+   "variacao_pct": 2.7,
+   "variacao_em": "2026-12-05",
+   "variacao_total_pct": 46.9,
    "baixou_preco": false,
    "subiu_preco": true
   },
@@ -19090,7 +19147,7 @@
    "id": "bolsa-110858",
    "titulo": "Refrigerador - 1 item",
    "categoria": "Eletrônicos e eletrodomésticos",
-   "lance_atual": 800.0,
+   "lance_atual": 900.0,
    "encerramento": "2026-12-11 11:00",
    "cidade": "Camacari",
    "uf": "BA",
@@ -19108,14 +19165,19 @@
     {
      "data": "2026-12-02",
      "preco": 800.0
+    },
+    {
+     "data": "2026-12-05",
+     "preco": 900.0
     }
    ],
-   "preco_anterior": null,
-   "variacao": null,
-   "variacao_pct": null,
-   "variacao_em": null,
+   "preco_anterior": 800.0,
+   "variacao": 100.0,
+   "variacao_pct": 12.5,
+   "variacao_em": "2026-12-05",
+   "variacao_total_pct": 12.5,
    "baixou_preco": false,
-   "subiu_preco": false
+   "subiu_preco": true
   },
   {
    "fonte": "Bolsa de Leilões",
@@ -19154,7 +19216,7 @@
    "id": "bolsa-110860",
    "titulo": "Refrigerador - 1 item",
    "categoria": "Eletrônicos e eletrodomésticos",
-   "lance_atual": 800.0,
+   "lance_atual": 1000.0,
    "encerramento": "2026-12-11 11:00",
    "cidade": "Camacari",
    "uf": "BA",
@@ -19172,14 +19234,19 @@
     {
      "data": "2026-12-02",
      "preco": 800.0
+    },
+    {
+     "data": "2026-12-05",
+     "preco": 1000.0
     }
    ],
-   "preco_anterior": null,
-   "variacao": null,
-   "variacao_pct": null,
-   "variacao_em": null,
+   "preco_anterior": 800.0,
+   "variacao": 200.0,
+   "variacao_pct": 25.0,
+   "variacao_em": "2026-12-05",
+   "variacao_total_pct": 25.0,
    "baixou_preco": false,
-   "subiu_preco": false
+   "subiu_preco": true
   },
   {
    "fonte": "Bolsa de Leilões",
@@ -19218,7 +19285,7 @@
    "id": "bolsa-110862",
    "titulo": "Refrigerador - 1 item",
    "categoria": "Eletrônicos e eletrodomésticos",
-   "lance_atual": 700.0,
+   "lance_atual": 800.0,
    "encerramento": "2026-12-11 11:00",
    "cidade": "Camacari",
    "uf": "BA",
@@ -19236,14 +19303,19 @@
     {
      "data": "2026-12-02",
      "preco": 700.0
+    },
+    {
+     "data": "2026-12-05",
+     "preco": 800.0
     }
    ],
-   "preco_anterior": null,
-   "variacao": null,
-   "variacao_pct": null,
-   "variacao_em": null,
+   "preco_anterior": 700.0,
+   "variacao": 100.0,
+   "variacao_pct": 14.3,
+   "variacao_em": "2026-12-05",
+   "variacao_total_pct": 14.3,
    "baixou_preco": false,
-   "subiu_preco": false
+   "subiu_preco": true
   },
   {
    "fonte": "Bolsa de Leilões",
@@ -19378,7 +19450,7 @@
    "id": "bolsa-110870",
    "titulo": "Refrigerador - 1 item",
    "categoria": "Eletrônicos e eletrodomésticos",
-   "lance_atual": 700.0,
+   "lance_atual": 1000.0,
    "encerramento": "2026-12-11 11:00",
    "cidade": "Camacari",
    "uf": "BA",
@@ -19396,14 +19468,19 @@
     {
      "data": "2026-12-02",
      "preco": 700.0
+    },
+    {
+     "data": "2026-12-05",
+     "preco": 1000.0
     }
    ],
-   "preco_anterior": null,
-   "variacao": null,
-   "variacao_pct": null,
-   "variacao_em": null,
+   "preco_anterior": 700.0,
+   "variacao": 300.0,
+   "variacao_pct": 42.9,
+   "variacao_em": "2026-12-05",
+   "variacao_total_pct": 42.9,
    "baixou_preco": false,
-   "subiu_preco": false
+   "subiu_preco": true
   },
   {
    "fonte": "Bolsa de Leilões",
@@ -19474,7 +19551,7 @@
    "id": "bolsa-110873",
    "titulo": "Refrigerador - 1 item",
    "categoria": "Eletrônicos e eletrodomésticos",
-   "lance_atual": 1400.0,
+   "lance_atual": 1700.0,
    "encerramento": "2026-12-11 11:00",
    "cidade": "Camacari",
    "uf": "BA",
@@ -19500,13 +19577,17 @@
     {
      "data": "2026-12-05",
      "preco": 1400.0
+    },
+    {
+     "data": "2026-12-05",
+     "preco": 1700.0
     }
    ],
-   "preco_anterior": 1300.0,
-   "variacao": 100.0,
-   "variacao_pct": 7.7,
+   "preco_anterior": 1400.0,
+   "variacao": 300.0,
+   "variacao_pct": 21.4,
    "variacao_em": "2026-12-05",
-   "variacao_total_pct": 40.0,
+   "variacao_total_pct": 70.0,
    "baixou_preco": false,
    "subiu_preco": true
   },
@@ -19579,7 +19660,7 @@
    "id": "bolsa-110876",
    "titulo": "Refrigerador - 1 item",
    "categoria": "Eletrônicos e eletrodomésticos",
-   "lance_atual": 700.0,
+   "lance_atual": 800.0,
    "encerramento": "2026-12-11 11:00",
    "cidade": "Camacari",
    "uf": "BA",
@@ -19597,14 +19678,19 @@
     {
      "data": "2026-12-02",
      "preco": 700.0
+    },
+    {
+     "data": "2026-12-05",
+     "preco": 800.0
     }
    ],
-   "preco_anterior": null,
-   "variacao": null,
-   "variacao_pct": null,
-   "variacao_em": null,
+   "preco_anterior": 700.0,
+   "variacao": 100.0,
+   "variacao_pct": 14.3,
+   "variacao_em": "2026-12-05",
+   "variacao_total_pct": 14.3,
    "baixou_preco": false,
-   "subiu_preco": false
+   "subiu_preco": true
   },
   {
    "fonte": "Bolsa de Leilões",
@@ -19744,7 +19830,7 @@
    "id": "bolsa-110881",
    "titulo": "Refrigerador - 1 item",
    "categoria": "Eletrônicos e eletrodomésticos",
-   "lance_atual": 1100.0,
+   "lance_atual": 1200.0,
    "encerramento": "2026-12-11 11:00",
    "cidade": "Camacari",
    "uf": "BA",
@@ -19762,14 +19848,19 @@
     {
      "data": "2026-12-02",
      "preco": 1100.0
+    },
+    {
+     "data": "2026-12-05",
+     "preco": 1200.0
     }
    ],
-   "preco_anterior": null,
-   "variacao": null,
-   "variacao_pct": null,
-   "variacao_em": null,
+   "preco_anterior": 1100.0,
+   "variacao": 100.0,
+   "variacao_pct": 9.1,
+   "variacao_em": "2026-12-05",
+   "variacao_total_pct": 9.1,
    "baixou_preco": false,
-   "subiu_preco": false
+   "subiu_preco": true
   },
   {
    "fonte": "Bolsa de Leilões",
@@ -19904,7 +19995,7 @@
    "id": "bolsa-110886",
    "titulo": "Refrigerador - 1 item",
    "categoria": "Eletrônicos e eletrodomésticos",
-   "lance_atual": 2100.0,
+   "lance_atual": 2300.0,
    "encerramento": "2026-12-11 11:00",
    "cidade": "Camacari",
    "uf": "BA",
@@ -19926,13 +20017,17 @@
     {
      "data": "2026-12-04",
      "preco": 2100.0
+    },
+    {
+     "data": "2026-12-05",
+     "preco": 2300.0
     }
    ],
-   "preco_anterior": 2000.0,
-   "variacao": 100.0,
-   "variacao_pct": 5.0,
-   "variacao_em": "2026-12-04",
-   "variacao_total_pct": 5.0,
+   "preco_anterior": 2100.0,
+   "variacao": 200.0,
+   "variacao_pct": 9.5,
+   "variacao_em": "2026-12-05",
+   "variacao_total_pct": 15.0,
    "baixou_preco": false,
    "subiu_preco": true
   },
@@ -20133,7 +20228,7 @@
    "id": "bolsa-110893",
    "titulo": "Impressora - 2 itens",
    "categoria": "Eletrônicos e eletrodomésticos",
-   "lance_atual": 450.0,
+   "lance_atual": 550.0,
    "encerramento": "2026-12-11 11:00",
    "cidade": "Camacari",
    "uf": "BA",
@@ -20159,13 +20254,17 @@
     {
      "data": "2026-12-05",
      "preco": 450.0
+    },
+    {
+     "data": "2026-12-05",
+     "preco": 550.0
     }
    ],
-   "preco_anterior": 400.0,
-   "variacao": 50.0,
-   "variacao_pct": 12.5,
+   "preco_anterior": 450.0,
+   "variacao": 100.0,
+   "variacao_pct": 22.2,
    "variacao_em": "2026-12-05",
-   "variacao_total_pct": 50.0,
+   "variacao_total_pct": 83.3,
    "baixou_preco": false,
    "subiu_preco": true
   },
@@ -20174,7 +20273,7 @@
    "id": "bolsa-110894",
    "titulo": "Impressora - 3 itens",
    "categoria": "Eletrônicos e eletrodomésticos",
-   "lance_atual": 550.0,
+   "lance_atual": 600.0,
    "encerramento": "2026-12-11 11:00",
    "cidade": "Camacari",
    "uf": "BA",
@@ -20200,13 +20299,17 @@
     {
      "data": "2026-12-05",
      "preco": 550.0
+    },
+    {
+     "data": "2026-12-05",
+     "preco": 600.0
     }
    ],
-   "preco_anterior": 450.0,
-   "variacao": 100.0,
-   "variacao_pct": 22.2,
+   "preco_anterior": 550.0,
+   "variacao": 50.0,
+   "variacao_pct": 9.1,
    "variacao_em": "2026-12-05",
-   "variacao_total_pct": 37.5,
+   "variacao_total_pct": 50.0,
    "baixou_preco": false,
    "subiu_preco": true
   },
@@ -22099,7 +22202,7 @@
    "id": "kwara-1759567883244930408",
    "titulo": "Apple MacBook Pro A1502",
    "categoria": "Eletrônicos e eletrodomésticos",
-   "lance_atual": 860.0,
+   "lance_atual": 900.0,
    "encerramento": "2026-12-14 09:35",
    "cidade": "",
    "uf": "SP",
@@ -22109,7 +22212,7 @@
    "imagem": "https://cdn.kwara.com.br/lot-images/415ee49b-300f-450d-b6b2-dae2c5d3d8d8.thumbnail.jpg",
    "observacoes": [],
    "detalhes": {
-    "lances": 17,
+    "lances": 19,
     "vendedor": "Raimundo José Onetto González"
    },
    "prioridade": false,
@@ -22156,13 +22259,17 @@
     {
      "data": "2026-12-04",
      "preco": 860.0
+    },
+    {
+     "data": "2026-12-05",
+     "preco": 900.0
     }
    ],
-   "preco_anterior": 840.0,
-   "variacao": 20.0,
-   "variacao_pct": 2.4,
-   "variacao_em": "2026-12-04",
-   "variacao_total_pct": 72.0,
+   "preco_anterior": 860.0,
+   "variacao": 40.0,
+   "variacao_pct": 4.7,
+   "variacao_em": "2026-12-05",
+   "variacao_total_pct": 80.0,
    "baixou_preco": false,
    "subiu_preco": true
   },
@@ -22284,7 +22391,7 @@
    "imagem": "https://cdn.kwara.com.br/lot-images/28019ebc-5c8c-422e-ad51-18b377f5631e.thumbnail.jpg",
    "observacoes": [],
    "detalhes": {
-    "lances": 0,
+    "lances": 1,
     "vendedor": "Assurant"
    },
    "prioridade": false,
@@ -22851,41 +22958,6 @@
   },
   {
    "fonte": "Frazão",
-   "id": "frazao-44537",
-   "titulo": "Casa no Corte de Pedra, Presidente Tancredo Neves BA",
-   "categoria": "Imóvel (Casa)",
-   "lance_atual": 57520.0,
-   "encerramento": "2026-12-14 11:00",
-   "cidade": "Presidente Tancredo Neves",
-   "uf": "BA",
-   "publico": "PF e PJ",
-   "link": "https://www.frazaoleiloes.com.br/lote/44537-casa-no-corte-de-pedra-presidente-tancredo-neves-ba",
-   "valor_avaliacao": null,
-   "imagem": "https://cdn.frazaoleiloes.com.br/images/lot/21/41/350/214113.jpg",
-   "observacoes": [],
-   "detalhes": {
-    "area": 1005.51,
-    "modalidade": "Leilão"
-   },
-   "prioridade": false,
-   "destaque": true,
-   "coletor": "Zuk / Frazão (imóveis BA)",
-   "primeiro_visto": "2026-12-03",
-   "historico_precos": [
-    {
-     "data": "2026-12-03",
-     "preco": 57520.0
-    }
-   ],
-   "preco_anterior": null,
-   "variacao": null,
-   "variacao_pct": null,
-   "variacao_em": null,
-   "baixou_preco": false,
-   "subiu_preco": false
-  },
-  {
-   "fonte": "Frazão",
    "id": "frazao-44612",
    "titulo": "Casa em Guaí, Maragogipe BA",
    "categoria": "Imóvel (Casa)",
@@ -22910,6 +22982,41 @@
     {
      "data": "2026-12-03",
      "preco": 129120.0
+    }
+   ],
+   "preco_anterior": null,
+   "variacao": null,
+   "variacao_pct": null,
+   "variacao_em": null,
+   "baixou_preco": false,
+   "subiu_preco": false
+  },
+  {
+   "fonte": "Frazão",
+   "id": "frazao-44537",
+   "titulo": "Casa no Corte de Pedra, Presidente Tancredo Neves BA",
+   "categoria": "Imóvel (Casa)",
+   "lance_atual": 57520.0,
+   "encerramento": "2026-12-14 11:00",
+   "cidade": "Presidente Tancredo Neves",
+   "uf": "BA",
+   "publico": "PF e PJ",
+   "link": "https://www.frazaoleiloes.com.br/lote/44537-casa-no-corte-de-pedra-presidente-tancredo-neves-ba",
+   "valor_avaliacao": null,
+   "imagem": "https://cdn.frazaoleiloes.com.br/images/lot/21/41/350/214113.jpg",
+   "observacoes": [],
+   "detalhes": {
+    "area": 1005.51,
+    "modalidade": "Leilão"
+   },
+   "prioridade": false,
+   "destaque": true,
+   "coletor": "Zuk / Frazão (imóveis BA)",
+   "primeiro_visto": "2026-12-03",
+   "historico_precos": [
+    {
+     "data": "2026-12-03",
+     "preco": 57520.0
     }
    ],
    "preco_anterior": null,
@@ -37302,7 +37409,7 @@
    "id": "kwara-1767339100962031578",
    "titulo": "Projetor Epson e projetor Sony",
    "categoria": "Eletrônicos e eletrodomésticos",
-   "lance_atual": 100.0,
+   "lance_atual": 200.0,
    "encerramento": "2026-12-17 14:00",
    "cidade": "São Paulo",
    "uf": "SP",
@@ -37312,7 +37419,7 @@
    "imagem": "https://cdn.kwara.com.br/lot-images/fa32ae07-0e30-45b7-a43b-ee6ee17387ef.thumbnail.jpg",
    "observacoes": [],
    "detalhes": {
-    "lances": 0,
+    "lances": 1,
     "vendedor": "PRATA"
    },
    "prioridade": false,
@@ -37323,14 +37430,19 @@
     {
      "data": "2026-12-04",
      "preco": 100.0
+    },
+    {
+     "data": "2026-12-05",
+     "preco": 200.0
     }
    ],
-   "preco_anterior": null,
-   "variacao": null,
-   "variacao_pct": null,
-   "variacao_em": null,
+   "preco_anterior": 100.0,
+   "variacao": 100.0,
+   "variacao_pct": 100.0,
+   "variacao_em": "2026-12-05",
+   "variacao_total_pct": 100.0,
    "baixou_preco": false,
-   "subiu_preco": false
+   "subiu_preco": true
   },
   {
    "fonte": "Kwara",
@@ -37382,7 +37494,7 @@
    "imagem": "https://cdn.kwara.com.br/lot-images/c6daf85a-251b-4a89-8df1-f8fa2217b4be.thumbnail.jpg",
    "observacoes": [],
    "detalhes": {
-    "lances": 0,
+    "lances": 1,
     "vendedor": "PRATA"
    },
    "prioridade": false,
@@ -37417,7 +37529,7 @@
    "imagem": "https://cdn.kwara.com.br/lot-images/456fc326-a594-4576-b877-cdbce1e694ef.thumbnail.jpg",
    "observacoes": [],
    "detalhes": {
-    "lances": 0,
+    "lances": 1,
     "vendedor": "PRATA"
    },
    "prioridade": false,
@@ -37627,7 +37739,7 @@
    "imagem": "https://cdn.kwara.com.br/lot-images/184c111c-10b8-42b1-bfd6-9f36c600cda3.thumbnail.jpg",
    "observacoes": [],
    "detalhes": {
-    "lances": 0,
+    "lances": 1,
     "vendedor": "PRATA"
    },
    "prioridade": false,
@@ -37697,7 +37809,7 @@
    "imagem": "https://cdn.kwara.com.br/lot-images/3017565f-3bdc-4eab-96bb-9c1192c78628.thumbnail.jpg",
    "observacoes": [],
    "detalhes": {
-    "lances": 0,
+    "lances": 1,
     "vendedor": "PRATA"
    },
    "prioridade": false,
@@ -38511,7 +38623,7 @@
    "id": "superbid-5125077",
    "titulo": "Apple Mac mini i7 (sem monitor)",
    "categoria": "Informática",
-   "lance_atual": 70,
+   "lance_atual": 120,
    "encerramento": "2026-12-17 15:00",
    "cidade": "São Paulo",
    "uf": "SP",
@@ -38523,7 +38635,7 @@
     "Confirme nas condições do leilão se aceita pessoa física"
    ],
    "detalhes": {
-    "lances": 3,
+    "lances": 8,
     "leiloeiro": "MANRUBIA LEILÕES",
     "leilao": "Leilão de Eletrônicos"
    },
@@ -38543,13 +38655,17 @@
     {
      "data": "2026-12-05",
      "preco": 70
+    },
+    {
+     "data": "2026-12-05",
+     "preco": 120
     }
    ],
-   "preco_anterior": 60,
-   "variacao": 10,
-   "variacao_pct": 16.7,
+   "preco_anterior": 70,
+   "variacao": 50,
+   "variacao_pct": 71.4,
    "variacao_em": "2026-12-05",
-   "variacao_total_pct": 40.0,
+   "variacao_total_pct": 140.0,
    "baixou_preco": false,
    "subiu_preco": true
   },
@@ -38608,7 +38724,7 @@
     "Confirme nas condições do leilão se aceita pessoa física"
    ],
    "detalhes": {
-    "lances": 0,
+    "lances": 1,
     "leiloeiro": "MANRUBIA LEILÕES",
     "leilao": "Leilão de Eletrônicos"
    },
@@ -38710,7 +38826,7 @@
    "id": "superbid-5125074",
    "titulo": "Notebook Sony vaio i7",
    "categoria": "Informática",
-   "lance_atual": 50,
+   "lance_atual": 60,
    "encerramento": "2026-12-17 15:02",
    "cidade": "São Paulo",
    "uf": "SP",
@@ -38722,7 +38838,7 @@
     "Confirme nas condições do leilão se aceita pessoa física"
    ],
    "detalhes": {
-    "lances": 1,
+    "lances": 2,
     "leiloeiro": "MANRUBIA LEILÕES",
     "leilao": "Leilão de Eletrônicos"
    },
@@ -38734,14 +38850,19 @@
     {
      "data": "2026-12-04",
      "preco": 50
+    },
+    {
+     "data": "2026-12-05",
+     "preco": 60
     }
    ],
-   "preco_anterior": null,
-   "variacao": null,
-   "variacao_pct": null,
-   "variacao_em": null,
+   "preco_anterior": 50,
+   "variacao": 10,
+   "variacao_pct": 20.0,
+   "variacao_em": "2026-12-05",
+   "variacao_total_pct": 20.0,
    "baixou_preco": false,
-   "subiu_preco": false
+   "subiu_preco": true
   },
   {
    "fonte": "Superbid",
@@ -38760,7 +38881,7 @@
     "Confirme nas condições do leilão se aceita pessoa física"
    ],
    "detalhes": {
-    "lances": 0,
+    "lances": 1,
     "leiloeiro": "MANRUBIA LEILÕES",
     "leilao": "Leilão de Eletrônicos"
    },
@@ -38950,7 +39071,7 @@
     "Confirme nas condições do leilão se aceita pessoa física"
    ],
    "detalhes": {
-    "lances": 0,
+    "lances": 1,
     "leiloeiro": "MANRUBIA LEILÕES",
     "leilao": "Leilão de Eletrônicos"
    },
@@ -39938,7 +40059,7 @@
     "Confirme nas condições do leilão se aceita pessoa física"
    ],
    "detalhes": {
-    "lances": 0,
+    "lances": 1,
     "leiloeiro": "MANRUBIA LEILÕES",
     "leilao": "Leilão de Eletrônicos"
    },
@@ -39976,7 +40097,7 @@
     "Confirme nas condições do leilão se aceita pessoa física"
    ],
    "detalhes": {
-    "lances": 0,
+    "lances": 1,
     "leiloeiro": "MANRUBIA LEILÕES",
     "leilao": "Leilão de Eletrônicos"
    },
@@ -40318,7 +40439,7 @@
     "Confirme nas condições do leilão se aceita pessoa física"
    ],
    "detalhes": {
-    "lances": 0,
+    "lances": 1,
     "leiloeiro": "MANRUBIA LEILÕES",
     "leilao": "Leilão de Eletrônicos"
    },
@@ -64148,7 +64269,7 @@
    "id": "palacio-1606633",
    "titulo": "PURIFICADOR COLORMAQ PREM CPUHFB BR 110V 1...",
    "categoria": "Eletrônicos e eletrodomésticos",
-   "lance_atual": 50.0,
+   "lance_atual": 100.0,
    "encerramento": "2026-12-07 10:00",
    "cidade": "Juatuba",
    "uf": "MG",
@@ -64171,21 +64292,26 @@
     {
      "data": "2026-12-05",
      "preco": 50.0
+    },
+    {
+     "data": "2026-12-05",
+     "preco": 100.0
     }
    ],
-   "preco_anterior": null,
-   "variacao": null,
-   "variacao_pct": null,
-   "variacao_em": null,
+   "preco_anterior": 50.0,
+   "variacao": 50.0,
+   "variacao_pct": 100.0,
+   "variacao_em": "2026-12-05",
+   "variacao_total_pct": 100.0,
    "baixou_preco": false,
-   "subiu_preco": false
+   "subiu_preco": true
   },
   {
    "fonte": "Palácio dos Leilões",
    "id": "palacio-1605591",
    "titulo": "- 1 CAIXA DE SOM AMPLIFICADA PHILCO EXTREME P...",
    "categoria": "Eletrônicos e eletrodomésticos",
-   "lance_atual": 600.0,
+   "lance_atual": 750.0,
    "encerramento": "2026-12-07 10:00",
    "cidade": "Juatuba",
    "uf": "MG",
@@ -64216,13 +64342,17 @@
     {
      "data": "2026-12-05",
      "preco": 600.0
+    },
+    {
+     "data": "2026-12-05",
+     "preco": 750.0
     }
    ],
-   "preco_anterior": 500.0,
-   "variacao": 100.0,
-   "variacao_pct": 20.0,
+   "preco_anterior": 600.0,
+   "variacao": 150.0,
+   "variacao_pct": 25.0,
    "variacao_em": "2026-12-05",
-   "variacao_total_pct": 200.0,
+   "variacao_total_pct": 275.0,
    "baixou_preco": false,
    "subiu_preco": true
   },
@@ -64377,7 +64507,7 @@
    "id": "palacio-1605626",
    "titulo": "TABLET KIDS PC- ( LIGANDO, DEMAIS FUNCIONA...",
    "categoria": "Eletrônicos e eletrodomésticos",
-   "lance_atual": 400.0,
+   "lance_atual": 550.0,
    "encerramento": "2026-12-07 10:00",
    "cidade": "Juatuba",
    "uf": "MG",
@@ -64408,13 +64538,17 @@
     {
      "data": "2026-12-05",
      "preco": 400.0
+    },
+    {
+     "data": "2026-12-05",
+     "preco": 550.0
     }
    ],
-   "preco_anterior": 350.0,
-   "variacao": 50.0,
-   "variacao_pct": 14.3,
+   "preco_anterior": 400.0,
+   "variacao": 150.0,
+   "variacao_pct": 37.5,
    "variacao_em": "2026-12-05",
-   "variacao_total_pct": 100.0,
+   "variacao_total_pct": 175.0,
    "baixou_preco": false,
    "subiu_preco": true
   },
@@ -64423,7 +64557,7 @@
    "id": "palacio-1605629",
    "titulo": "MONITOR PORTABLE TRI-SCREEN 16 INCH (P...",
    "categoria": "Eletrônicos e eletrodomésticos",
-   "lance_atual": 150.0,
+   "lance_atual": 400.0,
    "encerramento": "2026-12-07 10:00",
    "cidade": "Juatuba",
    "uf": "MG",
@@ -64446,21 +64580,26 @@
     {
      "data": "2026-12-05",
      "preco": 150.0
+    },
+    {
+     "data": "2026-12-05",
+     "preco": 400.0
     }
    ],
-   "preco_anterior": null,
-   "variacao": null,
-   "variacao_pct": null,
-   "variacao_em": null,
+   "preco_anterior": 150.0,
+   "variacao": 250.0,
+   "variacao_pct": 166.7,
+   "variacao_em": "2026-12-05",
+   "variacao_total_pct": 166.7,
    "baixou_preco": false,
-   "subiu_preco": false
+   "subiu_preco": true
   },
   {
    "fonte": "Palácio dos Leilões",
    "id": "palacio-1605338",
    "titulo": "- 1 CAIXA DE SOM AIWA BOOMBOX PLUS COM BLUETO...",
    "categoria": "Eletrônicos e eletrodomésticos",
-   "lance_atual": 650.0,
+   "lance_atual": 800.0,
    "encerramento": "2026-12-07 10:00",
    "cidade": "Juatuba",
    "uf": "MG",
@@ -64495,13 +64634,17 @@
     {
      "data": "2026-12-05",
      "preco": 650.0
+    },
+    {
+     "data": "2026-12-05",
+     "preco": 800.0
     }
    ],
-   "preco_anterior": 600.0,
-   "variacao": 50.0,
-   "variacao_pct": 8.3,
+   "preco_anterior": 650.0,
+   "variacao": 150.0,
+   "variacao_pct": 23.1,
    "variacao_em": "2026-12-05",
-   "variacao_total_pct": 1200.0,
+   "variacao_total_pct": 1500.0,
    "baixou_preco": false,
    "subiu_preco": true
   },
@@ -64510,7 +64653,7 @@
    "id": "palacio-1606201",
    "titulo": "- 2 SMART TVS EFL WHALE TV, 32 POLEGADAS, HD ...",
    "categoria": "Eletrônicos e eletrodomésticos",
-   "lance_atual": 700.0,
+   "lance_atual": 950.0,
    "encerramento": "2026-12-07 10:00",
    "cidade": "Juatuba",
    "uf": "MG",
@@ -64537,13 +64680,17 @@
     {
      "data": "2026-12-05",
      "preco": 700.0
+    },
+    {
+     "data": "2026-12-05",
+     "preco": 950.0
     }
    ],
-   "preco_anterior": 450.0,
+   "preco_anterior": 700.0,
    "variacao": 250.0,
-   "variacao_pct": 55.6,
+   "variacao_pct": 35.7,
    "variacao_em": "2026-12-05",
-   "variacao_total_pct": 55.6,
+   "variacao_total_pct": 111.1,
    "baixou_preco": false,
    "subiu_preco": true
   },
@@ -64552,7 +64699,7 @@
    "id": "palacio-1604893",
    "titulo": "- 1 LAVADORA DE ALTA PRESSÃO WAP OUSADA WL 26...",
    "categoria": "Eletrônicos e eletrodomésticos",
-   "lance_atual": 450.0,
+   "lance_atual": 500.0,
    "encerramento": "2026-12-07 10:00",
    "cidade": "Juatuba",
    "uf": "MG",
@@ -64587,13 +64734,17 @@
     {
      "data": "2026-12-05",
      "preco": 450.0
+    },
+    {
+     "data": "2026-12-05",
+     "preco": 500.0
     }
    ],
-   "preco_anterior": 350.0,
-   "variacao": 100.0,
-   "variacao_pct": 28.6,
+   "preco_anterior": 450.0,
+   "variacao": 50.0,
+   "variacao_pct": 11.1,
    "variacao_em": "2026-12-05",
-   "variacao_total_pct": 125.0,
+   "variacao_total_pct": 150.0,
    "baixou_preco": false,
    "subiu_preco": true
   },
@@ -64744,7 +64895,7 @@
    "id": "palacio-1606199",
    "titulo": "MONITORES PORTÁTEIS UPERFECT , 15.6 POLEGA...",
    "categoria": "Eletrônicos e eletrodomésticos",
-   "lance_atual": 250.0,
+   "lance_atual": 400.0,
    "encerramento": "2026-12-07 10:00",
    "cidade": "Juatuba",
    "uf": "MG",
@@ -64771,13 +64922,17 @@
     {
      "data": "2026-12-05",
      "preco": 250.0
+    },
+    {
+     "data": "2026-12-05",
+     "preco": 400.0
     }
    ],
-   "preco_anterior": 150.0,
-   "variacao": 100.0,
-   "variacao_pct": 66.7,
+   "preco_anterior": 250.0,
+   "variacao": 150.0,
+   "variacao_pct": 60.0,
    "variacao_em": "2026-12-05",
-   "variacao_total_pct": 66.7,
+   "variacao_total_pct": 166.7,
    "baixou_preco": false,
    "subiu_preco": true
   },
@@ -64828,7 +64983,7 @@
    "id": "palacio-1606604",
    "titulo": "PURIFICADOR DE AGUA CPB34AF REFRIG PLACA C...",
    "categoria": "Eletrônicos e eletrodomésticos",
-   "lance_atual": 100.0,
+   "lance_atual": 350.0,
    "encerramento": "2026-12-07 10:00",
    "cidade": "Juatuba",
    "uf": "MG",
@@ -64851,21 +65006,26 @@
     {
      "data": "2026-12-05",
      "preco": 100.0
+    },
+    {
+     "data": "2026-12-05",
+     "preco": 350.0
     }
    ],
-   "preco_anterior": null,
-   "variacao": null,
-   "variacao_pct": null,
-   "variacao_em": null,
+   "preco_anterior": 100.0,
+   "variacao": 250.0,
+   "variacao_pct": 250.0,
+   "variacao_em": "2026-12-05",
+   "variacao_total_pct": 250.0,
    "baixou_preco": false,
-   "subiu_preco": false
+   "subiu_preco": true
   },
   {
    "fonte": "Palácio dos Leilões",
    "id": "palacio-1605633",
    "titulo": "NOTEBOOK POSITIVO MOTION Q232B 1- NOTEBOO...",
    "categoria": "Eletrônicos e eletrodomésticos",
-   "lance_atual": 50.0,
+   "lance_atual": 100.0,
    "encerramento": "2026-12-07 10:00",
    "cidade": "Juatuba",
    "uf": "MG",
@@ -64888,21 +65048,26 @@
     {
      "data": "2026-12-04",
      "preco": 50.0
+    },
+    {
+     "data": "2026-12-05",
+     "preco": 100.0
     }
    ],
-   "preco_anterior": null,
-   "variacao": null,
-   "variacao_pct": null,
-   "variacao_em": null,
+   "preco_anterior": 50.0,
+   "variacao": 50.0,
+   "variacao_pct": 100.0,
+   "variacao_em": "2026-12-05",
+   "variacao_total_pct": 100.0,
    "baixou_preco": false,
-   "subiu_preco": false
+   "subiu_preco": true
   },
   {
    "fonte": "Palácio dos Leilões",
    "id": "palacio-1604887",
    "titulo": "- 1 LAVADORA DE ALTA PRESSÃO WAP OUSADA WL 26...",
    "categoria": "Eletrônicos e eletrodomésticos",
-   "lance_atual": 450.0,
+   "lance_atual": 500.0,
    "encerramento": "2026-12-07 10:00",
    "cidade": "Juatuba",
    "uf": "MG",
@@ -64933,13 +65098,17 @@
     {
      "data": "2026-12-05",
      "preco": 450.0
+    },
+    {
+     "data": "2026-12-05",
+     "preco": 500.0
     }
    ],
-   "preco_anterior": 350.0,
-   "variacao": 100.0,
-   "variacao_pct": 28.6,
+   "preco_anterior": 450.0,
+   "variacao": 50.0,
+   "variacao_pct": 11.1,
    "variacao_em": "2026-12-05",
-   "variacao_total_pct": 50.0,
+   "variacao_total_pct": 66.7,
    "baixou_preco": false,
    "subiu_preco": true
   },
@@ -64948,7 +65117,7 @@
    "id": "palacio-1606207",
    "titulo": "MONITORES PORTÁTEIS UPERFECT , 15.6 POLEGA...",
    "categoria": "Eletrônicos e eletrodomésticos",
-   "lance_atual": 250.0,
+   "lance_atual": 300.0,
    "encerramento": "2026-12-07 10:00",
    "cidade": "Juatuba",
    "uf": "MG",
@@ -64975,13 +65144,17 @@
     {
      "data": "2026-12-05",
      "preco": 250.0
+    },
+    {
+     "data": "2026-12-05",
+     "preco": 300.0
     }
    ],
-   "preco_anterior": 50.0,
-   "variacao": 200.0,
-   "variacao_pct": 400.0,
+   "preco_anterior": 250.0,
+   "variacao": 50.0,
+   "variacao_pct": 20.0,
    "variacao_em": "2026-12-05",
-   "variacao_total_pct": 400.0,
+   "variacao_total_pct": 500.0,
    "baixou_preco": false,
    "subiu_preco": true
   },
@@ -64990,7 +65163,7 @@
    "id": "palacio-1606220",
    "titulo": "- 2 MONITORES UPERFECT IPS 1920*1080 16:9 PO...",
    "categoria": "Eletrônicos e eletrodomésticos",
-   "lance_atual": 200.0,
+   "lance_atual": 350.0,
    "encerramento": "2026-12-07 10:00",
    "cidade": "Juatuba",
    "uf": "MG",
@@ -65017,13 +65190,17 @@
     {
      "data": "2026-12-05",
      "preco": 200.0
+    },
+    {
+     "data": "2026-12-05",
+     "preco": 350.0
     }
    ],
-   "preco_anterior": 150.0,
-   "variacao": 50.0,
-   "variacao_pct": 33.3,
+   "preco_anterior": 200.0,
+   "variacao": 150.0,
+   "variacao_pct": 75.0,
    "variacao_em": "2026-12-05",
-   "variacao_total_pct": 33.3,
+   "variacao_total_pct": 133.3,
    "baixou_preco": false,
    "subiu_preco": true
   },
@@ -65078,7 +65255,7 @@
    "id": "palacio-1605208",
    "titulo": "- 1 LAVADORA DE ALTA PRESSÃO ELECTROLUX EXPER...",
    "categoria": "Eletrônicos e eletrodomésticos",
-   "lance_atual": 200.0,
+   "lance_atual": 250.0,
    "encerramento": "2026-12-07 10:00",
    "cidade": "Juatuba",
    "uf": "MG",
@@ -65105,13 +65282,17 @@
     {
      "data": "2026-12-04",
      "preco": 200.0
+    },
+    {
+     "data": "2026-12-05",
+     "preco": 250.0
     }
    ],
-   "preco_anterior": 150.0,
+   "preco_anterior": 200.0,
    "variacao": 50.0,
-   "variacao_pct": 33.3,
-   "variacao_em": "2026-12-04",
-   "variacao_total_pct": 33.3,
+   "variacao_pct": 25.0,
+   "variacao_em": "2026-12-05",
+   "variacao_total_pct": 66.7,
    "baixou_preco": false,
    "subiu_preco": true
   },
@@ -65120,7 +65301,7 @@
    "id": "palacio-1606226",
    "titulo": "- 1 PORTABLE MONITOR 1920*1080 MINI HDMI PORT...",
    "categoria": "Eletrônicos e eletrodomésticos",
-   "lance_atual": 300.0,
+   "lance_atual": 350.0,
    "encerramento": "2026-12-07 10:00",
    "cidade": "Juatuba",
    "uf": "MG",
@@ -65147,13 +65328,17 @@
     {
      "data": "2026-12-05",
      "preco": 300.0
+    },
+    {
+     "data": "2026-12-05",
+     "preco": 350.0
     }
    ],
-   "preco_anterior": 50.0,
-   "variacao": 250.0,
-   "variacao_pct": 500.0,
+   "preco_anterior": 300.0,
+   "variacao": 50.0,
+   "variacao_pct": 16.7,
    "variacao_em": "2026-12-05",
-   "variacao_total_pct": 500.0,
+   "variacao_total_pct": 600.0,
    "baixou_preco": false,
    "subiu_preco": true
   },
@@ -65162,7 +65347,7 @@
    "id": "palacio-1605209",
    "titulo": "- 1 ALTO-FALANTE EROS HAMMER 4.0K; - 1 ALTO-F...",
    "categoria": "Eletrônicos e eletrodomésticos",
-   "lance_atual": 500.0,
+   "lance_atual": 600.0,
    "encerramento": "2026-12-07 10:00",
    "cidade": "Juatuba",
    "uf": "MG",
@@ -65193,13 +65378,17 @@
     {
      "data": "2026-12-05",
      "preco": 500.0
+    },
+    {
+     "data": "2026-12-05",
+     "preco": 600.0
     }
    ],
-   "preco_anterior": 450.0,
-   "variacao": 50.0,
-   "variacao_pct": 11.1,
+   "preco_anterior": 500.0,
+   "variacao": 100.0,
+   "variacao_pct": 20.0,
    "variacao_em": "2026-12-05",
-   "variacao_total_pct": 25.0,
+   "variacao_total_pct": 50.0,
    "baixou_preco": false,
    "subiu_preco": true
   },
@@ -65245,7 +65434,7 @@
    "id": "palacio-1606606",
    "titulo": "1 - AR CONDICIONADO JANELA SPRINGER MIDEA 750...",
    "categoria": "Eletrônicos e eletrodomésticos",
-   "lance_atual": 100.0,
+   "lance_atual": 200.0,
    "encerramento": "2026-12-07 10:00",
    "cidade": "Juatuba",
    "uf": "MG",
@@ -65268,14 +65457,19 @@
     {
      "data": "2026-12-05",
      "preco": 100.0
+    },
+    {
+     "data": "2026-12-05",
+     "preco": 200.0
     }
    ],
-   "preco_anterior": null,
-   "variacao": null,
-   "variacao_pct": null,
-   "variacao_em": null,
+   "preco_anterior": 100.0,
+   "variacao": 100.0,
+   "variacao_pct": 100.0,
+   "variacao_em": "2026-12-05",
+   "variacao_total_pct": 100.0,
    "baixou_preco": false,
-   "subiu_preco": false
+   "subiu_preco": true
   },
   {
    "fonte": "Palácio dos Leilões",
@@ -65319,7 +65513,7 @@
    "id": "palacio-1606608",
    "titulo": "FOGAO 4Q 1C FC4IB BR BIVOLT 1- COOKTOP CON...",
    "categoria": "Eletrônicos e eletrodomésticos",
-   "lance_atual": 150.0,
+   "lance_atual": 250.0,
    "encerramento": "2026-12-07 10:00",
    "cidade": "Juatuba",
    "uf": "MG",
@@ -65342,21 +65536,26 @@
     {
      "data": "2026-12-05",
      "preco": 150.0
+    },
+    {
+     "data": "2026-12-05",
+     "preco": 250.0
     }
    ],
-   "preco_anterior": null,
-   "variacao": null,
-   "variacao_pct": null,
-   "variacao_em": null,
+   "preco_anterior": 150.0,
+   "variacao": 100.0,
+   "variacao_pct": 66.7,
+   "variacao_em": "2026-12-05",
+   "variacao_total_pct": 66.7,
    "baixou_preco": false,
-   "subiu_preco": false
+   "subiu_preco": true
   },
   {
    "fonte": "Palácio dos Leilões",
    "id": "palacio-1605635",
    "titulo": "SMARTPHONE MOTOROLA MOTO G06, 128GB, 4GB R...",
    "categoria": "Eletrônicos e eletrodomésticos",
-   "lance_atual": 350.0,
+   "lance_atual": 450.0,
    "encerramento": "2026-12-07 10:00",
    "cidade": "Juatuba",
    "uf": "MG",
@@ -65387,13 +65586,17 @@
     {
      "data": "2026-12-05",
      "preco": 350.0
+    },
+    {
+     "data": "2026-12-05",
+     "preco": 450.0
     }
    ],
-   "preco_anterior": 300.0,
-   "variacao": 50.0,
-   "variacao_pct": 16.7,
+   "preco_anterior": 350.0,
+   "variacao": 100.0,
+   "variacao_pct": 28.6,
    "variacao_em": "2026-12-05",
-   "variacao_total_pct": 250.0,
+   "variacao_total_pct": 350.0,
    "baixou_preco": false,
    "subiu_preco": true
   },
@@ -65402,7 +65605,7 @@
    "id": "palacio-1606231",
    "titulo": "- 1 MONITOR AOC LCD, MODELO 25G4S/P/57, ALIME...",
    "categoria": "Eletrônicos e eletrodomésticos",
-   "lance_atual": 250.0,
+   "lance_atual": 350.0,
    "encerramento": "2026-12-07 10:00",
    "cidade": "Juatuba",
    "uf": "MG",
@@ -65425,21 +65628,26 @@
     {
      "data": "2026-12-05",
      "preco": 250.0
+    },
+    {
+     "data": "2026-12-05",
+     "preco": 350.0
     }
    ],
-   "preco_anterior": null,
-   "variacao": null,
-   "variacao_pct": null,
-   "variacao_em": null,
+   "preco_anterior": 250.0,
+   "variacao": 100.0,
+   "variacao_pct": 40.0,
+   "variacao_em": "2026-12-05",
+   "variacao_total_pct": 40.0,
    "baixou_preco": false,
-   "subiu_preco": false
+   "subiu_preco": true
   },
   {
    "fonte": "Palácio dos Leilões",
    "id": "palacio-1606227",
    "titulo": "- 3 MONITORES PORTÁTEIS COM TELA IPS DE 15,6 ...",
    "categoria": "Eletrônicos e eletrodomésticos",
-   "lance_atual": 165.0,
+   "lance_atual": 215.0,
    "encerramento": "2026-12-07 10:00",
    "cidade": "Juatuba",
    "uf": "MG",
@@ -65462,21 +65670,26 @@
     {
      "data": "2026-12-05",
      "preco": 165.0
+    },
+    {
+     "data": "2026-12-05",
+     "preco": 215.0
     }
    ],
-   "preco_anterior": null,
-   "variacao": null,
-   "variacao_pct": null,
-   "variacao_em": null,
+   "preco_anterior": 165.0,
+   "variacao": 50.0,
+   "variacao_pct": 30.3,
+   "variacao_em": "2026-12-05",
+   "variacao_total_pct": 30.3,
    "baixou_preco": false,
-   "subiu_preco": false
+   "subiu_preco": true
   },
   {
    "fonte": "Palácio dos Leilões",
    "id": "palacio-1606213",
    "titulo": "- 1 MONITOR PORTÁTIL UPERFECT 240 HZ. - 1 POR...",
    "categoria": "Eletrônicos e eletrodomésticos",
-   "lance_atual": 100.0,
+   "lance_atual": 250.0,
    "encerramento": "2026-12-07 10:00",
    "cidade": "Juatuba",
    "uf": "MG",
@@ -65499,21 +65712,26 @@
     {
      "data": "2026-12-05",
      "preco": 100.0
+    },
+    {
+     "data": "2026-12-05",
+     "preco": 250.0
     }
    ],
-   "preco_anterior": null,
-   "variacao": null,
-   "variacao_pct": null,
-   "variacao_em": null,
+   "preco_anterior": 100.0,
+   "variacao": 150.0,
+   "variacao_pct": 150.0,
+   "variacao_em": "2026-12-05",
+   "variacao_total_pct": 150.0,
    "baixou_preco": false,
-   "subiu_preco": false
+   "subiu_preco": true
   },
   {
    "fonte": "Palácio dos Leilões",
    "id": "palacio-1605576",
    "titulo": "- 1 LAVADORA DE ALTA PRESSÃO WAP WL 1820, 140...",
    "categoria": "Eletrônicos e eletrodomésticos",
-   "lance_atual": 200.0,
+   "lance_atual": 250.0,
    "encerramento": "2026-12-07 10:00",
    "cidade": "Juatuba",
    "uf": "MG",
@@ -65544,13 +65762,17 @@
     {
      "data": "2026-12-05",
      "preco": 200.0
+    },
+    {
+     "data": "2026-12-05",
+     "preco": 250.0
     }
    ],
-   "preco_anterior": 150.0,
+   "preco_anterior": 200.0,
    "variacao": 50.0,
-   "variacao_pct": 33.3,
+   "variacao_pct": 25.0,
    "variacao_em": "2026-12-05",
-   "variacao_total_pct": 300.0,
+   "variacao_total_pct": 400.0,
    "baixou_preco": false,
    "subiu_preco": true
   },
@@ -65559,7 +65781,7 @@
    "id": "palacio-1606330",
    "titulo": "1 - SMART TV TCL 50 POLEGADAS QLED 4K P7L WIF...",
    "categoria": "Eletrônicos e eletrodomésticos",
-   "lance_atual": 1000.0,
+   "lance_atual": 1050.0,
    "encerramento": "2026-12-07 10:00",
    "cidade": "Juatuba",
    "uf": "MG",
@@ -65586,13 +65808,17 @@
     {
      "data": "2026-12-05",
      "preco": 1000.0
+    },
+    {
+     "data": "2026-12-05",
+     "preco": 1050.0
     }
    ],
-   "preco_anterior": 250.0,
-   "variacao": 750.0,
-   "variacao_pct": 300.0,
+   "preco_anterior": 1000.0,
+   "variacao": 50.0,
+   "variacao_pct": 5.0,
    "variacao_em": "2026-12-05",
-   "variacao_total_pct": 300.0,
+   "variacao_total_pct": 320.0,
    "baixou_preco": false,
    "subiu_preco": true
   },
@@ -65638,7 +65864,7 @@
    "id": "palacio-1606607",
    "titulo": "COIFA 90CM LIVA INOX MECANICA INOX NA 1- C...",
    "categoria": "Eletrônicos e eletrodomésticos",
-   "lance_atual": 50.0,
+   "lance_atual": 200.0,
    "encerramento": "2026-12-07 10:00",
    "cidade": "Juatuba",
    "uf": "MG",
@@ -65661,14 +65887,19 @@
     {
      "data": "2026-12-05",
      "preco": 50.0
+    },
+    {
+     "data": "2026-12-05",
+     "preco": 200.0
     }
    ],
-   "preco_anterior": null,
-   "variacao": null,
-   "variacao_pct": null,
-   "variacao_em": null,
+   "preco_anterior": 50.0,
+   "variacao": 150.0,
+   "variacao_pct": 300.0,
+   "variacao_em": "2026-12-05",
+   "variacao_total_pct": 300.0,
    "baixou_preco": false,
-   "subiu_preco": false
+   "subiu_preco": true
   },
   {
    "fonte": "Palácio dos Leilões",
@@ -65884,7 +66115,7 @@
    "id": "palacio-1605571",
    "titulo": "- 1 LAVADORA DE ALTA PRESSÃO PHILCO PLP2300, ...",
    "categoria": "Eletrônicos e eletrodomésticos",
-   "lance_atual": 100.0,
+   "lance_atual": 200.0,
    "encerramento": "2026-12-07 10:00",
    "cidade": "Juatuba",
    "uf": "MG",
@@ -65907,14 +66138,19 @@
     {
      "data": "2026-12-04",
      "preco": 100.0
+    },
+    {
+     "data": "2026-12-05",
+     "preco": 200.0
     }
    ],
-   "preco_anterior": null,
-   "variacao": null,
-   "variacao_pct": null,
-   "variacao_em": null,
+   "preco_anterior": 100.0,
+   "variacao": 100.0,
+   "variacao_pct": 100.0,
+   "variacao_em": "2026-12-05",
+   "variacao_total_pct": 100.0,
    "baixou_preco": false,
-   "subiu_preco": false
+   "subiu_preco": true
   },
   {
    "fonte": "Palácio dos Leilões",
@@ -65958,7 +66194,7 @@
    "id": "palacio-1605830",
    "titulo": "- SMART TV TCL 50 POLEGADAS 4K PREMIUM QLED C...",
    "categoria": "Eletrônicos e eletrodomésticos",
-   "lance_atual": 1050.0,
+   "lance_atual": 1200.0,
    "encerramento": "2026-12-07 10:00",
    "cidade": "Juatuba",
    "uf": "MG",
@@ -65989,13 +66225,17 @@
     {
      "data": "2026-12-05",
      "preco": 1050.0
+    },
+    {
+     "data": "2026-12-05",
+     "preco": 1200.0
     }
    ],
-   "preco_anterior": 850.0,
-   "variacao": 200.0,
-   "variacao_pct": 23.5,
+   "preco_anterior": 1050.0,
+   "variacao": 150.0,
+   "variacao_pct": 14.3,
    "variacao_em": "2026-12-05",
-   "variacao_total_pct": 31.2,
+   "variacao_total_pct": 50.0,
    "baixou_preco": false,
    "subiu_preco": true
   },
@@ -66115,7 +66355,7 @@
    "id": "palacio-1605829",
    "titulo": "- 1 AMPLIFICADOR TARAMPS MD 8000.1, 1 OHM; - ...",
    "categoria": "Eletrônicos e eletrodomésticos",
-   "lance_atual": 450.0,
+   "lance_atual": 500.0,
    "encerramento": "2026-12-07 10:00",
    "cidade": "Juatuba",
    "uf": "MG",
@@ -66142,13 +66382,17 @@
     {
      "data": "2026-12-04",
      "preco": 450.0
+    },
+    {
+     "data": "2026-12-05",
+     "preco": 500.0
     }
    ],
-   "preco_anterior": 250.0,
-   "variacao": 200.0,
-   "variacao_pct": 80.0,
-   "variacao_em": "2026-12-04",
-   "variacao_total_pct": 80.0,
+   "preco_anterior": 450.0,
+   "variacao": 50.0,
+   "variacao_pct": 11.1,
+   "variacao_em": "2026-12-05",
+   "variacao_total_pct": 100.0,
    "baixou_preco": false,
    "subiu_preco": true
   },
@@ -66199,7 +66443,7 @@
    "id": "palacio-1605827",
    "titulo": "- 1 FORNO ELÉTRICO DE EMBUTIR PHILCO, CAPACID...",
    "categoria": "Eletrônicos e eletrodomésticos",
-   "lance_atual": 200.0,
+   "lance_atual": 300.0,
    "encerramento": "2026-12-07 10:00",
    "cidade": "Juatuba",
    "uf": "MG",
@@ -66226,13 +66470,17 @@
     {
      "data": "2026-12-04",
      "preco": 200.0
+    },
+    {
+     "data": "2026-12-05",
+     "preco": 300.0
     }
    ],
-   "preco_anterior": 100.0,
+   "preco_anterior": 200.0,
    "variacao": 100.0,
-   "variacao_pct": 100.0,
-   "variacao_em": "2026-12-04",
-   "variacao_total_pct": 100.0,
+   "variacao_pct": 50.0,
+   "variacao_em": "2026-12-05",
+   "variacao_total_pct": 200.0,
    "baixou_preco": false,
    "subiu_preco": true
   },
@@ -66287,7 +66535,7 @@
    "id": "palacio-1605822",
    "titulo": "- 1 FORNO ELÉTRICO ELECTROLUX OE8EA, 220 V, 2...",
    "categoria": "Eletrônicos e eletrodomésticos",
-   "lance_atual": 250.0,
+   "lance_atual": 350.0,
    "encerramento": "2026-12-07 10:00",
    "cidade": "Juatuba",
    "uf": "MG",
@@ -66314,13 +66562,17 @@
     {
      "data": "2026-12-04",
      "preco": 250.0
+    },
+    {
+     "data": "2026-12-05",
+     "preco": 350.0
     }
    ],
-   "preco_anterior": 200.0,
-   "variacao": 50.0,
-   "variacao_pct": 25.0,
-   "variacao_em": "2026-12-04",
-   "variacao_total_pct": 25.0,
+   "preco_anterior": 250.0,
+   "variacao": 100.0,
+   "variacao_pct": 40.0,
+   "variacao_em": "2026-12-05",
+   "variacao_total_pct": 75.0,
    "baixou_preco": false,
    "subiu_preco": true
   },
@@ -66375,7 +66627,7 @@
    "id": "palacio-1606328",
    "titulo": "- 1 SMART TV AIWA 50 POLEGADAS COM ANDROID TV...",
    "categoria": "Eletrônicos e eletrodomésticos",
-   "lance_atual": 450.0,
+   "lance_atual": 800.0,
    "encerramento": "2026-12-07 10:00",
    "cidade": "Juatuba",
    "uf": "MG",
@@ -66402,13 +66654,17 @@
     {
      "data": "2026-12-05",
      "preco": 450.0
+    },
+    {
+     "data": "2026-12-05",
+     "preco": 800.0
     }
    ],
-   "preco_anterior": 300.0,
-   "variacao": 150.0,
-   "variacao_pct": 50.0,
+   "preco_anterior": 450.0,
+   "variacao": 350.0,
+   "variacao_pct": 77.8,
    "variacao_em": "2026-12-05",
-   "variacao_total_pct": 50.0,
+   "variacao_total_pct": 166.7,
    "baixou_preco": false,
    "subiu_preco": true
   },
@@ -66417,7 +66673,7 @@
    "id": "palacio-1605841",
    "titulo": "- 1 MÓDULO AMPLIFICADOR TARAMPS TS 1200X4, 12...",
    "categoria": "Eletrônicos e eletrodomésticos",
-   "lance_atual": 200.0,
+   "lance_atual": 300.0,
    "encerramento": "2026-12-07 10:00",
    "cidade": "Juatuba",
    "uf": "MG",
@@ -66440,14 +66696,19 @@
     {
      "data": "2026-12-04",
      "preco": 200.0
+    },
+    {
+     "data": "2026-12-05",
+     "preco": 300.0
     }
    ],
-   "preco_anterior": null,
-   "variacao": null,
-   "variacao_pct": null,
-   "variacao_em": null,
+   "preco_anterior": 200.0,
+   "variacao": 100.0,
+   "variacao_pct": 50.0,
+   "variacao_em": "2026-12-05",
+   "variacao_total_pct": 50.0,
    "baixou_preco": false,
-   "subiu_preco": false
+   "subiu_preco": true
   },
   {
    "fonte": "Palácio dos Leilões",
@@ -66496,7 +66757,7 @@
    "id": "palacio-1606357",
    "titulo": "SMARTPHONE MOTOROLA EEDGE 60 XT2505-3- (LI...",
    "categoria": "Eletrônicos e eletrodomésticos",
-   "lance_atual": 850.0,
+   "lance_atual": 1050.0,
    "encerramento": "2026-12-07 10:00",
    "cidade": "Juatuba",
    "uf": "MG",
@@ -66523,13 +66784,17 @@
     {
      "data": "2026-12-05",
      "preco": 850.0
+    },
+    {
+     "data": "2026-12-05",
+     "preco": 1050.0
     }
    ],
-   "preco_anterior": 100.0,
-   "variacao": 750.0,
-   "variacao_pct": 750.0,
+   "preco_anterior": 850.0,
+   "variacao": 200.0,
+   "variacao_pct": 23.5,
    "variacao_em": "2026-12-05",
-   "variacao_total_pct": 750.0,
+   "variacao_total_pct": 950.0,
    "baixou_preco": false,
    "subiu_preco": true
   },
@@ -66538,7 +66803,7 @@
    "id": "palacio-1605832",
    "titulo": "- 1 LAVADORA DE ALTA PRESSÃO WAP ATACAMA SMAR...",
    "categoria": "Eletrônicos e eletrodomésticos",
-   "lance_atual": 400.0,
+   "lance_atual": 500.0,
    "encerramento": "2026-12-07 10:00",
    "cidade": "Juatuba",
    "uf": "MG",
@@ -66565,13 +66830,17 @@
     {
      "data": "2026-12-04",
      "preco": 400.0
+    },
+    {
+     "data": "2026-12-05",
+     "preco": 500.0
     }
    ],
-   "preco_anterior": 50.0,
-   "variacao": 350.0,
-   "variacao_pct": 700.0,
-   "variacao_em": "2026-12-04",
-   "variacao_total_pct": 700.0,
+   "preco_anterior": 400.0,
+   "variacao": 100.0,
+   "variacao_pct": 25.0,
+   "variacao_em": "2026-12-05",
+   "variacao_total_pct": 900.0,
    "baixou_preco": false,
    "subiu_preco": true
   },
@@ -66580,7 +66849,7 @@
    "id": "palacio-1606333",
    "titulo": "LAVADORA DE ALTA PRESSAO WAP WL 1800 1400W...",
    "categoria": "Eletrônicos e eletrodomésticos",
-   "lance_atual": 450.0,
+   "lance_atual": 500.0,
    "encerramento": "2026-12-07 10:00",
    "cidade": "Juatuba",
    "uf": "MG",
@@ -66603,21 +66872,26 @@
     {
      "data": "2026-12-04",
      "preco": 450.0
+    },
+    {
+     "data": "2026-12-05",
+     "preco": 500.0
     }
    ],
-   "preco_anterior": null,
-   "variacao": null,
-   "variacao_pct": null,
-   "variacao_em": null,
+   "preco_anterior": 450.0,
+   "variacao": 50.0,
+   "variacao_pct": 11.1,
+   "variacao_em": "2026-12-05",
+   "variacao_total_pct": 11.1,
    "baixou_preco": false,
-   "subiu_preco": false
+   "subiu_preco": true
   },
   {
    "fonte": "Palácio dos Leilões",
    "id": "palacio-1606329",
    "titulo": "MONITOR FMAXX, MODELO FT24, LED FULL HD DE...",
    "categoria": "Eletrônicos e eletrodomésticos",
-   "lance_atual": 100.0,
+   "lance_atual": 150.0,
    "encerramento": "2026-12-07 10:00",
    "cidade": "Juatuba",
    "uf": "MG",
@@ -66640,21 +66914,26 @@
     {
      "data": "2026-12-05",
      "preco": 100.0
+    },
+    {
+     "data": "2026-12-05",
+     "preco": 150.0
     }
    ],
-   "preco_anterior": null,
-   "variacao": null,
-   "variacao_pct": null,
-   "variacao_em": null,
+   "preco_anterior": 100.0,
+   "variacao": 50.0,
+   "variacao_pct": 50.0,
+   "variacao_em": "2026-12-05",
+   "variacao_total_pct": 50.0,
    "baixou_preco": false,
-   "subiu_preco": false
+   "subiu_preco": true
   },
   {
    "fonte": "Palácio dos Leilões",
    "id": "palacio-1606352",
    "titulo": "- 1 LAVADORA DE ALTA PRESSÃO WAP WL 4200, 220...",
    "categoria": "Eletrônicos e eletrodomésticos",
-   "lance_atual": 300.0,
+   "lance_atual": 350.0,
    "encerramento": "2026-12-07 10:00",
    "cidade": "Juatuba",
    "uf": "MG",
@@ -66677,21 +66956,26 @@
     {
      "data": "2026-12-04",
      "preco": 300.0
+    },
+    {
+     "data": "2026-12-05",
+     "preco": 350.0
     }
    ],
-   "preco_anterior": null,
-   "variacao": null,
-   "variacao_pct": null,
-   "variacao_em": null,
+   "preco_anterior": 300.0,
+   "variacao": 50.0,
+   "variacao_pct": 16.7,
+   "variacao_em": "2026-12-05",
+   "variacao_total_pct": 16.7,
    "baixou_preco": false,
-   "subiu_preco": false
+   "subiu_preco": true
   },
   {
    "fonte": "Palácio dos Leilões",
    "id": "palacio-1606346",
    "titulo": "- 1 AMPLIFICADOR TARAMPS MD 8000.1; - 1 AMPLI...",
    "categoria": "Eletrônicos e eletrodomésticos",
-   "lance_atual": 250.0,
+   "lance_atual": 300.0,
    "encerramento": "2026-12-07 10:00",
    "cidade": "Juatuba",
    "uf": "MG",
@@ -66718,13 +67002,17 @@
     {
      "data": "2026-12-05",
      "preco": 250.0
+    },
+    {
+     "data": "2026-12-05",
+     "preco": 300.0
     }
    ],
-   "preco_anterior": 100.0,
-   "variacao": 150.0,
-   "variacao_pct": 150.0,
+   "preco_anterior": 250.0,
+   "variacao": 50.0,
+   "variacao_pct": 20.0,
    "variacao_em": "2026-12-05",
-   "variacao_total_pct": 150.0,
+   "variacao_total_pct": 200.0,
    "baixou_preco": false,
    "subiu_preco": true
   },
@@ -66733,7 +67021,7 @@
    "id": "palacio-1606503",
    "titulo": "- 1 SMART TV PHILCO ROKU TV, MODELO TV P50V1K...",
    "categoria": "Eletrônicos e eletrodomésticos",
-   "lance_atual": 500.0,
+   "lance_atual": 750.0,
    "encerramento": "2026-12-07 10:00",
    "cidade": "Juatuba",
    "uf": "MG",
@@ -66760,13 +67048,17 @@
     {
      "data": "2026-12-05",
      "preco": 500.0
+    },
+    {
+     "data": "2026-12-05",
+     "preco": 750.0
     }
    ],
-   "preco_anterior": 150.0,
-   "variacao": 350.0,
-   "variacao_pct": 233.3,
+   "preco_anterior": 500.0,
+   "variacao": 250.0,
+   "variacao_pct": 50.0,
    "variacao_em": "2026-12-05",
-   "variacao_total_pct": 233.3,
+   "variacao_total_pct": 400.0,
    "baixou_preco": false,
    "subiu_preco": true
   },
@@ -67224,7 +67516,7 @@
    "id": "palacio-1605815",
    "titulo": "- SMARTPHONE MOTOROLA EDGE 70 FUSION VERDE, C...",
    "categoria": "Eletrônicos e eletrodomésticos",
-   "lance_atual": 950.0,
+   "lance_atual": 1000.0,
    "encerramento": "2026-12-08 10:00",
    "cidade": "Juatuba",
    "uf": "MG",
@@ -67249,13 +67541,17 @@
     {
      "data": "2026-12-05",
      "preco": 950.0
+    },
+    {
+     "data": "2026-12-05",
+     "preco": 1000.0
     }
    ],
-   "preco_anterior": 850.0,
-   "variacao": 100.0,
-   "variacao_pct": 11.8,
+   "preco_anterior": 950.0,
+   "variacao": 50.0,
+   "variacao_pct": 5.3,
    "variacao_em": "2026-12-05",
-   "variacao_total_pct": 11.8,
+   "variacao_total_pct": 17.6,
    "baixou_preco": false,
    "subiu_preco": true
   },
@@ -67264,7 +67560,7 @@
    "id": "palacio-1603519",
    "titulo": "4UN LAVADORA LIBELL 20,5KG BRANCA VOLTAGEM DI...",
    "categoria": "Eletrônicos e eletrodomésticos",
-   "lance_atual": 400.0,
+   "lance_atual": 550.0,
    "encerramento": "2026-12-08 10:00",
    "cidade": "Juatuba",
    "uf": "MG",
@@ -67303,13 +67599,17 @@
     {
      "data": "2026-12-05",
      "preco": 400.0
+    },
+    {
+     "data": "2026-12-05",
+     "preco": 550.0
     }
    ],
-   "preco_anterior": 300.0,
-   "variacao": 100.0,
-   "variacao_pct": 33.3,
+   "preco_anterior": 400.0,
+   "variacao": 150.0,
+   "variacao_pct": 37.5,
    "variacao_em": "2026-12-05",
-   "variacao_total_pct": 2566.7,
+   "variacao_total_pct": 3566.7,
    "baixou_preco": false,
    "subiu_preco": true
   },
@@ -67372,7 +67672,7 @@
    "id": "palacio-1603525",
    "titulo": "4UN LAVADORA LIBELL 20,5 KG BRANCA VOLTAGEM D...",
    "categoria": "Eletrônicos e eletrodomésticos",
-   "lance_atual": 350.0,
+   "lance_atual": 400.0,
    "encerramento": "2026-12-08 10:00",
    "cidade": "Juatuba",
    "uf": "MG",
@@ -67407,13 +67707,17 @@
     {
      "data": "2026-12-04",
      "preco": 350.0
+    },
+    {
+     "data": "2026-12-05",
+     "preco": 400.0
     }
    ],
-   "preco_anterior": 250.0,
-   "variacao": 100.0,
-   "variacao_pct": 40.0,
-   "variacao_em": "2026-12-04",
-   "variacao_total_pct": 2233.3,
+   "preco_anterior": 350.0,
+   "variacao": 50.0,
+   "variacao_pct": 14.3,
+   "variacao_em": "2026-12-05",
+   "variacao_total_pct": 2566.7,
    "baixou_preco": false,
    "subiu_preco": true
   },
@@ -67522,7 +67826,7 @@
    "id": "palacio-1603516",
    "titulo": "4UN LAVADORA LIBELL 20,5KG BRANCA VOLTAGENS D...",
    "categoria": "Eletrônicos e eletrodomésticos",
-   "lance_atual": 400.0,
+   "lance_atual": 450.0,
    "encerramento": "2026-12-08 10:00",
    "cidade": "Juatuba",
    "uf": "MG",
@@ -67557,13 +67861,17 @@
     {
      "data": "2026-12-04",
      "preco": 400.0
+    },
+    {
+     "data": "2026-12-05",
+     "preco": 450.0
     }
    ],
-   "preco_anterior": 350.0,
+   "preco_anterior": 400.0,
    "variacao": 50.0,
-   "variacao_pct": 14.3,
-   "variacao_em": "2026-12-04",
-   "variacao_total_pct": 700.0,
+   "variacao_pct": 12.5,
+   "variacao_em": "2026-12-05",
+   "variacao_total_pct": 800.0,
    "baixou_preco": false,
    "subiu_preco": true
   },
@@ -67926,7 +68234,7 @@
    "id": "palacio-1603534",
    "titulo": "3UN LAVADORA LIBELL 20,5KG BRANCO VOLTAGENS D...",
    "categoria": "Eletrônicos e eletrodomésticos",
-   "lance_atual": 400.0,
+   "lance_atual": 450.0,
    "encerramento": "2026-12-08 10:00",
    "cidade": "Juatuba",
    "uf": "MG",
@@ -67957,13 +68265,17 @@
     {
      "data": "2026-12-04",
      "preco": 400.0
+    },
+    {
+     "data": "2026-12-05",
+     "preco": 450.0
     }
    ],
-   "preco_anterior": 300.0,
-   "variacao": 100.0,
-   "variacao_pct": 33.3,
-   "variacao_em": "2026-12-04",
-   "variacao_total_pct": 2976.9,
+   "preco_anterior": 400.0,
+   "variacao": 50.0,
+   "variacao_pct": 12.5,
+   "variacao_em": "2026-12-05",
+   "variacao_total_pct": 3361.5,
    "baixou_preco": false,
    "subiu_preco": true
   },
@@ -68834,7 +69146,7 @@
    "id": "palacio-1603990",
    "titulo": "4 LAVADORAS LIBELL COM VOLTAGENS DIFERENTES ...",
    "categoria": "Eletrônicos e eletrodomésticos",
-   "lance_atual": 250.0,
+   "lance_atual": 400.0,
    "encerramento": "2026-12-08 10:00",
    "cidade": "Juatuba",
    "uf": "MG",
@@ -68865,13 +69177,17 @@
     {
      "data": "2026-12-05",
      "preco": 250.0
+    },
+    {
+     "data": "2026-12-05",
+     "preco": 400.0
     }
    ],
-   "preco_anterior": 200.0,
-   "variacao": 50.0,
-   "variacao_pct": 25.0,
+   "preco_anterior": 250.0,
+   "variacao": 150.0,
+   "variacao_pct": 60.0,
    "variacao_em": "2026-12-05",
-   "variacao_total_pct": 150.0,
+   "variacao_total_pct": 300.0,
    "baixou_preco": false,
    "subiu_preco": true
   },
@@ -69234,7 +69550,7 @@
    "id": "palacio-1604870",
    "titulo": "- FOGÃO INDUSTRIAL DE SEIS QUEIMADORES; - FOR...",
    "categoria": "Eletrônicos e eletrodomésticos",
-   "lance_atual": 200.0,
+   "lance_atual": 300.0,
    "encerramento": "2026-12-08 10:00",
    "cidade": "Juatuba",
    "uf": "MG",
@@ -69259,13 +69575,17 @@
     {
      "data": "2026-12-04",
      "preco": 200.0
+    },
+    {
+     "data": "2026-12-05",
+     "preco": 300.0
     }
    ],
-   "preco_anterior": 50.0,
-   "variacao": 150.0,
-   "variacao_pct": 300.0,
-   "variacao_em": "2026-12-04",
-   "variacao_total_pct": 300.0,
+   "preco_anterior": 200.0,
+   "variacao": 100.0,
+   "variacao_pct": 50.0,
+   "variacao_em": "2026-12-05",
+   "variacao_total_pct": 500.0,
    "baixou_preco": false,
    "subiu_preco": true
   },
@@ -69274,7 +69594,7 @@
    "id": "palacio-1606015",
    "titulo": "- IMPRESSORA MULTIFUNCIONAL EPSON ECOTANK L32...",
    "categoria": "Eletrônicos e eletrodomésticos",
-   "lance_atual": 400.0,
+   "lance_atual": 500.0,
    "encerramento": "2026-12-08 10:00",
    "cidade": "Juatuba",
    "uf": "MG",
@@ -69303,13 +69623,17 @@
     {
      "data": "2026-12-05",
      "preco": 400.0
+    },
+    {
+     "data": "2026-12-05",
+     "preco": 500.0
     }
    ],
-   "preco_anterior": 350.0,
-   "variacao": 50.0,
-   "variacao_pct": 14.3,
+   "preco_anterior": 400.0,
+   "variacao": 100.0,
+   "variacao_pct": 25.0,
    "variacao_em": "2026-12-05",
-   "variacao_total_pct": 33.3,
+   "variacao_total_pct": 66.7,
    "baixou_preco": false,
    "subiu_preco": true
   },
@@ -69568,7 +69892,7 @@
    "id": "palacio-1604848",
    "titulo": "- IMPRESSORA 3D CREALITY K1 MAX, VOLUME DE IM...",
    "categoria": "Eletrônicos e eletrodomésticos",
-   "lance_atual": 950.0,
+   "lance_atual": 1000.0,
    "encerramento": "2026-12-08 10:00",
    "cidade": "Juatuba",
    "uf": "MG",
@@ -69597,13 +69921,17 @@
     {
      "data": "2026-12-05",
      "preco": 950.0
+    },
+    {
+     "data": "2026-12-05",
+     "preco": 1000.0
     }
    ],
-   "preco_anterior": 900.0,
+   "preco_anterior": 950.0,
    "variacao": 50.0,
-   "variacao_pct": 5.6,
+   "variacao_pct": 5.3,
    "variacao_em": "2026-12-05",
-   "variacao_total_pct": 72.7,
+   "variacao_total_pct": 81.8,
    "baixou_preco": false,
    "subiu_preco": true
   },
@@ -69672,7 +70000,7 @@
    "id": "palacio-1604864",
    "titulo": "- ASPIRADOR DE PÓ WAP POWER SPEED 2 EM 1, 200...",
    "categoria": "Eletrônicos e eletrodomésticos",
-   "lance_atual": 350.0,
+   "lance_atual": 400.0,
    "encerramento": "2026-12-08 10:00",
    "cidade": "Juatuba",
    "uf": "MG",
@@ -69701,13 +70029,17 @@
     {
      "data": "2026-12-05",
      "preco": 350.0
+    },
+    {
+     "data": "2026-12-05",
+     "preco": 400.0
     }
    ],
-   "preco_anterior": 250.0,
-   "variacao": 100.0,
-   "variacao_pct": 40.0,
+   "preco_anterior": 350.0,
+   "variacao": 50.0,
+   "variacao_pct": 14.3,
    "variacao_em": "2026-12-05",
-   "variacao_total_pct": 133.3,
+   "variacao_total_pct": 166.7,
    "baixou_preco": false,
    "subiu_preco": true
   },
@@ -69791,7 +70123,7 @@
    "id": "palacio-1605564",
    "titulo": "APROXIMADAMENTE 15 ITENS ELETRÔNICOS,ENTRE OU...",
    "categoria": "Eletrônicos e eletrodomésticos",
-   "lance_atual": 250.0,
+   "lance_atual": 300.0,
    "encerramento": "2026-12-08 10:00",
    "cidade": "Juatuba",
    "uf": "MG",
@@ -69812,21 +70144,26 @@
     {
      "data": "2026-12-04",
      "preco": 250.0
+    },
+    {
+     "data": "2026-12-05",
+     "preco": 300.0
     }
    ],
-   "preco_anterior": null,
-   "variacao": null,
-   "variacao_pct": null,
-   "variacao_em": null,
+   "preco_anterior": 250.0,
+   "variacao": 50.0,
+   "variacao_pct": 20.0,
+   "variacao_em": "2026-12-05",
+   "variacao_total_pct": 20.0,
    "baixou_preco": false,
-   "subiu_preco": false
+   "subiu_preco": true
   },
   {
    "fonte": "Palácio dos Leilões",
    "id": "palacio-1605997",
    "titulo": "- CAIXA DE SOM PORTÁTIL BLUETOOTH JBL BOOMBOX...",
    "categoria": "Eletrônicos e eletrodomésticos",
-   "lance_atual": 1350.0,
+   "lance_atual": 1400.0,
    "encerramento": "2026-12-08 10:00",
    "cidade": "Juatuba",
    "uf": "MG",
@@ -69855,13 +70192,17 @@
     {
      "data": "2026-12-05",
      "preco": 1350.0
+    },
+    {
+     "data": "2026-12-05",
+     "preco": 1400.0
     }
    ],
-   "preco_anterior": 1250.0,
-   "variacao": 100.0,
-   "variacao_pct": 8.0,
+   "preco_anterior": 1350.0,
+   "variacao": 50.0,
+   "variacao_pct": 3.7,
    "variacao_em": "2026-12-05",
-   "variacao_total_pct": 17.4,
+   "variacao_total_pct": 21.7,
    "baixou_preco": false,
    "subiu_preco": true
   },
@@ -69914,7 +70255,7 @@
    "id": "palacio-1606027",
    "titulo": "- FORNO ELÉTRICO DE BANCADA BRANCO, 52 L, MOD...",
    "categoria": "Eletrônicos e eletrodomésticos",
-   "lance_atual": 150.0,
+   "lance_atual": 200.0,
    "encerramento": "2026-12-08 10:00",
    "cidade": "Juatuba",
    "uf": "MG",
@@ -69939,13 +70280,17 @@
     {
      "data": "2026-12-05",
      "preco": 150.0
+    },
+    {
+     "data": "2026-12-05",
+     "preco": 200.0
     }
    ],
-   "preco_anterior": 100.0,
+   "preco_anterior": 150.0,
    "variacao": 50.0,
-   "variacao_pct": 50.0,
+   "variacao_pct": 33.3,
    "variacao_em": "2026-12-05",
-   "variacao_total_pct": 50.0,
+   "variacao_total_pct": 100.0,
    "baixou_preco": false,
    "subiu_preco": true
   },
@@ -69954,7 +70299,7 @@
    "id": "palacio-1606041",
    "titulo": "- FORNO DE MICRO-ONDAS ELECTROLUX ME23B, 23 L...",
    "categoria": "Eletrônicos e eletrodomésticos",
-   "lance_atual": 150.0,
+   "lance_atual": 200.0,
    "encerramento": "2026-12-08 10:00",
    "cidade": "Juatuba",
    "uf": "MG",
@@ -69975,21 +70320,26 @@
     {
      "data": "2026-12-04",
      "preco": 150.0
+    },
+    {
+     "data": "2026-12-05",
+     "preco": 200.0
     }
    ],
-   "preco_anterior": null,
-   "variacao": null,
-   "variacao_pct": null,
-   "variacao_em": null,
+   "preco_anterior": 150.0,
+   "variacao": 50.0,
+   "variacao_pct": 33.3,
+   "variacao_em": "2026-12-05",
+   "variacao_total_pct": 33.3,
    "baixou_preco": false,
-   "subiu_preco": false
+   "subiu_preco": true
   },
   {
    "fonte": "Palácio dos Leilões",
    "id": "palacio-1606057",
    "titulo": "- ASPIRADOR VERTICAL WAP HIGH SPEED PLUS, 135...",
    "categoria": "Eletrônicos e eletrodomésticos",
-   "lance_atual": 50.0,
+   "lance_atual": 100.0,
    "encerramento": "2026-12-08 10:00",
    "cidade": "Juatuba",
    "uf": "MG",
@@ -70010,14 +70360,19 @@
     {
      "data": "2026-12-04",
      "preco": 50.0
+    },
+    {
+     "data": "2026-12-05",
+     "preco": 100.0
     }
    ],
-   "preco_anterior": null,
-   "variacao": null,
-   "variacao_pct": null,
-   "variacao_em": null,
+   "preco_anterior": 50.0,
+   "variacao": 50.0,
+   "variacao_pct": 100.0,
+   "variacao_em": "2026-12-05",
+   "variacao_total_pct": 100.0,
    "baixou_preco": false,
-   "subiu_preco": false
+   "subiu_preco": true
   },
   {
    "fonte": "Palácio dos Leilões",
@@ -70054,7 +70409,7 @@
    "id": "palacio-1606209",
    "titulo": "6 VENTILADORES BRITÂNIA, SENDO ELES: - CIRCUL...",
    "categoria": "Eletrônicos e eletrodomésticos",
-   "lance_atual": 50.0,
+   "lance_atual": 150.0,
    "encerramento": "2026-12-08 10:00",
    "cidade": "Juatuba",
    "uf": "MG",
@@ -70075,14 +70430,19 @@
     {
      "data": "2026-12-04",
      "preco": 50.0
+    },
+    {
+     "data": "2026-12-05",
+     "preco": 150.0
     }
    ],
-   "preco_anterior": null,
-   "variacao": null,
-   "variacao_pct": null,
-   "variacao_em": null,
+   "preco_anterior": 50.0,
+   "variacao": 100.0,
+   "variacao_pct": 200.0,
+   "variacao_em": "2026-12-05",
+   "variacao_total_pct": 200.0,
    "baixou_preco": false,
-   "subiu_preco": false
+   "subiu_preco": true
   },
   {
    "fonte": "Palácio dos Leilões",
@@ -70124,7 +70484,7 @@
    "id": "palacio-1606243",
    "titulo": "- FOGÃO A GÁS ATLAS MONACO LUSTRO PTO 25, COM...",
    "categoria": "Eletrônicos e eletrodomésticos",
-   "lance_atual": null,
+   "lance_atual": 100.0,
    "encerramento": "2026-12-08 10:00",
    "cidade": "Juatuba",
    "uf": "MG",
@@ -70141,7 +70501,12 @@
    "destaque": false,
    "coletor": "Palácio dos Leilões",
    "primeiro_visto": "2026-12-04",
-   "historico_precos": [],
+   "historico_precos": [
+    {
+     "data": "2026-12-05",
+     "preco": 100.0
+    }
+   ],
    "preco_anterior": null,
    "variacao": null,
    "variacao_pct": null,
@@ -70189,7 +70554,7 @@
    "id": "palacio-1606272",
    "titulo": "- MICRO-ONDAS BRASTEMP, MODELO BMS46ABANA, 12...",
    "categoria": "Eletrônicos e eletrodomésticos",
-   "lance_atual": 50.0,
+   "lance_atual": 150.0,
    "encerramento": "2026-12-08 10:00",
    "cidade": "Juatuba",
    "uf": "MG",
@@ -70210,14 +70575,19 @@
     {
      "data": "2026-12-05",
      "preco": 50.0
+    },
+    {
+     "data": "2026-12-05",
+     "preco": 150.0
     }
    ],
-   "preco_anterior": null,
-   "variacao": null,
-   "variacao_pct": null,
-   "variacao_em": null,
+   "preco_anterior": 50.0,
+   "variacao": 100.0,
+   "variacao_pct": 200.0,
+   "variacao_em": "2026-12-05",
+   "variacao_total_pct": 200.0,
    "baixou_preco": false,
-   "subiu_preco": false
+   "subiu_preco": true
   },
   {
    "fonte": "Palácio dos Leilões",
@@ -70319,7 +70689,7 @@
    "id": "palacio-1606294",
    "titulo": "APROXIMADAMENTE 15 ITENS ELETRÔNICOS E PERIFÉ...",
    "categoria": "Eletrônicos e eletrodomésticos",
-   "lance_atual": 100.0,
+   "lance_atual": 200.0,
    "encerramento": "2026-12-08 10:00",
    "cidade": "Juatuba",
    "uf": "MG",
@@ -70340,14 +70710,19 @@
     {
      "data": "2026-12-04",
      "preco": 100.0
+    },
+    {
+     "data": "2026-12-05",
+     "preco": 200.0
     }
    ],
-   "preco_anterior": null,
-   "variacao": null,
-   "variacao_pct": null,
-   "variacao_em": null,
+   "preco_anterior": 100.0,
+   "variacao": 100.0,
+   "variacao_pct": 100.0,
+   "variacao_em": "2026-12-05",
+   "variacao_total_pct": 100.0,
    "baixou_preco": false,
-   "subiu_preco": false
+   "subiu_preco": true
   },
   {
    "fonte": "Palácio dos Leilões",
@@ -70419,7 +70794,7 @@
    "id": "palacio-1606310",
    "titulo": "GELADEIRA SAMSUNG, VOLUME TOTAL 682 LITROS...",
    "categoria": "Eletrônicos e eletrodomésticos",
-   "lance_atual": 250.0,
+   "lance_atual": 350.0,
    "encerramento": "2026-12-08 10:00",
    "cidade": "Juatuba",
    "uf": "MG",
@@ -70440,21 +70815,26 @@
     {
      "data": "2026-12-05",
      "preco": 250.0
+    },
+    {
+     "data": "2026-12-05",
+     "preco": 350.0
     }
    ],
-   "preco_anterior": null,
-   "variacao": null,
-   "variacao_pct": null,
-   "variacao_em": null,
+   "preco_anterior": 250.0,
+   "variacao": 100.0,
+   "variacao_pct": 40.0,
+   "variacao_em": "2026-12-05",
+   "variacao_total_pct": 40.0,
    "baixou_preco": false,
-   "subiu_preco": false
+   "subiu_preco": true
   },
   {
    "fonte": "Palácio dos Leilões",
    "id": "palacio-1606314",
    "titulo": "1 - LAVA E SECA WASH/DRY 13/8KG HISENSE WD5Q1...",
    "categoria": "Eletrônicos e eletrodomésticos",
-   "lance_atual": 400.0,
+   "lance_atual": 450.0,
    "encerramento": "2026-12-08 10:00",
    "cidade": "Juatuba",
    "uf": "MG",
@@ -70479,13 +70859,17 @@
     {
      "data": "2026-12-05",
      "preco": 400.0
+    },
+    {
+     "data": "2026-12-05",
+     "preco": 450.0
     }
    ],
-   "preco_anterior": 150.0,
-   "variacao": 250.0,
-   "variacao_pct": 166.7,
+   "preco_anterior": 400.0,
+   "variacao": 50.0,
+   "variacao_pct": 12.5,
    "variacao_em": "2026-12-05",
-   "variacao_total_pct": 166.7,
+   "variacao_total_pct": 200.0,
    "baixou_preco": false,
    "subiu_preco": true
   },
@@ -70749,7 +71133,7 @@
    "id": "palacio-1606628",
    "titulo": "- 1 MÁQUINA DE LAVAR ROUPAS ELECTROLUX LDA13,...",
    "categoria": "Eletrônicos e eletrodomésticos",
-   "lance_atual": 50.0,
+   "lance_atual": 100.0,
    "encerramento": "2026-12-09 10:00",
    "cidade": "Juatuba",
    "uf": "MG",
@@ -70770,14 +71154,19 @@
     {
      "data": "2026-12-05",
      "preco": 50.0
+    },
+    {
+     "data": "2026-12-05",
+     "preco": 100.0
     }
    ],
-   "preco_anterior": null,
-   "variacao": null,
-   "variacao_pct": null,
-   "variacao_em": null,
+   "preco_anterior": 50.0,
+   "variacao": 50.0,
+   "variacao_pct": 100.0,
+   "variacao_em": "2026-12-05",
+   "variacao_total_pct": 100.0,
    "baixou_preco": false,
-   "subiu_preco": false
+   "subiu_preco": true
   },
   {
    "fonte": "Palácio dos Leilões",
@@ -70854,7 +71243,7 @@
    "id": "palacio-1606350",
    "titulo": "SMARTPHONE NUGLAS GTA30 PRO IMEI 3555822...",
    "categoria": "Eletrônicos e eletrodomésticos",
-   "lance_atual": 50.0,
+   "lance_atual": 150.0,
    "encerramento": "2026-12-09 10:00",
    "cidade": "Juatuba",
    "uf": "MG",
@@ -70875,14 +71264,19 @@
     {
      "data": "2026-12-05",
      "preco": 50.0
+    },
+    {
+     "data": "2026-12-05",
+     "preco": 150.0
     }
    ],
-   "preco_anterior": null,
-   "variacao": null,
-   "variacao_pct": null,
-   "variacao_em": null,
+   "preco_anterior": 50.0,
+   "variacao": 100.0,
+   "variacao_pct": 200.0,
+   "variacao_em": "2026-12-05",
+   "variacao_total_pct": 200.0,
    "baixou_preco": false,
-   "subiu_preco": false
+   "subiu_preco": true
   },
   {
    "fonte": "Palácio dos Leilões",
@@ -70964,7 +71358,7 @@
    "id": "palacio-1606339",
    "titulo": "NOTEBOOK DELL LATITUDE 5490 INTEL CORE I5 ...",
    "categoria": "Eletrônicos e eletrodomésticos",
-   "lance_atual": 200.0,
+   "lance_atual": 400.0,
    "encerramento": "2026-12-09 10:00",
    "cidade": "Juatuba",
    "uf": "MG",
@@ -70989,13 +71383,17 @@
     {
      "data": "2026-12-05",
      "preco": 200.0
+    },
+    {
+     "data": "2026-12-05",
+     "preco": 400.0
     }
    ],
-   "preco_anterior": 50.0,
-   "variacao": 150.0,
-   "variacao_pct": 300.0,
+   "preco_anterior": 200.0,
+   "variacao": 200.0,
+   "variacao_pct": 100.0,
    "variacao_em": "2026-12-05",
-   "variacao_total_pct": 300.0,
+   "variacao_total_pct": 700.0,
    "baixou_preco": false,
    "subiu_preco": true
   },
@@ -72383,7 +72781,7 @@
    "id": "bolsa-110390",
    "titulo": "Refrigerador - 1 item",
    "categoria": "Eletrônicos e eletrodomésticos",
-   "lance_atual": 2250.0,
+   "lance_atual": 2650.0,
    "encerramento": "2026-12-10 10:00",
    "cidade": "Betim",
    "uf": "MG",
@@ -72413,13 +72811,17 @@
     {
      "data": "2026-12-05",
      "preco": 2250.0
+    },
+    {
+     "data": "2026-12-05",
+     "preco": 2650.0
     }
    ],
-   "preco_anterior": 2050.0,
-   "variacao": 200.0,
-   "variacao_pct": 9.8,
+   "preco_anterior": 2250.0,
+   "variacao": 400.0,
+   "variacao_pct": 17.8,
    "variacao_em": "2026-12-05",
-   "variacao_total_pct": 28.6,
+   "variacao_total_pct": 51.4,
    "baixou_preco": false,
    "subiu_preco": true
   },
@@ -72469,7 +72871,7 @@
    "id": "bolsa-110394",
    "titulo": "Refrigerador - 1 item",
    "categoria": "Eletrônicos e eletrodomésticos",
-   "lance_atual": 1300.0,
+   "lance_atual": 1400.0,
    "encerramento": "2026-12-10 10:00",
    "cidade": "Betim",
    "uf": "MG",
@@ -72487,14 +72889,19 @@
     {
      "data": "2026-11-30",
      "preco": 1300.0
+    },
+    {
+     "data": "2026-12-05",
+     "preco": 1400.0
     }
    ],
-   "preco_anterior": null,
-   "variacao": null,
-   "variacao_pct": null,
-   "variacao_em": null,
+   "preco_anterior": 1300.0,
+   "variacao": 100.0,
+   "variacao_pct": 7.7,
+   "variacao_em": "2026-12-05",
+   "variacao_total_pct": 7.7,
    "baixou_preco": false,
-   "subiu_preco": false
+   "subiu_preco": true
   },
   {
    "fonte": "Bolsa de Leilões",
@@ -72570,7 +72977,7 @@
    "id": "bolsa-110398",
    "titulo": "Refrigerador - 1 item",
    "categoria": "Eletrônicos e eletrodomésticos",
-   "lance_atual": 900.0,
+   "lance_atual": 1000.0,
    "encerramento": "2026-12-10 10:00",
    "cidade": "Betim",
    "uf": "MG",
@@ -72596,13 +73003,17 @@
     {
      "data": "2026-12-05",
      "preco": 900.0
+    },
+    {
+     "data": "2026-12-05",
+     "preco": 1000.0
     }
    ],
-   "preco_anterior": 800.0,
+   "preco_anterior": 900.0,
    "variacao": 100.0,
-   "variacao_pct": 12.5,
+   "variacao_pct": 11.1,
    "variacao_em": "2026-12-05",
-   "variacao_total_pct": 28.6,
+   "variacao_total_pct": 42.9,
    "baixou_preco": false,
    "subiu_preco": true
   },
@@ -72611,7 +73022,7 @@
    "id": "bolsa-110399",
    "titulo": "Lavadora - 1 item",
    "categoria": "Eletrônicos e eletrodomésticos",
-   "lance_atual": 650.0,
+   "lance_atual": 750.0,
    "encerramento": "2026-12-10 10:00",
    "cidade": "Betim",
    "uf": "MG",
@@ -72633,13 +73044,17 @@
     {
      "data": "2026-12-05",
      "preco": 650.0
+    },
+    {
+     "data": "2026-12-05",
+     "preco": 750.0
     }
    ],
-   "preco_anterior": 550.0,
+   "preco_anterior": 650.0,
    "variacao": 100.0,
-   "variacao_pct": 18.2,
+   "variacao_pct": 15.4,
    "variacao_em": "2026-12-05",
-   "variacao_total_pct": 18.2,
+   "variacao_total_pct": 36.4,
    "baixou_preco": false,
    "subiu_preco": true
   },
@@ -73069,7 +73484,7 @@
    "id": "bolsa-110416",
    "titulo": "Freezer - 1 item",
    "categoria": "Eletrônicos e eletrodomésticos",
-   "lance_atual": 500.0,
+   "lance_atual": 700.0,
    "encerramento": "2026-12-10 10:00",
    "cidade": "Betim",
    "uf": "MG",
@@ -73087,14 +73502,19 @@
     {
      "data": "2026-11-30",
      "preco": 500.0
+    },
+    {
+     "data": "2026-12-05",
+     "preco": 700.0
     }
    ],
-   "preco_anterior": null,
-   "variacao": null,
-   "variacao_pct": null,
-   "variacao_em": null,
+   "preco_anterior": 500.0,
+   "variacao": 200.0,
+   "variacao_pct": 40.0,
+   "variacao_em": "2026-12-05",
+   "variacao_total_pct": 40.0,
    "baixou_preco": false,
-   "subiu_preco": false
+   "subiu_preco": true
   },
   {
    "fonte": "Bolsa de Leilões",
@@ -73430,7 +73850,7 @@
    "id": "bolsa-110430",
    "titulo": "Lavadora - 2 itens",
    "categoria": "Eletrônicos e eletrodomésticos",
-   "lance_atual": 800.0,
+   "lance_atual": 900.0,
    "encerramento": "2026-12-10 10:00",
    "cidade": "Betim",
    "uf": "MG",
@@ -73448,14 +73868,19 @@
     {
      "data": "2026-11-30",
      "preco": 800.0
+    },
+    {
+     "data": "2026-12-05",
+     "preco": 900.0
     }
    ],
-   "preco_anterior": null,
-   "variacao": null,
-   "variacao_pct": null,
-   "variacao_em": null,
+   "preco_anterior": 800.0,
+   "variacao": 100.0,
+   "variacao_pct": 12.5,
+   "variacao_em": "2026-12-05",
+   "variacao_total_pct": 12.5,
    "baixou_preco": false,
-   "subiu_preco": false
+   "subiu_preco": true
   },
   {
    "fonte": "Bolsa de Leilões",
@@ -73526,7 +73951,7 @@
    "id": "bolsa-110433",
    "titulo": "Refrigerador - 1 item",
    "categoria": "Eletrônicos e eletrodomésticos",
-   "lance_atual": 1750.0,
+   "lance_atual": 1850.0,
    "encerramento": "2026-12-10 10:00",
    "cidade": "Betim",
    "uf": "MG",
@@ -73544,14 +73969,19 @@
     {
      "data": "2026-11-30",
      "preco": 1750.0
+    },
+    {
+     "data": "2026-12-05",
+     "preco": 1850.0
     }
    ],
-   "preco_anterior": null,
-   "variacao": null,
-   "variacao_pct": null,
-   "variacao_em": null,
+   "preco_anterior": 1750.0,
+   "variacao": 100.0,
+   "variacao_pct": 5.7,
+   "variacao_em": "2026-12-05",
+   "variacao_total_pct": 5.7,
    "baixou_preco": false,
-   "subiu_preco": false
+   "subiu_preco": true
   },
   {
    "fonte": "Bolsa de Leilões",
@@ -74098,7 +74528,7 @@
    "id": "bolsa-111257",
    "titulo": "Notebook e Tablet - 3 itens",
    "categoria": "Eletrônicos e eletrodomésticos",
-   "lance_atual": 1850.0,
+   "lance_atual": 1950.0,
    "encerramento": "2026-12-11 10:00",
    "cidade": "Cabo de Santo Agostinho",
    "uf": "PE",
@@ -74116,14 +74546,19 @@
     {
      "data": "2026-12-03",
      "preco": 1850.0
+    },
+    {
+     "data": "2026-12-05",
+     "preco": 1950.0
     }
    ],
-   "preco_anterior": null,
-   "variacao": null,
-   "variacao_pct": null,
-   "variacao_em": null,
+   "preco_anterior": 1850.0,
+   "variacao": 100.0,
+   "variacao_pct": 5.4,
+   "variacao_em": "2026-12-05",
+   "variacao_total_pct": 5.4,
    "baixou_preco": false,
-   "subiu_preco": false
+   "subiu_preco": true
   },
   {
    "fonte": "Bolsa de Leilões",
@@ -82310,7 +82745,7 @@
     "Confirme nas condições do leilão se aceita pessoa física"
    ],
    "detalhes": {
-    "lances": 0,
+    "lances": 1,
     "leiloeiro": "SOLD",
     "leilao": "Gaka"
    },
@@ -91670,6 +92105,3046 @@
     {
      "data": "2026-11-28",
      "preco": 500
+    }
+   ],
+   "preco_anterior": null,
+   "variacao": null,
+   "variacao_pct": null,
+   "variacao_em": null,
+   "baixou_preco": false,
+   "subiu_preco": false
+  },
+  {
+   "fonte": "Superbid",
+   "id": "superbid-5127304",
+   "titulo": "01 APPLE WATCH ULTRA 2 49MM - TITÂNIO - GPS + CELLULAR - QUANDO DESMOBILIZADO APRESENTAVA FUNCIONAMENTO - NO ESTADO - SEM GARANTIAS.",
+   "categoria": "Informática",
+   "lance_atual": 3400,
+   "encerramento": "2027-01-16 14:00",
+   "cidade": "Porto Alegre",
+   "uf": "RS",
+   "publico": "PF e PJ",
+   "link": "https://www.superbid.net/oferta/01-apple-watch-ultra-2-49mm-titanio-gps-cellular-quando-desmobilizado-apresentav-5127304",
+   "valor_avaliacao": null,
+   "imagem": "https://ms.sbwebservices.net/photos/e6579a56-f07a-4a47-b56b-45fa7cce0b7f.jpg",
+   "observacoes": [
+    "Confirme nas condições do leilão se aceita pessoa física"
+   ],
+   "detalhes": {
+    "lances": 0,
+    "leiloeiro": "NP LEILÕES",
+    "leilao": "GRANDE LEILÃO DE BENS ELETRONICOS E APPLE"
+   },
+   "prioridade": false,
+   "destaque": false,
+   "coletor": "Superbid",
+   "primeiro_visto": "2026-12-05",
+   "historico_precos": [
+    {
+     "data": "2026-12-05",
+     "preco": 3400
+    }
+   ],
+   "preco_anterior": null,
+   "variacao": null,
+   "variacao_pct": null,
+   "variacao_em": null,
+   "baixou_preco": false,
+   "subiu_preco": false
+  },
+  {
+   "fonte": "Superbid",
+   "id": "superbid-5127305",
+   "titulo": "FONE DE OUVIDO APPLE AIRPODS MAX USB-C - NO ESTADO - SEM GARANTIAS.",
+   "categoria": "Informática",
+   "lance_atual": 1900,
+   "encerramento": "2027-01-16 14:00",
+   "cidade": "Porto Alegre",
+   "uf": "RS",
+   "publico": "PF e PJ",
+   "link": "https://www.superbid.net/oferta/fone-de-ouvido-apple-airpods-max-usb-c-no-estado-sem-garantias-5127305",
+   "valor_avaliacao": null,
+   "imagem": "https://ms.sbwebservices.net/photos/831bd1ad-8340-4d86-b8a8-c6e737cc12ce.jpg",
+   "observacoes": [
+    "Confirme nas condições do leilão se aceita pessoa física"
+   ],
+   "detalhes": {
+    "lances": 0,
+    "leiloeiro": "NP LEILÕES",
+    "leilao": "GRANDE LEILÃO DE BENS ELETRONICOS E APPLE"
+   },
+   "prioridade": false,
+   "destaque": false,
+   "coletor": "Superbid",
+   "primeiro_visto": "2026-12-05",
+   "historico_precos": [
+    {
+     "data": "2026-12-05",
+     "preco": 1900
+    }
+   ],
+   "preco_anterior": null,
+   "variacao": null,
+   "variacao_pct": null,
+   "variacao_em": null,
+   "baixou_preco": false,
+   "subiu_preco": false
+  },
+  {
+   "fonte": "Superbid",
+   "id": "superbid-5127306",
+   "titulo": "01 FONE DE OUVIDO APPLE AIRPODS MAX USB-C - NO ESTADO - SEM GARANTIAS",
+   "categoria": "Informática",
+   "lance_atual": 1900,
+   "encerramento": "2027-01-16 14:00",
+   "cidade": "Porto Alegre",
+   "uf": "RS",
+   "publico": "PF e PJ",
+   "link": "https://www.superbid.net/oferta/01-fone-de-ouvido-apple-airpods-max-usb-c-no-estado-sem-garantias-5127306",
+   "valor_avaliacao": null,
+   "imagem": "https://ms.sbwebservices.net/photos/288fbeaa-b816-4356-9461-0b4778f040ab.jpg",
+   "observacoes": [
+    "Confirme nas condições do leilão se aceita pessoa física"
+   ],
+   "detalhes": {
+    "lances": 0,
+    "leiloeiro": "NP LEILÕES",
+    "leilao": "GRANDE LEILÃO DE BENS ELETRONICOS E APPLE"
+   },
+   "prioridade": false,
+   "destaque": false,
+   "coletor": "Superbid",
+   "primeiro_visto": "2026-12-05",
+   "historico_precos": [
+    {
+     "data": "2026-12-05",
+     "preco": 1900
+    }
+   ],
+   "preco_anterior": null,
+   "variacao": null,
+   "variacao_pct": null,
+   "variacao_em": null,
+   "baixou_preco": false,
+   "subiu_preco": false
+  },
+  {
+   "fonte": "Superbid",
+   "id": "superbid-5127307",
+   "titulo": "01 APPLE WATCH ULTRA 2 49MM - GPS + CELLULAR - QUANDO DESMOBILIZADO APRESENTAVA FUNCIONAMENTO - NO ESTADO - SEM GARANTIAS",
+   "categoria": "Informática",
+   "lance_atual": 3400,
+   "encerramento": "2027-01-16 14:00",
+   "cidade": "Porto Alegre",
+   "uf": "RS",
+   "publico": "PF e PJ",
+   "link": "https://www.superbid.net/oferta/01-apple-watch-ultra-2-49mm-gps-cellular-quando-desmobilizado-apresentava-funcio-5127307",
+   "valor_avaliacao": null,
+   "imagem": "https://ms.sbwebservices.net/photos/e1d18abe-cde9-4a59-aaba-2e779bdb2b21.jpg",
+   "observacoes": [
+    "Confirme nas condições do leilão se aceita pessoa física"
+   ],
+   "detalhes": {
+    "lances": 0,
+    "leiloeiro": "NP LEILÕES",
+    "leilao": "GRANDE LEILÃO DE BENS ELETRONICOS E APPLE"
+   },
+   "prioridade": false,
+   "destaque": false,
+   "coletor": "Superbid",
+   "primeiro_visto": "2026-12-05",
+   "historico_precos": [
+    {
+     "data": "2026-12-05",
+     "preco": 3400
+    }
+   ],
+   "preco_anterior": null,
+   "variacao": null,
+   "variacao_pct": null,
+   "variacao_em": null,
+   "baixou_preco": false,
+   "subiu_preco": false
+  },
+  {
+   "fonte": "Superbid",
+   "id": "superbid-5127308",
+   "titulo": "01 APPLE PENCIL 2ª GERAÇÃO - MODELO A2051 - BRANCO - SEM TESTES - NO ESTADO - SEM GARANTIAS",
+   "categoria": "Informática",
+   "lance_atual": 450,
+   "encerramento": "2027-01-16 14:00",
+   "cidade": "Porto Alegre",
+   "uf": "RS",
+   "publico": "PF e PJ",
+   "link": "https://www.superbid.net/oferta/01-apple-pencil-2-geracao-modelo-a2051-branco-sem-testes-no-estado-sem-garantias-5127308",
+   "valor_avaliacao": null,
+   "imagem": "https://ms.sbwebservices.net/photos/7a9f0dc3-3215-4de5-ac17-7d5d45db6397.jpg",
+   "observacoes": [
+    "Confirme nas condições do leilão se aceita pessoa física"
+   ],
+   "detalhes": {
+    "lances": 0,
+    "leiloeiro": "NP LEILÕES",
+    "leilao": "GRANDE LEILÃO DE BENS ELETRONICOS E APPLE"
+   },
+   "prioridade": false,
+   "destaque": false,
+   "coletor": "Superbid",
+   "primeiro_visto": "2026-12-05",
+   "historico_precos": [
+    {
+     "data": "2026-12-05",
+     "preco": 450
+    }
+   ],
+   "preco_anterior": null,
+   "variacao": null,
+   "variacao_pct": null,
+   "variacao_em": null,
+   "baixou_preco": false,
+   "subiu_preco": false
+  },
+  {
+   "fonte": "Superbid",
+   "id": "superbid-5127309",
+   "titulo": "01 APPLE PENCIL PRO - MODELO A2538 - BRANCO - SEM TESTES - NO ESTADO - SEM GARANTIAS",
+   "categoria": "Informática",
+   "lance_atual": 450,
+   "encerramento": "2027-01-16 14:00",
+   "cidade": "Porto Alegre",
+   "uf": "RS",
+   "publico": "PF e PJ",
+   "link": "https://www.superbid.net/oferta/01-apple-pencil-pro-modelo-a2538-branco-sem-testes-no-estado-sem-garantias-5127309",
+   "valor_avaliacao": null,
+   "imagem": "https://ms.sbwebservices.net/photos/f8531c48-6a10-41fd-ba10-9ce6ef96d10e.jpg",
+   "observacoes": [
+    "Confirme nas condições do leilão se aceita pessoa física"
+   ],
+   "detalhes": {
+    "lances": 0,
+    "leiloeiro": "NP LEILÕES",
+    "leilao": "GRANDE LEILÃO DE BENS ELETRONICOS E APPLE"
+   },
+   "prioridade": false,
+   "destaque": false,
+   "coletor": "Superbid",
+   "primeiro_visto": "2026-12-05",
+   "historico_precos": [
+    {
+     "data": "2026-12-05",
+     "preco": 450
+    }
+   ],
+   "preco_anterior": null,
+   "variacao": null,
+   "variacao_pct": null,
+   "variacao_em": null,
+   "baixou_preco": false,
+   "subiu_preco": false
+  },
+  {
+   "fonte": "Superbid",
+   "id": "superbid-5127310",
+   "titulo": "01 APPLE WATCH SERIES 3 38MM - ALUMÍNIO CINZA-ESPACIAL - GPS - PARA RETIRADA DE PEÇAS - COM POSSÍVEIS RESTRIÇÕES DE USO - SEM TESTES - NO ESTADO - SEM GARANTIAS",
+   "categoria": "Informática",
+   "lance_atual": 350,
+   "encerramento": "2027-01-16 14:00",
+   "cidade": "Porto Alegre",
+   "uf": "RS",
+   "publico": "PF e PJ",
+   "link": "https://www.superbid.net/oferta/01-apple-watch-series-3-38mm-aluminio-cinza-espacial-gps-para-retirada-de-pecas--5127310",
+   "valor_avaliacao": null,
+   "imagem": "https://ms.sbwebservices.net/photos/495e481b-eb2e-445b-b6d6-b35a0ca3e8f3.jpg",
+   "observacoes": [
+    "Confirme nas condições do leilão se aceita pessoa física"
+   ],
+   "detalhes": {
+    "lances": 0,
+    "leiloeiro": "NP LEILÕES",
+    "leilao": "GRANDE LEILÃO DE BENS ELETRONICOS E APPLE"
+   },
+   "prioridade": false,
+   "destaque": false,
+   "coletor": "Superbid",
+   "primeiro_visto": "2026-12-05",
+   "historico_precos": [
+    {
+     "data": "2026-12-05",
+     "preco": 350
+    }
+   ],
+   "preco_anterior": null,
+   "variacao": null,
+   "variacao_pct": null,
+   "variacao_em": null,
+   "baixou_preco": false,
+   "subiu_preco": false
+  },
+  {
+   "fonte": "Superbid",
+   "id": "superbid-5127311",
+   "titulo": "01 APPLE PENCIL PRO - MODELO A2538 - BRANCO - SEM TESTES - NO ESTADO - SEM GARANTIAS",
+   "categoria": "Informática",
+   "lance_atual": 350,
+   "encerramento": "2027-01-16 14:00",
+   "cidade": "Porto Alegre",
+   "uf": "RS",
+   "publico": "PF e PJ",
+   "link": "https://www.superbid.net/oferta/01-apple-pencil-pro-modelo-a2538-branco-sem-testes-no-estado-sem-garantias-5127311",
+   "valor_avaliacao": null,
+   "imagem": "https://ms.sbwebservices.net/photos/4803c7c3-cd62-4807-9569-b1f9a9d5d52a.jpg",
+   "observacoes": [
+    "Confirme nas condições do leilão se aceita pessoa física"
+   ],
+   "detalhes": {
+    "lances": 0,
+    "leiloeiro": "NP LEILÕES",
+    "leilao": "GRANDE LEILÃO DE BENS ELETRONICOS E APPLE"
+   },
+   "prioridade": false,
+   "destaque": false,
+   "coletor": "Superbid",
+   "primeiro_visto": "2026-12-05",
+   "historico_precos": [
+    {
+     "data": "2026-12-05",
+     "preco": 350
+    }
+   ],
+   "preco_anterior": null,
+   "variacao": null,
+   "variacao_pct": null,
+   "variacao_em": null,
+   "baixou_preco": false,
+   "subiu_preco": false
+  },
+  {
+   "fonte": "Superbid",
+   "id": "superbid-5127312",
+   "titulo": "01 APPLE WATCH SERIES 7 45MM - GPS + CELLULAR - QUANDO DESMOBILIZADO APRESENTAVA FUNCIONAMENTO - NO ESTADO - SEM GARANTIAS",
+   "categoria": "Informática",
+   "lance_atual": 1100,
+   "encerramento": "2027-01-16 14:00",
+   "cidade": "Porto Alegre",
+   "uf": "RS",
+   "publico": "PF e PJ",
+   "link": "https://www.superbid.net/oferta/01-apple-watch-series-7-45mm-gps-cellular-quando-desmobilizado-apresentava-funci-5127312",
+   "valor_avaliacao": null,
+   "imagem": "https://ms.sbwebservices.net/photos/9c245d86-7cbc-48e6-990f-7a002b4a500f.jpg",
+   "observacoes": [
+    "Confirme nas condições do leilão se aceita pessoa física"
+   ],
+   "detalhes": {
+    "lances": 0,
+    "leiloeiro": "NP LEILÕES",
+    "leilao": "GRANDE LEILÃO DE BENS ELETRONICOS E APPLE"
+   },
+   "prioridade": false,
+   "destaque": false,
+   "coletor": "Superbid",
+   "primeiro_visto": "2026-12-05",
+   "historico_precos": [
+    {
+     "data": "2026-12-05",
+     "preco": 1100
+    }
+   ],
+   "preco_anterior": null,
+   "variacao": null,
+   "variacao_pct": null,
+   "variacao_em": null,
+   "baixou_preco": false,
+   "subiu_preco": false
+  },
+  {
+   "fonte": "Superbid",
+   "id": "superbid-5127313",
+   "titulo": "01 IPHONE 16 PRO 512GB - QUANDO DESMOBILIZADO APRESENTAVA FUNCIONAMENTO - NO ESTADO - SEM GARANTIAS",
+   "categoria": "Informática",
+   "lance_atual": 3900,
+   "encerramento": "2027-01-16 14:00",
+   "cidade": "Porto Alegre",
+   "uf": "RS",
+   "publico": "PF e PJ",
+   "link": "https://www.superbid.net/oferta/01-iphone-16-pro-512gb-quando-desmobilizado-apresentava-funcionamento-no-estado--5127313",
+   "valor_avaliacao": null,
+   "imagem": "https://ms.sbwebservices.net/photos/db8c0d95-31d4-47cb-a078-25ac3eb44895.jpg",
+   "observacoes": [
+    "Confirme nas condições do leilão se aceita pessoa física"
+   ],
+   "detalhes": {
+    "lances": 0,
+    "leiloeiro": "NP LEILÕES",
+    "leilao": "GRANDE LEILÃO DE BENS ELETRONICOS E APPLE"
+   },
+   "prioridade": false,
+   "destaque": false,
+   "coletor": "Superbid",
+   "primeiro_visto": "2026-12-05",
+   "historico_precos": [
+    {
+     "data": "2026-12-05",
+     "preco": 3900
+    }
+   ],
+   "preco_anterior": null,
+   "variacao": null,
+   "variacao_pct": null,
+   "variacao_em": null,
+   "baixou_preco": false,
+   "subiu_preco": false
+  },
+  {
+   "fonte": "Superbid",
+   "id": "superbid-5127314",
+   "titulo": "01 IPAD APPLE 10ª GERAÇÃO 64GB WI-FI+CELLULAR 5G AZUL - QUANDO DESMOBILIZADO APRESENTAVA FUNCIONAMENTO - NO ESTADO - SEM GARANTIAS",
+   "categoria": "Informática",
+   "lance_atual": 2100,
+   "encerramento": "2027-01-16 14:00",
+   "cidade": "Porto Alegre",
+   "uf": "RS",
+   "publico": "PF e PJ",
+   "link": "https://www.superbid.net/oferta/01-ipad-apple-10-geracao-64gb-wi-fi-cellular-5g-azul-quando-desmobilizado-aprese-5127314",
+   "valor_avaliacao": null,
+   "imagem": "https://ms.sbwebservices.net/photos/7afa2ad3-bf8a-40a2-b80f-2baaa8cf51c1.jpg",
+   "observacoes": [
+    "Confirme nas condições do leilão se aceita pessoa física"
+   ],
+   "detalhes": {
+    "lances": 0,
+    "leiloeiro": "NP LEILÕES",
+    "leilao": "GRANDE LEILÃO DE BENS ELETRONICOS E APPLE"
+   },
+   "prioridade": false,
+   "destaque": false,
+   "coletor": "Superbid",
+   "primeiro_visto": "2026-12-05",
+   "historico_precos": [
+    {
+     "data": "2026-12-05",
+     "preco": 2100
+    }
+   ],
+   "preco_anterior": null,
+   "variacao": null,
+   "variacao_pct": null,
+   "variacao_em": null,
+   "baixou_preco": false,
+   "subiu_preco": false
+  },
+  {
+   "fonte": "Superbid",
+   "id": "superbid-5127315",
+   "titulo": "01 APPLE MACBOOK AIR 13 M3 - 8GB RAM - SSD 256GB - APARENTEMENTE SEM USO - QUANDO DESMOBILIZADO APRESENTAVA FUNCIONAMENTO - NO ESTADO - SEM GARANTIAS",
+   "categoria": "Informática",
+   "lance_atual": 5200,
+   "encerramento": "2027-01-16 14:00",
+   "cidade": "Porto Alegre",
+   "uf": "RS",
+   "publico": "PF e PJ",
+   "link": "https://www.superbid.net/oferta/01-apple-macbook-air-13-m3-8gb-ram-ssd-256gb-aparentemente-sem-uso-quando-desmob-5127315",
+   "valor_avaliacao": null,
+   "imagem": "https://ms.sbwebservices.net/photos/d92df3a1-332e-4915-b5b7-dcab0fa63ca3.jpg",
+   "observacoes": [
+    "Confirme nas condições do leilão se aceita pessoa física"
+   ],
+   "detalhes": {
+    "lances": 0,
+    "leiloeiro": "NP LEILÕES",
+    "leilao": "GRANDE LEILÃO DE BENS ELETRONICOS E APPLE"
+   },
+   "prioridade": false,
+   "destaque": false,
+   "coletor": "Superbid",
+   "primeiro_visto": "2026-12-05",
+   "historico_precos": [
+    {
+     "data": "2026-12-05",
+     "preco": 5200
+    }
+   ],
+   "preco_anterior": null,
+   "variacao": null,
+   "variacao_pct": null,
+   "variacao_em": null,
+   "baixou_preco": false,
+   "subiu_preco": false
+  },
+  {
+   "fonte": "Superbid",
+   "id": "superbid-5127316",
+   "titulo": "01 APPLE IPAD 9ª GERAÇÃO - 64 GB - WI-FI DESBLOQUEADO - NO ESTADO - SEM GARANTIAS",
+   "categoria": "Informática",
+   "lance_atual": 1700,
+   "encerramento": "2027-01-16 14:00",
+   "cidade": "Porto Alegre",
+   "uf": "RS",
+   "publico": "PF e PJ",
+   "link": "https://www.superbid.net/oferta/01-apple-ipad-9-geracao-64-gb-wi-fi-desbloqueado-no-estado-sem-garantias-5127316",
+   "valor_avaliacao": null,
+   "imagem": "https://ms.sbwebservices.net/photos/95f24ae4-c091-4720-a885-41a3fd6c38a5.jpg",
+   "observacoes": [
+    "Confirme nas condições do leilão se aceita pessoa física"
+   ],
+   "detalhes": {
+    "lances": 0,
+    "leiloeiro": "NP LEILÕES",
+    "leilao": "GRANDE LEILÃO DE BENS ELETRONICOS E APPLE"
+   },
+   "prioridade": false,
+   "destaque": false,
+   "coletor": "Superbid",
+   "primeiro_visto": "2026-12-05",
+   "historico_precos": [
+    {
+     "data": "2026-12-05",
+     "preco": 1700
+    }
+   ],
+   "preco_anterior": null,
+   "variacao": null,
+   "variacao_pct": null,
+   "variacao_em": null,
+   "baixou_preco": false,
+   "subiu_preco": false
+  },
+  {
+   "fonte": "Superbid",
+   "id": "superbid-5127317",
+   "titulo": "01 APPLE IPAD PRO 11 (M4) - 256 GB - WI-FI - PRATA - DESBLOQUEADO - NO ESTADO - SEM GARANTIAS",
+   "categoria": "Informática",
+   "lance_atual": 3400,
+   "encerramento": "2027-01-16 14:00",
+   "cidade": "Porto Alegre",
+   "uf": "RS",
+   "publico": "PF e PJ",
+   "link": "https://www.superbid.net/oferta/01-apple-ipad-pro-11-m4-256-gb-wi-fi-prata-desbloqueado-no-estado-sem-garantias-5127317",
+   "valor_avaliacao": null,
+   "imagem": "https://ms.sbwebservices.net/photos/f75a3e30-6863-4a6c-b9ac-84d47fd7c786.jpg",
+   "observacoes": [
+    "Confirme nas condições do leilão se aceita pessoa física"
+   ],
+   "detalhes": {
+    "lances": 0,
+    "leiloeiro": "NP LEILÕES",
+    "leilao": "GRANDE LEILÃO DE BENS ELETRONICOS E APPLE"
+   },
+   "prioridade": false,
+   "destaque": false,
+   "coletor": "Superbid",
+   "primeiro_visto": "2026-12-05",
+   "historico_precos": [
+    {
+     "data": "2026-12-05",
+     "preco": 3400
+    }
+   ],
+   "preco_anterior": null,
+   "variacao": null,
+   "variacao_pct": null,
+   "variacao_em": null,
+   "baixou_preco": false,
+   "subiu_preco": false
+  },
+  {
+   "fonte": "Superbid",
+   "id": "superbid-5127318",
+   "titulo": "01 RELÓGIO SMARTWATCH POLAR PACER GPS - APARENTEMENTE NOVO E LACRADO - SEM TESTES - NO ESTADO - SEM GARANTIAS",
+   "categoria": "Informática",
+   "lance_atual": 900,
+   "encerramento": "2027-01-16 14:00",
+   "cidade": "Porto Alegre",
+   "uf": "RS",
+   "publico": "PF e PJ",
+   "link": "https://www.superbid.net/oferta/01-relogio-smartwatch-polar-pacer-gps-aparentemente-novo-e-lacrado-sem-testes-no-5127318",
+   "valor_avaliacao": null,
+   "imagem": "https://ms.sbwebservices.net/photos/17f02578-2f45-4972-a15f-4e4ddbf10670.jpg",
+   "observacoes": [
+    "Confirme nas condições do leilão se aceita pessoa física"
+   ],
+   "detalhes": {
+    "lances": 0,
+    "leiloeiro": "NP LEILÕES",
+    "leilao": "GRANDE LEILÃO DE BENS ELETRONICOS E APPLE"
+   },
+   "prioridade": false,
+   "destaque": false,
+   "coletor": "Superbid",
+   "primeiro_visto": "2026-12-05",
+   "historico_precos": [
+    {
+     "data": "2026-12-05",
+     "preco": 900
+    }
+   ],
+   "preco_anterior": null,
+   "variacao": null,
+   "variacao_pct": null,
+   "variacao_em": null,
+   "baixou_preco": false,
+   "subiu_preco": false
+  },
+  {
+   "fonte": "Superbid",
+   "id": "superbid-5127319",
+   "titulo": "01 APPLE WATCH ULTRA 2 49MM - REF. MRFC3CH/A - PARA RETIRADA DE PEÇAS - COM POSSÍVEIS RESTRIÇÕES DE USO - SEM TESTES - NO ESTADO - SEM GARANTIAS",
+   "categoria": "Informática",
+   "lance_atual": 1200,
+   "encerramento": "2027-01-16 14:00",
+   "cidade": "Porto Alegre",
+   "uf": "RS",
+   "publico": "PF e PJ",
+   "link": "https://www.superbid.net/oferta/01-apple-watch-ultra-2-49mm-ref-mrfc3ch-a-para-retirada-de-pecas-com-possiveis-r-5127319",
+   "valor_avaliacao": null,
+   "imagem": "https://ms.sbwebservices.net/photos/7db63d66-be59-4c44-9b03-e1f2d9a5bd00.jpg",
+   "observacoes": [
+    "Confirme nas condições do leilão se aceita pessoa física"
+   ],
+   "detalhes": {
+    "lances": 0,
+    "leiloeiro": "NP LEILÕES",
+    "leilao": "GRANDE LEILÃO DE BENS ELETRONICOS E APPLE"
+   },
+   "prioridade": false,
+   "destaque": false,
+   "coletor": "Superbid",
+   "primeiro_visto": "2026-12-05",
+   "historico_precos": [
+    {
+     "data": "2026-12-05",
+     "preco": 1200
+    }
+   ],
+   "preco_anterior": null,
+   "variacao": null,
+   "variacao_pct": null,
+   "variacao_em": null,
+   "baixou_preco": false,
+   "subiu_preco": false
+  },
+  {
+   "fonte": "Superbid",
+   "id": "superbid-5127320",
+   "titulo": "01 APPLE WATCH ULTRA 2 - 49 MM - GPS + CELLULAR - PARA RETIRADA DE PEÇAS - COM POSSÍVEIS RESTRIÇÕES DE USO - SEM TESTES - NO ESTADO - SEM GARANTIAS",
+   "categoria": "Informática",
+   "lance_atual": 1000,
+   "encerramento": "2027-01-16 14:00",
+   "cidade": "Porto Alegre",
+   "uf": "RS",
+   "publico": "PF e PJ",
+   "link": "https://www.superbid.net/oferta/01-apple-watch-ultra-2-49-mm-gps-cellular-para-retirada-de-pecas-com-possiveis-r-5127320",
+   "valor_avaliacao": null,
+   "imagem": "https://ms.sbwebservices.net/photos/71269b68-f52d-41cf-977d-7e1a8ee1858d.jpg",
+   "observacoes": [
+    "Confirme nas condições do leilão se aceita pessoa física"
+   ],
+   "detalhes": {
+    "lances": 0,
+    "leiloeiro": "NP LEILÕES",
+    "leilao": "GRANDE LEILÃO DE BENS ELETRONICOS E APPLE"
+   },
+   "prioridade": false,
+   "destaque": false,
+   "coletor": "Superbid",
+   "primeiro_visto": "2026-12-05",
+   "historico_precos": [
+    {
+     "data": "2026-12-05",
+     "preco": 1000
+    }
+   ],
+   "preco_anterior": null,
+   "variacao": null,
+   "variacao_pct": null,
+   "variacao_em": null,
+   "baixou_preco": false,
+   "subiu_preco": false
+  },
+  {
+   "fonte": "Superbid",
+   "id": "superbid-5127321",
+   "titulo": "01 APPLE IPAD 9ª GERAÇÃO, 64 GB, WI-FI - DESBLOQUEADO - NO ESTADO - SEM GARANTIAS",
+   "categoria": "Informática",
+   "lance_atual": 1900,
+   "encerramento": "2027-01-16 14:00",
+   "cidade": "Porto Alegre",
+   "uf": "RS",
+   "publico": "PF e PJ",
+   "link": "https://www.superbid.net/oferta/01-apple-ipad-9-geracao-64-gb-wi-fi-desbloqueado-no-estado-sem-garantias-5127321",
+   "valor_avaliacao": null,
+   "imagem": "https://ms.sbwebservices.net/photos/a78bef03-e059-4afe-86e9-e1b6a11f8ada.jpg",
+   "observacoes": [
+    "Confirme nas condições do leilão se aceita pessoa física"
+   ],
+   "detalhes": {
+    "lances": 0,
+    "leiloeiro": "NP LEILÕES",
+    "leilao": "GRANDE LEILÃO DE BENS ELETRONICOS E APPLE"
+   },
+   "prioridade": false,
+   "destaque": false,
+   "coletor": "Superbid",
+   "primeiro_visto": "2026-12-05",
+   "historico_precos": [
+    {
+     "data": "2026-12-05",
+     "preco": 1900
+    }
+   ],
+   "preco_anterior": null,
+   "variacao": null,
+   "variacao_pct": null,
+   "variacao_em": null,
+   "baixou_preco": false,
+   "subiu_preco": false
+  },
+  {
+   "fonte": "Superbid",
+   "id": "superbid-5127322",
+   "titulo": "01 APPLE IPAD 9ª GERAÇÃO, 64 GB, WI-FI - DESBLOQUEADO - NO ESTADO - SEM GARANTIAS",
+   "categoria": "Informática",
+   "lance_atual": 1900,
+   "encerramento": "2027-01-16 14:00",
+   "cidade": "Porto Alegre",
+   "uf": "RS",
+   "publico": "PF e PJ",
+   "link": "https://www.superbid.net/oferta/01-apple-ipad-9-geracao-64-gb-wi-fi-desbloqueado-no-estado-sem-garantias-5127322",
+   "valor_avaliacao": null,
+   "imagem": "https://ms.sbwebservices.net/photos/77c7d597-cab1-4cee-af0b-4d743c1016c1.jpg",
+   "observacoes": [
+    "Confirme nas condições do leilão se aceita pessoa física"
+   ],
+   "detalhes": {
+    "lances": 0,
+    "leiloeiro": "NP LEILÕES",
+    "leilao": "GRANDE LEILÃO DE BENS ELETRONICOS E APPLE"
+   },
+   "prioridade": false,
+   "destaque": false,
+   "coletor": "Superbid",
+   "primeiro_visto": "2026-12-05",
+   "historico_precos": [
+    {
+     "data": "2026-12-05",
+     "preco": 1900
+    }
+   ],
+   "preco_anterior": null,
+   "variacao": null,
+   "variacao_pct": null,
+   "variacao_em": null,
+   "baixou_preco": false,
+   "subiu_preco": false
+  },
+  {
+   "fonte": "Superbid",
+   "id": "superbid-5127323",
+   "titulo": "01 TABLET INFANTIL TECHINO - SEM TESTES - NO ESTADO - SEM GARANTIAS",
+   "categoria": "Informática",
+   "lance_atual": 240,
+   "encerramento": "2027-01-16 14:00",
+   "cidade": "Porto Alegre",
+   "uf": "RS",
+   "publico": "PF e PJ",
+   "link": "https://www.superbid.net/oferta/01-tablet-infantil-techino-sem-testes-no-estado-sem-garantias-5127323",
+   "valor_avaliacao": null,
+   "imagem": "https://ms.sbwebservices.net/photos/fd2c7934-84f7-4540-ba1b-073840b0d251.jpg",
+   "observacoes": [
+    "Confirme nas condições do leilão se aceita pessoa física"
+   ],
+   "detalhes": {
+    "lances": 0,
+    "leiloeiro": "NP LEILÕES",
+    "leilao": "GRANDE LEILÃO DE BENS ELETRONICOS E APPLE"
+   },
+   "prioridade": false,
+   "destaque": false,
+   "coletor": "Superbid",
+   "primeiro_visto": "2026-12-05",
+   "historico_precos": [
+    {
+     "data": "2026-12-05",
+     "preco": 240
+    }
+   ],
+   "preco_anterior": null,
+   "variacao": null,
+   "variacao_pct": null,
+   "variacao_em": null,
+   "baixou_preco": false,
+   "subiu_preco": false
+  },
+  {
+   "fonte": "Superbid",
+   "id": "superbid-5127324",
+   "titulo": "01 FONE DE OUVIDO BEATS STUDIO PRO - SEM TESTES - NO ESTADO - SEM GARANTIAS",
+   "categoria": "Informática",
+   "lance_atual": 800,
+   "encerramento": "2027-01-16 14:00",
+   "cidade": "Porto Alegre",
+   "uf": "RS",
+   "publico": "PF e PJ",
+   "link": "https://www.superbid.net/oferta/01-fone-de-ouvido-beats-studio-pro-sem-testes-no-estado-sem-garantias-5127324",
+   "valor_avaliacao": null,
+   "imagem": "https://ms.sbwebservices.net/photos/616a54f8-5ddd-41de-a581-56eb6bd6bb0a.jpg",
+   "observacoes": [
+    "Confirme nas condições do leilão se aceita pessoa física"
+   ],
+   "detalhes": {
+    "lances": 0,
+    "leiloeiro": "NP LEILÕES",
+    "leilao": "GRANDE LEILÃO DE BENS ELETRONICOS E APPLE"
+   },
+   "prioridade": false,
+   "destaque": false,
+   "coletor": "Superbid",
+   "primeiro_visto": "2026-12-05",
+   "historico_precos": [
+    {
+     "data": "2026-12-05",
+     "preco": 800
+    }
+   ],
+   "preco_anterior": null,
+   "variacao": null,
+   "variacao_pct": null,
+   "variacao_em": null,
+   "baixou_preco": false,
+   "subiu_preco": false
+  },
+  {
+   "fonte": "Superbid",
+   "id": "superbid-5127325",
+   "titulo": "01 MEMÓRIA RAM KINGSTON FURY BEAST DDR4 - SEM TESTES - NO ESTADO - SEM GARANTIAS",
+   "categoria": "Informática",
+   "lance_atual": 270,
+   "encerramento": "2027-01-16 14:00",
+   "cidade": "Porto Alegre",
+   "uf": "RS",
+   "publico": "PF e PJ",
+   "link": "https://www.superbid.net/oferta/01-memoria-ram-kingston-fury-beast-ddr4-sem-testes-no-estado-sem-garantias-5127325",
+   "valor_avaliacao": null,
+   "imagem": "https://ms.sbwebservices.net/photos/53fa13b2-a46e-4da2-92da-9057d82f6c7b.jpg",
+   "observacoes": [
+    "Confirme nas condições do leilão se aceita pessoa física"
+   ],
+   "detalhes": {
+    "lances": 0,
+    "leiloeiro": "NP LEILÕES",
+    "leilao": "GRANDE LEILÃO DE BENS ELETRONICOS E APPLE"
+   },
+   "prioridade": false,
+   "destaque": false,
+   "coletor": "Superbid",
+   "primeiro_visto": "2026-12-05",
+   "historico_precos": [
+    {
+     "data": "2026-12-05",
+     "preco": 270
+    }
+   ],
+   "preco_anterior": null,
+   "variacao": null,
+   "variacao_pct": null,
+   "variacao_em": null,
+   "baixou_preco": false,
+   "subiu_preco": false
+  },
+  {
+   "fonte": "Superbid",
+   "id": "superbid-5127326",
+   "titulo": "01 APPLE MAGIC KEYBOARD PARA IPAD - SEM TESTES - NO ESTADO - SEM GARANTIAS",
+   "categoria": "Informática",
+   "lance_atual": 1100,
+   "encerramento": "2027-01-16 14:00",
+   "cidade": "Porto Alegre",
+   "uf": "RS",
+   "publico": "PF e PJ",
+   "link": "https://www.superbid.net/oferta/01-apple-magic-keyboard-para-ipad-sem-testes-no-estado-sem-garantias-5127326",
+   "valor_avaliacao": null,
+   "imagem": "https://ms.sbwebservices.net/photos/342a84f2-19f0-4a6e-b71b-1d9b2bf4fcdb.jpg",
+   "observacoes": [
+    "Confirme nas condições do leilão se aceita pessoa física"
+   ],
+   "detalhes": {
+    "lances": 0,
+    "leiloeiro": "NP LEILÕES",
+    "leilao": "GRANDE LEILÃO DE BENS ELETRONICOS E APPLE"
+   },
+   "prioridade": false,
+   "destaque": false,
+   "coletor": "Superbid",
+   "primeiro_visto": "2026-12-05",
+   "historico_precos": [
+    {
+     "data": "2026-12-05",
+     "preco": 1100
+    }
+   ],
+   "preco_anterior": null,
+   "variacao": null,
+   "variacao_pct": null,
+   "variacao_em": null,
+   "baixou_preco": false,
+   "subiu_preco": false
+  },
+  {
+   "fonte": "Superbid",
+   "id": "superbid-5127327",
+   "titulo": "01 HD EXTERNO PORTÁTIL SEAGATE 2 TB - SEM TESTES - NO ESTADO - SEM GARANTIAS",
+   "categoria": "Informática",
+   "lance_atual": 420,
+   "encerramento": "2027-01-16 14:00",
+   "cidade": "Porto Alegre",
+   "uf": "RS",
+   "publico": "PF e PJ",
+   "link": "https://www.superbid.net/oferta/01-hd-externo-portatil-seagate-2-tb-sem-testes-no-estado-sem-garantias-5127327",
+   "valor_avaliacao": null,
+   "imagem": "https://ms.sbwebservices.net/photos/20a9b9bd-2571-451f-8a66-58ed024a287e.jpg",
+   "observacoes": [
+    "Confirme nas condições do leilão se aceita pessoa física"
+   ],
+   "detalhes": {
+    "lances": 0,
+    "leiloeiro": "NP LEILÕES",
+    "leilao": "GRANDE LEILÃO DE BENS ELETRONICOS E APPLE"
+   },
+   "prioridade": false,
+   "destaque": false,
+   "coletor": "Superbid",
+   "primeiro_visto": "2026-12-05",
+   "historico_precos": [
+    {
+     "data": "2026-12-05",
+     "preco": 420
+    }
+   ],
+   "preco_anterior": null,
+   "variacao": null,
+   "variacao_pct": null,
+   "variacao_em": null,
+   "baixou_preco": false,
+   "subiu_preco": false
+  },
+  {
+   "fonte": "Superbid",
+   "id": "superbid-5127328",
+   "titulo": "01 MEMÓRIA RAM HUSKY DDR4 - SEM TESTES - NO ESTADO - SEM GARANTIAS",
+   "categoria": "Informática",
+   "lance_atual": 240,
+   "encerramento": "2027-01-16 14:00",
+   "cidade": "Porto Alegre",
+   "uf": "RS",
+   "publico": "PF e PJ",
+   "link": "https://www.superbid.net/oferta/01-memoria-ram-husky-ddr4-sem-testes-no-estado-sem-garantias-5127328",
+   "valor_avaliacao": null,
+   "imagem": "https://ms.sbwebservices.net/photos/9ce50296-483a-475c-b162-b5aebf12929f.jpg",
+   "observacoes": [
+    "Confirme nas condições do leilão se aceita pessoa física"
+   ],
+   "detalhes": {
+    "lances": 0,
+    "leiloeiro": "NP LEILÕES",
+    "leilao": "GRANDE LEILÃO DE BENS ELETRONICOS E APPLE"
+   },
+   "prioridade": false,
+   "destaque": false,
+   "coletor": "Superbid",
+   "primeiro_visto": "2026-12-05",
+   "historico_precos": [
+    {
+     "data": "2026-12-05",
+     "preco": 240
+    }
+   ],
+   "preco_anterior": null,
+   "variacao": null,
+   "variacao_pct": null,
+   "variacao_em": null,
+   "baixou_preco": false,
+   "subiu_preco": false
+  },
+  {
+   "fonte": "Superbid",
+   "id": "superbid-5127329",
+   "titulo": "01 MEMÓRIA RAM KINGSTON FURY DDR4 - SEM TESTES - NO ESTADO - SEM GARANTIAS",
+   "categoria": "Informática",
+   "lance_atual": 240,
+   "encerramento": "2027-01-16 14:00",
+   "cidade": "Porto Alegre",
+   "uf": "RS",
+   "publico": "PF e PJ",
+   "link": "https://www.superbid.net/oferta/01-memoria-ram-kingston-fury-ddr4-sem-testes-no-estado-sem-garantias-5127329",
+   "valor_avaliacao": null,
+   "imagem": "https://ms.sbwebservices.net/photos/e41f500e-4941-45fe-97a1-3020f8c0abd2.jpg",
+   "observacoes": [
+    "Confirme nas condições do leilão se aceita pessoa física"
+   ],
+   "detalhes": {
+    "lances": 0,
+    "leiloeiro": "NP LEILÕES",
+    "leilao": "GRANDE LEILÃO DE BENS ELETRONICOS E APPLE"
+   },
+   "prioridade": false,
+   "destaque": false,
+   "coletor": "Superbid",
+   "primeiro_visto": "2026-12-05",
+   "historico_precos": [
+    {
+     "data": "2026-12-05",
+     "preco": 240
+    }
+   ],
+   "preco_anterior": null,
+   "variacao": null,
+   "variacao_pct": null,
+   "variacao_em": null,
+   "baixou_preco": false,
+   "subiu_preco": false
+  },
+  {
+   "fonte": "Superbid",
+   "id": "superbid-5127330",
+   "titulo": "01 APPLE MAGIC KEYBOARD PARA IPAD - SEM TESTES - NO ESTADO - SEM GARANTIAS",
+   "categoria": "Informática",
+   "lance_atual": 1100,
+   "encerramento": "2027-01-16 14:00",
+   "cidade": "Porto Alegre",
+   "uf": "RS",
+   "publico": "PF e PJ",
+   "link": "https://www.superbid.net/oferta/01-apple-magic-keyboard-para-ipad-sem-testes-no-estado-sem-garantias-5127330",
+   "valor_avaliacao": null,
+   "imagem": "https://ms.sbwebservices.net/photos/6d62a699-2cc9-4346-b66e-631e6b77efb4.jpg",
+   "observacoes": [
+    "Confirme nas condições do leilão se aceita pessoa física"
+   ],
+   "detalhes": {
+    "lances": 0,
+    "leiloeiro": "NP LEILÕES",
+    "leilao": "GRANDE LEILÃO DE BENS ELETRONICOS E APPLE"
+   },
+   "prioridade": false,
+   "destaque": false,
+   "coletor": "Superbid",
+   "primeiro_visto": "2026-12-05",
+   "historico_precos": [
+    {
+     "data": "2026-12-05",
+     "preco": 1100
+    }
+   ],
+   "preco_anterior": null,
+   "variacao": null,
+   "variacao_pct": null,
+   "variacao_em": null,
+   "baixou_preco": false,
+   "subiu_preco": false
+  },
+  {
+   "fonte": "Superbid",
+   "id": "superbid-5127331",
+   "titulo": "01 FONE DE OUVIDO SAMSUNG GALAXY BUDS3 PRO - SEM TESTES - NO ESTADO - SEM GARANTIAS",
+   "categoria": "Informática",
+   "lance_atual": 600,
+   "encerramento": "2027-01-16 14:00",
+   "cidade": "Porto Alegre",
+   "uf": "RS",
+   "publico": "PF e PJ",
+   "link": "https://www.superbid.net/oferta/01-fone-de-ouvido-samsung-galaxy-buds3-pro-sem-testes-no-estado-sem-garantias-5127331",
+   "valor_avaliacao": null,
+   "imagem": "https://ms.sbwebservices.net/photos/3b5e08e4-9e77-47f1-a9d8-bf590909e69f.jpg",
+   "observacoes": [
+    "Confirme nas condições do leilão se aceita pessoa física"
+   ],
+   "detalhes": {
+    "lances": 0,
+    "leiloeiro": "NP LEILÕES",
+    "leilao": "GRANDE LEILÃO DE BENS ELETRONICOS E APPLE"
+   },
+   "prioridade": false,
+   "destaque": false,
+   "coletor": "Superbid",
+   "primeiro_visto": "2026-12-05",
+   "historico_precos": [
+    {
+     "data": "2026-12-05",
+     "preco": 600
+    }
+   ],
+   "preco_anterior": null,
+   "variacao": null,
+   "variacao_pct": null,
+   "variacao_em": null,
+   "baixou_preco": false,
+   "subiu_preco": false
+  },
+  {
+   "fonte": "Superbid",
+   "id": "superbid-5127332",
+   "titulo": "01 PROCESSADOR AMD RYZEN 5 9600X - SEM TESTES - NO ESTADO - SEM GARANTIAS",
+   "categoria": "Informática",
+   "lance_atual": 630,
+   "encerramento": "2027-01-16 14:00",
+   "cidade": "Porto Alegre",
+   "uf": "RS",
+   "publico": "PF e PJ",
+   "link": "https://www.superbid.net/oferta/01-processador-amd-ryzen-5-9600x-sem-testes-no-estado-sem-garantias-5127332",
+   "valor_avaliacao": null,
+   "imagem": "https://ms.sbwebservices.net/photos/650d75b9-955c-487c-9221-16e62b7899b5.jpg",
+   "observacoes": [
+    "Confirme nas condições do leilão se aceita pessoa física"
+   ],
+   "detalhes": {
+    "lances": 0,
+    "leiloeiro": "NP LEILÕES",
+    "leilao": "GRANDE LEILÃO DE BENS ELETRONICOS E APPLE"
+   },
+   "prioridade": false,
+   "destaque": false,
+   "coletor": "Superbid",
+   "primeiro_visto": "2026-12-05",
+   "historico_precos": [
+    {
+     "data": "2026-12-05",
+     "preco": 630
+    }
+   ],
+   "preco_anterior": null,
+   "variacao": null,
+   "variacao_pct": null,
+   "variacao_em": null,
+   "baixou_preco": false,
+   "subiu_preco": false
+  },
+  {
+   "fonte": "Superbid",
+   "id": "superbid-5127333",
+   "titulo": "01 PROCESSADOR AMD RYZEN 7 - SEM TESTES - NO ESTADO - SEM GARANTIAS",
+   "categoria": "Informática",
+   "lance_atual": 1150,
+   "encerramento": "2027-01-16 14:00",
+   "cidade": "Porto Alegre",
+   "uf": "RS",
+   "publico": "PF e PJ",
+   "link": "https://www.superbid.net/oferta/01-processador-amd-ryzen-7-sem-testes-no-estado-sem-garantias-5127333",
+   "valor_avaliacao": null,
+   "imagem": "https://ms.sbwebservices.net/photos/840b14bf-ba0d-4396-aef2-ae6fc94dcbee.jpg",
+   "observacoes": [
+    "Confirme nas condições do leilão se aceita pessoa física"
+   ],
+   "detalhes": {
+    "lances": 0,
+    "leiloeiro": "NP LEILÕES",
+    "leilao": "GRANDE LEILÃO DE BENS ELETRONICOS E APPLE"
+   },
+   "prioridade": false,
+   "destaque": false,
+   "coletor": "Superbid",
+   "primeiro_visto": "2026-12-05",
+   "historico_precos": [
+    {
+     "data": "2026-12-05",
+     "preco": 1150
+    }
+   ],
+   "preco_anterior": null,
+   "variacao": null,
+   "variacao_pct": null,
+   "variacao_em": null,
+   "baixou_preco": false,
+   "subiu_preco": false
+  },
+  {
+   "fonte": "Superbid",
+   "id": "superbid-5127334",
+   "titulo": "01 APPLE WATCH SERIES 10 46MM GPS - DESBLOQUEADO - NO ESTADO - SEM GARANTIAS",
+   "categoria": "Informática",
+   "lance_atual": 1400,
+   "encerramento": "2027-01-16 14:00",
+   "cidade": "Porto Alegre",
+   "uf": "RS",
+   "publico": "PF e PJ",
+   "link": "https://www.superbid.net/oferta/01-apple-watch-series-10-46mm-gps-desbloqueado-no-estado-sem-garantias-5127334",
+   "valor_avaliacao": null,
+   "imagem": "https://ms.sbwebservices.net/photos/829d470b-b056-42ce-8482-0f3e3a941053.jpg",
+   "observacoes": [
+    "Confirme nas condições do leilão se aceita pessoa física"
+   ],
+   "detalhes": {
+    "lances": 0,
+    "leiloeiro": "NP LEILÕES",
+    "leilao": "GRANDE LEILÃO DE BENS ELETRONICOS E APPLE"
+   },
+   "prioridade": false,
+   "destaque": false,
+   "coletor": "Superbid",
+   "primeiro_visto": "2026-12-05",
+   "historico_precos": [
+    {
+     "data": "2026-12-05",
+     "preco": 1400
+    }
+   ],
+   "preco_anterior": null,
+   "variacao": null,
+   "variacao_pct": null,
+   "variacao_em": null,
+   "baixou_preco": false,
+   "subiu_preco": false
+  },
+  {
+   "fonte": "Superbid",
+   "id": "superbid-5127335",
+   "titulo": "01 APPLE WATCH SERIES 10 46MM GPS - DESBLOQUEADO - NO ESTADO - SEM GARANTIAS",
+   "categoria": "Informática",
+   "lance_atual": 1400,
+   "encerramento": "2027-01-16 14:00",
+   "cidade": "Porto Alegre",
+   "uf": "RS",
+   "publico": "PF e PJ",
+   "link": "https://www.superbid.net/oferta/01-apple-watch-series-10-46mm-gps-desbloqueado-no-estado-sem-garantias-5127335",
+   "valor_avaliacao": null,
+   "imagem": "https://ms.sbwebservices.net/photos/0be19f95-ef43-4b08-88ad-4189291d3cc7.jpg",
+   "observacoes": [
+    "Confirme nas condições do leilão se aceita pessoa física"
+   ],
+   "detalhes": {
+    "lances": 0,
+    "leiloeiro": "NP LEILÕES",
+    "leilao": "GRANDE LEILÃO DE BENS ELETRONICOS E APPLE"
+   },
+   "prioridade": false,
+   "destaque": false,
+   "coletor": "Superbid",
+   "primeiro_visto": "2026-12-05",
+   "historico_precos": [
+    {
+     "data": "2026-12-05",
+     "preco": 1400
+    }
+   ],
+   "preco_anterior": null,
+   "variacao": null,
+   "variacao_pct": null,
+   "variacao_em": null,
+   "baixou_preco": false,
+   "subiu_preco": false
+  },
+  {
+   "fonte": "Superbid",
+   "id": "superbid-5127336",
+   "titulo": "01 APPLE PENCIL PRO - CANETA DIGITAL APPLE - SEM TESTES - NO ESTADO - SEM GARANTIAS",
+   "categoria": "Informática",
+   "lance_atual": 350,
+   "encerramento": "2027-01-16 14:00",
+   "cidade": "Porto Alegre",
+   "uf": "RS",
+   "publico": "PF e PJ",
+   "link": "https://www.superbid.net/oferta/01-apple-pencil-pro-caneta-digital-apple-sem-testes-no-estado-sem-garantias-5127336",
+   "valor_avaliacao": null,
+   "imagem": "https://ms.sbwebservices.net/photos/3a306ebe-17b7-4448-b35e-bc269a1e18ae.jpg",
+   "observacoes": [
+    "Confirme nas condições do leilão se aceita pessoa física"
+   ],
+   "detalhes": {
+    "lances": 0,
+    "leiloeiro": "NP LEILÕES",
+    "leilao": "GRANDE LEILÃO DE BENS ELETRONICOS E APPLE"
+   },
+   "prioridade": false,
+   "destaque": false,
+   "coletor": "Superbid",
+   "primeiro_visto": "2026-12-05",
+   "historico_precos": [
+    {
+     "data": "2026-12-05",
+     "preco": 350
+    }
+   ],
+   "preco_anterior": null,
+   "variacao": null,
+   "variacao_pct": null,
+   "variacao_em": null,
+   "baixou_preco": false,
+   "subiu_preco": false
+  },
+  {
+   "fonte": "Superbid",
+   "id": "superbid-5127337",
+   "titulo": "01 APPLE PENCIL (2ª GERAÇÃO) - CANETA DIGITAL APPLE - SEM TESTES - NO ESTADO - SEM GARANTIAS",
+   "categoria": "Informática",
+   "lance_atual": 350,
+   "encerramento": "2027-01-16 14:00",
+   "cidade": "Porto Alegre",
+   "uf": "RS",
+   "publico": "PF e PJ",
+   "link": "https://www.superbid.net/oferta/01-apple-pencil-2-geracao-caneta-digital-apple-sem-testes-no-estado-sem-garantia-5127337",
+   "valor_avaliacao": null,
+   "imagem": "https://ms.sbwebservices.net/photos/77c8636a-3ed7-4ae3-9625-999e5de272d3.jpg",
+   "observacoes": [
+    "Confirme nas condições do leilão se aceita pessoa física"
+   ],
+   "detalhes": {
+    "lances": 0,
+    "leiloeiro": "NP LEILÕES",
+    "leilao": "GRANDE LEILÃO DE BENS ELETRONICOS E APPLE"
+   },
+   "prioridade": false,
+   "destaque": false,
+   "coletor": "Superbid",
+   "primeiro_visto": "2026-12-05",
+   "historico_precos": [
+    {
+     "data": "2026-12-05",
+     "preco": 350
+    }
+   ],
+   "preco_anterior": null,
+   "variacao": null,
+   "variacao_pct": null,
+   "variacao_em": null,
+   "baixou_preco": false,
+   "subiu_preco": false
+  },
+  {
+   "fonte": "Superbid",
+   "id": "superbid-5127338",
+   "titulo": "01 APPLE PENCIL (2ª GERAÇÃO) - CANETA DIGITAL APPLE - SEM TESTES - NO ESTADO - SEM GARANTIAS",
+   "categoria": "Informática",
+   "lance_atual": 350,
+   "encerramento": "2027-01-16 14:00",
+   "cidade": "Porto Alegre",
+   "uf": "RS",
+   "publico": "PF e PJ",
+   "link": "https://www.superbid.net/oferta/01-apple-pencil-2-geracao-caneta-digital-apple-sem-testes-no-estado-sem-garantia-5127338",
+   "valor_avaliacao": null,
+   "imagem": "https://ms.sbwebservices.net/photos/684b831b-00ba-4247-bc1a-07d6966c0000.jpg",
+   "observacoes": [
+    "Confirme nas condições do leilão se aceita pessoa física"
+   ],
+   "detalhes": {
+    "lances": 0,
+    "leiloeiro": "NP LEILÕES",
+    "leilao": "GRANDE LEILÃO DE BENS ELETRONICOS E APPLE"
+   },
+   "prioridade": false,
+   "destaque": false,
+   "coletor": "Superbid",
+   "primeiro_visto": "2026-12-05",
+   "historico_precos": [
+    {
+     "data": "2026-12-05",
+     "preco": 350
+    }
+   ],
+   "preco_anterior": null,
+   "variacao": null,
+   "variacao_pct": null,
+   "variacao_em": null,
+   "baixou_preco": false,
+   "subiu_preco": false
+  },
+  {
+   "fonte": "Superbid",
+   "id": "superbid-5127339",
+   "titulo": "01 APPLE MACBOOK AIR 13,3 M1 - 8 GB DE RAM - SSD DE 256 GB - DESBLOQUEADO - NO ESTADO - SEM GARANTIAS",
+   "categoria": "Informática",
+   "lance_atual": 3700,
+   "encerramento": "2027-01-16 14:00",
+   "cidade": "Porto Alegre",
+   "uf": "RS",
+   "publico": "PF e PJ",
+   "link": "https://www.superbid.net/oferta/01-apple-macbook-air-13-3-m1-8-gb-de-ram-ssd-de-256-gb-desbloqueado-no-estado-se-5127339",
+   "valor_avaliacao": null,
+   "imagem": "https://ms.sbwebservices.net/photos/7bdf2579-3f75-494f-925e-f2ca94930017.jpg",
+   "observacoes": [
+    "Confirme nas condições do leilão se aceita pessoa física"
+   ],
+   "detalhes": {
+    "lances": 0,
+    "leiloeiro": "NP LEILÕES",
+    "leilao": "GRANDE LEILÃO DE BENS ELETRONICOS E APPLE"
+   },
+   "prioridade": false,
+   "destaque": false,
+   "coletor": "Superbid",
+   "primeiro_visto": "2026-12-05",
+   "historico_precos": [
+    {
+     "data": "2026-12-05",
+     "preco": 3700
+    }
+   ],
+   "preco_anterior": null,
+   "variacao": null,
+   "variacao_pct": null,
+   "variacao_em": null,
+   "baixou_preco": false,
+   "subiu_preco": false
+  },
+  {
+   "fonte": "Superbid",
+   "id": "superbid-5127340",
+   "titulo": "01 SMARTPHONE SAMSUNG GALAXY A07 - MODELO SM-A075M/DS - PARA RETIRADA DE PEÇAS - NO ESTADO - SEM GARANTIAS",
+   "categoria": "Informática",
+   "lance_atual": 600,
+   "encerramento": "2027-01-16 14:00",
+   "cidade": "Porto Alegre",
+   "uf": "RS",
+   "publico": "PF e PJ",
+   "link": "https://www.superbid.net/oferta/01-smartphone-samsung-galaxy-a07-modelo-sm-a075m-ds-para-retirada-de-pecas-no-es-5127340",
+   "valor_avaliacao": null,
+   "imagem": "https://ms.sbwebservices.net/photos/2c66a614-39b5-4e33-8c7b-b92c13e9d793.jpg",
+   "observacoes": [
+    "Confirme nas condições do leilão se aceita pessoa física"
+   ],
+   "detalhes": {
+    "lances": 0,
+    "leiloeiro": "NP LEILÕES",
+    "leilao": "GRANDE LEILÃO DE BENS ELETRONICOS E APPLE"
+   },
+   "prioridade": false,
+   "destaque": false,
+   "coletor": "Superbid",
+   "primeiro_visto": "2026-12-05",
+   "historico_precos": [
+    {
+     "data": "2026-12-05",
+     "preco": 600
+    }
+   ],
+   "preco_anterior": null,
+   "variacao": null,
+   "variacao_pct": null,
+   "variacao_em": null,
+   "baixou_preco": false,
+   "subiu_preco": false
+  },
+  {
+   "fonte": "Superbid",
+   "id": "superbid-5127341",
+   "titulo": "01 APPLE IPHONE 16 PRO 256 GB (BLACK TITANIUM) MODELO A3293 - PARA RETIRADA DE PEÇAS - PODENDO CONTER BLOQUEIO - NO ESTADO - SEM GARANTIAS",
+   "categoria": "Informática",
+   "lance_atual": 1109,
+   "encerramento": "2027-01-16 14:00",
+   "cidade": "Porto Alegre",
+   "uf": "RS",
+   "publico": "PF e PJ",
+   "link": "https://www.superbid.net/oferta/01-apple-iphone-16-pro-256-gb-black-titanium-modelo-a3293-para-retirada-de-pecas-5127341",
+   "valor_avaliacao": null,
+   "imagem": "https://ms.sbwebservices.net/photos/bb2b76e4-c016-46a7-82c6-90fed5d33ec7.jpg",
+   "observacoes": [
+    "Confirme nas condições do leilão se aceita pessoa física"
+   ],
+   "detalhes": {
+    "lances": 0,
+    "leiloeiro": "NP LEILÕES",
+    "leilao": "GRANDE LEILÃO DE BENS ELETRONICOS E APPLE"
+   },
+   "prioridade": false,
+   "destaque": false,
+   "coletor": "Superbid",
+   "primeiro_visto": "2026-12-05",
+   "historico_precos": [
+    {
+     "data": "2026-12-05",
+     "preco": 1109
+    }
+   ],
+   "preco_anterior": null,
+   "variacao": null,
+   "variacao_pct": null,
+   "variacao_em": null,
+   "baixou_preco": false,
+   "subiu_preco": false
+  },
+  {
+   "fonte": "Superbid",
+   "id": "superbid-5127342",
+   "titulo": "01 APPLE IPHONE 16 - 128 GB - MODELO A3287 - PARA RETIRADA DE PEÇAS - PODENDO CONTER BLOQUEIO - NO ESTADO - SEM GARANTIAS",
+   "categoria": "Informática",
+   "lance_atual": 1100,
+   "encerramento": "2027-01-16 14:00",
+   "cidade": "Porto Alegre",
+   "uf": "RS",
+   "publico": "PF e PJ",
+   "link": "https://www.superbid.net/oferta/01-apple-iphone-16-128-gb-modelo-a3287-para-retirada-de-pecas-podendo-conter-blo-5127342",
+   "valor_avaliacao": null,
+   "imagem": "https://ms.sbwebservices.net/photos/d48856fd-d5aa-4246-a73a-b83c66505328.jpg",
+   "observacoes": [
+    "Confirme nas condições do leilão se aceita pessoa física"
+   ],
+   "detalhes": {
+    "lances": 0,
+    "leiloeiro": "NP LEILÕES",
+    "leilao": "GRANDE LEILÃO DE BENS ELETRONICOS E APPLE"
+   },
+   "prioridade": false,
+   "destaque": false,
+   "coletor": "Superbid",
+   "primeiro_visto": "2026-12-05",
+   "historico_precos": [
+    {
+     "data": "2026-12-05",
+     "preco": 1100
+    }
+   ],
+   "preco_anterior": null,
+   "variacao": null,
+   "variacao_pct": null,
+   "variacao_em": null,
+   "baixou_preco": false,
+   "subiu_preco": false
+  },
+  {
+   "fonte": "Superbid",
+   "id": "superbid-5127343",
+   "titulo": "01 IPHONE 16 PRO APPLE - 1 TB - PARA RETIRADA DE PEÇAS - PODENDO CONTER BLOQUEIO - NO ESTADO - SEM GARANTIAS",
+   "categoria": "Informática",
+   "lance_atual": 1100,
+   "encerramento": "2027-01-16 14:00",
+   "cidade": "Porto Alegre",
+   "uf": "RS",
+   "publico": "PF e PJ",
+   "link": "https://www.superbid.net/oferta/01-iphone-16-pro-apple-1-tb-para-retirada-de-pecas-podendo-conter-bloqueio-no-es-5127343",
+   "valor_avaliacao": null,
+   "imagem": "https://ms.sbwebservices.net/photos/f8fed96b-bb59-4d17-a0a7-72234b644766.jpg",
+   "observacoes": [
+    "Confirme nas condições do leilão se aceita pessoa física"
+   ],
+   "detalhes": {
+    "lances": 0,
+    "leiloeiro": "NP LEILÕES",
+    "leilao": "GRANDE LEILÃO DE BENS ELETRONICOS E APPLE"
+   },
+   "prioridade": false,
+   "destaque": false,
+   "coletor": "Superbid",
+   "primeiro_visto": "2026-12-05",
+   "historico_precos": [
+    {
+     "data": "2026-12-05",
+     "preco": 1100
+    }
+   ],
+   "preco_anterior": null,
+   "variacao": null,
+   "variacao_pct": null,
+   "variacao_em": null,
+   "baixou_preco": false,
+   "subiu_preco": false
+  },
+  {
+   "fonte": "Superbid",
+   "id": "superbid-5127344",
+   "titulo": "01 RELÓGIO POLAR PACER GPS BRANCO - QUANDO DESMOBILIZADO APRESENTAVA FUNCIONAMENTO - NO ESTADO - SEM GARANTIAS",
+   "categoria": "Informática",
+   "lance_atual": 900,
+   "encerramento": "2027-01-16 14:00",
+   "cidade": "Porto Alegre",
+   "uf": "RS",
+   "publico": "PF e PJ",
+   "link": "https://www.superbid.net/oferta/01-relogio-polar-pacer-gps-branco-quando-desmobilizado-apresentava-funcionamento-5127344",
+   "valor_avaliacao": null,
+   "imagem": "https://ms.sbwebservices.net/photos/2410a537-a74f-4e11-9fdf-b2f6352224bf.jpg",
+   "observacoes": [
+    "Confirme nas condições do leilão se aceita pessoa física"
+   ],
+   "detalhes": {
+    "lances": 0,
+    "leiloeiro": "NP LEILÕES",
+    "leilao": "GRANDE LEILÃO DE BENS ELETRONICOS E APPLE"
+   },
+   "prioridade": false,
+   "destaque": false,
+   "coletor": "Superbid",
+   "primeiro_visto": "2026-12-05",
+   "historico_precos": [
+    {
+     "data": "2026-12-05",
+     "preco": 900
+    }
+   ],
+   "preco_anterior": null,
+   "variacao": null,
+   "variacao_pct": null,
+   "variacao_em": null,
+   "baixou_preco": false,
+   "subiu_preco": false
+  },
+  {
+   "fonte": "Superbid",
+   "id": "superbid-5127345",
+   "titulo": "01 RELÓGIO POLAR PACER GPS BRANCO - QUANDO DESMOBILIZADO APRESENTAVA FUNCIONAMENTO - NO ESTADO - SEM GARANTIAS",
+   "categoria": "Informática",
+   "lance_atual": 900,
+   "encerramento": "2027-01-16 14:00",
+   "cidade": "Porto Alegre",
+   "uf": "RS",
+   "publico": "PF e PJ",
+   "link": "https://www.superbid.net/oferta/01-relogio-polar-pacer-gps-branco-quando-desmobilizado-apresentava-funcionamento-5127345",
+   "valor_avaliacao": null,
+   "imagem": "https://ms.sbwebservices.net/photos/a19a4577-0e65-49d7-bef5-d81b24b9043a.jpg",
+   "observacoes": [
+    "Confirme nas condições do leilão se aceita pessoa física"
+   ],
+   "detalhes": {
+    "lances": 0,
+    "leiloeiro": "NP LEILÕES",
+    "leilao": "GRANDE LEILÃO DE BENS ELETRONICOS E APPLE"
+   },
+   "prioridade": false,
+   "destaque": false,
+   "coletor": "Superbid",
+   "primeiro_visto": "2026-12-05",
+   "historico_precos": [
+    {
+     "data": "2026-12-05",
+     "preco": 900
+    }
+   ],
+   "preco_anterior": null,
+   "variacao": null,
+   "variacao_pct": null,
+   "variacao_em": null,
+   "baixou_preco": false,
+   "subiu_preco": false
+  },
+  {
+   "fonte": "Superbid",
+   "id": "superbid-5127346",
+   "titulo": "01 RELÓGIO POLAR PACER GPS BRANCO - QUANDO DESMOBILIZADO APRESENTAVA FUNCIONAMENTO - NO ESTADO - SEM GARANTIAS",
+   "categoria": "Informática",
+   "lance_atual": 900,
+   "encerramento": "2027-01-16 14:00",
+   "cidade": "Porto Alegre",
+   "uf": "RS",
+   "publico": "PF e PJ",
+   "link": "https://www.superbid.net/oferta/01-relogio-polar-pacer-gps-branco-quando-desmobilizado-apresentava-funcionamento-5127346",
+   "valor_avaliacao": null,
+   "imagem": "https://ms.sbwebservices.net/photos/d97c89c1-653c-469b-9e63-331e317dcfc8.jpg",
+   "observacoes": [
+    "Confirme nas condições do leilão se aceita pessoa física"
+   ],
+   "detalhes": {
+    "lances": 0,
+    "leiloeiro": "NP LEILÕES",
+    "leilao": "GRANDE LEILÃO DE BENS ELETRONICOS E APPLE"
+   },
+   "prioridade": false,
+   "destaque": false,
+   "coletor": "Superbid",
+   "primeiro_visto": "2026-12-05",
+   "historico_precos": [
+    {
+     "data": "2026-12-05",
+     "preco": 900
+    }
+   ],
+   "preco_anterior": null,
+   "variacao": null,
+   "variacao_pct": null,
+   "variacao_em": null,
+   "baixou_preco": false,
+   "subiu_preco": false
+  },
+  {
+   "fonte": "Superbid",
+   "id": "superbid-5127347",
+   "titulo": "01 RELÓGIO POLAR PACER GPS BRANCO - QUANDO DESMOBILIZADO APRESENTAVA FUNCIONAMENTO - NO ESTADO - SEM GARANTIAS",
+   "categoria": "Informática",
+   "lance_atual": 900,
+   "encerramento": "2027-01-16 14:00",
+   "cidade": "Porto Alegre",
+   "uf": "RS",
+   "publico": "PF e PJ",
+   "link": "https://www.superbid.net/oferta/01-relogio-polar-pacer-gps-branco-quando-desmobilizado-apresentava-funcionamento-5127347",
+   "valor_avaliacao": null,
+   "imagem": "https://ms.sbwebservices.net/photos/cc102910-3439-422f-aa39-e303eac20ac5.jpg",
+   "observacoes": [
+    "Confirme nas condições do leilão se aceita pessoa física"
+   ],
+   "detalhes": {
+    "lances": 0,
+    "leiloeiro": "NP LEILÕES",
+    "leilao": "GRANDE LEILÃO DE BENS ELETRONICOS E APPLE"
+   },
+   "prioridade": false,
+   "destaque": false,
+   "coletor": "Superbid",
+   "primeiro_visto": "2026-12-05",
+   "historico_precos": [
+    {
+     "data": "2026-12-05",
+     "preco": 900
+    }
+   ],
+   "preco_anterior": null,
+   "variacao": null,
+   "variacao_pct": null,
+   "variacao_em": null,
+   "baixou_preco": false,
+   "subiu_preco": false
+  },
+  {
+   "fonte": "Superbid",
+   "id": "superbid-5127348",
+   "titulo": "01 IPAD 10ª GERAÇÃO WI-FI - MODELO A2696 - 64 GB - DESBLOQUEADO - NO ESTADO - SEM GARANTIAS",
+   "categoria": "Informática",
+   "lance_atual": 1790,
+   "encerramento": "2027-01-16 14:00",
+   "cidade": "Porto Alegre",
+   "uf": "RS",
+   "publico": "PF e PJ",
+   "link": "https://www.superbid.net/oferta/01-ipad-10-geracao-wi-fi-modelo-a2696-64-gb-desbloqueado-no-estado-sem-garantias-5127348",
+   "valor_avaliacao": null,
+   "imagem": "https://ms.sbwebservices.net/photos/afe0d27d-8a5e-4cf9-bcb6-9decc05b88d9.jpg",
+   "observacoes": [
+    "Confirme nas condições do leilão se aceita pessoa física"
+   ],
+   "detalhes": {
+    "lances": 0,
+    "leiloeiro": "NP LEILÕES",
+    "leilao": "GRANDE LEILÃO DE BENS ELETRONICOS E APPLE"
+   },
+   "prioridade": false,
+   "destaque": false,
+   "coletor": "Superbid",
+   "primeiro_visto": "2026-12-05",
+   "historico_precos": [
+    {
+     "data": "2026-12-05",
+     "preco": 1790
+    }
+   ],
+   "preco_anterior": null,
+   "variacao": null,
+   "variacao_pct": null,
+   "variacao_em": null,
+   "baixou_preco": false,
+   "subiu_preco": false
+  },
+  {
+   "fonte": "Superbid",
+   "id": "superbid-5127349",
+   "titulo": "01 FONE DE OUVIDO APPLE AIRPODS PRO 3 - NO ESTADO - SEM GARANTIAS",
+   "categoria": "Informática",
+   "lance_atual": 900,
+   "encerramento": "2027-01-16 14:00",
+   "cidade": "Porto Alegre",
+   "uf": "RS",
+   "publico": "PF e PJ",
+   "link": "https://www.superbid.net/oferta/01-fone-de-ouvido-apple-airpods-pro-3-no-estado-sem-garantias-5127349",
+   "valor_avaliacao": null,
+   "imagem": "https://ms.sbwebservices.net/photos/c8f66f45-8861-4c0a-9f6f-f597a457a2d8.jpg",
+   "observacoes": [
+    "Confirme nas condições do leilão se aceita pessoa física"
+   ],
+   "detalhes": {
+    "lances": 0,
+    "leiloeiro": "NP LEILÕES",
+    "leilao": "GRANDE LEILÃO DE BENS ELETRONICOS E APPLE"
+   },
+   "prioridade": false,
+   "destaque": false,
+   "coletor": "Superbid",
+   "primeiro_visto": "2026-12-05",
+   "historico_precos": [
+    {
+     "data": "2026-12-05",
+     "preco": 900
+    }
+   ],
+   "preco_anterior": null,
+   "variacao": null,
+   "variacao_pct": null,
+   "variacao_em": null,
+   "baixou_preco": false,
+   "subiu_preco": false
+  },
+  {
+   "fonte": "Superbid",
+   "id": "superbid-5127350",
+   "titulo": "01 FONE DE OUVIDO APPLE AIRPODS PRO 3 - NO ESTADO - SEM GARANTIAS",
+   "categoria": "Informática",
+   "lance_atual": 900,
+   "encerramento": "2027-01-16 14:00",
+   "cidade": "Porto Alegre",
+   "uf": "RS",
+   "publico": "PF e PJ",
+   "link": "https://www.superbid.net/oferta/01-fone-de-ouvido-apple-airpods-pro-3-no-estado-sem-garantias-5127350",
+   "valor_avaliacao": null,
+   "imagem": "https://ms.sbwebservices.net/photos/f863890a-56b8-4311-a664-5c0a45b457e9.jpg",
+   "observacoes": [
+    "Confirme nas condições do leilão se aceita pessoa física"
+   ],
+   "detalhes": {
+    "lances": 0,
+    "leiloeiro": "NP LEILÕES",
+    "leilao": "GRANDE LEILÃO DE BENS ELETRONICOS E APPLE"
+   },
+   "prioridade": false,
+   "destaque": false,
+   "coletor": "Superbid",
+   "primeiro_visto": "2026-12-05",
+   "historico_precos": [
+    {
+     "data": "2026-12-05",
+     "preco": 900
+    }
+   ],
+   "preco_anterior": null,
+   "variacao": null,
+   "variacao_pct": null,
+   "variacao_em": null,
+   "baixou_preco": false,
+   "subiu_preco": false
+  },
+  {
+   "fonte": "Superbid",
+   "id": "superbid-5127351",
+   "titulo": "01 FONE DE OUVIDO APPLE AIRPODS PRO 3 - NO ESTADO - SEM GARANTIAS",
+   "categoria": "Informática",
+   "lance_atual": 900,
+   "encerramento": "2027-01-16 14:00",
+   "cidade": "Porto Alegre",
+   "uf": "RS",
+   "publico": "PF e PJ",
+   "link": "https://www.superbid.net/oferta/01-fone-de-ouvido-apple-airpods-pro-3-no-estado-sem-garantias-5127351",
+   "valor_avaliacao": null,
+   "imagem": "https://ms.sbwebservices.net/photos/f1aab2be-d100-4709-803d-42fc3ab2b32d.jpg",
+   "observacoes": [
+    "Confirme nas condições do leilão se aceita pessoa física"
+   ],
+   "detalhes": {
+    "lances": 0,
+    "leiloeiro": "NP LEILÕES",
+    "leilao": "GRANDE LEILÃO DE BENS ELETRONICOS E APPLE"
+   },
+   "prioridade": false,
+   "destaque": false,
+   "coletor": "Superbid",
+   "primeiro_visto": "2026-12-05",
+   "historico_precos": [
+    {
+     "data": "2026-12-05",
+     "preco": 900
+    }
+   ],
+   "preco_anterior": null,
+   "variacao": null,
+   "variacao_pct": null,
+   "variacao_em": null,
+   "baixou_preco": false,
+   "subiu_preco": false
+  },
+  {
+   "fonte": "Superbid",
+   "id": "superbid-5127352",
+   "titulo": "01 IPAD 10ª GERAÇÃO WI-FI 64 GB (MPQ13BZ/A) - DESBLOQUEADO - NO ESTADO - SEM GARANTIAS",
+   "categoria": "Informática",
+   "lance_atual": 1790,
+   "encerramento": "2027-01-16 14:00",
+   "cidade": "Porto Alegre",
+   "uf": "RS",
+   "publico": "PF e PJ",
+   "link": "https://www.superbid.net/oferta/01-ipad-10-geracao-wi-fi-64-gb-mpq13bz-a-desbloqueado-no-estado-sem-garantias-5127352",
+   "valor_avaliacao": null,
+   "imagem": "https://ms.sbwebservices.net/photos/6d7371b9-432b-4d6f-8336-dc59c6ed1fa2.jpg",
+   "observacoes": [
+    "Confirme nas condições do leilão se aceita pessoa física"
+   ],
+   "detalhes": {
+    "lances": 0,
+    "leiloeiro": "NP LEILÕES",
+    "leilao": "GRANDE LEILÃO DE BENS ELETRONICOS E APPLE"
+   },
+   "prioridade": false,
+   "destaque": false,
+   "coletor": "Superbid",
+   "primeiro_visto": "2026-12-05",
+   "historico_precos": [
+    {
+     "data": "2026-12-05",
+     "preco": 1790
+    }
+   ],
+   "preco_anterior": null,
+   "variacao": null,
+   "variacao_pct": null,
+   "variacao_em": null,
+   "baixou_preco": false,
+   "subiu_preco": false
+  },
+  {
+   "fonte": "Superbid",
+   "id": "superbid-5127353",
+   "titulo": "01 IPAD APPLE 10ª GERAÇÃO WI-FI 256GB - DESBLOQUEADO - NO ESTADO - SEM GARANTIAS",
+   "categoria": "Informática",
+   "lance_atual": 1790,
+   "encerramento": "2027-01-16 14:00",
+   "cidade": "Porto Alegre",
+   "uf": "RS",
+   "publico": "PF e PJ",
+   "link": "https://www.superbid.net/oferta/01-ipad-apple-10-geracao-wi-fi-256gb-desbloqueado-no-estado-sem-garantias-5127353",
+   "valor_avaliacao": null,
+   "imagem": "https://ms.sbwebservices.net/photos/0204ca4b-94e2-491c-a7f9-7c74c4f2c1ca.jpg",
+   "observacoes": [
+    "Confirme nas condições do leilão se aceita pessoa física"
+   ],
+   "detalhes": {
+    "lances": 0,
+    "leiloeiro": "NP LEILÕES",
+    "leilao": "GRANDE LEILÃO DE BENS ELETRONICOS E APPLE"
+   },
+   "prioridade": false,
+   "destaque": false,
+   "coletor": "Superbid",
+   "primeiro_visto": "2026-12-05",
+   "historico_precos": [
+    {
+     "data": "2026-12-05",
+     "preco": 1790
+    }
+   ],
+   "preco_anterior": null,
+   "variacao": null,
+   "variacao_pct": null,
+   "variacao_em": null,
+   "baixou_preco": false,
+   "subiu_preco": false
+  },
+  {
+   "fonte": "Superbid",
+   "id": "superbid-5127354",
+   "titulo": "01 APPLE AIRPODS MAX COM SMART CASE - NO ESTADO - SEM GARANTIAS",
+   "categoria": "Informática",
+   "lance_atual": 1900,
+   "encerramento": "2027-01-16 14:00",
+   "cidade": "Porto Alegre",
+   "uf": "RS",
+   "publico": "PF e PJ",
+   "link": "https://www.superbid.net/oferta/01-apple-airpods-max-com-smart-case-no-estado-sem-garantias-5127354",
+   "valor_avaliacao": null,
+   "imagem": "https://ms.sbwebservices.net/photos/8956e463-e294-44e1-97e0-a21a7643a374.jpg",
+   "observacoes": [
+    "Confirme nas condições do leilão se aceita pessoa física"
+   ],
+   "detalhes": {
+    "lances": 0,
+    "leiloeiro": "NP LEILÕES",
+    "leilao": "GRANDE LEILÃO DE BENS ELETRONICOS E APPLE"
+   },
+   "prioridade": false,
+   "destaque": false,
+   "coletor": "Superbid",
+   "primeiro_visto": "2026-12-05",
+   "historico_precos": [
+    {
+     "data": "2026-12-05",
+     "preco": 1900
+    }
+   ],
+   "preco_anterior": null,
+   "variacao": null,
+   "variacao_pct": null,
+   "variacao_em": null,
+   "baixou_preco": false,
+   "subiu_preco": false
+  },
+  {
+   "fonte": "Superbid",
+   "id": "superbid-5127355",
+   "titulo": "01 APPLE AIRPODS MAX COM SMART CASE - NO ESTADO - SEM GARANTIAS",
+   "categoria": "Informática",
+   "lance_atual": 1900,
+   "encerramento": "2027-01-16 14:00",
+   "cidade": "Porto Alegre",
+   "uf": "RS",
+   "publico": "PF e PJ",
+   "link": "https://www.superbid.net/oferta/01-apple-airpods-max-com-smart-case-no-estado-sem-garantias-5127355",
+   "valor_avaliacao": null,
+   "imagem": "https://ms.sbwebservices.net/photos/5e32c394-23a3-4be7-bb39-2661fe77b99b.jpg",
+   "observacoes": [
+    "Confirme nas condições do leilão se aceita pessoa física"
+   ],
+   "detalhes": {
+    "lances": 0,
+    "leiloeiro": "NP LEILÕES",
+    "leilao": "GRANDE LEILÃO DE BENS ELETRONICOS E APPLE"
+   },
+   "prioridade": false,
+   "destaque": false,
+   "coletor": "Superbid",
+   "primeiro_visto": "2026-12-05",
+   "historico_precos": [
+    {
+     "data": "2026-12-05",
+     "preco": 1900
+    }
+   ],
+   "preco_anterior": null,
+   "variacao": null,
+   "variacao_pct": null,
+   "variacao_em": null,
+   "baixou_preco": false,
+   "subiu_preco": false
+  },
+  {
+   "fonte": "Superbid",
+   "id": "superbid-5131225",
+   "titulo": "01 APPLE PENCIL PRO - MODELO A2538 - BRANCO - SEM TESTES - NO ESTADO - SEM GARANTIAS.",
+   "categoria": "Informática",
+   "lance_atual": 450,
+   "encerramento": "2027-01-16 14:00",
+   "cidade": "Porto Alegre",
+   "uf": "RS",
+   "publico": "PF e PJ",
+   "link": "https://www.superbid.net/oferta/01-apple-pencil-pro-modelo-a2538-branco-sem-testes-no-estado-sem-garantias-5131225",
+   "valor_avaliacao": null,
+   "imagem": "https://ms.sbwebservices.net/photos/fb3c5e96-4708-424a-99c1-375a808d188d.jpg",
+   "observacoes": [
+    "Confirme nas condições do leilão se aceita pessoa física"
+   ],
+   "detalhes": {
+    "lances": 0,
+    "leiloeiro": "NP LEILÕES",
+    "leilao": "GRANDE LEILÃO DE BENS ELETRONICOS E APPLE"
+   },
+   "prioridade": false,
+   "destaque": false,
+   "coletor": "Superbid",
+   "primeiro_visto": "2026-12-05",
+   "historico_precos": [
+    {
+     "data": "2026-12-05",
+     "preco": 450
+    }
+   ],
+   "preco_anterior": null,
+   "variacao": null,
+   "variacao_pct": null,
+   "variacao_em": null,
+   "baixou_preco": false,
+   "subiu_preco": false
+  },
+  {
+   "fonte": "Superbid",
+   "id": "superbid-5131226",
+   "titulo": "01 APPLE AIRPODS 3ª GERAÇÃO - QUANDO DESMOBILIZADO APRESENTAVA FUNCIONAMENTO - NO ESTADO - SEM GARANTIAS.",
+   "categoria": "Informática",
+   "lance_atual": 550,
+   "encerramento": "2027-01-16 14:00",
+   "cidade": "Porto Alegre",
+   "uf": "RS",
+   "publico": "PF e PJ",
+   "link": "https://www.superbid.net/oferta/01-apple-airpods-3-geracao-quando-desmobilizado-apresentava-funcionamento-no-est-5131226",
+   "valor_avaliacao": null,
+   "imagem": "https://ms.sbwebservices.net/photos/db5cb038-1936-47f0-af34-d5ae015e5b34.jpg",
+   "observacoes": [
+    "Confirme nas condições do leilão se aceita pessoa física"
+   ],
+   "detalhes": {
+    "lances": 0,
+    "leiloeiro": "NP LEILÕES",
+    "leilao": "GRANDE LEILÃO DE BENS ELETRONICOS E APPLE"
+   },
+   "prioridade": false,
+   "destaque": false,
+   "coletor": "Superbid",
+   "primeiro_visto": "2026-12-05",
+   "historico_precos": [
+    {
+     "data": "2026-12-05",
+     "preco": 550
+    }
+   ],
+   "preco_anterior": null,
+   "variacao": null,
+   "variacao_pct": null,
+   "variacao_em": null,
+   "baixou_preco": false,
+   "subiu_preco": false
+  },
+  {
+   "fonte": "Superbid",
+   "id": "superbid-5131227",
+   "titulo": "FONE DE OUVIDO APPLE AIRPODS MAX CINZA-ESPACIAL - NO ESTADO - SEM GARANTIAS.",
+   "categoria": "Informática",
+   "lance_atual": 1900,
+   "encerramento": "2027-01-16 14:00",
+   "cidade": "Porto Alegre",
+   "uf": "RS",
+   "publico": "PF e PJ",
+   "link": "https://www.superbid.net/oferta/fone-de-ouvido-apple-airpods-max-cinza-espacial-no-estado-sem-garantias-5131227",
+   "valor_avaliacao": null,
+   "imagem": "https://ms.sbwebservices.net/photos/179c39d0-7754-4cb4-be6b-323a5fe3d60d.jpg",
+   "observacoes": [
+    "Confirme nas condições do leilão se aceita pessoa física"
+   ],
+   "detalhes": {
+    "lances": 0,
+    "leiloeiro": "NP LEILÕES",
+    "leilao": "GRANDE LEILÃO DE BENS ELETRONICOS E APPLE"
+   },
+   "prioridade": false,
+   "destaque": false,
+   "coletor": "Superbid",
+   "primeiro_visto": "2026-12-05",
+   "historico_precos": [
+    {
+     "data": "2026-12-05",
+     "preco": 1900
+    }
+   ],
+   "preco_anterior": null,
+   "variacao": null,
+   "variacao_pct": null,
+   "variacao_em": null,
+   "baixou_preco": false,
+   "subiu_preco": false
+  },
+  {
+   "fonte": "Superbid",
+   "id": "superbid-5131228",
+   "titulo": "FONE DE OUVIDO APPLE AIRPODS MAX VERDE - NO ESTADO - SEM GARANTIAS.",
+   "categoria": "Informática",
+   "lance_atual": 1900,
+   "encerramento": "2027-01-16 14:00",
+   "cidade": "Porto Alegre",
+   "uf": "RS",
+   "publico": "PF e PJ",
+   "link": "https://www.superbid.net/oferta/fone-de-ouvido-apple-airpods-max-verde-no-estado-sem-garantias-5131228",
+   "valor_avaliacao": null,
+   "imagem": "https://ms.sbwebservices.net/photos/25a99524-6fa4-4409-89a9-5d5d908f2963.jpg",
+   "observacoes": [
+    "Confirme nas condições do leilão se aceita pessoa física"
+   ],
+   "detalhes": {
+    "lances": 0,
+    "leiloeiro": "NP LEILÕES",
+    "leilao": "GRANDE LEILÃO DE BENS ELETRONICOS E APPLE"
+   },
+   "prioridade": false,
+   "destaque": false,
+   "coletor": "Superbid",
+   "primeiro_visto": "2026-12-05",
+   "historico_precos": [
+    {
+     "data": "2026-12-05",
+     "preco": 1900
+    }
+   ],
+   "preco_anterior": null,
+   "variacao": null,
+   "variacao_pct": null,
+   "variacao_em": null,
+   "baixou_preco": false,
+   "subiu_preco": false
+  },
+  {
+   "fonte": "Superbid",
+   "id": "superbid-5131229",
+   "titulo": "01 APPLE PENCIL 2ª GERAÇÃO - MODELO A2051 - BRANCO - SEM TESTES - NO ESTADO - SEM GARANTIAS",
+   "categoria": "Informática",
+   "lance_atual": 350,
+   "encerramento": "2027-01-16 14:00",
+   "cidade": "Porto Alegre",
+   "uf": "RS",
+   "publico": "PF e PJ",
+   "link": "https://www.superbid.net/oferta/01-apple-pencil-2-geracao-modelo-a2051-branco-sem-testes-no-estado-sem-garantias-5131229",
+   "valor_avaliacao": null,
+   "imagem": "https://ms.sbwebservices.net/photos/db8365d1-4c62-4019-a297-3f2731236f4f.jpg",
+   "observacoes": [
+    "Confirme nas condições do leilão se aceita pessoa física"
+   ],
+   "detalhes": {
+    "lances": 0,
+    "leiloeiro": "NP LEILÕES",
+    "leilao": "GRANDE LEILÃO DE BENS ELETRONICOS E APPLE"
+   },
+   "prioridade": false,
+   "destaque": false,
+   "coletor": "Superbid",
+   "primeiro_visto": "2026-12-05",
+   "historico_precos": [
+    {
+     "data": "2026-12-05",
+     "preco": 350
+    }
+   ],
+   "preco_anterior": null,
+   "variacao": null,
+   "variacao_pct": null,
+   "variacao_em": null,
+   "baixou_preco": false,
+   "subiu_preco": false
+  },
+  {
+   "fonte": "Superbid",
+   "id": "superbid-5131230",
+   "titulo": "01 APPLE MACBOOK AIR 13 M1 - 8GB RAM - SSD 256GB - BATERIA NÃO SEGURA CARGA - QUANDO DESMOBILIZADO APRESENTAVA APENAS FUNCIONAMENTO PARCIAL - NO ESTADO - SEM GARANTIAS",
+   "categoria": "Informática",
+   "lance_atual": 2900,
+   "encerramento": "2027-01-16 14:00",
+   "cidade": "Porto Alegre",
+   "uf": "RS",
+   "publico": "PF e PJ",
+   "link": "https://www.superbid.net/oferta/01-apple-macbook-air-13-m1-8gb-ram-ssd-256gb-bateria-nao-segura-carga-quando-des-5131230",
+   "valor_avaliacao": null,
+   "imagem": "https://ms.sbwebservices.net/photos/966c3dc8-63c0-4f27-bbe0-22d8248194f6.jpg",
+   "observacoes": [
+    "Confirme nas condições do leilão se aceita pessoa física"
+   ],
+   "detalhes": {
+    "lances": 0,
+    "leiloeiro": "NP LEILÕES",
+    "leilao": "GRANDE LEILÃO DE BENS ELETRONICOS E APPLE"
+   },
+   "prioridade": false,
+   "destaque": false,
+   "coletor": "Superbid",
+   "primeiro_visto": "2026-12-05",
+   "historico_precos": [
+    {
+     "data": "2026-12-05",
+     "preco": 2900
+    }
+   ],
+   "preco_anterior": null,
+   "variacao": null,
+   "variacao_pct": null,
+   "variacao_em": null,
+   "baixou_preco": false,
+   "subiu_preco": false
+  },
+  {
+   "fonte": "Superbid",
+   "id": "superbid-5131231",
+   "titulo": "01 APPLE IPAD AIR 5ª GERAÇÃO (M1) - 64 GB - WI-FI + CELLULAR  - DESBLOQUEADO - NO ESTADO - SEM GARANTIAS",
+   "categoria": "Informática",
+   "lance_atual": 1900,
+   "encerramento": "2027-01-16 14:00",
+   "cidade": "Porto Alegre",
+   "uf": "RS",
+   "publico": "PF e PJ",
+   "link": "https://www.superbid.net/oferta/01-apple-ipad-air-5-geracao-m1-64-gb-wi-fi-cellular-desbloqueado-no-estado-sem-g-5131231",
+   "valor_avaliacao": null,
+   "imagem": "https://ms.sbwebservices.net/photos/07201366-789e-4721-9818-85552a8752ee.jpg",
+   "observacoes": [
+    "Confirme nas condições do leilão se aceita pessoa física"
+   ],
+   "detalhes": {
+    "lances": 0,
+    "leiloeiro": "NP LEILÕES",
+    "leilao": "GRANDE LEILÃO DE BENS ELETRONICOS E APPLE"
+   },
+   "prioridade": false,
+   "destaque": false,
+   "coletor": "Superbid",
+   "primeiro_visto": "2026-12-05",
+   "historico_precos": [
+    {
+     "data": "2026-12-05",
+     "preco": 1900
+    }
+   ],
+   "preco_anterior": null,
+   "variacao": null,
+   "variacao_pct": null,
+   "variacao_em": null,
+   "baixou_preco": false,
+   "subiu_preco": false
+  },
+  {
+   "fonte": "Superbid",
+   "id": "superbid-5131232",
+   "titulo": "01 APPLE IPAD AIR 11 (M2) - 128 GB - WI-FI - DESBLOQUEADO - NO ESTADO - SEM GARANTIAS",
+   "categoria": "Informática",
+   "lance_atual": 3900,
+   "encerramento": "2027-01-16 14:00",
+   "cidade": "Porto Alegre",
+   "uf": "RS",
+   "publico": "PF e PJ",
+   "link": "https://www.superbid.net/oferta/01-apple-ipad-air-11-m2-128-gb-wi-fi-desbloqueado-no-estado-sem-garantias-5131232",
+   "valor_avaliacao": null,
+   "imagem": "https://ms.sbwebservices.net/photos/c3624642-117f-4ed4-ad5d-979f0aad7934.jpg",
+   "observacoes": [
+    "Confirme nas condições do leilão se aceita pessoa física"
+   ],
+   "detalhes": {
+    "lances": 0,
+    "leiloeiro": "NP LEILÕES",
+    "leilao": "GRANDE LEILÃO DE BENS ELETRONICOS E APPLE"
+   },
+   "prioridade": false,
+   "destaque": false,
+   "coletor": "Superbid",
+   "primeiro_visto": "2026-12-05",
+   "historico_precos": [
+    {
+     "data": "2026-12-05",
+     "preco": 3900
+    }
+   ],
+   "preco_anterior": null,
+   "variacao": null,
+   "variacao_pct": null,
+   "variacao_em": null,
+   "baixou_preco": false,
+   "subiu_preco": false
+  },
+  {
+   "fonte": "Superbid",
+   "id": "superbid-5131233",
+   "titulo": "01 APPLE IPAD 9ª GERAÇÃO - 64 GB - WI-FI - DESBLOQUEADO - NO ESTADO - SEM GARANTIAS",
+   "categoria": "Informática",
+   "lance_atual": 1700,
+   "encerramento": "2027-01-16 14:00",
+   "cidade": "Porto Alegre",
+   "uf": "RS",
+   "publico": "PF e PJ",
+   "link": "https://www.superbid.net/oferta/01-apple-ipad-9-geracao-64-gb-wi-fi-desbloqueado-no-estado-sem-garantias-5131233",
+   "valor_avaliacao": null,
+   "imagem": "https://ms.sbwebservices.net/photos/767bf2d9-752e-4d22-89cb-318ed34425a0.jpg",
+   "observacoes": [
+    "Confirme nas condições do leilão se aceita pessoa física"
+   ],
+   "detalhes": {
+    "lances": 0,
+    "leiloeiro": "NP LEILÕES",
+    "leilao": "GRANDE LEILÃO DE BENS ELETRONICOS E APPLE"
+   },
+   "prioridade": false,
+   "destaque": false,
+   "coletor": "Superbid",
+   "primeiro_visto": "2026-12-05",
+   "historico_precos": [
+    {
+     "data": "2026-12-05",
+     "preco": 1700
+    }
+   ],
+   "preco_anterior": null,
+   "variacao": null,
+   "variacao_pct": null,
+   "variacao_em": null,
+   "baixou_preco": false,
+   "subiu_preco": false
+  },
+  {
+   "fonte": "Superbid",
+   "id": "superbid-5131234",
+   "titulo": "01 FONE APPLE AIRPODS MAX ROSA (PINK) COM ARCO VERMELHO - MOD A2096 - APARENTEMENTE SEM USO - QUANDO DESMOBILIZADO APRESENTAVA FUNCIONAMENTO - NO ESTADO - SEM GARANTIAS",
+   "categoria": "Informática",
+   "lance_atual": 1900,
+   "encerramento": "2027-01-16 14:00",
+   "cidade": "Porto Alegre",
+   "uf": "RS",
+   "publico": "PF e PJ",
+   "link": "https://www.superbid.net/oferta/01-fone-apple-airpods-max-rosa-pink-com-arco-vermelho-mod-a2096-aparentemente-se-5131234",
+   "valor_avaliacao": null,
+   "imagem": "https://ms.sbwebservices.net/photos/5c051cab-d578-4790-a986-e40b0dd12db2.jpg",
+   "observacoes": [
+    "Confirme nas condições do leilão se aceita pessoa física"
+   ],
+   "detalhes": {
+    "lances": 0,
+    "leiloeiro": "NP LEILÕES",
+    "leilao": "GRANDE LEILÃO DE BENS ELETRONICOS E APPLE"
+   },
+   "prioridade": false,
+   "destaque": false,
+   "coletor": "Superbid",
+   "primeiro_visto": "2026-12-05",
+   "historico_precos": [
+    {
+     "data": "2026-12-05",
+     "preco": 1900
+    }
+   ],
+   "preco_anterior": null,
+   "variacao": null,
+   "variacao_pct": null,
+   "variacao_em": null,
+   "baixou_preco": false,
+   "subiu_preco": false
+  },
+  {
+   "fonte": "Superbid",
+   "id": "superbid-5131235",
+   "titulo": "01 APPLE MACBOOK AIR 13 M1 - 8GB RAM - SSD 256GB - BATERIA NÃO SEGURA CARGA - PARA RETIRADA DE PEÇAS - COM POSSÍVEIS RESTRIÇÕES DE USO - SEM TESTES - NO ESTADO - SEM GARANTIAS",
+   "categoria": "Informática",
+   "lance_atual": 2900,
+   "encerramento": "2027-01-16 14:00",
+   "cidade": "Porto Alegre",
+   "uf": "RS",
+   "publico": "PF e PJ",
+   "link": "https://www.superbid.net/oferta/01-apple-macbook-air-13-m1-8gb-ram-ssd-256gb-bateria-nao-segura-carga-para-retir-5131235",
+   "valor_avaliacao": null,
+   "imagem": "https://ms.sbwebservices.net/photos/92feb1f5-4454-4837-a068-30db80767478.jpg",
+   "observacoes": [
+    "Confirme nas condições do leilão se aceita pessoa física"
+   ],
+   "detalhes": {
+    "lances": 0,
+    "leiloeiro": "NP LEILÕES",
+    "leilao": "GRANDE LEILÃO DE BENS ELETRONICOS E APPLE"
+   },
+   "prioridade": false,
+   "destaque": false,
+   "coletor": "Superbid",
+   "primeiro_visto": "2026-12-05",
+   "historico_precos": [
+    {
+     "data": "2026-12-05",
+     "preco": 2900
+    }
+   ],
+   "preco_anterior": null,
+   "variacao": null,
+   "variacao_pct": null,
+   "variacao_em": null,
+   "baixou_preco": false,
+   "subiu_preco": false
+  },
+  {
+   "fonte": "Superbid",
+   "id": "superbid-5131236",
+   "titulo": "01 RELÓGIO SMARTWATCH POLAR PACER GPS - APARENTEMENTE NOVO E LACRADO - SEM TESTES - NO ESTADO - SEM GARANTIAS",
+   "categoria": "Informática",
+   "lance_atual": 900,
+   "encerramento": "2027-01-16 14:00",
+   "cidade": "Porto Alegre",
+   "uf": "RS",
+   "publico": "PF e PJ",
+   "link": "https://www.superbid.net/oferta/01-relogio-smartwatch-polar-pacer-gps-aparentemente-novo-e-lacrado-sem-testes-no-5131236",
+   "valor_avaliacao": null,
+   "imagem": "https://ms.sbwebservices.net/photos/8c688618-db8a-47a8-9d87-c9dbaea5738a.jpg",
+   "observacoes": [
+    "Confirme nas condições do leilão se aceita pessoa física"
+   ],
+   "detalhes": {
+    "lances": 0,
+    "leiloeiro": "NP LEILÕES",
+    "leilao": "GRANDE LEILÃO DE BENS ELETRONICOS E APPLE"
+   },
+   "prioridade": false,
+   "destaque": false,
+   "coletor": "Superbid",
+   "primeiro_visto": "2026-12-05",
+   "historico_precos": [
+    {
+     "data": "2026-12-05",
+     "preco": 900
+    }
+   ],
+   "preco_anterior": null,
+   "variacao": null,
+   "variacao_pct": null,
+   "variacao_em": null,
+   "baixou_preco": false,
+   "subiu_preco": false
+  },
+  {
+   "fonte": "Superbid",
+   "id": "superbid-5131237",
+   "titulo": "01 APPLE WATCH ULTRA 2 49MM - GPS + CELLULAR - DESBLOQUEADO - NO ESTADO - SEM GARANTIAS",
+   "categoria": "Informática",
+   "lance_atual": 1000,
+   "encerramento": "2027-01-16 14:00",
+   "cidade": "Porto Alegre",
+   "uf": "RS",
+   "publico": "PF e PJ",
+   "link": "https://www.superbid.net/oferta/01-apple-watch-ultra-2-49mm-gps-cellular-desbloqueado-no-estado-sem-garantias-5131237",
+   "valor_avaliacao": null,
+   "imagem": "https://ms.sbwebservices.net/photos/2824f37b-e4f3-457c-b188-299f78e1ecc7.jpg",
+   "observacoes": [
+    "Confirme nas condições do leilão se aceita pessoa física"
+   ],
+   "detalhes": {
+    "lances": 0,
+    "leiloeiro": "NP LEILÕES",
+    "leilao": "GRANDE LEILÃO DE BENS ELETRONICOS E APPLE"
+   },
+   "prioridade": false,
+   "destaque": false,
+   "coletor": "Superbid",
+   "primeiro_visto": "2026-12-05",
+   "historico_precos": [
+    {
+     "data": "2026-12-05",
+     "preco": 1000
+    }
+   ],
+   "preco_anterior": null,
+   "variacao": null,
+   "variacao_pct": null,
+   "variacao_em": null,
+   "baixou_preco": false,
+   "subiu_preco": false
+  },
+  {
+   "fonte": "Superbid",
+   "id": "superbid-5131238",
+   "titulo": "01 MEMÓRIA RAM KINGSTON HYPERX FURY DDR4 - SEM TESTES - NO ESTADO - SEM GARANTIAS",
+   "categoria": "Informática",
+   "lance_atual": 300,
+   "encerramento": "2027-01-16 14:00",
+   "cidade": "Porto Alegre",
+   "uf": "RS",
+   "publico": "PF e PJ",
+   "link": "https://www.superbid.net/oferta/01-memoria-ram-kingston-hyperx-fury-ddr4-sem-testes-no-estado-sem-garantias-5131238",
+   "valor_avaliacao": null,
+   "imagem": "https://ms.sbwebservices.net/photos/aa17b50e-9e79-4453-9e1b-42969b7ae1b6.jpg",
+   "observacoes": [
+    "Confirme nas condições do leilão se aceita pessoa física"
+   ],
+   "detalhes": {
+    "lances": 0,
+    "leiloeiro": "NP LEILÕES",
+    "leilao": "GRANDE LEILÃO DE BENS ELETRONICOS E APPLE"
+   },
+   "prioridade": false,
+   "destaque": false,
+   "coletor": "Superbid",
+   "primeiro_visto": "2026-12-05",
+   "historico_precos": [
+    {
+     "data": "2026-12-05",
+     "preco": 300
+    }
+   ],
+   "preco_anterior": null,
+   "variacao": null,
+   "variacao_pct": null,
+   "variacao_em": null,
+   "baixou_preco": false,
+   "subiu_preco": false
+  },
+  {
+   "fonte": "Superbid",
+   "id": "superbid-5131239",
+   "titulo": "01 PROCESSADOR AMD RYZEN 7 9800X3D, SÉRIE 9000 - SEM TESTES - NO ESTADO - SEM GARANTIAS",
+   "categoria": "Informática",
+   "lance_atual": 1150,
+   "encerramento": "2027-01-16 14:00",
+   "cidade": "Porto Alegre",
+   "uf": "RS",
+   "publico": "PF e PJ",
+   "link": "https://www.superbid.net/oferta/01-processador-amd-ryzen-7-9800x3d-serie-9000-sem-testes-no-estado-sem-garantias-5131239",
+   "valor_avaliacao": null,
+   "imagem": "https://ms.sbwebservices.net/photos/b922f07b-dee6-4296-abf9-9e11b4df3999.jpg",
+   "observacoes": [
+    "Confirme nas condições do leilão se aceita pessoa física"
+   ],
+   "detalhes": {
+    "lances": 0,
+    "leiloeiro": "NP LEILÕES",
+    "leilao": "GRANDE LEILÃO DE BENS ELETRONICOS E APPLE"
+   },
+   "prioridade": false,
+   "destaque": false,
+   "coletor": "Superbid",
+   "primeiro_visto": "2026-12-05",
+   "historico_precos": [
+    {
+     "data": "2026-12-05",
+     "preco": 1150
+    }
+   ],
+   "preco_anterior": null,
+   "variacao": null,
+   "variacao_pct": null,
+   "variacao_em": null,
+   "baixou_preco": false,
+   "subiu_preco": false
+  },
+  {
+   "fonte": "Superbid",
+   "id": "superbid-5131240",
+   "titulo": "01 FONE DE OUVIDO SONY WH-1000XM5 BLUETOOTH - COR PRETA - SEM TESTES - NO ESTADO - SEM GARANTIAS",
+   "categoria": "Informática",
+   "lance_atual": 830,
+   "encerramento": "2027-01-16 14:00",
+   "cidade": "Porto Alegre",
+   "uf": "RS",
+   "publico": "PF e PJ",
+   "link": "https://www.superbid.net/oferta/01-fone-de-ouvido-sony-wh-1000xm5-bluetooth-cor-preta-sem-testes-no-estado-sem-g-5131240",
+   "valor_avaliacao": null,
+   "imagem": "https://ms.sbwebservices.net/photos/ccbe3490-723f-48b7-a181-a12a8a4f3030.jpg",
+   "observacoes": [
+    "Confirme nas condições do leilão se aceita pessoa física"
+   ],
+   "detalhes": {
+    "lances": 0,
+    "leiloeiro": "NP LEILÕES",
+    "leilao": "GRANDE LEILÃO DE BENS ELETRONICOS E APPLE"
+   },
+   "prioridade": false,
+   "destaque": false,
+   "coletor": "Superbid",
+   "primeiro_visto": "2026-12-05",
+   "historico_precos": [
+    {
+     "data": "2026-12-05",
+     "preco": 830
+    }
+   ],
+   "preco_anterior": null,
+   "variacao": null,
+   "variacao_pct": null,
+   "variacao_em": null,
+   "baixou_preco": false,
+   "subiu_preco": false
+  },
+  {
+   "fonte": "Superbid",
+   "id": "superbid-5131241",
+   "titulo": "01 MEMÓRIA RAM ASTRION DDR4, 8 GB, 3200 MHZ, CL19 - SEM TESTES - NO ESTADO - SEM GARANTIAS",
+   "categoria": "Informática",
+   "lance_atual": 300,
+   "encerramento": "2027-01-16 14:00",
+   "cidade": "Porto Alegre",
+   "uf": "RS",
+   "publico": "PF e PJ",
+   "link": "https://www.superbid.net/oferta/01-memoria-ram-astrion-ddr4-8-gb-3200-mhz-cl19-sem-testes-no-estado-sem-garantia-5131241",
+   "valor_avaliacao": null,
+   "imagem": "https://ms.sbwebservices.net/photos/5d39790f-8aee-40ca-906e-cdc5808cd9f3.jpg",
+   "observacoes": [
+    "Confirme nas condições do leilão se aceita pessoa física"
+   ],
+   "detalhes": {
+    "lances": 0,
+    "leiloeiro": "NP LEILÕES",
+    "leilao": "GRANDE LEILÃO DE BENS ELETRONICOS E APPLE"
+   },
+   "prioridade": false,
+   "destaque": false,
+   "coletor": "Superbid",
+   "primeiro_visto": "2026-12-05",
+   "historico_precos": [
+    {
+     "data": "2026-12-05",
+     "preco": 300
+    }
+   ],
+   "preco_anterior": null,
+   "variacao": null,
+   "variacao_pct": null,
+   "variacao_em": null,
+   "baixou_preco": false,
+   "subiu_preco": false
+  },
+  {
+   "fonte": "Superbid",
+   "id": "superbid-5131242",
+   "titulo": "01 PROCESSADOR INTEL CORE I5 - 14600K 14ª GERAÇÃO LGA1700 - SEM TESTES - NO ESTADO - SEM GARANTIAS",
+   "categoria": "Informática",
+   "lance_atual": 630,
+   "encerramento": "2027-01-16 14:00",
+   "cidade": "Porto Alegre",
+   "uf": "RS",
+   "publico": "PF e PJ",
+   "link": "https://www.superbid.net/oferta/01-processador-intel-core-i5-14600k-14-geracao-lga1700-sem-testes-no-estado-sem--5131242",
+   "valor_avaliacao": null,
+   "imagem": "https://ms.sbwebservices.net/photos/749190ef-4a4f-4f8d-8706-eb7c0f22af5b.jpg",
+   "observacoes": [
+    "Confirme nas condições do leilão se aceita pessoa física"
+   ],
+   "detalhes": {
+    "lances": 0,
+    "leiloeiro": "NP LEILÕES",
+    "leilao": "GRANDE LEILÃO DE BENS ELETRONICOS E APPLE"
+   },
+   "prioridade": false,
+   "destaque": false,
+   "coletor": "Superbid",
+   "primeiro_visto": "2026-12-05",
+   "historico_precos": [
+    {
+     "data": "2026-12-05",
+     "preco": 630
+    }
+   ],
+   "preco_anterior": null,
+   "variacao": null,
+   "variacao_pct": null,
+   "variacao_em": null,
+   "baixou_preco": false,
+   "subiu_preco": false
+  },
+  {
+   "fonte": "Superbid",
+   "id": "superbid-5131243",
+   "titulo": "01 FONE DE OUVIDO BLUETOOTH HUAWEI FREEBUDS PRO 5 - SEM TESTES - NO ESTADO - SEM GARANTIAS",
+   "categoria": "Informática",
+   "lance_atual": 480,
+   "encerramento": "2027-01-16 14:00",
+   "cidade": "Porto Alegre",
+   "uf": "RS",
+   "publico": "PF e PJ",
+   "link": "https://www.superbid.net/oferta/01-fone-de-ouvido-bluetooth-huawei-freebuds-pro-5-sem-testes-no-estado-sem-garan-5131243",
+   "valor_avaliacao": null,
+   "imagem": "https://ms.sbwebservices.net/photos/f44e7776-d5bc-4382-aaad-4ccd72644b50.jpg",
+   "observacoes": [
+    "Confirme nas condições do leilão se aceita pessoa física"
+   ],
+   "detalhes": {
+    "lances": 0,
+    "leiloeiro": "NP LEILÕES",
+    "leilao": "GRANDE LEILÃO DE BENS ELETRONICOS E APPLE"
+   },
+   "prioridade": false,
+   "destaque": false,
+   "coletor": "Superbid",
+   "primeiro_visto": "2026-12-05",
+   "historico_precos": [
+    {
+     "data": "2026-12-05",
+     "preco": 480
+    }
+   ],
+   "preco_anterior": null,
+   "variacao": null,
+   "variacao_pct": null,
+   "variacao_em": null,
+   "baixou_preco": false,
+   "subiu_preco": false
+  },
+  {
+   "fonte": "Superbid",
+   "id": "superbid-5131244",
+   "titulo": "01 PROCESSADOR AMD RYZEN 7 - SÉRIE 8000 - SEM TESTES - NO ESTADO - SEM GARANTIAS",
+   "categoria": "Informática",
+   "lance_atual": 500,
+   "encerramento": "2027-01-16 14:00",
+   "cidade": "Porto Alegre",
+   "uf": "RS",
+   "publico": "PF e PJ",
+   "link": "https://www.superbid.net/oferta/01-processador-amd-ryzen-7-serie-8000-sem-testes-no-estado-sem-garantias-5131244",
+   "valor_avaliacao": null,
+   "imagem": "https://ms.sbwebservices.net/photos/7f87bea9-ae8b-491a-ad15-d2fcd5f942ac.jpg",
+   "observacoes": [
+    "Confirme nas condições do leilão se aceita pessoa física"
+   ],
+   "detalhes": {
+    "lances": 0,
+    "leiloeiro": "NP LEILÕES",
+    "leilao": "GRANDE LEILÃO DE BENS ELETRONICOS E APPLE"
+   },
+   "prioridade": false,
+   "destaque": false,
+   "coletor": "Superbid",
+   "primeiro_visto": "2026-12-05",
+   "historico_precos": [
+    {
+     "data": "2026-12-05",
+     "preco": 500
+    }
+   ],
+   "preco_anterior": null,
+   "variacao": null,
+   "variacao_pct": null,
+   "variacao_em": null,
+   "baixou_preco": false,
+   "subiu_preco": false
+  },
+  {
+   "fonte": "Superbid",
+   "id": "superbid-5131245",
+   "titulo": "01 CONTROLE ARCADE 8BITDO PARA XBOX - SEM TESTES - NO ESTADO - SEM GARANTIAS",
+   "categoria": "Informática",
+   "lance_atual": 450,
+   "encerramento": "2027-01-16 14:00",
+   "cidade": "Porto Alegre",
+   "uf": "RS",
+   "publico": "PF e PJ",
+   "link": "https://www.superbid.net/oferta/01-controle-arcade-8bitdo-para-xbox-sem-testes-no-estado-sem-garantias-5131245",
+   "valor_avaliacao": null,
+   "imagem": "https://ms.sbwebservices.net/photos/8a1763f0-fa77-43bd-bad4-94fb52db51af.jpg",
+   "observacoes": [
+    "Confirme nas condições do leilão se aceita pessoa física"
+   ],
+   "detalhes": {
+    "lances": 0,
+    "leiloeiro": "NP LEILÕES",
+    "leilao": "GRANDE LEILÃO DE BENS ELETRONICOS E APPLE"
+   },
+   "prioridade": false,
+   "destaque": false,
+   "coletor": "Superbid",
+   "primeiro_visto": "2026-12-05",
+   "historico_precos": [
+    {
+     "data": "2026-12-05",
+     "preco": 450
+    }
+   ],
+   "preco_anterior": null,
+   "variacao": null,
+   "variacao_pct": null,
+   "variacao_em": null,
+   "baixou_preco": false,
+   "subiu_preco": false
+  },
+  {
+   "fonte": "Superbid",
+   "id": "superbid-5131246",
+   "titulo": "01 PL FINAL: -MÃE GIGABYTE B650M D3HP - SEM TESTES - NO ESTADO - SEM GARANTIAS",
+   "categoria": "Informática",
+   "lance_atual": 420,
+   "encerramento": "2027-01-16 14:00",
+   "cidade": "Porto Alegre",
+   "uf": "RS",
+   "publico": "PF e PJ",
+   "link": "https://www.superbid.net/oferta/01-pl-final-mae-gigabyte-b650m-d3hp-sem-testes-no-estado-sem-garantias-5131246",
+   "valor_avaliacao": null,
+   "imagem": "https://ms.sbwebservices.net/photos/e1922514-ee26-4eaa-807d-4a4bd1b7524c.jpg",
+   "observacoes": [
+    "Confirme nas condições do leilão se aceita pessoa física"
+   ],
+   "detalhes": {
+    "lances": 0,
+    "leiloeiro": "NP LEILÕES",
+    "leilao": "GRANDE LEILÃO DE BENS ELETRONICOS E APPLE"
+   },
+   "prioridade": false,
+   "destaque": false,
+   "coletor": "Superbid",
+   "primeiro_visto": "2026-12-05",
+   "historico_precos": [
+    {
+     "data": "2026-12-05",
+     "preco": 420
+    }
+   ],
+   "preco_anterior": null,
+   "variacao": null,
+   "variacao_pct": null,
+   "variacao_em": null,
+   "baixou_preco": false,
+   "subiu_preco": false
+  },
+  {
+   "fonte": "Superbid",
+   "id": "superbid-5131247",
+   "titulo": "01 APPLE WATCH SE 2 44MM GPS - DESBLOQUEADO - NO ESTADO - SEM GARANTIAS",
+   "categoria": "Informática",
+   "lance_atual": 1200,
+   "encerramento": "2027-01-16 14:00",
+   "cidade": "Porto Alegre",
+   "uf": "RS",
+   "publico": "PF e PJ",
+   "link": "https://www.superbid.net/oferta/01-apple-watch-se-2-44mm-gps-desbloqueado-no-estado-sem-garantias-5131247",
+   "valor_avaliacao": null,
+   "imagem": "https://ms.sbwebservices.net/photos/c4755576-e443-462c-bada-cf71717cb0c8.jpg",
+   "observacoes": [
+    "Confirme nas condições do leilão se aceita pessoa física"
+   ],
+   "detalhes": {
+    "lances": 0,
+    "leiloeiro": "NP LEILÕES",
+    "leilao": "GRANDE LEILÃO DE BENS ELETRONICOS E APPLE"
+   },
+   "prioridade": false,
+   "destaque": false,
+   "coletor": "Superbid",
+   "primeiro_visto": "2026-12-05",
+   "historico_precos": [
+    {
+     "data": "2026-12-05",
+     "preco": 1200
+    }
+   ],
+   "preco_anterior": null,
+   "variacao": null,
+   "variacao_pct": null,
+   "variacao_em": null,
+   "baixou_preco": false,
+   "subiu_preco": false
+  },
+  {
+   "fonte": "Superbid",
+   "id": "superbid-5131248",
+   "titulo": "01 APPLE MACBOOK AIR 13 M3  8 GB DE RAM, SSD DE 256 GB - DESBLOQUEADO - APARENTEMENTE SEM USO - NO ESTADO - SEM GARANTIAS",
+   "categoria": "Informática",
+   "lance_atual": 5200,
+   "encerramento": "2027-01-16 14:00",
+   "cidade": "Porto Alegre",
+   "uf": "RS",
+   "publico": "PF e PJ",
+   "link": "https://www.superbid.net/oferta/01-apple-macbook-air-13-m3-8-gb-de-ram-ssd-de-256-gb-desbloqueado-aparentemente--5131248",
+   "valor_avaliacao": null,
+   "imagem": "https://ms.sbwebservices.net/photos/bf5f3f0c-0746-4013-a3e9-ba14e6112c37.jpg",
+   "observacoes": [
+    "Confirme nas condições do leilão se aceita pessoa física"
+   ],
+   "detalhes": {
+    "lances": 0,
+    "leiloeiro": "NP LEILÕES",
+    "leilao": "GRANDE LEILÃO DE BENS ELETRONICOS E APPLE"
+   },
+   "prioridade": false,
+   "destaque": false,
+   "coletor": "Superbid",
+   "primeiro_visto": "2026-12-05",
+   "historico_precos": [
+    {
+     "data": "2026-12-05",
+     "preco": 5200
+    }
+   ],
+   "preco_anterior": null,
+   "variacao": null,
+   "variacao_pct": null,
+   "variacao_em": null,
+   "baixou_preco": false,
+   "subiu_preco": false
+  },
+  {
+   "fonte": "Superbid",
+   "id": "superbid-5131249",
+   "titulo": "01 IPAD 10ª GERAÇÃO WI-FI 64 GB AZUL (MPQ13BZ/A) - DESBLOQUEADO - NO ESTADO - SEM GARANTIAS",
+   "categoria": "Informática",
+   "lance_atual": 1790,
+   "encerramento": "2027-01-16 14:00",
+   "cidade": "Porto Alegre",
+   "uf": "RS",
+   "publico": "PF e PJ",
+   "link": "https://www.superbid.net/oferta/01-ipad-10-geracao-wi-fi-64-gb-azul-mpq13bz-a-desbloqueado-no-estado-sem-garanti-5131249",
+   "valor_avaliacao": null,
+   "imagem": "https://ms.sbwebservices.net/photos/ed29c88b-cad9-4510-9009-74f176ed005f.jpg",
+   "observacoes": [
+    "Confirme nas condições do leilão se aceita pessoa física"
+   ],
+   "detalhes": {
+    "lances": 0,
+    "leiloeiro": "NP LEILÕES",
+    "leilao": "GRANDE LEILÃO DE BENS ELETRONICOS E APPLE"
+   },
+   "prioridade": false,
+   "destaque": false,
+   "coletor": "Superbid",
+   "primeiro_visto": "2026-12-05",
+   "historico_precos": [
+    {
+     "data": "2026-12-05",
+     "preco": 1790
+    }
+   ],
+   "preco_anterior": null,
+   "variacao": null,
+   "variacao_pct": null,
+   "variacao_em": null,
+   "baixou_preco": false,
+   "subiu_preco": false
+  },
+  {
+   "fonte": "Superbid",
+   "id": "superbid-5131250",
+   "titulo": "01 APPLE AIRPODS MAX COM SMART CASE - NO ESTADO - SEM GARANTIAS",
+   "categoria": "Informática",
+   "lance_atual": 1900,
+   "encerramento": "2027-01-16 14:00",
+   "cidade": "Porto Alegre",
+   "uf": "RS",
+   "publico": "PF e PJ",
+   "link": "https://www.superbid.net/oferta/01-apple-airpods-max-com-smart-case-no-estado-sem-garantias-5131250",
+   "valor_avaliacao": null,
+   "imagem": "https://ms.sbwebservices.net/photos/dd01665e-8f1a-4e70-87eb-66dd3f66fef2.jpg",
+   "observacoes": [
+    "Confirme nas condições do leilão se aceita pessoa física"
+   ],
+   "detalhes": {
+    "lances": 0,
+    "leiloeiro": "NP LEILÕES",
+    "leilao": "GRANDE LEILÃO DE BENS ELETRONICOS E APPLE"
+   },
+   "prioridade": false,
+   "destaque": false,
+   "coletor": "Superbid",
+   "primeiro_visto": "2026-12-05",
+   "historico_precos": [
+    {
+     "data": "2026-12-05",
+     "preco": 1900
+    }
+   ],
+   "preco_anterior": null,
+   "variacao": null,
+   "variacao_pct": null,
+   "variacao_em": null,
+   "baixou_preco": false,
+   "subiu_preco": false
+  },
+  {
+   "fonte": "Superbid",
+   "id": "superbid-5131251",
+   "titulo": "01 AIRPODS MAX APPLE - NO ESTADO - SEM GARANTIAS",
+   "categoria": "Informática",
+   "lance_atual": 1900,
+   "encerramento": "2027-01-16 14:00",
+   "cidade": "Porto Alegre",
+   "uf": "RS",
+   "publico": "PF e PJ",
+   "link": "https://www.superbid.net/oferta/01-airpods-max-apple-no-estado-sem-garantias-5131251",
+   "valor_avaliacao": null,
+   "imagem": "https://ms.sbwebservices.net/photos/2a2ac009-2b24-4a1e-b455-3b98bd760265.jpg",
+   "observacoes": [
+    "Confirme nas condições do leilão se aceita pessoa física"
+   ],
+   "detalhes": {
+    "lances": 0,
+    "leiloeiro": "NP LEILÕES",
+    "leilao": "GRANDE LEILÃO DE BENS ELETRONICOS E APPLE"
+   },
+   "prioridade": false,
+   "destaque": false,
+   "coletor": "Superbid",
+   "primeiro_visto": "2026-12-05",
+   "historico_precos": [
+    {
+     "data": "2026-12-05",
+     "preco": 1900
+    }
+   ],
+   "preco_anterior": null,
+   "variacao": null,
+   "variacao_pct": null,
+   "variacao_em": null,
+   "baixou_preco": false,
+   "subiu_preco": false
+  },
+  {
+   "fonte": "Superbid",
+   "id": "superbid-5131252",
+   "titulo": "01 APPLE AIRPODS MAX - NO ESTADO - SEM GARANTIAS",
+   "categoria": "Informática",
+   "lance_atual": 1900,
+   "encerramento": "2027-01-16 14:00",
+   "cidade": "Porto Alegre",
+   "uf": "RS",
+   "publico": "PF e PJ",
+   "link": "https://www.superbid.net/oferta/01-apple-airpods-max-no-estado-sem-garantias-5131252",
+   "valor_avaliacao": null,
+   "imagem": "https://ms.sbwebservices.net/photos/7064ad12-73f5-4e60-97b1-6340231cef30.jpg",
+   "observacoes": [
+    "Confirme nas condições do leilão se aceita pessoa física"
+   ],
+   "detalhes": {
+    "lances": 0,
+    "leiloeiro": "NP LEILÕES",
+    "leilao": "GRANDE LEILÃO DE BENS ELETRONICOS E APPLE"
+   },
+   "prioridade": false,
+   "destaque": false,
+   "coletor": "Superbid",
+   "primeiro_visto": "2026-12-05",
+   "historico_precos": [
+    {
+     "data": "2026-12-05",
+     "preco": 1900
     }
    ],
    "preco_anterior": null,
