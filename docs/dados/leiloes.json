@@ -46,9 +46,14 @@
   "João Emílio / Leilão Prime / Tudo Leilão": {
    "ok": true,
    "lotes": 47,
-   "dados_de": "2026-12-05 21:50",
+   "dados_de": "2026-12-06 11:03",
    "local": true,
-   "segundos": 452
+   "novos_pendentes": [],
+   "precos_pendentes": {
+    "tudoleilao-20221": 2543.33,
+    "tudoleilao-20232": 697.57,
+    "tudoleilao-20235": 1007.86
+   }
   },
   "Bolsa de Leilões / Hisa": {
    "ok": true,
@@ -130493,7 +130498,7 @@
    "id": "tudoleilao-20221",
    "titulo": "LOTE 10. 1 - Notebook Gamer Lenovo Loq 15irx9 Intel Core I5-13450hx Rtx 3050 8gb 512gb Ssd Windows 11 Luna Grey Itens provenientes de logística reversa. Não fazemos entregas. Ler o edital para mais informações.",
    "categoria": "Eletrônicos e eletrodomésticos",
-   "lance_atual": 2543.33,
+   "lance_atual": 2643.33,
    "encerramento": "2026-12-10 11:00",
    "cidade": "Cotia",
    "uf": "SP",
@@ -130521,13 +130526,17 @@
     {
      "data": "2026-12-05",
      "preco": 2543.33
+    },
+    {
+     "data": "2026-12-06",
+     "preco": 2643.33
     }
    ],
-   "preco_anterior": 2343.33,
-   "variacao": 200.0,
-   "variacao_pct": 8.5,
-   "variacao_em": "2026-12-05",
-   "variacao_total_pct": 13.4,
+   "preco_anterior": 2543.33,
+   "variacao": 100.0,
+   "variacao_pct": 3.9,
+   "variacao_em": "2026-12-06",
+   "variacao_total_pct": 17.8,
    "baixou_preco": false,
    "subiu_preco": true
   },
@@ -130899,7 +130908,7 @@
    "id": "tudoleilao-20232",
    "titulo": "LOTE 21. 1 - Tablet Vaio Tl10 8gb 128gb Octa-core, Tela 10.4 2k, 4g Wifi, Câmera 8mp + Selfie 5mp, 7000mah, Android 13, Com Teclado De Conexão Inteligente Preto Itens provenientes de logística reversa. Não fazemos entregas. Ler o edital para mais inf",
    "categoria": "Eletrônicos e eletrodomésticos",
-   "lance_atual": 697.57,
+   "lance_atual": 747.57,
    "encerramento": "2026-12-10 11:00",
    "cidade": "Cotia",
    "uf": "SP",
@@ -130923,13 +130932,17 @@
     {
      "data": "2026-12-05",
      "preco": 697.57
+    },
+    {
+     "data": "2026-12-06",
+     "preco": 747.57
     }
    ],
-   "preco_anterior": 647.57,
+   "preco_anterior": 697.57,
    "variacao": 50.0,
-   "variacao_pct": 7.7,
-   "variacao_em": "2026-12-05",
-   "variacao_total_pct": 7.7,
+   "variacao_pct": 7.2,
+   "variacao_em": "2026-12-06",
+   "variacao_total_pct": 15.4,
    "baixou_preco": false,
    "subiu_preco": true
   },
@@ -131006,7 +131019,7 @@
    "id": "tudoleilao-20235",
    "titulo": "LOTE 24. 1 - Samsung Galaxy Tab S10 Lite 10.9 128 Gb 6 Gb Ram Wi-fi Com S Pen Cinza Itens provenientes de logística reversa. Não fazemos entregas. Ler o edital para mais informações.",
    "categoria": "Eletrônicos e eletrodomésticos",
-   "lance_atual": 1007.86,
+   "lance_atual": 1107.86,
    "encerramento": "2026-12-10 11:00",
    "cidade": "Cotia",
    "uf": "SP",
@@ -131026,14 +131039,19 @@
     {
      "data": "2026-12-03",
      "preco": 1007.86
+    },
+    {
+     "data": "2026-12-06",
+     "preco": 1107.86
     }
    ],
-   "preco_anterior": null,
-   "variacao": null,
-   "variacao_pct": null,
-   "variacao_em": null,
+   "preco_anterior": 1007.86,
+   "variacao": 100.0,
+   "variacao_pct": 9.9,
+   "variacao_em": "2026-12-06",
+   "variacao_total_pct": 9.9,
    "baixou_preco": false,
-   "subiu_preco": false
+   "subiu_preco": true
   },
   {
    "fonte": "Tudo Leilão",
