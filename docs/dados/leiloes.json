@@ -1,77 +1,64 @@
 {
- "atualizado_em": "2026-12-05 15:10",
+ "atualizado_em": "2026-12-05 23:30",
  "fontes": {
   "Receita Federal": {
    "ok": true,
    "lotes": 398,
-   "segundos": 313
+   "segundos": 452
   },
   "Superbid": {
    "ok": true,
-   "lotes": 1337,
-   "segundos": 313
+   "lotes": 1377,
+   "segundos": 452
   },
   "Caixa": {
    "ok": true,
    "lotes": 778,
    "dados_de": "2026-11-16 08:21",
    "local": true,
-   "segundos": 313
+   "segundos": 452
   },
   "Kwara": {
    "ok": true,
    "lotes": 133,
-   "segundos": 313
+   "segundos": 452
   },
   "Mega Leilões": {
    "ok": true,
    "lotes": 22,
-   "segundos": 313
+   "segundos": 452
   },
   "Freitas": {
    "ok": true,
    "lotes": 137,
-   "segundos": 313
+   "segundos": 452
   },
   "Palácio dos Leilões": {
    "ok": true,
    "lotes": 167,
-   "segundos": 313
+   "segundos": 452
   },
   "Parque dos Leilões": {
    "ok": true,
    "lotes": 3,
-   "segundos": 313
+   "segundos": 452
   },
   "João Emílio / Leilão Prime / Tudo Leilão": {
    "ok": true,
    "lotes": 47,
    "dados_de": "2026-12-05 21:50",
    "local": true,
-   "novos_pendentes": [
-    "tudoleilao-20249",
-    "tudoleilao-20250",
-    "tudoleilao-20252"
-   ],
-   "precos_pendentes": {
-    "tudoleilao-20213": 768.26,
-    "tudoleilao-20214": 358.56,
-    "tudoleilao-20220": 1529.53,
-    "tudoleilao-20221": 2343.33,
-    "tudoleilao-20222": 1113.87,
-    "tudoleilao-20227": 4900.0,
-    "tudoleilao-20232": 647.57
-   }
+   "segundos": 452
   },
   "Bolsa de Leilões / Hisa": {
    "ok": true,
    "lotes": 330,
-   "segundos": 313
+   "segundos": 452
   },
   "Zuk / Frazão (imóveis BA)": {
    "ok": true,
-   "lotes": 40,
-   "segundos": 313
+   "lotes": 16,
+   "segundos": 452
   }
  },
  "lotes": [
@@ -286,46 +273,6 @@
    "subiu_preco": false
   },
   {
-   "fonte": "Zuk",
-   "id": "zuk-37800-239570",
-   "titulo": "Apartamento - Sussuarana, Salvador",
-   "categoria": "Imóvel (Apartamento)",
-   "lance_atual": 144211.89,
-   "encerramento": "2026-12-09 14:31",
-   "cidade": "Salvador",
-   "uf": "BA",
-   "publico": "PF e PJ",
-   "link": "https://www.portalzuk.com.br/imovel/ba/salvador/sussuarana/rua-vale-do-abare-729/37800-239570",
-   "valor_avaliacao": null,
-   "imagem": "https://imagens.portalzuk.com.br/mini/2026/11/7b37ddda97d03e3fdd6912f99a6fb896.jpg",
-   "observacoes": [
-    "Vendedor: Banco Santander Brasil S/A"
-   ],
-   "detalhes": {
-    "bairro": "Sussuarana",
-    "area": null,
-    "quartos": null,
-    "desconto_pct": 12.0,
-    "modalidade": "Leilão"
-   },
-   "prioridade": true,
-   "destaque": true,
-   "coletor": "Zuk / Frazão (imóveis BA)",
-   "primeiro_visto": "2026-11-18",
-   "historico_precos": [
-    {
-     "data": "2026-11-18",
-     "preco": 144211.89
-    }
-   ],
-   "preco_anterior": null,
-   "variacao": null,
-   "variacao_pct": null,
-   "variacao_em": null,
-   "baixou_preco": false,
-   "subiu_preco": false
-  },
-  {
    "fonte": "Frazão",
    "id": "frazao-44349",
    "titulo": "Apartamento no Rio Vermelho, Salvador BA",
@@ -466,326 +413,6 @@
    "subiu_preco": false
   },
   {
-   "fonte": "Zuk",
-   "id": "zuk-38259-239182",
-   "titulo": "Área Rural - Fazenda Jaqueira, Camaçari",
-   "categoria": "Imóvel (Área Rural)",
-   "lance_atual": 3000000.0,
-   "encerramento": "2026-12-14 13:00",
-   "cidade": "Camaçari",
-   "uf": "BA",
-   "publico": "PF e PJ",
-   "link": "https://www.portalzuk.com.br/imovel/ba/camacari/fazenda-jaqueira/rodovia-ba-_-512-s-n/38259-239182",
-   "valor_avaliacao": null,
-   "imagem": "https://imagens.portalzuk.com.br/mini/2026/11/1b9837e4792394feeb61d54336fad5c0.jpg",
-   "observacoes": [
-    "Vendedor: Banco Cooperativo Sicoob S.A."
-   ],
-   "detalhes": {
-    "bairro": "Fazenda Jaqueira",
-    "area": 47794.49,
-    "quartos": null,
-    "desconto_pct": 19.0,
-    "modalidade": "Leilão"
-   },
-   "prioridade": true,
-   "destaque": true,
-   "coletor": "Zuk / Frazão (imóveis BA)",
-   "primeiro_visto": "2026-11-17",
-   "historico_precos": [
-    {
-     "data": "2026-11-17",
-     "preco": 3000000.0
-    }
-   ],
-   "preco_anterior": null,
-   "variacao": null,
-   "variacao_pct": null,
-   "variacao_em": null,
-   "baixou_preco": false,
-   "subiu_preco": false
-  },
-  {
-   "fonte": "Zuk",
-   "id": "zuk-38404-240181",
-   "titulo": "Casa - Patamares, Salvador",
-   "categoria": "Imóvel (Casa)",
-   "lance_atual": 950810.0,
-   "encerramento": "2026-12-14 13:00",
-   "cidade": "Salvador",
-   "uf": "BA",
-   "publico": "PF e PJ",
-   "link": "https://www.portalzuk.com.br/imovel/ba/salvador/patamares/rua-jandiroba-1411/38404-240181",
-   "valor_avaliacao": null,
-   "imagem": "https://imagens.portalzuk.com.br/mini/2026/11/df83d4ce6eedc04f23a58e08a94a4c1f.jpg",
-   "observacoes": [
-    "Vendedor: Itaú Unibanco S/A"
-   ],
-   "detalhes": {
-    "bairro": "Patamares",
-    "area": 520.41,
-    "quartos": null,
-    "desconto_pct": 60.0,
-    "modalidade": "Leilão"
-   },
-   "prioridade": true,
-   "destaque": true,
-   "coletor": "Zuk / Frazão (imóveis BA)",
-   "primeiro_visto": "2026-11-30",
-   "historico_precos": [
-    {
-     "data": "2026-11-30",
-     "preco": 950810.0
-    }
-   ],
-   "preco_anterior": null,
-   "variacao": null,
-   "variacao_pct": null,
-   "variacao_em": null,
-   "baixou_preco": false,
-   "subiu_preco": false
-  },
-  {
-   "fonte": "Zuk",
-   "id": "zuk-38404-240227",
-   "titulo": "Casa - Tomba, Feira de Santana",
-   "categoria": "Imóvel (Casa)",
-   "lance_atual": 494785.0,
-   "encerramento": "2026-12-14 13:23",
-   "cidade": "Feira de Santana",
-   "uf": "BA",
-   "publico": "PF e PJ",
-   "link": "https://www.portalzuk.com.br/imovel/ba/feira-de-santana/tomba/avenida-senador-quintino-2613/38404-240227",
-   "valor_avaliacao": null,
-   "imagem": "https://imagens.portalzuk.com.br/mini/2026/11/c333da2c56c51e6ee680110f240b1d07.jpg",
-   "observacoes": [
-    "Vendedor: Itaú Unibanco S/A"
-   ],
-   "detalhes": {
-    "bairro": "Tomba",
-    "area": 283.07,
-    "quartos": null,
-    "desconto_pct": 49.0,
-    "modalidade": "Leilão"
-   },
-   "prioridade": true,
-   "destaque": true,
-   "coletor": "Zuk / Frazão (imóveis BA)",
-   "primeiro_visto": "2026-11-30",
-   "historico_precos": [
-    {
-     "data": "2026-11-30",
-     "preco": 494785.0
-    }
-   ],
-   "preco_anterior": null,
-   "variacao": null,
-   "variacao_pct": null,
-   "variacao_em": null,
-   "baixou_preco": false,
-   "subiu_preco": false
-  },
-  {
-   "fonte": "Zuk",
-   "id": "zuk-38404-240232",
-   "titulo": "Apartamento - Águas Claras, Salvador",
-   "categoria": "Imóvel (Apartamento)",
-   "lance_atual": 74460.0,
-   "encerramento": "2026-12-14 13:25",
-   "cidade": "Salvador",
-   "uf": "BA",
-   "publico": "PF e PJ",
-   "link": "https://www.portalzuk.com.br/imovel/ba/salvador/aguas-claras/estrada-do-matadouro-37/38404-240232",
-   "valor_avaliacao": null,
-   "imagem": "https://imagens.portalzuk.com.br/mini/2026/11/c77ec6d95825f202740bafecd598fd44.jpg",
-   "observacoes": [
-    "Vendedor: Itaú Unibanco S/A"
-   ],
-   "detalhes": {
-    "bairro": "Águas Claras",
-    "area": null,
-    "quartos": null,
-    "desconto_pct": 39.0,
-    "modalidade": "Leilão"
-   },
-   "prioridade": true,
-   "destaque": true,
-   "coletor": "Zuk / Frazão (imóveis BA)",
-   "primeiro_visto": "2026-11-30",
-   "historico_precos": [
-    {
-     "data": "2026-11-30",
-     "preco": 74460.0
-    }
-   ],
-   "preco_anterior": null,
-   "variacao": null,
-   "variacao_pct": null,
-   "variacao_em": null,
-   "baixou_preco": false,
-   "subiu_preco": false
-  },
-  {
-   "fonte": "Zuk",
-   "id": "zuk-38454-240686",
-   "titulo": "Apartamento - Roma, Salvador",
-   "categoria": "Imóvel (Apartamento)",
-   "lance_atual": 98592.0,
-   "encerramento": "2026-12-15 10:08",
-   "cidade": "Salvador",
-   "uf": "BA",
-   "publico": "PF e PJ",
-   "link": "https://www.portalzuk.com.br/imovel/ba/salvador/roma/avenida-caminho-de-areia-19/38454-240686",
-   "valor_avaliacao": null,
-   "imagem": "https://imagens.portalzuk.com.br/mini/2026/12/5510e1359fc3d2a73856f50dac74e95e.jpg",
-   "observacoes": [
-    "Vendedor: Banco Santander Brasil S/A"
-   ],
-   "detalhes": {
-    "bairro": "Roma",
-    "area": null,
-    "quartos": 2,
-    "desconto_pct": 59.0,
-    "modalidade": "Leilão"
-   },
-   "prioridade": true,
-   "destaque": true,
-   "coletor": "Zuk / Frazão (imóveis BA)",
-   "primeiro_visto": "2026-12-04",
-   "historico_precos": [
-    {
-     "data": "2026-12-04",
-     "preco": 98592.0
-    }
-   ],
-   "preco_anterior": null,
-   "variacao": null,
-   "variacao_pct": null,
-   "variacao_em": null,
-   "baixou_preco": false,
-   "subiu_preco": false
-  },
-  {
-   "fonte": "Zuk",
-   "id": "zuk-38454-240725",
-   "titulo": "Casa - Renascer- Phoc Ii, Camaçari",
-   "categoria": "Imóvel (Casa)",
-   "lance_atual": 22464.0,
-   "encerramento": "2026-12-15 10:27",
-   "cidade": "Camaçari",
-   "uf": "BA",
-   "publico": "PF e PJ",
-   "link": "https://www.portalzuk.com.br/imovel/ba/camacari/renascer_-phoc-ii/rua-bom-jardim-s-n/38454-240725",
-   "valor_avaliacao": null,
-   "imagem": "https://imagens.portalzuk.com.br/mini/2026/12/10215496a32eff9a61e914d93ae9f458.jpg",
-   "observacoes": [
-    "Vendedor: Banco Santander Brasil S/A"
-   ],
-   "detalhes": {
-    "bairro": "Renascer- Phoc Ii",
-    "area": 38.25,
-    "quartos": 2,
-    "desconto_pct": 53.0,
-    "modalidade": "Leilão"
-   },
-   "prioridade": true,
-   "destaque": true,
-   "coletor": "Zuk / Frazão (imóveis BA)",
-   "primeiro_visto": "2026-12-04",
-   "historico_precos": [
-    {
-     "data": "2026-12-04",
-     "preco": 22464.0
-    }
-   ],
-   "preco_anterior": null,
-   "variacao": null,
-   "variacao_pct": null,
-   "variacao_em": null,
-   "baixou_preco": false,
-   "subiu_preco": false
-  },
-  {
-   "fonte": "Zuk",
-   "id": "zuk-38454-240761",
-   "titulo": "Apartamento - Ponto Certo, Camaçari",
-   "categoria": "Imóvel (Apartamento)",
-   "lance_atual": 78219.19,
-   "encerramento": "2026-12-15 10:45",
-   "cidade": "Camaçari",
-   "uf": "BA",
-   "publico": "PF e PJ",
-   "link": "https://www.portalzuk.com.br/imovel/ba/camacari/ponto-certo/avenida-industrial-s-n/38454-240761",
-   "valor_avaliacao": null,
-   "imagem": "https://imagens.portalzuk.com.br/mini/2026/12/68b27649c3b6e70e1c3d13d133b762b1.jpg",
-   "observacoes": [
-    "Vendedor: Banco Santander Brasil S/A"
-   ],
-   "detalhes": {
-    "bairro": "Ponto Certo",
-    "area": null,
-    "quartos": 2,
-    "desconto_pct": 59.0,
-    "modalidade": "Leilão"
-   },
-   "prioridade": true,
-   "destaque": true,
-   "coletor": "Zuk / Frazão (imóveis BA)",
-   "primeiro_visto": "2026-12-04",
-   "historico_precos": [
-    {
-     "data": "2026-12-04",
-     "preco": 78219.19
-    }
-   ],
-   "preco_anterior": null,
-   "variacao": null,
-   "variacao_pct": null,
-   "variacao_em": null,
-   "baixou_preco": false,
-   "subiu_preco": false
-  },
-  {
-   "fonte": "Zuk",
-   "id": "zuk-38454-240785",
-   "titulo": "Casa - Cosme de Farias, Salvador",
-   "categoria": "Imóvel (Casa)",
-   "lance_atual": 26849.02,
-   "encerramento": "2026-12-15 10:57",
-   "cidade": "Salvador",
-   "uf": "BA",
-   "publico": "PF e PJ",
-   "link": "https://www.portalzuk.com.br/imovel/ba/salvador/cosme-de-farias/rua-professor-ascendino-bispo-dos-anjos-257/38454-240785",
-   "valor_avaliacao": null,
-   "imagem": "https://imagens.portalzuk.com.br/mini/2026/12/6792aa2aa20249704537eff9623582b8.jpg",
-   "observacoes": [
-    "Vendedor: Banco Santander Brasil S/A"
-   ],
-   "detalhes": {
-    "bairro": "Cosme de Farias",
-    "area": 133.83,
-    "quartos": 1,
-    "desconto_pct": 79.0,
-    "modalidade": "Leilão"
-   },
-   "prioridade": true,
-   "destaque": true,
-   "coletor": "Zuk / Frazão (imóveis BA)",
-   "primeiro_visto": "2026-12-04",
-   "historico_precos": [
-    {
-     "data": "2026-12-04",
-     "preco": 26849.02
-    }
-   ],
-   "preco_anterior": null,
-   "variacao": null,
-   "variacao_pct": null,
-   "variacao_em": null,
-   "baixou_preco": false,
-   "subiu_preco": false
-  },
-  {
    "fonte": "Frazão",
    "id": "frazao-44693",
    "titulo": "Apartamento em Luiz Anselmo, Salvador BA",
@@ -846,166 +473,6 @@
     {
      "data": "2026-12-05",
      "preco": 68000.0
-    }
-   ],
-   "preco_anterior": null,
-   "variacao": null,
-   "variacao_pct": null,
-   "variacao_em": null,
-   "baixou_preco": false,
-   "subiu_preco": false
-  },
-  {
-   "fonte": "Zuk",
-   "id": "zuk-38454-240795",
-   "titulo": "Apartamento - Rio Vermelho, Salvador",
-   "categoria": "Imóvel (Apartamento)",
-   "lance_atual": 134160.0,
-   "encerramento": "2026-12-15 11:02",
-   "cidade": "Salvador",
-   "uf": "BA",
-   "publico": "PF e PJ",
-   "link": "https://www.portalzuk.com.br/imovel/ba/salvador/rio-vermelho/rua-rogerio-de-faria-166/38454-240795",
-   "valor_avaliacao": null,
-   "imagem": "https://imagens.portalzuk.com.br/mini/2026/12/9acd93dacba9e5e01756949125172d02.jpg",
-   "observacoes": [
-    "Vendedor: Banco Santander Brasil S/A"
-   ],
-   "detalhes": {
-    "bairro": "Rio Vermelho",
-    "area": null,
-    "quartos": 2,
-    "desconto_pct": 48.0,
-    "modalidade": "Leilão"
-   },
-   "prioridade": true,
-   "destaque": true,
-   "coletor": "Zuk / Frazão (imóveis BA)",
-   "primeiro_visto": "2026-12-04",
-   "historico_precos": [
-    {
-     "data": "2026-12-04",
-     "preco": 134160.0
-    }
-   ],
-   "preco_anterior": null,
-   "variacao": null,
-   "variacao_pct": null,
-   "variacao_em": null,
-   "baixou_preco": false,
-   "subiu_preco": false
-  },
-  {
-   "fonte": "Zuk",
-   "id": "zuk-38454-240807",
-   "titulo": "Apartamento - Caixa D Água, Lauro de Freitas",
-   "categoria": "Imóvel (Apartamento)",
-   "lance_atual": 93693.6,
-   "encerramento": "2026-12-15 11:08",
-   "cidade": "Lauro de Freitas",
-   "uf": "BA",
-   "publico": "PF e PJ",
-   "link": "https://www.portalzuk.com.br/imovel/ba/lauro-de-freitas/caixa-d-agua/rua-doutor-gerino-de-souza-filho-5197/38454-240807",
-   "valor_avaliacao": null,
-   "imagem": "https://imagens.portalzuk.com.br/mini/2026/12/abb24f540691e4757239ce09fcdcef2f.jpg",
-   "observacoes": [
-    "Vendedor: Banco Santander Brasil S/A"
-   ],
-   "detalhes": {
-    "bairro": "Caixa D Água",
-    "area": null,
-    "quartos": 2,
-    "desconto_pct": 39.0,
-    "modalidade": "Leilão"
-   },
-   "prioridade": true,
-   "destaque": true,
-   "coletor": "Zuk / Frazão (imóveis BA)",
-   "primeiro_visto": "2026-12-04",
-   "historico_precos": [
-    {
-     "data": "2026-12-04",
-     "preco": 93693.6
-    }
-   ],
-   "preco_anterior": null,
-   "variacao": null,
-   "variacao_pct": null,
-   "variacao_em": null,
-   "baixou_preco": false,
-   "subiu_preco": false
-  },
-  {
-   "fonte": "Zuk",
-   "id": "zuk-38142-240929",
-   "titulo": "Apartamento - Pituba, Salvador",
-   "categoria": "Imóvel (Apartamento)",
-   "lance_atual": 867898.14,
-   "encerramento": "2026-12-15 14:04",
-   "cidade": "Salvador",
-   "uf": "BA",
-   "publico": "PF e PJ",
-   "link": "https://www.portalzuk.com.br/imovel/ba/salvador/pituba/rua-ceara-1230/38142-240929",
-   "valor_avaliacao": null,
-   "imagem": "https://imagens.portalzuk.com.br/mini/2026/12/4938a30e019d85420af7a002ce092aa5.jpg",
-   "observacoes": [
-    "Vendedor: Itaú Unibanco S/A"
-   ],
-   "detalhes": {
-    "bairro": "Pituba",
-    "area": null,
-    "quartos": null,
-    "desconto_pct": 22.0,
-    "modalidade": "Leilão"
-   },
-   "prioridade": true,
-   "destaque": true,
-   "coletor": "Zuk / Frazão (imóveis BA)",
-   "primeiro_visto": "2026-12-04",
-   "historico_precos": [
-    {
-     "data": "2026-12-04",
-     "preco": 867898.14
-    }
-   ],
-   "preco_anterior": null,
-   "variacao": null,
-   "variacao_pct": null,
-   "variacao_em": null,
-   "baixou_preco": false,
-   "subiu_preco": false
-  },
-  {
-   "fonte": "Zuk",
-   "id": "zuk-38173-240945",
-   "titulo": "Casa - Amaralina, Salvador",
-   "categoria": "Imóvel (Casa)",
-   "lance_atual": 466802.13,
-   "encerramento": "2026-12-17 14:02",
-   "cidade": "Salvador",
-   "uf": "BA",
-   "publico": "PF e PJ",
-   "link": "https://www.portalzuk.com.br/imovel/ba/salvador/amaralina/rua-rodrigues-dorea-60/38173-240945",
-   "valor_avaliacao": null,
-   "imagem": "https://imagens.portalzuk.com.br/mini/2026/12/eac5c30369fbeb0a009ef675c85be5e7.jpg",
-   "observacoes": [
-    "Vendedor: Itaú Unibanco S/A"
-   ],
-   "detalhes": {
-    "bairro": "Amaralina",
-    "area": 194.0,
-    "quartos": null,
-    "desconto_pct": 50.0,
-    "modalidade": "Leilão"
-   },
-   "prioridade": true,
-   "destaque": true,
-   "coletor": "Zuk / Frazão (imóveis BA)",
-   "primeiro_visto": "2026-12-04",
-   "historico_precos": [
-    {
-     "data": "2026-12-04",
-     "preco": 466802.13
     }
    ],
    "preco_anterior": null,
@@ -1092,7 +559,7 @@
    "id": "kwara-1750754104797299824",
    "titulo": "Controlador de videoconferência Poly touch",
    "categoria": "Eletrônicos e eletrodomésticos",
-   "lance_atual": 335.0,
+   "lance_atual": 355.0,
    "encerramento": "2026-12-07 09:31",
    "cidade": "Taboão da Serra",
    "uf": "SP",
@@ -1102,7 +569,7 @@
    "imagem": "https://cdn.kwara.com.br/lot-images/62dab4db-150a-4f16-8349-9e976f442e4c.thumbnail.jpg",
    "observacoes": [],
    "detalhes": {
-    "lances": 9,
+    "lances": 10,
     "vendedor": null
    },
    "prioridade": false,
@@ -1129,13 +596,17 @@
     {
      "data": "2026-12-05",
      "preco": 335.0
+    },
+    {
+     "data": "2026-12-05",
+     "preco": 355.0
     }
    ],
-   "preco_anterior": 295.0,
-   "variacao": 40.0,
-   "variacao_pct": 13.6,
+   "preco_anterior": 335.0,
+   "variacao": 20.0,
+   "variacao_pct": 6.0,
    "variacao_em": "2026-12-05",
-   "variacao_total_pct": 91.4,
+   "variacao_total_pct": 102.9,
    "baixou_preco": false,
    "subiu_preco": true
   },
@@ -3042,7 +2513,7 @@
    "id": "kwara-1750754104386258929",
    "titulo": "Aprox 70 cabos de rede diversos",
    "categoria": "Eletrônicos e eletrodomésticos",
-   "lance_atual": 102.0,
+   "lance_atual": 122.0,
    "encerramento": "2026-12-07 10:29",
    "cidade": "Taboão da Serra",
    "uf": "SP",
@@ -3052,7 +2523,7 @@
    "imagem": "https://cdn.kwara.com.br/lot-images/50cc72d7-8ea1-40d5-bb77-bef3af6fe518.thumbnail.jpg",
    "observacoes": [],
    "detalhes": {
-    "lances": 5,
+    "lances": 6,
     "vendedor": null
    },
    "prioridade": false,
@@ -3075,13 +2546,17 @@
     {
      "data": "2026-12-05",
      "preco": 102.0
+    },
+    {
+     "data": "2026-12-05",
+     "preco": 122.0
     }
    ],
-   "preco_anterior": 82.0,
+   "preco_anterior": 102.0,
    "variacao": 20.0,
-   "variacao_pct": 24.4,
+   "variacao_pct": 19.6,
    "variacao_em": "2026-12-05",
-   "variacao_total_pct": 142.9,
+   "variacao_total_pct": 190.5,
    "baixou_preco": false,
    "subiu_preco": true
   },
@@ -3596,7 +3071,7 @@
     "Confirme nas condições do leilão se aceita pessoa física"
    ],
    "detalhes": {
-    "lances": 0,
+    "lances": 1,
     "leiloeiro": "SOLD",
     "leilao": "Mult Paper Papeis"
    },
@@ -3753,7 +3228,7 @@
     "Confirme nas condições do leilão se aceita pessoa física"
    ],
    "detalhes": {
-    "lances": 0,
+    "lances": 1,
     "leiloeiro": "SOLD",
     "leilao": "Mult Paper Papeis"
    },
@@ -3791,7 +3266,7 @@
     "Confirme nas condições do leilão se aceita pessoa física"
    ],
    "detalhes": {
-    "lances": 0,
+    "lances": 1,
     "leiloeiro": "SOLD",
     "leilao": "Mult Paper Papeis"
    },
@@ -3829,7 +3304,7 @@
     "Confirme nas condições do leilão se aceita pessoa física"
    ],
    "detalhes": {
-    "lances": 0,
+    "lances": 1,
     "leiloeiro": "SOLD",
     "leilao": "Mult Paper Papeis"
    },
@@ -4862,7 +4337,7 @@
    "id": "superbid-5124653",
    "titulo": "MONITORES LED 19 Brazil PC BPC-19WE02-B 1440x900  60Hz (05 UN)(Ref.: SB0034455)",
    "categoria": "Informática",
-   "lance_atual": 400,
+   "lance_atual": 500,
    "encerramento": "2026-12-07 16:20",
    "cidade": "Embu das Artes",
    "uf": "SP",
@@ -4874,7 +4349,7 @@
     "Confirme nas condições do leilão se aceita pessoa física"
    ],
    "detalhes": {
-    "lances": 3,
+    "lances": 4,
     "leiloeiro": "SOLD",
     "leilao": "Logística Reversa"
    },
@@ -4894,13 +4369,17 @@
     {
      "data": "2026-12-04",
      "preco": 400
+    },
+    {
+     "data": "2026-12-05",
+     "preco": 500
     }
    ],
-   "preco_anterior": 300,
+   "preco_anterior": 400,
    "variacao": 100,
-   "variacao_pct": 33.3,
-   "variacao_em": "2026-12-04",
-   "variacao_total_pct": 100.0,
+   "variacao_pct": 25.0,
+   "variacao_em": "2026-12-05",
+   "variacao_total_pct": 150.0,
    "baixou_preco": false,
    "subiu_preco": true
   },
@@ -4909,7 +4388,7 @@
    "id": "superbid-5124654",
    "titulo": "NOBREAK, GABINETE GAMER, PLACAS MÃE E OUTROS \n(14 UN) (Ref.: SB0034456)",
    "categoria": "Informática",
-   "lance_atual": 2715,
+   "lance_atual": 3715,
    "encerramento": "2026-12-07 16:21",
    "cidade": "Embu das Artes",
    "uf": "SP",
@@ -4921,7 +4400,7 @@
     "Confirme nas condições do leilão se aceita pessoa física"
    ],
    "detalhes": {
-    "lances": 8,
+    "lances": 13,
     "leiloeiro": "SOLD",
     "leilao": "Logística Reversa"
    },
@@ -4945,13 +4424,17 @@
     {
      "data": "2026-12-04",
      "preco": 2715
+    },
+    {
+     "data": "2026-12-05",
+     "preco": 3715
     }
    ],
-   "preco_anterior": 2315,
-   "variacao": 400,
-   "variacao_pct": 17.3,
-   "variacao_em": "2026-12-04",
-   "variacao_total_pct": 91.9,
+   "preco_anterior": 2715,
+   "variacao": 1000,
+   "variacao_pct": 36.8,
+   "variacao_em": "2026-12-05",
+   "variacao_total_pct": 162.5,
    "baixou_preco": false,
    "subiu_preco": true
   },
@@ -4960,7 +4443,7 @@
    "id": "bolsa-109845",
    "titulo": "Refrigerador - 1 item",
    "categoria": "Eletrônicos e eletrodomésticos",
-   "lance_atual": 718.0,
+   "lance_atual": 818.0,
    "encerramento": "2026-12-08 10:00",
    "cidade": "Jundiai",
    "uf": "SP",
@@ -4982,13 +4465,17 @@
     {
      "data": "2026-12-02",
      "preco": 718.0
+    },
+    {
+     "data": "2026-12-05",
+     "preco": 818.0
     }
    ],
-   "preco_anterior": 618.0,
+   "preco_anterior": 718.0,
    "variacao": 100.0,
-   "variacao_pct": 16.2,
-   "variacao_em": "2026-12-02",
-   "variacao_total_pct": 16.2,
+   "variacao_pct": 13.9,
+   "variacao_em": "2026-12-05",
+   "variacao_total_pct": 32.4,
    "baixou_preco": false,
    "subiu_preco": true
   },
@@ -6545,7 +6032,7 @@
    "id": "bolsa-109890",
    "titulo": "Lavadora - 2 itens",
    "categoria": "Eletrônicos e eletrodomésticos",
-   "lance_atual": 993.0,
+   "lance_atual": 1093.0,
    "encerramento": "2026-12-08 10:00",
    "cidade": "Jundiai",
    "uf": "SP",
@@ -6563,14 +6050,19 @@
     {
      "data": "2026-11-26",
      "preco": 993.0
+    },
+    {
+     "data": "2026-12-05",
+     "preco": 1093.0
     }
    ],
-   "preco_anterior": null,
-   "variacao": null,
-   "variacao_pct": null,
-   "variacao_em": null,
+   "preco_anterior": 993.0,
+   "variacao": 100.0,
+   "variacao_pct": 10.1,
+   "variacao_em": "2026-12-05",
+   "variacao_total_pct": 10.1,
    "baixou_preco": false,
-   "subiu_preco": false
+   "subiu_preco": true
   },
   {
    "fonte": "Bolsa de Leilões",
@@ -9951,7 +9443,7 @@
     "Confirme nas condições do leilão se aceita pessoa física"
    ],
    "detalhes": {
-    "lances": 0,
+    "lances": 1,
     "leiloeiro": "NEXT LEILÕES",
     "leilao": "Leilão de Informática"
    },
@@ -11881,7 +11373,7 @@
     "Confirme nas condições do leilão se aceita pessoa física"
    ],
    "detalhes": {
-    "lances": 0,
+    "lances": 1,
     "leiloeiro": "NEXT LEILÕES",
     "leilao": "Leilão de Informática"
    },
@@ -12109,7 +11601,7 @@
     "Confirme nas condições do leilão se aceita pessoa física"
    ],
    "detalhes": {
-    "lances": 0,
+    "lances": 1,
     "leiloeiro": "NEXT LEILÕES",
     "leilao": "Leilão de Informática"
    },
@@ -12147,7 +11639,7 @@
     "Confirme nas condições do leilão se aceita pessoa física"
    ],
    "detalhes": {
-    "lances": 0,
+    "lances": 1,
     "leiloeiro": "NEXT LEILÕES",
     "leilao": "Leilão de Informática"
    },
@@ -12185,7 +11677,7 @@
     "Confirme nas condições do leilão se aceita pessoa física"
    ],
    "detalhes": {
-    "lances": 0,
+    "lances": 1,
     "leiloeiro": "NEXT LEILÕES",
     "leilao": "Leilão de Informática"
    },
@@ -12223,7 +11715,7 @@
     "Confirme nas condições do leilão se aceita pessoa física"
    ],
    "detalhes": {
-    "lances": 0,
+    "lances": 1,
     "leiloeiro": "NEXT LEILÕES",
     "leilao": "Leilão de Informática"
    },
@@ -12368,7 +11860,7 @@
    "id": "superbid-5123363",
    "titulo": "Notebook Dell Core i5 11th Geração",
    "categoria": "Informática",
-   "lance_atual": 756.5,
+   "lance_atual": 823.25,
    "encerramento": "2026-12-09 14:29",
    "cidade": "São Paulo",
    "uf": "SP",
@@ -12380,7 +11872,7 @@
     "Confirme nas condições do leilão se aceita pessoa física"
    ],
    "detalhes": {
-    "lances": 1,
+    "lances": 2,
     "leiloeiro": "NEXT LEILÕES",
     "leilao": "Leilão de Informática"
    },
@@ -12392,21 +11884,26 @@
     {
      "data": "2026-12-02",
      "preco": 756.5
+    },
+    {
+     "data": "2026-12-05",
+     "preco": 823.25
     }
    ],
-   "preco_anterior": null,
-   "variacao": null,
-   "variacao_pct": null,
-   "variacao_em": null,
+   "preco_anterior": 756.5,
+   "variacao": 66.75,
+   "variacao_pct": 8.8,
+   "variacao_em": "2026-12-05",
+   "variacao_total_pct": 8.8,
    "baixou_preco": false,
-   "subiu_preco": false
+   "subiu_preco": true
   },
   {
    "fonte": "Superbid",
    "id": "superbid-5124561",
    "titulo": "Notebook Dell i7 11th Geração",
    "categoria": "Informática",
-   "lance_atual": 841.5,
+   "lance_atual": 990,
    "encerramento": "2026-12-09 14:30",
    "cidade": "São Paulo",
    "uf": "SP",
@@ -12418,7 +11915,7 @@
     "Confirme nas condições do leilão se aceita pessoa física"
    ],
    "detalhes": {
-    "lances": 1,
+    "lances": 3,
     "leiloeiro": "NEXT LEILÕES",
     "leilao": "Leilão de Informática"
    },
@@ -12430,14 +11927,19 @@
     {
      "data": "2026-12-02",
      "preco": 841.5
+    },
+    {
+     "data": "2026-12-05",
+     "preco": 990
     }
    ],
-   "preco_anterior": null,
-   "variacao": null,
-   "variacao_pct": null,
-   "variacao_em": null,
+   "preco_anterior": 841.5,
+   "variacao": 148.5,
+   "variacao_pct": 17.6,
+   "variacao_em": "2026-12-05",
+   "variacao_total_pct": 17.6,
    "baixou_preco": false,
-   "subiu_preco": false
+   "subiu_preco": true
   },
   {
    "fonte": "Kwara",
@@ -14738,7 +14240,7 @@
     "Confirme nas condições do leilão se aceita pessoa física"
    ],
    "detalhes": {
-    "lances": 0,
+    "lances": 1,
     "leiloeiro": "SOLD",
     "leilao": "Gold Way"
    },
@@ -15363,7 +14865,7 @@
    "id": "freitas-8200-15",
    "titulo": "LOTE COM 01 DRONE TELLO DJI TL-W004 CÂMERA INTEGRADA ACOMPANHA (1 BATE...",
    "categoria": "Eletrônicos",
-   "lance_atual": 210.0,
+   "lance_atual": 240.0,
    "encerramento": "2026-12-10 14:00",
    "cidade": "Santo André",
    "uf": "SP",
@@ -15395,13 +14897,17 @@
     {
      "data": "2026-12-04",
      "preco": 210.0
+    },
+    {
+     "data": "2026-12-05",
+     "preco": 240.0
     }
    ],
-   "preco_anterior": 150.0,
-   "variacao": 60.0,
-   "variacao_pct": 40.0,
-   "variacao_em": "2026-12-04",
-   "variacao_total_pct": 133.3,
+   "preco_anterior": 210.0,
+   "variacao": 30.0,
+   "variacao_pct": 14.3,
+   "variacao_em": "2026-12-05",
+   "variacao_total_pct": 166.7,
    "baixou_preco": false,
    "subiu_preco": true
   },
@@ -16290,7 +15796,7 @@
    "id": "freitas-8202-50",
    "titulo": "LOTE COM 01 APPLE IPHONE 14 MPUF3BE/A 128GB COM BATERIA D22VJRDC92. PR...",
    "categoria": "Celulares / Tablets",
-   "lance_atual": 1880.0,
+   "lance_atual": 1930.0,
    "encerramento": "2026-12-10 16:00",
    "cidade": "Santo André",
    "uf": "SP",
@@ -16350,13 +15856,17 @@
     {
      "data": "2026-12-05",
      "preco": 1880.0
+    },
+    {
+     "data": "2026-12-05",
+     "preco": 1930.0
     }
    ],
-   "preco_anterior": 1830.0,
+   "preco_anterior": 1880.0,
    "variacao": 50.0,
    "variacao_pct": 2.7,
    "variacao_em": "2026-12-05",
-   "variacao_total_pct": 46.9,
+   "variacao_total_pct": 50.8,
    "baixou_preco": false,
    "subiu_preco": true
   },
@@ -16760,7 +16270,7 @@
    "id": "freitas-8202-62",
    "titulo": "LOTE COM 01 APPLE IPHONE 13 MLPF3BZ/A 128GB COM BATERIA Q9W3JF26XJ. PR...",
    "categoria": "Celulares / Tablets",
-   "lance_atual": 1200.0,
+   "lance_atual": 1250.0,
    "encerramento": "2026-12-10 16:00",
    "cidade": "Santo André",
    "uf": "SP",
@@ -16784,13 +16294,17 @@
     {
      "data": "2026-11-27",
      "preco": 1200.0
+    },
+    {
+     "data": "2026-12-05",
+     "preco": 1250.0
     }
    ],
-   "preco_anterior": 1150.0,
+   "preco_anterior": 1200.0,
    "variacao": 50.0,
-   "variacao_pct": 4.3,
-   "variacao_em": "2026-11-27",
-   "variacao_total_pct": 4.3,
+   "variacao_pct": 4.2,
+   "variacao_em": "2026-12-05",
+   "variacao_total_pct": 8.7,
    "baixou_preco": false,
    "subiu_preco": true
   },
@@ -17993,7 +17507,7 @@
    "id": "freitas-8202-98",
    "titulo": "LOTE COM 01 SMARTPHONE SAMSUNG GALAXY S20 FE SM-G780F 128GB 6GB RAM CO...",
    "categoria": "Celulares / Tablets",
-   "lance_atual": 490.0,
+   "lance_atual": 540.0,
    "encerramento": "2026-12-10 16:00",
    "cidade": "Santo André",
    "uf": "SP",
@@ -18013,14 +17527,19 @@
     {
      "data": "2026-11-24",
      "preco": 490.0
+    },
+    {
+     "data": "2026-12-05",
+     "preco": 540.0
     }
    ],
-   "preco_anterior": null,
-   "variacao": null,
-   "variacao_pct": null,
-   "variacao_em": null,
+   "preco_anterior": 490.0,
+   "variacao": 50.0,
+   "variacao_pct": 10.2,
+   "variacao_em": "2026-12-05",
+   "variacao_total_pct": 10.2,
    "baixou_preco": false,
-   "subiu_preco": false
+   "subiu_preco": true
   },
   {
    "fonte": "Freitas",
@@ -19197,7 +18716,7 @@
    "id": "bolsa-110859",
    "titulo": "Refrigerador - 1 item",
    "categoria": "Eletrônicos e eletrodomésticos",
-   "lance_atual": 1100.0,
+   "lance_atual": 1200.0,
    "encerramento": "2026-12-11 11:00",
    "cidade": "Camacari",
    "uf": "BA",
@@ -19215,14 +18734,19 @@
     {
      "data": "2026-12-02",
      "preco": 1100.0
+    },
+    {
+     "data": "2026-12-05",
+     "preco": 1200.0
     }
    ],
-   "preco_anterior": null,
-   "variacao": null,
-   "variacao_pct": null,
-   "variacao_em": null,
+   "preco_anterior": 1100.0,
+   "variacao": 100.0,
+   "variacao_pct": 9.1,
+   "variacao_em": "2026-12-05",
+   "variacao_total_pct": 9.1,
    "baixou_preco": false,
-   "subiu_preco": false
+   "subiu_preco": true
   },
   {
    "fonte": "Bolsa de Leilões",
@@ -19298,7 +18822,7 @@
    "id": "bolsa-110862",
    "titulo": "Refrigerador - 1 item",
    "categoria": "Eletrônicos e eletrodomésticos",
-   "lance_atual": 800.0,
+   "lance_atual": 900.0,
    "encerramento": "2026-12-11 11:00",
    "cidade": "Camacari",
    "uf": "BA",
@@ -19320,13 +18844,17 @@
     {
      "data": "2026-12-05",
      "preco": 800.0
+    },
+    {
+     "data": "2026-12-05",
+     "preco": 900.0
     }
    ],
-   "preco_anterior": 700.0,
+   "preco_anterior": 800.0,
    "variacao": 100.0,
-   "variacao_pct": 14.3,
+   "variacao_pct": 12.5,
    "variacao_em": "2026-12-05",
-   "variacao_total_pct": 14.3,
+   "variacao_total_pct": 28.6,
    "baixou_preco": false,
    "subiu_preco": true
   },
@@ -19500,7 +19028,7 @@
    "id": "bolsa-110871",
    "titulo": "Refrigerador - 1 item",
    "categoria": "Eletrônicos e eletrodomésticos",
-   "lance_atual": 500.0,
+   "lance_atual": 600.0,
    "encerramento": "2026-12-11 11:00",
    "cidade": "Camacari",
    "uf": "BA",
@@ -19518,14 +19046,19 @@
     {
      "data": "2026-12-02",
      "preco": 500.0
+    },
+    {
+     "data": "2026-12-05",
+     "preco": 600.0
     }
    ],
-   "preco_anterior": null,
-   "variacao": null,
-   "variacao_pct": null,
-   "variacao_em": null,
+   "preco_anterior": 500.0,
+   "variacao": 100.0,
+   "variacao_pct": 20.0,
+   "variacao_em": "2026-12-05",
+   "variacao_total_pct": 20.0,
    "baixou_preco": false,
-   "subiu_preco": false
+   "subiu_preco": true
   },
   {
    "fonte": "Bolsa de Leilões",
@@ -19673,7 +19206,7 @@
    "id": "bolsa-110876",
    "titulo": "Refrigerador - 1 item",
    "categoria": "Eletrônicos e eletrodomésticos",
-   "lance_atual": 800.0,
+   "lance_atual": 900.0,
    "encerramento": "2026-12-11 11:00",
    "cidade": "Camacari",
    "uf": "BA",
@@ -19695,13 +19228,17 @@
     {
      "data": "2026-12-05",
      "preco": 800.0
+    },
+    {
+     "data": "2026-12-05",
+     "preco": 900.0
     }
    ],
-   "preco_anterior": 700.0,
+   "preco_anterior": 800.0,
    "variacao": 100.0,
-   "variacao_pct": 14.3,
+   "variacao_pct": 12.5,
    "variacao_em": "2026-12-05",
-   "variacao_total_pct": 14.3,
+   "variacao_total_pct": 28.6,
    "baixou_preco": false,
    "subiu_preco": true
   },
@@ -21663,7 +21200,7 @@
    "id": "kwara-1759567883286873466",
    "titulo": "Notebook Apple - MacBook Air",
    "categoria": "Eletrônicos e eletrodomésticos",
-   "lance_atual": 900.0,
+   "lance_atual": 950.0,
    "encerramento": "2026-12-14 09:30",
    "cidade": "",
    "uf": "SP",
@@ -21673,7 +21210,7 @@
    "imagem": "https://cdn.kwara.com.br/lot-images/1bea4a5a-6205-47fa-9891-4d266bd5b9bf.thumbnail.jpg",
    "observacoes": [],
    "detalhes": {
-    "lances": 9,
+    "lances": 10,
     "vendedor": "Raimundo José Onetto González"
    },
    "prioridade": false,
@@ -21716,13 +21253,17 @@
     {
      "data": "2026-12-04",
      "preco": 900.0
+    },
+    {
+     "data": "2026-12-05",
+     "preco": 950.0
     }
    ],
-   "preco_anterior": 850.0,
+   "preco_anterior": 900.0,
    "variacao": 50.0,
-   "variacao_pct": 5.9,
-   "variacao_em": "2026-12-04",
-   "variacao_total_pct": 80.0,
+   "variacao_pct": 5.6,
+   "variacao_em": "2026-12-05",
+   "variacao_total_pct": 90.0,
    "baixou_preco": false,
    "subiu_preco": true
   },
@@ -22091,7 +21632,7 @@
    "id": "kwara-1759567883253319022",
    "titulo": "Câmera GoPro Hero 4",
    "categoria": "Eletrônicos e eletrodomésticos",
-   "lance_atual": 360.0,
+   "lance_atual": 380.0,
    "encerramento": "2026-12-14 09:33",
    "cidade": "",
    "uf": "SP",
@@ -22101,7 +21642,7 @@
    "imagem": "https://cdn.kwara.com.br/lot-images/b11ccfd9-b08c-47fb-a1af-7889c286a6e9.thumbnail.jpg",
    "observacoes": [],
    "detalhes": {
-    "lances": 18,
+    "lances": 19,
     "vendedor": "Raimundo José Onetto González"
    },
    "prioridade": false,
@@ -22144,13 +21685,17 @@
     {
      "data": "2026-12-04",
      "preco": 360.0
+    },
+    {
+     "data": "2026-12-05",
+     "preco": 380.0
     }
    ],
-   "preco_anterior": 320.0,
-   "variacao": 40.0,
-   "variacao_pct": 12.5,
-   "variacao_em": "2026-12-04",
-   "variacao_total_pct": 1700.0,
+   "preco_anterior": 360.0,
+   "variacao": 20.0,
+   "variacao_pct": 5.6,
+   "variacao_em": "2026-12-05",
+   "variacao_total_pct": 1800.0,
    "baixou_preco": false,
    "subiu_preco": true
   },
@@ -22215,7 +21760,7 @@
    "id": "kwara-1759567883244930408",
    "titulo": "Apple MacBook Pro A1502",
    "categoria": "Eletrônicos e eletrodomésticos",
-   "lance_atual": 900.0,
+   "lance_atual": 960.0,
    "encerramento": "2026-12-14 09:35",
    "cidade": "",
    "uf": "SP",
@@ -22225,7 +21770,7 @@
    "imagem": "https://cdn.kwara.com.br/lot-images/415ee49b-300f-450d-b6b2-dae2c5d3d8d8.thumbnail.jpg",
    "observacoes": [],
    "detalhes": {
-    "lances": 19,
+    "lances": 23,
     "vendedor": "Raimundo José Onetto González"
    },
    "prioridade": false,
@@ -22276,13 +21821,17 @@
     {
      "data": "2026-12-05",
      "preco": 900.0
+    },
+    {
+     "data": "2026-12-05",
+     "preco": 960.0
     }
    ],
-   "preco_anterior": 860.0,
-   "variacao": 40.0,
-   "variacao_pct": 4.7,
+   "preco_anterior": 900.0,
+   "variacao": 60.0,
+   "variacao_pct": 6.7,
    "variacao_em": "2026-12-05",
-   "variacao_total_pct": 80.0,
+   "variacao_total_pct": 92.0,
    "baixou_preco": false,
    "subiu_preco": true
   },
@@ -23030,206 +22579,6 @@
     {
      "data": "2026-12-03",
      "preco": 57520.0
-    }
-   ],
-   "preco_anterior": null,
-   "variacao": null,
-   "variacao_pct": null,
-   "variacao_em": null,
-   "baixou_preco": false,
-   "subiu_preco": false
-  },
-  {
-   "fonte": "Zuk",
-   "id": "zuk-38259-239183",
-   "titulo": "Área Rural - Zona do Rio do Campo, Maraú",
-   "categoria": "Imóvel (Área Rural)",
-   "lance_atual": 2500000.0,
-   "encerramento": "2026-12-14 13:01",
-   "cidade": "Maraú",
-   "uf": "BA",
-   "publico": "PF e PJ",
-   "link": "https://www.portalzuk.com.br/imovel/ba/marau/zona-do-rio-do-campo/fazenda-cavalcanti-02-s-n/38259-239183",
-   "valor_avaliacao": null,
-   "imagem": "https://imagens.portalzuk.com.br/mini/2026/11/f3d5b6838c55c1fc01887838ec209579.jpg",
-   "observacoes": [
-    "Vendedor: Banco Cooperativo Sicoob S.A."
-   ],
-   "detalhes": {
-    "bairro": "Zona do Rio do Campo",
-    "area": null,
-    "quartos": null,
-    "desconto_pct": 22.0,
-    "modalidade": "Leilão"
-   },
-   "prioridade": false,
-   "destaque": true,
-   "coletor": "Zuk / Frazão (imóveis BA)",
-   "primeiro_visto": "2026-11-17",
-   "historico_precos": [
-    {
-     "data": "2026-11-17",
-     "preco": 2500000.0
-    }
-   ],
-   "preco_anterior": null,
-   "variacao": null,
-   "variacao_pct": null,
-   "variacao_em": null,
-   "baixou_preco": false,
-   "subiu_preco": false
-  },
-  {
-   "fonte": "Zuk",
-   "id": "zuk-38428-240570",
-   "titulo": "Loja / Sala Comercial - Estocada, Livramento de Nossa Senhora",
-   "categoria": "Imóvel (Loja / Sala Comercial)",
-   "lance_atual": 149001.0,
-   "encerramento": "2026-12-14 13:08",
-   "cidade": "Livramento de Nossa Senhora",
-   "uf": "BA",
-   "publico": "PF e PJ",
-   "link": "https://www.portalzuk.com.br/imovel/ba/livramento-de-nossa-senhora/estocada/rua-senhor-do-bonfim-500/38428-240570",
-   "valor_avaliacao": null,
-   "imagem": "https://imagens.portalzuk.com.br/mini/2026/11/092765ab51cc0d9fba3a248e6af7d844.jpg",
-   "observacoes": [
-    "Vendedor: Banco Santander Brasil S/A"
-   ],
-   "detalhes": {
-    "bairro": "Estocada",
-    "area": null,
-    "quartos": null,
-    "desconto_pct": 37.0,
-    "modalidade": "Leilão"
-   },
-   "prioridade": false,
-   "destaque": true,
-   "coletor": "Zuk / Frazão (imóveis BA)",
-   "primeiro_visto": "2026-12-03",
-   "historico_precos": [
-    {
-     "data": "2026-12-03",
-     "preco": 149001.0
-    }
-   ],
-   "preco_anterior": null,
-   "variacao": null,
-   "variacao_pct": null,
-   "variacao_em": null,
-   "baixou_preco": false,
-   "subiu_preco": false
-  },
-  {
-   "fonte": "Zuk",
-   "id": "zuk-38404-240205",
-   "titulo": "Casa - Recanto Lago, Teixeira de Freitas",
-   "categoria": "Imóvel (Casa)",
-   "lance_atual": 346545.0,
-   "encerramento": "2026-12-14 13:12",
-   "cidade": "Teixeira de Freitas",
-   "uf": "BA",
-   "publico": "PF e PJ",
-   "link": "https://www.portalzuk.com.br/imovel/ba/teixeira-de-freitas/recanto-lago/rua-ataulfo-alves-35/38404-240205",
-   "valor_avaliacao": null,
-   "imagem": "https://imagens.portalzuk.com.br/mini/2026/11/df6ffc64b2d41d1b05a363d16bafdf52.jpg",
-   "observacoes": [
-    "Vendedor: Itaú Unibanco S/A"
-   ],
-   "detalhes": {
-    "bairro": "Recanto Lago",
-    "area": 260.47,
-    "quartos": null,
-    "desconto_pct": 54.0,
-    "modalidade": "Leilão"
-   },
-   "prioridade": false,
-   "destaque": true,
-   "coletor": "Zuk / Frazão (imóveis BA)",
-   "primeiro_visto": "2026-11-30",
-   "historico_precos": [
-    {
-     "data": "2026-11-30",
-     "preco": 346545.0
-    }
-   ],
-   "preco_anterior": null,
-   "variacao": null,
-   "variacao_pct": null,
-   "variacao_em": null,
-   "baixou_preco": false,
-   "subiu_preco": false
-  },
-  {
-   "fonte": "Zuk",
-   "id": "zuk-38404-240223",
-   "titulo": "Apartamento - Pojuca II, Pojuca",
-   "categoria": "Imóvel (Apartamento)",
-   "lance_atual": 88145.0,
-   "encerramento": "2026-12-14 13:21",
-   "cidade": "Pojuca",
-   "uf": "BA",
-   "publico": "PF e PJ",
-   "link": "https://www.portalzuk.com.br/imovel/ba/pojuca/pojuca-ii/rua-paulo-afonso-88/38404-240223",
-   "valor_avaliacao": null,
-   "imagem": "https://imagens.portalzuk.com.br/mini/2026/11/c71d68a5de8a146326a76cf3a72135f2.jpg",
-   "observacoes": [
-    "Vendedor: Itaú Unibanco S/A"
-   ],
-   "detalhes": {
-    "bairro": "Pojuca II",
-    "area": null,
-    "quartos": null,
-    "desconto_pct": 41.0,
-    "modalidade": "Leilão"
-   },
-   "prioridade": false,
-   "destaque": true,
-   "coletor": "Zuk / Frazão (imóveis BA)",
-   "primeiro_visto": "2026-11-30",
-   "historico_precos": [
-    {
-     "data": "2026-11-30",
-     "preco": 88145.0
-    }
-   ],
-   "preco_anterior": null,
-   "variacao": null,
-   "variacao_pct": null,
-   "variacao_em": null,
-   "baixou_preco": false,
-   "subiu_preco": false
-  },
-  {
-   "fonte": "Zuk",
-   "id": "zuk-38404-240655",
-   "titulo": "Terreno - Adolfo Xavier, Eunápolis",
-   "categoria": "Imóvel (Terreno)",
-   "lance_atual": 174420.0,
-   "encerramento": "2026-12-14 13:38",
-   "cidade": "Eunápolis",
-   "uf": "BA",
-   "publico": "PF e PJ",
-   "link": "https://www.portalzuk.com.br/imovel/ba/eunapolis/adolfo-xavier/rua-sao-jorge-ii-s-n/38404-240655",
-   "valor_avaliacao": null,
-   "imagem": "https://imagens.portalzuk.com.br/mini/2026/12/0bb033f0fd51482b5761da87fe55ae8f.jpg",
-   "observacoes": [
-    "Vendedor: Itaú Unibanco S/A"
-   ],
-   "detalhes": {
-    "bairro": "Adolfo Xavier",
-    "area": 4386.0,
-    "quartos": null,
-    "desconto_pct": 72.0,
-    "modalidade": "Leilão"
-   },
-   "prioridade": false,
-   "destaque": true,
-   "coletor": "Zuk / Frazão (imóveis BA)",
-   "primeiro_visto": "2026-12-03",
-   "historico_precos": [
-    {
-     "data": "2026-12-03",
-     "preco": 174420.0
     }
    ],
    "preco_anterior": null,
@@ -25335,7 +24684,7 @@
    "id": "kwara-1764546232442684897",
    "titulo": "Lava-louças Tramontina",
    "categoria": "Eletrônicos e eletrodomésticos",
-   "lance_atual": 1220.0,
+   "lance_atual": 1260.0,
    "encerramento": "2026-12-14 16:03",
    "cidade": "São Paulo",
    "uf": "SP",
@@ -25345,7 +24694,7 @@
    "imagem": "https://cdn.kwara.com.br/lot-images/41aa55de-a21f-4247-9914-fa729aff178e.thumbnail.jpg",
    "observacoes": [],
    "detalhes": {
-    "lances": 52,
+    "lances": 54,
     "vendedor": "Samar Engenharia - Arvóz (Vila Mariana)"
    },
    "prioridade": false,
@@ -25360,13 +24709,17 @@
     {
      "data": "2026-12-03",
      "preco": 1220.0
+    },
+    {
+     "data": "2026-12-05",
+     "preco": 1260.0
     }
    ],
-   "preco_anterior": 1200.0,
-   "variacao": 20.0,
-   "variacao_pct": 1.7,
-   "variacao_em": "2026-12-03",
-   "variacao_total_pct": 1.7,
+   "preco_anterior": 1220.0,
+   "variacao": 40.0,
+   "variacao_pct": 3.3,
+   "variacao_em": "2026-12-05",
+   "variacao_total_pct": 5.0,
    "baixou_preco": false,
    "subiu_preco": true
   },
@@ -27147,46 +26500,6 @@
    "subiu_preco": false
   },
   {
-   "fonte": "Zuk",
-   "id": "zuk-38454-240689",
-   "titulo": "Casa - Cruzeiro, Serrinha",
-   "categoria": "Imóvel (Casa)",
-   "lance_atual": 132912.0,
-   "encerramento": "2026-12-15 10:09",
-   "cidade": "Serrinha",
-   "uf": "BA",
-   "publico": "PF e PJ",
-   "link": "https://www.portalzuk.com.br/imovel/ba/serrinha/cruzeiro/rua-militao-34/38454-240689",
-   "valor_avaliacao": null,
-   "imagem": "https://imagens.portalzuk.com.br/mini/2026/12/c50fcb53b37ccd45215b2a98a7ad7257.jpg",
-   "observacoes": [
-    "Vendedor: Banco Santander Brasil S/A"
-   ],
-   "detalhes": {
-    "bairro": "Cruzeiro",
-    "area": 84.94,
-    "quartos": 3,
-    "desconto_pct": 54.0,
-    "modalidade": "Leilão"
-   },
-   "prioridade": false,
-   "destaque": true,
-   "coletor": "Zuk / Frazão (imóveis BA)",
-   "primeiro_visto": "2026-12-04",
-   "historico_precos": [
-    {
-     "data": "2026-12-04",
-     "preco": 132912.0
-    }
-   ],
-   "preco_anterior": null,
-   "variacao": null,
-   "variacao_pct": null,
-   "variacao_em": null,
-   "baixou_preco": false,
-   "subiu_preco": false
-  },
-  {
    "fonte": "Superbid",
    "id": "superbid-5126653",
    "titulo": "IMPRESSORAS: FS 4200 MONOCROMÁTICA, M3550IDN ECOSYS, MP 501SPF MULTIFUNCIONAL PB 52PPM E OUTROS (17 PÇ)",
@@ -27405,46 +26718,6 @@
     {
      "data": "2026-12-04",
      "preco": 7000
-    }
-   ],
-   "preco_anterior": null,
-   "variacao": null,
-   "variacao_pct": null,
-   "variacao_em": null,
-   "baixou_preco": false,
-   "subiu_preco": false
-  },
-  {
-   "fonte": "Zuk",
-   "id": "zuk-38454-240778",
-   "titulo": "Casa - São José, Irecê",
-   "categoria": "Imóvel (Casa)",
-   "lance_atual": 224640.0,
-   "encerramento": "2026-12-15 10:54",
-   "cidade": "Irecê",
-   "uf": "BA",
-   "publico": "PF e PJ",
-   "link": "https://www.portalzuk.com.br/imovel/ba/irece/sao-jose/avenida-guararapes-474/38454-240778",
-   "valor_avaliacao": null,
-   "imagem": "https://imagens.portalzuk.com.br/mini/2026/12/4f85fe09f438503bc5714c81a952cf41.jpg",
-   "observacoes": [
-    "Vendedor: Banco Santander Brasil S/A"
-   ],
-   "detalhes": {
-    "bairro": "São José",
-    "area": 193.62,
-    "quartos": 3,
-    "desconto_pct": 45.0,
-    "modalidade": "Leilão"
-   },
-   "prioridade": false,
-   "destaque": true,
-   "coletor": "Zuk / Frazão (imóveis BA)",
-   "primeiro_visto": "2026-12-04",
-   "historico_precos": [
-    {
-     "data": "2026-12-04",
-     "preco": 224640.0
     }
    ],
    "preco_anterior": null,
@@ -29191,7 +28464,7 @@
    "id": "superbid-5128852",
    "titulo": "LAV 14KG BRASTEMP BWF14AB 220V BRANCA, LAV 14KG BRASTEMP BWF14AB 110V BRANCA E OUTROS  (04 UN) (Ref.: SB0029305)",
    "categoria": "Limpeza",
-   "lance_atual": 980,
+   "lance_atual": 1780,
    "encerramento": "2026-12-15 13:12",
    "cidade": "Jundiaí",
    "uf": "SP",
@@ -29203,7 +28476,7 @@
     "Confirme nas condições do leilão se aceita pessoa física"
    ],
    "detalhes": {
-    "lances": 2,
+    "lances": 9,
     "leiloeiro": "SOLD",
     "leilao": "Casas Bahia"
    },
@@ -29219,13 +28492,17 @@
     {
      "data": "2026-12-04",
      "preco": 980
+    },
+    {
+     "data": "2026-12-05",
+     "preco": 1780
     }
    ],
-   "preco_anterior": 880,
-   "variacao": 100,
-   "variacao_pct": 11.4,
-   "variacao_em": "2026-12-04",
-   "variacao_total_pct": 11.4,
+   "preco_anterior": 980,
+   "variacao": 800,
+   "variacao_pct": 81.6,
+   "variacao_em": "2026-12-05",
+   "variacao_total_pct": 102.3,
    "baixou_preco": false,
    "subiu_preco": true
   },
@@ -29664,7 +28941,7 @@
     "Confirme nas condições do leilão se aceita pessoa física"
    ],
    "detalhes": {
-    "lances": 0,
+    "lances": 1,
     "leiloeiro": "SOLD",
     "leilao": "Casas Bahia"
    },
@@ -29702,7 +28979,7 @@
     "Confirme nas condições do leilão se aceita pessoa física"
    ],
    "detalhes": {
-    "lances": 0,
+    "lances": 1,
     "leiloeiro": "SOLD",
     "leilao": "Casas Bahia"
    },
@@ -29956,7 +29233,7 @@
    "id": "superbid-5130977",
    "titulo": "REF FF DUPLEX 491L MIDEA MD-RT650EVK013 BC BIV | REF FF DUPLEX 394L MIDEA MD RT533EVD461 127V INOX | REF FF DUPLEX 394L MIDEA MD-RT533EVD012 220V BC (03 UN) (REF.:SB0000143)",
    "categoria": "Refrigeradores",
-   "lance_atual": 544,
+   "lance_atual": 644,
    "encerramento": "2026-12-15 13:23",
    "cidade": "null",
    "uf": "SP",
@@ -29968,7 +29245,7 @@
     "Confirme nas condições do leilão se aceita pessoa física"
    ],
    "detalhes": {
-    "lances": 1,
+    "lances": 2,
     "leiloeiro": "SOLD",
     "leilao": "Casas Bahia"
    },
@@ -29980,14 +29257,19 @@
     {
      "data": "2026-12-05",
      "preco": 544
+    },
+    {
+     "data": "2026-12-05",
+     "preco": 644
     }
    ],
-   "preco_anterior": null,
-   "variacao": null,
-   "variacao_pct": null,
-   "variacao_em": null,
+   "preco_anterior": 544,
+   "variacao": 100,
+   "variacao_pct": 18.4,
+   "variacao_em": "2026-12-05",
+   "variacao_total_pct": 18.4,
    "baixou_preco": false,
-   "subiu_preco": false
+   "subiu_preco": true
   },
   {
    "fonte": "Superbid",
@@ -30006,7 +29288,7 @@
     "Confirme nas condições do leilão se aceita pessoa física"
    ],
    "detalhes": {
-    "lances": 0,
+    "lances": 1,
     "leiloeiro": "SOLD",
     "leilao": "Casas Bahia"
    },
@@ -30120,7 +29402,7 @@
     "Confirme nas condições do leilão se aceita pessoa física"
    ],
    "detalhes": {
-    "lances": 0,
+    "lances": 1,
     "leiloeiro": "SOLD",
     "leilao": "Casas Bahia"
    },
@@ -30158,7 +29440,7 @@
     "Confirme nas condições do leilão se aceita pessoa física"
    ],
    "detalhes": {
-    "lances": 0,
+    "lances": 1,
     "leiloeiro": "SOLD",
     "leilao": "Casas Bahia"
    },
@@ -30184,7 +29466,7 @@
    "id": "superbid-5127027",
    "titulo": "LAV 18 KG ELECTROLUX LEE18 110V BRANCA | LAV 18 KG ELECTROLUX LEE18 220V BRANCA | LAV 14,5 KG ELECTROLUX LEE15 110V BRANCA E OUTROS (4 UN) (REF.:SB0000089)",
    "categoria": "Limpeza",
-   "lance_atual": 773.76,
+   "lance_atual": 1073.76,
    "encerramento": "2026-12-15 13:29",
    "cidade": "null",
    "uf": "SP",
@@ -30196,7 +29478,7 @@
     "Confirme nas condições do leilão se aceita pessoa física"
    ],
    "detalhes": {
-    "lances": 0,
+    "lances": 4,
     "leiloeiro": "SOLD",
     "leilao": "Casas Bahia"
    },
@@ -30208,14 +29490,19 @@
     {
      "data": "2026-12-05",
      "preco": 773.76
+    },
+    {
+     "data": "2026-12-05",
+     "preco": 1073.76
     }
    ],
-   "preco_anterior": null,
-   "variacao": null,
-   "variacao_pct": null,
-   "variacao_em": null,
+   "preco_anterior": 773.76,
+   "variacao": 300.0,
+   "variacao_pct": 38.8,
+   "variacao_em": "2026-12-05",
+   "variacao_total_pct": 38.8,
    "baixou_preco": false,
-   "subiu_preco": false
+   "subiu_preco": true
   },
   {
    "fonte": "Superbid",
@@ -37742,7 +37029,7 @@
    "id": "kwara-1767339100794259362",
    "titulo": "1 Evaporadora e condensadora de ar-condicionado split Elgin",
    "categoria": "Eletrônicos e eletrodomésticos",
-   "lance_atual": 200.0,
+   "lance_atual": 220.0,
    "encerramento": "2026-12-17 14:14",
    "cidade": "São Paulo",
    "uf": "SP",
@@ -37752,7 +37039,7 @@
    "imagem": "https://cdn.kwara.com.br/lot-images/184c111c-10b8-42b1-bfd6-9f36c600cda3.thumbnail.jpg",
    "observacoes": [],
    "detalhes": {
-    "lances": 1,
+    "lances": 2,
     "vendedor": "PRATA"
    },
    "prioridade": false,
@@ -37763,14 +37050,19 @@
     {
      "data": "2026-12-04",
      "preco": 200.0
+    },
+    {
+     "data": "2026-12-05",
+     "preco": 220.0
     }
    ],
-   "preco_anterior": null,
-   "variacao": null,
-   "variacao_pct": null,
-   "variacao_em": null,
+   "preco_anterior": 200.0,
+   "variacao": 20.0,
+   "variacao_pct": 10.0,
+   "variacao_em": "2026-12-05",
+   "variacao_total_pct": 10.0,
    "baixou_preco": false,
-   "subiu_preco": false
+   "subiu_preco": true
   },
   {
    "fonte": "Kwara",
@@ -37812,7 +37104,7 @@
    "id": "kwara-1767339100743927697",
    "titulo": "Lava louças Brastemp",
    "categoria": "Eletrônicos e eletrodomésticos",
-   "lance_atual": 100.0,
+   "lance_atual": 160.0,
    "encerramento": "2026-12-17 14:18",
    "cidade": "São Paulo",
    "uf": "SP",
@@ -37822,7 +37114,7 @@
    "imagem": "https://cdn.kwara.com.br/lot-images/3017565f-3bdc-4eab-96bb-9c1192c78628.thumbnail.jpg",
    "observacoes": [],
    "detalhes": {
-    "lances": 1,
+    "lances": 2,
     "vendedor": "PRATA"
    },
    "prioridade": false,
@@ -37833,14 +37125,19 @@
     {
      "data": "2026-12-04",
      "preco": 100.0
+    },
+    {
+     "data": "2026-12-05",
+     "preco": 160.0
     }
    ],
-   "preco_anterior": null,
-   "variacao": null,
-   "variacao_pct": null,
-   "variacao_em": null,
+   "preco_anterior": 100.0,
+   "variacao": 60.0,
+   "variacao_pct": 60.0,
+   "variacao_em": "2026-12-05",
+   "variacao_total_pct": 60.0,
    "baixou_preco": false,
-   "subiu_preco": false
+   "subiu_preco": true
   },
   {
    "fonte": "Kwara",
@@ -38636,7 +37933,7 @@
    "id": "superbid-5125077",
    "titulo": "Apple Mac mini i7 (sem monitor)",
    "categoria": "Informática",
-   "lance_atual": 120,
+   "lance_atual": 150,
    "encerramento": "2026-12-17 15:00",
    "cidade": "São Paulo",
    "uf": "SP",
@@ -38648,7 +37945,7 @@
     "Confirme nas condições do leilão se aceita pessoa física"
    ],
    "detalhes": {
-    "lances": 8,
+    "lances": 11,
     "leiloeiro": "MANRUBIA LEILÕES",
     "leilao": "Leilão de Eletrônicos"
    },
@@ -38672,13 +37969,17 @@
     {
      "data": "2026-12-05",
      "preco": 120
+    },
+    {
+     "data": "2026-12-05",
+     "preco": 150
     }
    ],
-   "preco_anterior": 70,
-   "variacao": 50,
-   "variacao_pct": 71.4,
+   "preco_anterior": 120,
+   "variacao": 30,
+   "variacao_pct": 25.0,
    "variacao_em": "2026-12-05",
-   "variacao_total_pct": 140.0,
+   "variacao_total_pct": 200.0,
    "baixou_preco": false,
    "subiu_preco": true
   },
@@ -38725,7 +38026,7 @@
    "id": "superbid-5128879",
    "titulo": "Ipad Apple 32 gb",
    "categoria": "Informática",
-   "lance_atual": 50,
+   "lance_atual": 90,
    "encerramento": "2026-12-17 15:00",
    "cidade": "São Paulo",
    "uf": "SP",
@@ -38737,7 +38038,7 @@
     "Confirme nas condições do leilão se aceita pessoa física"
    ],
    "detalhes": {
-    "lances": 1,
+    "lances": 5,
     "leiloeiro": "MANRUBIA LEILÕES",
     "leilao": "Leilão de Eletrônicos"
    },
@@ -38749,14 +38050,19 @@
     {
      "data": "2026-12-04",
      "preco": 50
+    },
+    {
+     "data": "2026-12-05",
+     "preco": 90
     }
    ],
-   "preco_anterior": null,
-   "variacao": null,
-   "variacao_pct": null,
-   "variacao_em": null,
+   "preco_anterior": 50,
+   "variacao": 40,
+   "variacao_pct": 80.0,
+   "variacao_em": "2026-12-05",
+   "variacao_total_pct": 80.0,
    "baixou_preco": false,
-   "subiu_preco": false
+   "subiu_preco": true
   },
   {
    "fonte": "Superbid",
@@ -38839,7 +38145,7 @@
    "id": "superbid-5125074",
    "titulo": "Notebook Sony vaio i7",
    "categoria": "Informática",
-   "lance_atual": 60,
+   "lance_atual": 100,
    "encerramento": "2026-12-17 15:02",
    "cidade": "São Paulo",
    "uf": "SP",
@@ -38851,7 +38157,7 @@
     "Confirme nas condições do leilão se aceita pessoa física"
    ],
    "detalhes": {
-    "lances": 2,
+    "lances": 6,
     "leiloeiro": "MANRUBIA LEILÕES",
     "leilao": "Leilão de Eletrônicos"
    },
@@ -38867,13 +38173,17 @@
     {
      "data": "2026-12-05",
      "preco": 60
+    },
+    {
+     "data": "2026-12-05",
+     "preco": 100
     }
    ],
-   "preco_anterior": 50,
-   "variacao": 10,
-   "variacao_pct": 20.0,
+   "preco_anterior": 60,
+   "variacao": 40,
+   "variacao_pct": 66.7,
    "variacao_em": "2026-12-05",
-   "variacao_total_pct": 20.0,
+   "variacao_total_pct": 100.0,
    "baixou_preco": false,
    "subiu_preco": true
   },
@@ -38920,7 +38230,7 @@
    "id": "superbid-5125072",
    "titulo": "Apple Imac 24\"",
    "categoria": "Informática",
-   "lance_atual": 50,
+   "lance_atual": 60,
    "encerramento": "2026-12-17 15:03",
    "cidade": "São Paulo",
    "uf": "SP",
@@ -38932,7 +38242,7 @@
     "Confirme nas condições do leilão se aceita pessoa física"
    ],
    "detalhes": {
-    "lances": 0,
+    "lances": 2,
     "leiloeiro": "MANRUBIA LEILÕES",
     "leilao": "Leilão de Eletrônicos"
    },
@@ -38944,14 +38254,19 @@
     {
      "data": "2026-12-04",
      "preco": 50
+    },
+    {
+     "data": "2026-12-05",
+     "preco": 60
     }
    ],
-   "preco_anterior": null,
-   "variacao": null,
-   "variacao_pct": null,
-   "variacao_em": null,
+   "preco_anterior": 50,
+   "variacao": 10,
+   "variacao_pct": 20.0,
+   "variacao_em": "2026-12-05",
+   "variacao_total_pct": 20.0,
    "baixou_preco": false,
-   "subiu_preco": false
+   "subiu_preco": true
   },
   {
    "fonte": "Superbid",
@@ -39072,7 +38387,7 @@
    "id": "superbid-5126224",
    "titulo": "Notebook Sony Vaio i7",
    "categoria": "Informática",
-   "lance_atual": 50,
+   "lance_atual": 80,
    "encerramento": "2026-12-17 15:05",
    "cidade": "São Paulo",
    "uf": "SP",
@@ -39084,7 +38399,7 @@
     "Confirme nas condições do leilão se aceita pessoa física"
    ],
    "detalhes": {
-    "lances": 1,
+    "lances": 4,
     "leiloeiro": "MANRUBIA LEILÕES",
     "leilao": "Leilão de Eletrônicos"
    },
@@ -39096,14 +38411,19 @@
     {
      "data": "2026-12-04",
      "preco": 50
+    },
+    {
+     "data": "2026-12-05",
+     "preco": 80
     }
    ],
-   "preco_anterior": null,
-   "variacao": null,
-   "variacao_pct": null,
-   "variacao_em": null,
+   "preco_anterior": 50,
+   "variacao": 30,
+   "variacao_pct": 60.0,
+   "variacao_em": "2026-12-05",
+   "variacao_total_pct": 60.0,
    "baixou_preco": false,
-   "subiu_preco": false
+   "subiu_preco": true
   },
   {
    "fonte": "Superbid",
@@ -39338,7 +38658,7 @@
    "id": "superbid-5130081",
    "titulo": "Imac Apple 21,5",
    "categoria": "Informática",
-   "lance_atual": 50,
+   "lance_atual": 60,
    "encerramento": "2026-12-17 15:07",
    "cidade": "São Paulo",
    "uf": "SP",
@@ -39350,7 +38670,7 @@
     "Confirme nas condições do leilão se aceita pessoa física"
    ],
    "detalhes": {
-    "lances": 1,
+    "lances": 2,
     "leiloeiro": "MANRUBIA LEILÕES",
     "leilao": "Leilão de Eletrônicos"
    },
@@ -39362,14 +38682,19 @@
     {
      "data": "2026-12-04",
      "preco": 50
+    },
+    {
+     "data": "2026-12-05",
+     "preco": 60
     }
    ],
-   "preco_anterior": null,
-   "variacao": null,
-   "variacao_pct": null,
-   "variacao_em": null,
+   "preco_anterior": 50,
+   "variacao": 10,
+   "variacao_pct": 20.0,
+   "variacao_em": "2026-12-05",
+   "variacao_total_pct": 20.0,
    "baixou_preco": false,
-   "subiu_preco": false
+   "subiu_preco": true
   },
   {
    "fonte": "Superbid",
@@ -39464,7 +38789,7 @@
     "Confirme nas condições do leilão se aceita pessoa física"
    ],
    "detalhes": {
-    "lances": 0,
+    "lances": 1,
     "leiloeiro": "MANRUBIA LEILÕES",
     "leilao": "Leilão de Eletrônicos"
    },
@@ -39958,7 +39283,7 @@
     "Confirme nas condições do leilão se aceita pessoa física"
    ],
    "detalhes": {
-    "lances": 0,
+    "lances": 1,
     "leiloeiro": "MANRUBIA LEILÕES",
     "leilao": "Leilão de Eletrônicos"
    },
@@ -40034,7 +39359,7 @@
     "Confirme nas condições do leilão se aceita pessoa física"
    ],
    "detalhes": {
-    "lances": 0,
+    "lances": 1,
     "leiloeiro": "MANRUBIA LEILÕES",
     "leilao": "Leilão de Eletrônicos"
    },
@@ -40212,7 +39537,7 @@
    "id": "superbid-5130063",
    "titulo": "Apple Imac 21,5\"",
    "categoria": "Informática",
-   "lance_atual": 50,
+   "lance_atual": 60,
    "encerramento": "2026-12-17 15:17",
    "cidade": "São Paulo",
    "uf": "SP",
@@ -40224,7 +39549,7 @@
     "Confirme nas condições do leilão se aceita pessoa física"
    ],
    "detalhes": {
-    "lances": 0,
+    "lances": 2,
     "leiloeiro": "MANRUBIA LEILÕES",
     "leilao": "Leilão de Eletrônicos"
    },
@@ -40236,14 +39561,19 @@
     {
      "data": "2026-12-04",
      "preco": 50
+    },
+    {
+     "data": "2026-12-05",
+     "preco": 60
     }
    ],
-   "preco_anterior": null,
-   "variacao": null,
-   "variacao_pct": null,
-   "variacao_em": null,
+   "preco_anterior": 50,
+   "variacao": 10,
+   "variacao_pct": 20.0,
+   "variacao_em": "2026-12-05",
+   "variacao_total_pct": 20.0,
    "baixou_preco": false,
-   "subiu_preco": false
+   "subiu_preco": true
   },
   {
    "fonte": "Superbid",
@@ -41820,7 +41150,7 @@
     "Confirme nas condições do leilão se aceita pessoa física"
    ],
    "detalhes": {
-    "lances": 0,
+    "lances": 1,
     "leiloeiro": "MANRUBIA LEILÕES",
     "leilao": "Leilão de Eletrônicos"
    },
@@ -46596,86 +45926,6 @@
     {
      "data": "2026-12-04",
      "preco": 59777
-    }
-   ],
-   "preco_anterior": null,
-   "variacao": null,
-   "variacao_pct": null,
-   "variacao_em": null,
-   "baixou_preco": false,
-   "subiu_preco": false
-  },
-  {
-   "fonte": "Zuk",
-   "id": "zuk-38464-240883",
-   "titulo": "Casa - Barreiro, Alagoinhas",
-   "categoria": "Imóvel (Casa)",
-   "lance_atual": 80000.0,
-   "encerramento": "2026-12-18 11:01",
-   "cidade": "Alagoinhas",
-   "uf": "BA",
-   "publico": "PF e PJ",
-   "link": "https://www.portalzuk.com.br/imovel/ba/alagoinhas/barreiro/rua-israelitas-185/38464-240883",
-   "valor_avaliacao": null,
-   "imagem": "https://imagens.portalzuk.com.br/mini/2026/12/92362e9e0e533b88e208c1965baf50a6.jpg",
-   "observacoes": [
-    "Vendedor: Rodobens Administradora de Consórcios Ltda"
-   ],
-   "detalhes": {
-    "bairro": "Barreiro",
-    "area": 40.05,
-    "quartos": null,
-    "desconto_pct": null,
-    "modalidade": "Leilão"
-   },
-   "prioridade": false,
-   "destaque": true,
-   "coletor": "Zuk / Frazão (imóveis BA)",
-   "primeiro_visto": "2026-12-04",
-   "historico_precos": [
-    {
-     "data": "2026-12-04",
-     "preco": 80000.0
-    }
-   ],
-   "preco_anterior": null,
-   "variacao": null,
-   "variacao_pct": null,
-   "variacao_em": null,
-   "baixou_preco": false,
-   "subiu_preco": false
-  },
-  {
-   "fonte": "Zuk",
-   "id": "zuk-38438-240607",
-   "titulo": "Terreno - Novo Brumado, Brumado",
-   "categoria": "Imóvel (Terreno)",
-   "lance_atual": 82000.0,
-   "encerramento": "2026-12-18 11:08",
-   "cidade": "Brumado",
-   "uf": "BA",
-   "publico": "PF e PJ",
-   "link": "https://www.portalzuk.com.br/imovel/ba/brumado/novo-brumado/avenida-joao-paulo-i-s-n/38438-240607",
-   "valor_avaliacao": null,
-   "imagem": "https://imagens.portalzuk.com.br/mini/2026/12/00824847ec824606e3f8eb04a7a44d56.jpg",
-   "observacoes": [
-    "Vendedor: Banco Bradesco S/A"
-   ],
-   "detalhes": {
-    "bairro": "Novo Brumado",
-    "area": 229.71,
-    "quartos": null,
-    "desconto_pct": 65.0,
-    "modalidade": "Leilão"
-   },
-   "prioridade": false,
-   "destaque": true,
-   "coletor": "Zuk / Frazão (imóveis BA)",
-   "primeiro_visto": "2026-12-03",
-   "historico_precos": [
-    {
-     "data": "2026-12-03",
-     "preco": 82000.0
     }
    ],
    "preco_anterior": null,
@@ -52367,7 +51617,7 @@
     "Confirme nas condições do leilão se aceita pessoa física"
    ],
    "detalhes": {
-    "lances": 0,
+    "lances": 1,
     "leiloeiro": "KRON LEILÕES",
     "leilao": "Secretaria de Economia de Estado/DF"
    },
@@ -53075,81 +52325,6 @@
     {
      "data": "2026-11-25",
      "preco": 1300
-    }
-   ],
-   "preco_anterior": null,
-   "variacao": null,
-   "variacao_pct": null,
-   "variacao_em": null,
-   "baixou_preco": false,
-   "subiu_preco": false
-  },
-  {
-   "fonte": "Zuk",
-   "id": "zuk-36609-227763",
-   "titulo": "Agência - Centro, Potiraguá",
-   "categoria": "Imóvel (Agência)",
-   "lance_atual": null,
-   "encerramento": null,
-   "cidade": "Potiraguá",
-   "uf": "BA",
-   "publico": "PF e PJ",
-   "link": "https://www.portalzuk.com.br/imovel/ba/potiragua/centro/praca-da-bandeira-140/36609-227763",
-   "valor_avaliacao": null,
-   "imagem": "https://imagens.portalzuk.com.br/mini/2026/06/3fb1d73989f7276436905ad1844bdd3b.jpg",
-   "observacoes": [
-    "Vendedor: BSP EMPREENDIMENTOS IMOBILIÁRIOS R17 LTDA"
-   ],
-   "detalhes": {
-    "bairro": "Centro",
-    "area": 285.54,
-    "quartos": null,
-    "desconto_pct": null,
-    "modalidade": "Leilão"
-   },
-   "prioridade": false,
-   "destaque": true,
-   "coletor": "Zuk / Frazão (imóveis BA)",
-   "primeiro_visto": "2026-11-08",
-   "historico_precos": [],
-   "preco_anterior": null,
-   "variacao": null,
-   "variacao_pct": null,
-   "variacao_em": null,
-   "baixou_preco": false,
-   "subiu_preco": false
-  },
-  {
-   "fonte": "Zuk",
-   "id": "zuk-38410-240296",
-   "titulo": "Área Rural - Zona Rural, Morro do Chapéu",
-   "categoria": "Imóvel (Área Rural)",
-   "lance_atual": 281498.68,
-   "encerramento": null,
-   "cidade": "Morro do Chapéu",
-   "uf": "BA",
-   "publico": "PF e PJ",
-   "link": "https://www.portalzuk.com.br/imovel/ba/morro-do-chapeu/zona-rural/estrada-vicinal-s-n/38410-240296",
-   "valor_avaliacao": null,
-   "imagem": "https://imagens.portalzuk.com.br/mini/2026/11/5b4ebd04819efac35f7af973dd565037.jpg",
-   "observacoes": [
-    "Vendedor: BB Administradora de Consórcios S.A."
-   ],
-   "detalhes": {
-    "bairro": "Zona Rural",
-    "area": 760964.0,
-    "quartos": null,
-    "desconto_pct": null,
-    "modalidade": "Leilão"
-   },
-   "prioridade": false,
-   "destaque": true,
-   "coletor": "Zuk / Frazão (imóveis BA)",
-   "primeiro_visto": "2026-11-30",
-   "historico_precos": [
-    {
-     "data": "2026-11-30",
-     "preco": 281498.68
     }
    ],
    "preco_anterior": null,
@@ -64282,7 +63457,7 @@
    "id": "palacio-1606633",
    "titulo": "PURIFICADOR COLORMAQ PREM CPUHFB BR 110V 1...",
    "categoria": "Eletrônicos e eletrodomésticos",
-   "lance_atual": 100.0,
+   "lance_atual": 200.0,
    "encerramento": "2026-12-07 10:00",
    "cidade": "Juatuba",
    "uf": "MG",
@@ -64309,13 +63484,17 @@
     {
      "data": "2026-12-05",
      "preco": 100.0
+    },
+    {
+     "data": "2026-12-05",
+     "preco": 200.0
     }
    ],
-   "preco_anterior": 50.0,
-   "variacao": 50.0,
+   "preco_anterior": 100.0,
+   "variacao": 100.0,
    "variacao_pct": 100.0,
    "variacao_em": "2026-12-05",
-   "variacao_total_pct": 100.0,
+   "variacao_total_pct": 300.0,
    "baixou_preco": false,
    "subiu_preco": true
   },
@@ -64374,7 +63553,7 @@
    "id": "palacio-1604892",
    "titulo": "1 - MÓDULO AMPLIFICADOR TARAMPS MD 1200.1 MON...",
    "categoria": "Eletrônicos e eletrodomésticos",
-   "lance_atual": 600.0,
+   "lance_atual": 650.0,
    "encerramento": "2026-12-07 10:00",
    "cidade": "Juatuba",
    "uf": "MG",
@@ -64405,13 +63584,17 @@
     {
      "data": "2026-12-05",
      "preco": 600.0
+    },
+    {
+     "data": "2026-12-05",
+     "preco": 650.0
     }
    ],
-   "preco_anterior": 400.0,
-   "variacao": 200.0,
-   "variacao_pct": 50.0,
+   "preco_anterior": 600.0,
+   "variacao": 50.0,
+   "variacao_pct": 8.3,
    "variacao_em": "2026-12-05",
-   "variacao_total_pct": 200.0,
+   "variacao_total_pct": 225.0,
    "baixou_preco": false,
    "subiu_preco": true
   },
@@ -64470,7 +63653,7 @@
    "id": "palacio-1604889",
    "titulo": "1 - LAVADORA DE ALTA PRESSÃO PROFISSIONAL 510...",
    "categoria": "Eletrônicos e eletrodomésticos",
-   "lance_atual": 700.0,
+   "lance_atual": 750.0,
    "encerramento": "2026-12-07 10:00",
    "cidade": "Juatuba",
    "uf": "MG",
@@ -64505,13 +63688,17 @@
     {
      "data": "2026-12-05",
      "preco": 700.0
+    },
+    {
+     "data": "2026-12-05",
+     "preco": 750.0
     }
    ],
-   "preco_anterior": 600.0,
-   "variacao": 100.0,
-   "variacao_pct": 16.7,
+   "preco_anterior": 700.0,
+   "variacao": 50.0,
+   "variacao_pct": 7.1,
    "variacao_em": "2026-12-05",
-   "variacao_total_pct": 600.0,
+   "variacao_total_pct": 650.0,
    "baixou_preco": false,
    "subiu_preco": true
   },
@@ -64570,7 +63757,7 @@
    "id": "palacio-1605629",
    "titulo": "MONITOR PORTABLE TRI-SCREEN 16 INCH (P...",
    "categoria": "Eletrônicos e eletrodomésticos",
-   "lance_atual": 400.0,
+   "lance_atual": 450.0,
    "encerramento": "2026-12-07 10:00",
    "cidade": "Juatuba",
    "uf": "MG",
@@ -64597,13 +63784,17 @@
     {
      "data": "2026-12-05",
      "preco": 400.0
+    },
+    {
+     "data": "2026-12-05",
+     "preco": 450.0
     }
    ],
-   "preco_anterior": 150.0,
-   "variacao": 250.0,
-   "variacao_pct": 166.7,
+   "preco_anterior": 400.0,
+   "variacao": 50.0,
+   "variacao_pct": 12.5,
    "variacao_em": "2026-12-05",
-   "variacao_total_pct": 166.7,
+   "variacao_total_pct": 200.0,
    "baixou_preco": false,
    "subiu_preco": true
   },
@@ -64666,7 +63857,7 @@
    "id": "palacio-1606201",
    "titulo": "- 2 SMART TVS EFL WHALE TV, 32 POLEGADAS, HD ...",
    "categoria": "Eletrônicos e eletrodomésticos",
-   "lance_atual": 950.0,
+   "lance_atual": 1000.0,
    "encerramento": "2026-12-07 10:00",
    "cidade": "Juatuba",
    "uf": "MG",
@@ -64697,13 +63888,17 @@
     {
      "data": "2026-12-05",
      "preco": 950.0
+    },
+    {
+     "data": "2026-12-05",
+     "preco": 1000.0
     }
    ],
-   "preco_anterior": 700.0,
-   "variacao": 250.0,
-   "variacao_pct": 35.7,
+   "preco_anterior": 950.0,
+   "variacao": 50.0,
+   "variacao_pct": 5.3,
    "variacao_em": "2026-12-05",
-   "variacao_total_pct": 111.1,
+   "variacao_total_pct": 122.2,
    "baixou_preco": false,
    "subiu_preco": true
   },
@@ -64712,7 +63907,7 @@
    "id": "palacio-1604893",
    "titulo": "- 1 LAVADORA DE ALTA PRESSÃO WAP OUSADA WL 26...",
    "categoria": "Eletrônicos e eletrodomésticos",
-   "lance_atual": 500.0,
+   "lance_atual": 650.0,
    "encerramento": "2026-12-07 10:00",
    "cidade": "Juatuba",
    "uf": "MG",
@@ -64751,13 +63946,17 @@
     {
      "data": "2026-12-05",
      "preco": 500.0
+    },
+    {
+     "data": "2026-12-05",
+     "preco": 650.0
     }
    ],
-   "preco_anterior": 450.0,
-   "variacao": 50.0,
-   "variacao_pct": 11.1,
+   "preco_anterior": 500.0,
+   "variacao": 150.0,
+   "variacao_pct": 30.0,
    "variacao_em": "2026-12-05",
-   "variacao_total_pct": 150.0,
+   "variacao_total_pct": 225.0,
    "baixou_preco": false,
    "subiu_preco": true
   },
@@ -64766,7 +63965,7 @@
    "id": "palacio-1605207",
    "titulo": "- LAVADORA DE ALTA PRESSÃO WAP 5100 TURBO ULT...",
    "categoria": "Eletrônicos e eletrodomésticos",
-   "lance_atual": 450.0,
+   "lance_atual": 650.0,
    "encerramento": "2026-12-07 10:00",
    "cidade": "Juatuba",
    "uf": "MG",
@@ -64801,13 +64000,17 @@
     {
      "data": "2026-12-05",
      "preco": 450.0
+    },
+    {
+     "data": "2026-12-05",
+     "preco": 650.0
     }
    ],
-   "preco_anterior": 300.0,
-   "variacao": 150.0,
-   "variacao_pct": 50.0,
+   "preco_anterior": 450.0,
+   "variacao": 200.0,
+   "variacao_pct": 44.4,
    "variacao_em": "2026-12-05",
-   "variacao_total_pct": 800.0,
+   "variacao_total_pct": 1200.0,
    "baixou_preco": false,
    "subiu_preco": true
   },
@@ -64862,7 +64065,7 @@
    "id": "palacio-1604886",
    "titulo": "1 - MODULO AMPLIFICADOR TARAMPS T12.000 CHIPE...",
    "categoria": "Eletrônicos e eletrodomésticos",
-   "lance_atual": 500.0,
+   "lance_atual": 550.0,
    "encerramento": "2026-12-07 10:00",
    "cidade": "Juatuba",
    "uf": "MG",
@@ -64893,13 +64096,17 @@
     {
      "data": "2026-12-05",
      "preco": 500.0
+    },
+    {
+     "data": "2026-12-05",
+     "preco": 550.0
     }
    ],
-   "preco_anterior": 350.0,
-   "variacao": 150.0,
-   "variacao_pct": 42.9,
+   "preco_anterior": 500.0,
+   "variacao": 50.0,
+   "variacao_pct": 10.0,
    "variacao_em": "2026-12-05",
-   "variacao_total_pct": 150.0,
+   "variacao_total_pct": 175.0,
    "baixou_preco": false,
    "subiu_preco": true
   },
@@ -64954,7 +64161,7 @@
    "id": "palacio-1605191",
    "titulo": "- 1 LAVADORA DE ALTA PRESSÃO KARCHER K5, 2100...",
    "categoria": "Eletrônicos e eletrodomésticos",
-   "lance_atual": 150.0,
+   "lance_atual": 200.0,
    "encerramento": "2026-12-07 10:00",
    "cidade": "Juatuba",
    "uf": "MG",
@@ -64981,13 +64188,17 @@
     {
      "data": "2026-12-05",
      "preco": 150.0
+    },
+    {
+     "data": "2026-12-05",
+     "preco": 200.0
     }
    ],
-   "preco_anterior": 100.0,
+   "preco_anterior": 150.0,
    "variacao": 50.0,
-   "variacao_pct": 50.0,
+   "variacao_pct": 33.3,
    "variacao_em": "2026-12-05",
-   "variacao_total_pct": 50.0,
+   "variacao_total_pct": 100.0,
    "baixou_preco": false,
    "subiu_preco": true
   },
@@ -64996,7 +64207,7 @@
    "id": "palacio-1606604",
    "titulo": "PURIFICADOR DE AGUA CPB34AF REFRIG PLACA C...",
    "categoria": "Eletrônicos e eletrodomésticos",
-   "lance_atual": 350.0,
+   "lance_atual": 450.0,
    "encerramento": "2026-12-07 10:00",
    "cidade": "Juatuba",
    "uf": "MG",
@@ -65023,13 +64234,17 @@
     {
      "data": "2026-12-05",
      "preco": 350.0
+    },
+    {
+     "data": "2026-12-05",
+     "preco": 450.0
     }
    ],
-   "preco_anterior": 100.0,
-   "variacao": 250.0,
-   "variacao_pct": 250.0,
+   "preco_anterior": 350.0,
+   "variacao": 100.0,
+   "variacao_pct": 28.6,
    "variacao_em": "2026-12-05",
-   "variacao_total_pct": 250.0,
+   "variacao_total_pct": 350.0,
    "baixou_preco": false,
    "subiu_preco": true
   },
@@ -65038,7 +64253,7 @@
    "id": "palacio-1605633",
    "titulo": "NOTEBOOK POSITIVO MOTION Q232B 1- NOTEBOO...",
    "categoria": "Eletrônicos e eletrodomésticos",
-   "lance_atual": 100.0,
+   "lance_atual": 150.0,
    "encerramento": "2026-12-07 10:00",
    "cidade": "Juatuba",
    "uf": "MG",
@@ -65065,13 +64280,17 @@
     {
      "data": "2026-12-05",
      "preco": 100.0
+    },
+    {
+     "data": "2026-12-05",
+     "preco": 150.0
     }
    ],
-   "preco_anterior": 50.0,
+   "preco_anterior": 100.0,
    "variacao": 50.0,
-   "variacao_pct": 100.0,
+   "variacao_pct": 50.0,
    "variacao_em": "2026-12-05",
-   "variacao_total_pct": 100.0,
+   "variacao_total_pct": 200.0,
    "baixou_preco": false,
    "subiu_preco": true
   },
@@ -65314,7 +64533,7 @@
    "id": "palacio-1606226",
    "titulo": "- 1 PORTABLE MONITOR 1920*1080 MINI HDMI PORT...",
    "categoria": "Eletrônicos e eletrodomésticos",
-   "lance_atual": 350.0,
+   "lance_atual": 450.0,
    "encerramento": "2026-12-07 10:00",
    "cidade": "Juatuba",
    "uf": "MG",
@@ -65345,13 +64564,17 @@
     {
      "data": "2026-12-05",
      "preco": 350.0
+    },
+    {
+     "data": "2026-12-05",
+     "preco": 450.0
     }
    ],
-   "preco_anterior": 300.0,
-   "variacao": 50.0,
-   "variacao_pct": 16.7,
+   "preco_anterior": 350.0,
+   "variacao": 100.0,
+   "variacao_pct": 28.6,
    "variacao_em": "2026-12-05",
-   "variacao_total_pct": 600.0,
+   "variacao_total_pct": 800.0,
    "baixou_preco": false,
    "subiu_preco": true
   },
@@ -65360,7 +64583,7 @@
    "id": "palacio-1605209",
    "titulo": "- 1 ALTO-FALANTE EROS HAMMER 4.0K; - 1 ALTO-F...",
    "categoria": "Eletrônicos e eletrodomésticos",
-   "lance_atual": 600.0,
+   "lance_atual": 800.0,
    "encerramento": "2026-12-07 10:00",
    "cidade": "Juatuba",
    "uf": "MG",
@@ -65395,13 +64618,17 @@
     {
      "data": "2026-12-05",
      "preco": 600.0
+    },
+    {
+     "data": "2026-12-05",
+     "preco": 800.0
     }
    ],
-   "preco_anterior": 500.0,
-   "variacao": 100.0,
-   "variacao_pct": 20.0,
+   "preco_anterior": 600.0,
+   "variacao": 200.0,
+   "variacao_pct": 33.3,
    "variacao_em": "2026-12-05",
-   "variacao_total_pct": 50.0,
+   "variacao_total_pct": 100.0,
    "baixou_preco": false,
    "subiu_preco": true
   },
@@ -65447,7 +64674,7 @@
    "id": "palacio-1606606",
    "titulo": "1 - AR CONDICIONADO JANELA SPRINGER MIDEA 750...",
    "categoria": "Eletrônicos e eletrodomésticos",
-   "lance_atual": 200.0,
+   "lance_atual": 300.0,
    "encerramento": "2026-12-07 10:00",
    "cidade": "Juatuba",
    "uf": "MG",
@@ -65474,13 +64701,17 @@
     {
      "data": "2026-12-05",
      "preco": 200.0
+    },
+    {
+     "data": "2026-12-05",
+     "preco": 300.0
     }
    ],
-   "preco_anterior": 100.0,
+   "preco_anterior": 200.0,
    "variacao": 100.0,
-   "variacao_pct": 100.0,
+   "variacao_pct": 50.0,
    "variacao_em": "2026-12-05",
-   "variacao_total_pct": 100.0,
+   "variacao_total_pct": 200.0,
    "baixou_preco": false,
    "subiu_preco": true
   },
@@ -65526,7 +64757,7 @@
    "id": "palacio-1606608",
    "titulo": "FOGAO 4Q 1C FC4IB BR BIVOLT 1- COOKTOP CON...",
    "categoria": "Eletrônicos e eletrodomésticos",
-   "lance_atual": 250.0,
+   "lance_atual": 300.0,
    "encerramento": "2026-12-07 10:00",
    "cidade": "Juatuba",
    "uf": "MG",
@@ -65553,13 +64784,17 @@
     {
      "data": "2026-12-05",
      "preco": 250.0
+    },
+    {
+     "data": "2026-12-05",
+     "preco": 300.0
     }
    ],
-   "preco_anterior": 150.0,
-   "variacao": 100.0,
-   "variacao_pct": 66.7,
+   "preco_anterior": 250.0,
+   "variacao": 50.0,
+   "variacao_pct": 20.0,
    "variacao_em": "2026-12-05",
-   "variacao_total_pct": 66.7,
+   "variacao_total_pct": 100.0,
    "baixou_preco": false,
    "subiu_preco": true
   },
@@ -65877,7 +65112,7 @@
    "id": "palacio-1606607",
    "titulo": "COIFA 90CM LIVA INOX MECANICA INOX NA 1- C...",
    "categoria": "Eletrônicos e eletrodomésticos",
-   "lance_atual": 200.0,
+   "lance_atual": 300.0,
    "encerramento": "2026-12-07 10:00",
    "cidade": "Juatuba",
    "uf": "MG",
@@ -65904,13 +65139,17 @@
     {
      "data": "2026-12-05",
      "preco": 200.0
+    },
+    {
+     "data": "2026-12-05",
+     "preco": 300.0
     }
    ],
-   "preco_anterior": 50.0,
-   "variacao": 150.0,
-   "variacao_pct": 300.0,
+   "preco_anterior": 200.0,
+   "variacao": 100.0,
+   "variacao_pct": 50.0,
    "variacao_em": "2026-12-05",
-   "variacao_total_pct": 300.0,
+   "variacao_total_pct": 500.0,
    "baixou_preco": false,
    "subiu_preco": true
   },
@@ -65919,7 +65158,7 @@
    "id": "palacio-1606634",
    "titulo": "COIFA CARTESIO PAREDE 90CM FRANKE INOX NA ...",
    "categoria": "Eletrônicos e eletrodomésticos",
-   "lance_atual": 24.0,
+   "lance_atual": 50.0,
    "encerramento": "2026-12-07 10:00",
    "cidade": "Juatuba",
    "uf": "MG",
@@ -65932,7 +65171,7 @@
    ],
    "detalhes": {
     "comitente": "V10 SOL Serv LTDA",
-    "tipo_lance": "lance inicial"
+    "tipo_lance": "último lance"
    },
    "prioridade": false,
    "destaque": false,
@@ -65942,21 +65181,26 @@
     {
      "data": "2026-12-05",
      "preco": 24.0
+    },
+    {
+     "data": "2026-12-05",
+     "preco": 50.0
     }
    ],
-   "preco_anterior": null,
-   "variacao": null,
-   "variacao_pct": null,
-   "variacao_em": null,
+   "preco_anterior": 24.0,
+   "variacao": 26.0,
+   "variacao_pct": 108.3,
+   "variacao_em": "2026-12-05",
+   "variacao_total_pct": 108.3,
    "baixou_preco": false,
-   "subiu_preco": false
+   "subiu_preco": true
   },
   {
    "fonte": "Palácio dos Leilões",
    "id": "palacio-1605579",
    "titulo": "1 - DRONE DJI MINI 5 PRO FLY MORE COMBO PLUS ...",
    "categoria": "Eletrônicos e eletrodomésticos",
-   "lance_atual": 4400.0,
+   "lance_atual": 4450.0,
    "encerramento": "2026-12-07 10:00",
    "cidade": "Juatuba",
    "uf": "MG",
@@ -65987,13 +65231,17 @@
     {
      "data": "2026-12-05",
      "preco": 4400.0
+    },
+    {
+     "data": "2026-12-05",
+     "preco": 4450.0
     }
    ],
-   "preco_anterior": 3300.0,
-   "variacao": 1100.0,
-   "variacao_pct": 33.3,
+   "preco_anterior": 4400.0,
+   "variacao": 50.0,
+   "variacao_pct": 1.1,
    "variacao_em": "2026-12-05",
-   "variacao_total_pct": 54.4,
+   "variacao_total_pct": 56.1,
    "baixou_preco": false,
    "subiu_preco": true
   },
@@ -66044,7 +65292,7 @@
    "id": "palacio-1606234",
    "titulo": "APROXIMADAMENTE 25 ELETRÔNICOS , SENDO ELES: ...",
    "categoria": "Eletrônicos e eletrodomésticos",
-   "lance_atual": 400.0,
+   "lance_atual": 500.0,
    "encerramento": "2026-12-07 10:00",
    "cidade": "Juatuba",
    "uf": "MG",
@@ -66071,13 +65319,17 @@
     {
      "data": "2026-12-05",
      "preco": 400.0
+    },
+    {
+     "data": "2026-12-05",
+     "preco": 500.0
     }
    ],
-   "preco_anterior": 200.0,
-   "variacao": 200.0,
-   "variacao_pct": 100.0,
+   "preco_anterior": 400.0,
+   "variacao": 100.0,
+   "variacao_pct": 25.0,
    "variacao_em": "2026-12-05",
-   "variacao_total_pct": 100.0,
+   "variacao_total_pct": 150.0,
    "baixou_preco": false,
    "subiu_preco": true
   },
@@ -66086,7 +65338,7 @@
    "id": "palacio-1605597",
    "titulo": "- 1 LAVADORA DE ALTA PRESSÃO WAP WL 1800, 140...",
    "categoria": "Eletrônicos e eletrodomésticos",
-   "lance_atual": 300.0,
+   "lance_atual": 400.0,
    "encerramento": "2026-12-07 10:00",
    "cidade": "Juatuba",
    "uf": "MG",
@@ -66113,13 +65365,17 @@
     {
      "data": "2026-12-04",
      "preco": 300.0
+    },
+    {
+     "data": "2026-12-05",
+     "preco": 400.0
     }
    ],
-   "preco_anterior": 100.0,
-   "variacao": 200.0,
-   "variacao_pct": 200.0,
-   "variacao_em": "2026-12-04",
-   "variacao_total_pct": 200.0,
+   "preco_anterior": 300.0,
+   "variacao": 100.0,
+   "variacao_pct": 33.3,
+   "variacao_em": "2026-12-05",
+   "variacao_total_pct": 300.0,
    "baixou_preco": false,
    "subiu_preco": true
   },
@@ -66170,7 +65426,7 @@
    "id": "palacio-1605605",
    "titulo": "- 1 NOBREAK SMS PRO 1500BI/BI, 1500 VA, ENTRA...",
    "categoria": "Eletrônicos e eletrodomésticos",
-   "lance_atual": 250.0,
+   "lance_atual": 360.0,
    "encerramento": "2026-12-07 10:00",
    "cidade": "Juatuba",
    "uf": "MG",
@@ -66193,14 +65449,19 @@
     {
      "data": "2026-12-04",
      "preco": 250.0
+    },
+    {
+     "data": "2026-12-05",
+     "preco": 360.0
     }
    ],
-   "preco_anterior": null,
-   "variacao": null,
-   "variacao_pct": null,
-   "variacao_em": null,
+   "preco_anterior": 250.0,
+   "variacao": 110.0,
+   "variacao_pct": 44.0,
+   "variacao_em": "2026-12-05",
+   "variacao_total_pct": 44.0,
    "baixou_preco": false,
-   "subiu_preco": false
+   "subiu_preco": true
   },
   {
    "fonte": "Palácio dos Leilões",
@@ -66257,7 +65518,7 @@
    "id": "palacio-1606609",
    "titulo": "TANQUINHO SUGGAR 8KG BR 220V 1- FOGAO MONA...",
    "categoria": "Eletrônicos e eletrodomésticos",
-   "lance_atual": 100.0,
+   "lance_atual": 150.0,
    "encerramento": "2026-12-07 10:00",
    "cidade": "Juatuba",
    "uf": "MG",
@@ -66280,14 +65541,19 @@
     {
      "data": "2026-12-05",
      "preco": 100.0
+    },
+    {
+     "data": "2026-12-05",
+     "preco": 150.0
     }
    ],
-   "preco_anterior": null,
-   "variacao": null,
-   "variacao_pct": null,
-   "variacao_em": null,
+   "preco_anterior": 100.0,
+   "variacao": 50.0,
+   "variacao_pct": 50.0,
+   "variacao_em": "2026-12-05",
+   "variacao_total_pct": 50.0,
    "baixou_preco": false,
-   "subiu_preco": false
+   "subiu_preco": true
   },
   {
    "fonte": "Palácio dos Leilões",
@@ -66368,7 +65634,7 @@
    "id": "palacio-1605829",
    "titulo": "- 1 AMPLIFICADOR TARAMPS MD 8000.1, 1 OHM; - ...",
    "categoria": "Eletrônicos e eletrodomésticos",
-   "lance_atual": 500.0,
+   "lance_atual": 600.0,
    "encerramento": "2026-12-07 10:00",
    "cidade": "Juatuba",
    "uf": "MG",
@@ -66399,13 +65665,17 @@
     {
      "data": "2026-12-05",
      "preco": 500.0
+    },
+    {
+     "data": "2026-12-05",
+     "preco": 600.0
     }
    ],
-   "preco_anterior": 450.0,
-   "variacao": 50.0,
-   "variacao_pct": 11.1,
+   "preco_anterior": 500.0,
+   "variacao": 100.0,
+   "variacao_pct": 20.0,
    "variacao_em": "2026-12-05",
-   "variacao_total_pct": 100.0,
+   "variacao_total_pct": 140.0,
    "baixou_preco": false,
    "subiu_preco": true
   },
@@ -66502,7 +65772,7 @@
    "id": "palacio-1605820",
    "titulo": "- 1 LAVA-LOUÇAS MIDEA 14 SERVIÇOS, MODELO DWA...",
    "categoria": "Eletrônicos e eletrodomésticos",
-   "lance_atual": 1400.0,
+   "lance_atual": 1650.0,
    "encerramento": "2026-12-07 10:00",
    "cidade": "Juatuba",
    "uf": "MG",
@@ -66533,13 +65803,17 @@
     {
      "data": "2026-12-05",
      "preco": 1400.0
+    },
+    {
+     "data": "2026-12-05",
+     "preco": 1650.0
     }
    ],
-   "preco_anterior": 1350.0,
-   "variacao": 50.0,
-   "variacao_pct": 3.7,
+   "preco_anterior": 1400.0,
+   "variacao": 250.0,
+   "variacao_pct": 17.9,
    "variacao_em": "2026-12-05",
-   "variacao_total_pct": 86.7,
+   "variacao_total_pct": 120.0,
    "baixou_preco": false,
    "subiu_preco": true
   },
@@ -66640,7 +65914,7 @@
    "id": "palacio-1606328",
    "titulo": "- 1 SMART TV AIWA 50 POLEGADAS COM ANDROID TV...",
    "categoria": "Eletrônicos e eletrodomésticos",
-   "lance_atual": 800.0,
+   "lance_atual": 850.0,
    "encerramento": "2026-12-07 10:00",
    "cidade": "Juatuba",
    "uf": "MG",
@@ -66671,13 +65945,17 @@
     {
      "data": "2026-12-05",
      "preco": 800.0
+    },
+    {
+     "data": "2026-12-05",
+     "preco": 850.0
     }
    ],
-   "preco_anterior": 450.0,
-   "variacao": 350.0,
-   "variacao_pct": 77.8,
+   "preco_anterior": 800.0,
+   "variacao": 50.0,
+   "variacao_pct": 6.2,
    "variacao_em": "2026-12-05",
-   "variacao_total_pct": 166.7,
+   "variacao_total_pct": 183.3,
    "baixou_preco": false,
    "subiu_preco": true
   },
@@ -66686,7 +65964,7 @@
    "id": "palacio-1605841",
    "titulo": "- 1 MÓDULO AMPLIFICADOR TARAMPS TS 1200X4, 12...",
    "categoria": "Eletrônicos e eletrodomésticos",
-   "lance_atual": 300.0,
+   "lance_atual": 400.0,
    "encerramento": "2026-12-07 10:00",
    "cidade": "Juatuba",
    "uf": "MG",
@@ -66713,13 +65991,17 @@
     {
      "data": "2026-12-05",
      "preco": 300.0
+    },
+    {
+     "data": "2026-12-05",
+     "preco": 400.0
     }
    ],
-   "preco_anterior": 200.0,
+   "preco_anterior": 300.0,
    "variacao": 100.0,
-   "variacao_pct": 50.0,
+   "variacao_pct": 33.3,
    "variacao_em": "2026-12-05",
-   "variacao_total_pct": 50.0,
+   "variacao_total_pct": 100.0,
    "baixou_preco": false,
    "subiu_preco": true
   },
@@ -66770,7 +66052,7 @@
    "id": "palacio-1606357",
    "titulo": "SMARTPHONE MOTOROLA EEDGE 60 XT2505-3- (LI...",
    "categoria": "Eletrônicos e eletrodomésticos",
-   "lance_atual": 1050.0,
+   "lance_atual": 1100.0,
    "encerramento": "2026-12-07 10:00",
    "cidade": "Juatuba",
    "uf": "MG",
@@ -66801,13 +66083,17 @@
     {
      "data": "2026-12-05",
      "preco": 1050.0
+    },
+    {
+     "data": "2026-12-05",
+     "preco": 1100.0
     }
    ],
-   "preco_anterior": 850.0,
-   "variacao": 200.0,
-   "variacao_pct": 23.5,
+   "preco_anterior": 1050.0,
+   "variacao": 50.0,
+   "variacao_pct": 4.8,
    "variacao_em": "2026-12-05",
-   "variacao_total_pct": 950.0,
+   "variacao_total_pct": 1000.0,
    "baixou_preco": false,
    "subiu_preco": true
   },
@@ -66988,7 +66274,7 @@
    "id": "palacio-1606346",
    "titulo": "- 1 AMPLIFICADOR TARAMPS MD 8000.1; - 1 AMPLI...",
    "categoria": "Eletrônicos e eletrodomésticos",
-   "lance_atual": 300.0,
+   "lance_atual": 700.0,
    "encerramento": "2026-12-07 10:00",
    "cidade": "Juatuba",
    "uf": "MG",
@@ -67019,13 +66305,17 @@
     {
      "data": "2026-12-05",
      "preco": 300.0
+    },
+    {
+     "data": "2026-12-05",
+     "preco": 700.0
     }
    ],
-   "preco_anterior": 250.0,
-   "variacao": 50.0,
-   "variacao_pct": 20.0,
+   "preco_anterior": 300.0,
+   "variacao": 400.0,
+   "variacao_pct": 133.3,
    "variacao_em": "2026-12-05",
-   "variacao_total_pct": 200.0,
+   "variacao_total_pct": 600.0,
    "baixou_preco": false,
    "subiu_preco": true
   },
@@ -67034,7 +66324,7 @@
    "id": "palacio-1606503",
    "titulo": "- 1 SMART TV PHILCO ROKU TV, MODELO TV P50V1K...",
    "categoria": "Eletrônicos e eletrodomésticos",
-   "lance_atual": 750.0,
+   "lance_atual": 800.0,
    "encerramento": "2026-12-07 10:00",
    "cidade": "Juatuba",
    "uf": "MG",
@@ -67065,13 +66355,17 @@
     {
      "data": "2026-12-05",
      "preco": 750.0
+    },
+    {
+     "data": "2026-12-05",
+     "preco": 800.0
     }
    ],
-   "preco_anterior": 500.0,
-   "variacao": 250.0,
-   "variacao_pct": 50.0,
+   "preco_anterior": 750.0,
+   "variacao": 50.0,
+   "variacao_pct": 6.7,
    "variacao_em": "2026-12-05",
-   "variacao_total_pct": 400.0,
+   "variacao_total_pct": 433.3,
    "baixou_preco": false,
    "subiu_preco": true
   },
@@ -67118,7 +66412,7 @@
    "id": "palacio-1603925",
    "titulo": "- TABLET SAMSUNG GALAXY TAB A11, 4GB RAM, 64G...",
    "categoria": "Eletrônicos e eletrodomésticos",
-   "lance_atual": 500.0,
+   "lance_atual": 600.0,
    "encerramento": "2026-12-08 10:00",
    "cidade": "Juatuba",
    "uf": "MG",
@@ -67151,13 +66445,17 @@
     {
      "data": "2026-12-04",
      "preco": 500.0
+    },
+    {
+     "data": "2026-12-05",
+     "preco": 600.0
     }
    ],
-   "preco_anterior": 450.0,
-   "variacao": 50.0,
-   "variacao_pct": 11.1,
-   "variacao_em": "2026-12-04",
-   "variacao_total_pct": 100.0,
+   "preco_anterior": 500.0,
+   "variacao": 100.0,
+   "variacao_pct": 20.0,
+   "variacao_em": "2026-12-05",
+   "variacao_total_pct": 140.0,
    "baixou_preco": false,
    "subiu_preco": true
   },
@@ -67166,7 +66464,7 @@
    "id": "palacio-1603927",
    "titulo": "- TABLET SAMSUNG GALAXY TAB A11, MODELO SM-X1...",
    "categoria": "Eletrônicos e eletrodomésticos",
-   "lance_atual": 450.0,
+   "lance_atual": 550.0,
    "encerramento": "2026-12-08 10:00",
    "cidade": "Juatuba",
    "uf": "MG",
@@ -67191,13 +66489,17 @@
     {
      "data": "2026-12-04",
      "preco": 450.0
+    },
+    {
+     "data": "2026-12-05",
+     "preco": 550.0
     }
    ],
-   "preco_anterior": 400.0,
-   "variacao": 50.0,
-   "variacao_pct": 12.5,
-   "variacao_em": "2026-12-04",
-   "variacao_total_pct": 12.5,
+   "preco_anterior": 450.0,
+   "variacao": 100.0,
+   "variacao_pct": 22.2,
+   "variacao_em": "2026-12-05",
+   "variacao_total_pct": 37.5,
    "baixou_preco": false,
    "subiu_preco": true
   },
@@ -67573,7 +66875,7 @@
    "id": "palacio-1603519",
    "titulo": "4UN LAVADORA LIBELL 20,5KG BRANCA VOLTAGEM DI...",
    "categoria": "Eletrônicos e eletrodomésticos",
-   "lance_atual": 550.0,
+   "lance_atual": 600.0,
    "encerramento": "2026-12-08 10:00",
    "cidade": "Juatuba",
    "uf": "MG",
@@ -67616,13 +66918,17 @@
     {
      "data": "2026-12-05",
      "preco": 550.0
+    },
+    {
+     "data": "2026-12-05",
+     "preco": 600.0
     }
    ],
-   "preco_anterior": 400.0,
-   "variacao": 150.0,
-   "variacao_pct": 37.5,
+   "preco_anterior": 550.0,
+   "variacao": 50.0,
+   "variacao_pct": 9.1,
    "variacao_em": "2026-12-05",
-   "variacao_total_pct": 3566.7,
+   "variacao_total_pct": 3900.0,
    "baixou_preco": false,
    "subiu_preco": true
   },
@@ -67789,7 +67095,7 @@
    "id": "palacio-1603522",
    "titulo": "4UN LAVADORA LIBELL 20,5KG BRANCA VOLTAGEM VA...",
    "categoria": "Eletrônicos e eletrodomésticos",
-   "lance_atual": 350.0,
+   "lance_atual": 400.0,
    "encerramento": "2026-12-08 10:00",
    "cidade": "Juatuba",
    "uf": "MG",
@@ -67824,13 +67130,17 @@
     {
      "data": "2026-12-04",
      "preco": 350.0
+    },
+    {
+     "data": "2026-12-05",
+     "preco": 400.0
     }
    ],
-   "preco_anterior": 300.0,
+   "preco_anterior": 350.0,
    "variacao": 50.0,
-   "variacao_pct": 16.7,
-   "variacao_em": "2026-12-04",
-   "variacao_total_pct": 2233.3,
+   "variacao_pct": 14.3,
+   "variacao_em": "2026-12-05",
+   "variacao_total_pct": 2566.7,
    "baixou_preco": false,
    "subiu_preco": true
   },
@@ -67893,7 +67203,7 @@
    "id": "palacio-1603517",
    "titulo": "4UN LAVADORA LIBELL 20,5KG BRANCA VOLTAGEM DI...",
    "categoria": "Eletrônicos e eletrodomésticos",
-   "lance_atual": 350.0,
+   "lance_atual": 400.0,
    "encerramento": "2026-12-08 10:00",
    "cidade": "Juatuba",
    "uf": "MG",
@@ -67928,13 +67238,17 @@
     {
      "data": "2026-12-04",
      "preco": 350.0
+    },
+    {
+     "data": "2026-12-05",
+     "preco": 400.0
     }
    ],
-   "preco_anterior": 300.0,
+   "preco_anterior": 350.0,
    "variacao": 50.0,
-   "variacao_pct": 16.7,
-   "variacao_em": "2026-12-04",
-   "variacao_total_pct": 2400.0,
+   "variacao_pct": 14.3,
+   "variacao_em": "2026-12-05",
+   "variacao_total_pct": 2757.1,
    "baixou_preco": false,
    "subiu_preco": true
   },
@@ -67997,7 +67311,7 @@
    "id": "palacio-1603518",
    "titulo": "4UN LAVADORA LIBELL 20,5KG BRANCA VOLTAGEM DI...",
    "categoria": "Eletrônicos e eletrodomésticos",
-   "lance_atual": 200.0,
+   "lance_atual": 350.0,
    "encerramento": "2026-12-08 10:00",
    "cidade": "Juatuba",
    "uf": "MG",
@@ -68032,13 +67346,17 @@
     {
      "data": "2026-12-04",
      "preco": 200.0
+    },
+    {
+     "data": "2026-12-05",
+     "preco": 350.0
     }
    ],
-   "preco_anterior": 100.0,
-   "variacao": 100.0,
-   "variacao_pct": 100.0,
-   "variacao_em": "2026-12-04",
-   "variacao_total_pct": 1233.3,
+   "preco_anterior": 200.0,
+   "variacao": 150.0,
+   "variacao_pct": 75.0,
+   "variacao_em": "2026-12-05",
+   "variacao_total_pct": 2233.3,
    "baixou_preco": false,
    "subiu_preco": true
   },
@@ -68105,7 +67423,7 @@
    "id": "palacio-1603531",
    "titulo": "3UN LAVADORA LIBELL 20,5KG BRANCO VOLTAGENS D...",
    "categoria": "Eletrônicos e eletrodomésticos",
-   "lance_atual": 300.0,
+   "lance_atual": 350.0,
    "encerramento": "2026-12-08 10:00",
    "cidade": "Juatuba",
    "uf": "MG",
@@ -68140,13 +67458,17 @@
     {
      "data": "2026-12-04",
      "preco": 300.0
+    },
+    {
+     "data": "2026-12-05",
+     "preco": 350.0
     }
    ],
-   "preco_anterior": 150.0,
-   "variacao": 150.0,
-   "variacao_pct": 100.0,
-   "variacao_em": "2026-12-04",
-   "variacao_total_pct": 1900.0,
+   "preco_anterior": 300.0,
+   "variacao": 50.0,
+   "variacao_pct": 16.7,
+   "variacao_em": "2026-12-05",
+   "variacao_total_pct": 2233.3,
    "baixou_preco": false,
    "subiu_preco": true
   },
@@ -68155,7 +67477,7 @@
    "id": "palacio-1603530",
    "titulo": "3UN LAVADORA LIBELL 20,5KG BRANCO VOLTAGENS D...",
    "categoria": "Eletrônicos e eletrodomésticos",
-   "lance_atual": 200.0,
+   "lance_atual": 400.0,
    "encerramento": "2026-12-08 10:00",
    "cidade": "Juatuba",
    "uf": "MG",
@@ -68186,13 +67508,17 @@
     {
      "data": "2026-12-04",
      "preco": 200.0
+    },
+    {
+     "data": "2026-12-05",
+     "preco": 400.0
     }
    ],
-   "preco_anterior": 50.0,
-   "variacao": 150.0,
-   "variacao_pct": 300.0,
-   "variacao_em": "2026-12-04",
-   "variacao_total_pct": 1233.3,
+   "preco_anterior": 200.0,
+   "variacao": 200.0,
+   "variacao_pct": 100.0,
+   "variacao_em": "2026-12-05",
+   "variacao_total_pct": 2566.7,
    "baixou_preco": false,
    "subiu_preco": true
   },
@@ -68201,7 +67527,7 @@
    "id": "palacio-1603536",
    "titulo": "3UN LAVADORA LIBELL 20,5KG BRANCA VOLTAGENS D...",
    "categoria": "Eletrônicos e eletrodomésticos",
-   "lance_atual": 200.0,
+   "lance_atual": 250.0,
    "encerramento": "2026-12-08 10:00",
    "cidade": "Juatuba",
    "uf": "MG",
@@ -68232,13 +67558,17 @@
     {
      "data": "2026-12-04",
      "preco": 200.0
+    },
+    {
+     "data": "2026-12-05",
+     "preco": 250.0
     }
    ],
-   "preco_anterior": 50.0,
-   "variacao": 150.0,
-   "variacao_pct": 300.0,
-   "variacao_em": "2026-12-04",
-   "variacao_total_pct": 1438.5,
+   "preco_anterior": 200.0,
+   "variacao": 50.0,
+   "variacao_pct": 25.0,
+   "variacao_em": "2026-12-05",
+   "variacao_total_pct": 1823.1,
    "baixou_preco": false,
    "subiu_preco": true
   },
@@ -68247,7 +67577,7 @@
    "id": "palacio-1603534",
    "titulo": "3UN LAVADORA LIBELL 20,5KG BRANCO VOLTAGENS D...",
    "categoria": "Eletrônicos e eletrodomésticos",
-   "lance_atual": 450.0,
+   "lance_atual": 500.0,
    "encerramento": "2026-12-08 10:00",
    "cidade": "Juatuba",
    "uf": "MG",
@@ -68282,13 +67612,17 @@
     {
      "data": "2026-12-05",
      "preco": 450.0
+    },
+    {
+     "data": "2026-12-05",
+     "preco": 500.0
     }
    ],
-   "preco_anterior": 400.0,
+   "preco_anterior": 450.0,
    "variacao": 50.0,
-   "variacao_pct": 12.5,
+   "variacao_pct": 11.1,
    "variacao_em": "2026-12-05",
-   "variacao_total_pct": 3361.5,
+   "variacao_total_pct": 3746.2,
    "baixou_preco": false,
    "subiu_preco": true
   },
@@ -68297,7 +67631,7 @@
    "id": "palacio-1603541",
    "titulo": "3UN LAVADORA LIBELL 20,5KG BRANCA VOLTAGENS ...",
    "categoria": "Eletrônicos e eletrodomésticos",
-   "lance_atual": 150.0,
+   "lance_atual": 200.0,
    "encerramento": "2026-12-08 10:00",
    "cidade": "Juatuba",
    "uf": "MG",
@@ -68328,13 +67662,17 @@
     {
      "data": "2026-12-04",
      "preco": 150.0
+    },
+    {
+     "data": "2026-12-05",
+     "preco": 200.0
     }
    ],
-   "preco_anterior": 100.0,
+   "preco_anterior": 150.0,
    "variacao": 50.0,
-   "variacao_pct": 50.0,
-   "variacao_em": "2026-12-04",
-   "variacao_total_pct": 900.0,
+   "variacao_pct": 33.3,
+   "variacao_em": "2026-12-05",
+   "variacao_total_pct": 1233.3,
    "baixou_preco": false,
    "subiu_preco": true
   },
@@ -68343,7 +67681,7 @@
    "id": "palacio-1603521",
    "titulo": "4UN LAVADORA LIBELL 20,5KG BRANCA VOLTAGEM VA...",
    "categoria": "Eletrônicos e eletrodomésticos",
-   "lance_atual": 400.0,
+   "lance_atual": 450.0,
    "encerramento": "2026-12-08 10:00",
    "cidade": "Juatuba",
    "uf": "MG",
@@ -68378,13 +67716,17 @@
     {
      "data": "2026-12-05",
      "preco": 400.0
+    },
+    {
+     "data": "2026-12-05",
+     "preco": 450.0
     }
    ],
-   "preco_anterior": 350.0,
+   "preco_anterior": 400.0,
    "variacao": 50.0,
-   "variacao_pct": 14.3,
+   "variacao_pct": 12.5,
    "variacao_em": "2026-12-05",
-   "variacao_total_pct": 2757.1,
+   "variacao_total_pct": 3114.3,
    "baixou_preco": false,
    "subiu_preco": true
   },
@@ -68485,7 +67827,7 @@
    "id": "palacio-1603529",
    "titulo": "3UN LAVADORA LIBELL 20,5KG VOLTAGEM VARIADAS ...",
    "categoria": "Eletrônicos e eletrodomésticos",
-   "lance_atual": 250.0,
+   "lance_atual": 300.0,
    "encerramento": "2026-12-08 10:00",
    "cidade": "Juatuba",
    "uf": "MG",
@@ -68516,13 +67858,17 @@
     {
      "data": "2026-12-04",
      "preco": 250.0
+    },
+    {
+     "data": "2026-12-05",
+     "preco": 300.0
     }
    ],
-   "preco_anterior": 50.0,
-   "variacao": 200.0,
-   "variacao_pct": 400.0,
-   "variacao_em": "2026-12-04",
-   "variacao_total_pct": 1566.7,
+   "preco_anterior": 250.0,
+   "variacao": 50.0,
+   "variacao_pct": 20.0,
+   "variacao_em": "2026-12-05",
+   "variacao_total_pct": 1900.0,
    "baixou_preco": false,
    "subiu_preco": true
   },
@@ -68531,7 +67877,7 @@
    "id": "palacio-1603532",
    "titulo": "3UN LAVADORA LIBELL 20,5KG BRANCA VOLTAGENS D...",
    "categoria": "Eletrônicos e eletrodomésticos",
-   "lance_atual": 250.0,
+   "lance_atual": 300.0,
    "encerramento": "2026-12-08 10:00",
    "cidade": "Juatuba",
    "uf": "MG",
@@ -68566,13 +67912,17 @@
     {
      "data": "2026-12-05",
      "preco": 250.0
+    },
+    {
+     "data": "2026-12-05",
+     "preco": 300.0
     }
    ],
-   "preco_anterior": 200.0,
+   "preco_anterior": 250.0,
    "variacao": 50.0,
-   "variacao_pct": 25.0,
+   "variacao_pct": 20.0,
    "variacao_em": "2026-12-05",
-   "variacao_total_pct": 1823.1,
+   "variacao_total_pct": 2207.7,
    "baixou_preco": false,
    "subiu_preco": true
   },
@@ -69414,7 +68764,7 @@
    "id": "palacio-1603975",
    "titulo": "- PANELA ELÉTRICA MONDIAL FAST RICE 5 PREMIUM...",
    "categoria": "Eletrônicos e eletrodomésticos",
-   "lance_atual": 150.0,
+   "lance_atual": 200.0,
    "encerramento": "2026-12-08 10:00",
    "cidade": "Juatuba",
    "uf": "MG",
@@ -69439,13 +68789,17 @@
     {
      "data": "2026-12-05",
      "preco": 150.0
+    },
+    {
+     "data": "2026-12-05",
+     "preco": 200.0
     }
    ],
-   "preco_anterior": 100.0,
+   "preco_anterior": 150.0,
    "variacao": 50.0,
-   "variacao_pct": 50.0,
+   "variacao_pct": 33.3,
    "variacao_em": "2026-12-05",
-   "variacao_total_pct": 50.0,
+   "variacao_total_pct": 100.0,
    "baixou_preco": false,
    "subiu_preco": true
   },
@@ -69905,7 +69259,7 @@
    "id": "palacio-1604848",
    "titulo": "- IMPRESSORA 3D CREALITY K1 MAX, VOLUME DE IM...",
    "categoria": "Eletrônicos e eletrodomésticos",
-   "lance_atual": 1000.0,
+   "lance_atual": 1300.0,
    "encerramento": "2026-12-08 10:00",
    "cidade": "Juatuba",
    "uf": "MG",
@@ -69938,13 +69292,17 @@
     {
      "data": "2026-12-05",
      "preco": 1000.0
+    },
+    {
+     "data": "2026-12-05",
+     "preco": 1300.0
     }
    ],
-   "preco_anterior": 950.0,
-   "variacao": 50.0,
-   "variacao_pct": 5.3,
+   "preco_anterior": 1000.0,
+   "variacao": 300.0,
+   "variacao_pct": 30.0,
    "variacao_em": "2026-12-05",
-   "variacao_total_pct": 81.8,
+   "variacao_total_pct": 136.4,
    "baixou_preco": false,
    "subiu_preco": true
   },
@@ -70013,7 +69371,7 @@
    "id": "palacio-1604864",
    "titulo": "- ASPIRADOR DE PÓ WAP POWER SPEED 2 EM 1, 200...",
    "categoria": "Eletrônicos e eletrodomésticos",
-   "lance_atual": 400.0,
+   "lance_atual": 550.0,
    "encerramento": "2026-12-08 10:00",
    "cidade": "Juatuba",
    "uf": "MG",
@@ -70046,13 +69404,17 @@
     {
      "data": "2026-12-05",
      "preco": 400.0
+    },
+    {
+     "data": "2026-12-05",
+     "preco": 550.0
     }
    ],
-   "preco_anterior": 350.0,
-   "variacao": 50.0,
-   "variacao_pct": 14.3,
+   "preco_anterior": 400.0,
+   "variacao": 150.0,
+   "variacao_pct": 37.5,
    "variacao_em": "2026-12-05",
-   "variacao_total_pct": 166.7,
+   "variacao_total_pct": 266.7,
    "baixou_preco": false,
    "subiu_preco": true
   },
@@ -70136,7 +69498,7 @@
    "id": "palacio-1605564",
    "titulo": "APROXIMADAMENTE 15 ITENS ELETRÔNICOS,ENTRE OU...",
    "categoria": "Eletrônicos e eletrodomésticos",
-   "lance_atual": 300.0,
+   "lance_atual": 400.0,
    "encerramento": "2026-12-08 10:00",
    "cidade": "Juatuba",
    "uf": "MG",
@@ -70161,13 +69523,17 @@
     {
      "data": "2026-12-05",
      "preco": 300.0
+    },
+    {
+     "data": "2026-12-05",
+     "preco": 400.0
     }
    ],
-   "preco_anterior": 250.0,
-   "variacao": 50.0,
-   "variacao_pct": 20.0,
+   "preco_anterior": 300.0,
+   "variacao": 100.0,
+   "variacao_pct": 33.3,
    "variacao_em": "2026-12-05",
-   "variacao_total_pct": 20.0,
+   "variacao_total_pct": 60.0,
    "baixou_preco": false,
    "subiu_preco": true
   },
@@ -70268,7 +69634,7 @@
    "id": "palacio-1606027",
    "titulo": "- FORNO ELÉTRICO DE BANCADA BRANCO, 52 L, MOD...",
    "categoria": "Eletrônicos e eletrodomésticos",
-   "lance_atual": 200.0,
+   "lance_atual": 300.0,
    "encerramento": "2026-12-08 10:00",
    "cidade": "Juatuba",
    "uf": "MG",
@@ -70297,13 +69663,17 @@
     {
      "data": "2026-12-05",
      "preco": 200.0
+    },
+    {
+     "data": "2026-12-05",
+     "preco": 300.0
     }
    ],
-   "preco_anterior": 150.0,
-   "variacao": 50.0,
-   "variacao_pct": 33.3,
+   "preco_anterior": 200.0,
+   "variacao": 100.0,
+   "variacao_pct": 50.0,
    "variacao_em": "2026-12-05",
-   "variacao_total_pct": 100.0,
+   "variacao_total_pct": 200.0,
    "baixou_preco": false,
    "subiu_preco": true
   },
@@ -70312,7 +69682,7 @@
    "id": "palacio-1606041",
    "titulo": "- FORNO DE MICRO-ONDAS ELECTROLUX ME23B, 23 L...",
    "categoria": "Eletrônicos e eletrodomésticos",
-   "lance_atual": 200.0,
+   "lance_atual": 300.0,
    "encerramento": "2026-12-08 10:00",
    "cidade": "Juatuba",
    "uf": "MG",
@@ -70337,13 +69707,17 @@
     {
      "data": "2026-12-05",
      "preco": 200.0
+    },
+    {
+     "data": "2026-12-05",
+     "preco": 300.0
     }
    ],
-   "preco_anterior": 150.0,
-   "variacao": 50.0,
-   "variacao_pct": 33.3,
+   "preco_anterior": 200.0,
+   "variacao": 100.0,
+   "variacao_pct": 50.0,
    "variacao_em": "2026-12-05",
-   "variacao_total_pct": 33.3,
+   "variacao_total_pct": 100.0,
    "baixou_preco": false,
    "subiu_preco": true
   },
@@ -70807,7 +70181,7 @@
    "id": "palacio-1606310",
    "titulo": "GELADEIRA SAMSUNG, VOLUME TOTAL 682 LITROS...",
    "categoria": "Eletrônicos e eletrodomésticos",
-   "lance_atual": 350.0,
+   "lance_atual": 400.0,
    "encerramento": "2026-12-08 10:00",
    "cidade": "Juatuba",
    "uf": "MG",
@@ -70832,13 +70206,17 @@
     {
      "data": "2026-12-05",
      "preco": 350.0
+    },
+    {
+     "data": "2026-12-05",
+     "preco": 400.0
     }
    ],
-   "preco_anterior": 250.0,
-   "variacao": 100.0,
-   "variacao_pct": 40.0,
+   "preco_anterior": 350.0,
+   "variacao": 50.0,
+   "variacao_pct": 14.3,
    "variacao_em": "2026-12-05",
-   "variacao_total_pct": 40.0,
+   "variacao_total_pct": 60.0,
    "baixou_preco": false,
    "subiu_preco": true
   },
@@ -70847,7 +70225,7 @@
    "id": "palacio-1606314",
    "titulo": "1 - LAVA E SECA WASH/DRY 13/8KG HISENSE WD5Q1...",
    "categoria": "Eletrônicos e eletrodomésticos",
-   "lance_atual": 450.0,
+   "lance_atual": 500.0,
    "encerramento": "2026-12-08 10:00",
    "cidade": "Juatuba",
    "uf": "MG",
@@ -70876,13 +70254,17 @@
     {
      "data": "2026-12-05",
      "preco": 450.0
+    },
+    {
+     "data": "2026-12-05",
+     "preco": 500.0
     }
    ],
-   "preco_anterior": 400.0,
+   "preco_anterior": 450.0,
    "variacao": 50.0,
-   "variacao_pct": 12.5,
+   "variacao_pct": 11.1,
    "variacao_em": "2026-12-05",
-   "variacao_total_pct": 200.0,
+   "variacao_total_pct": 233.3,
    "baixou_preco": false,
    "subiu_preco": true
   },
@@ -71116,7 +70498,7 @@
    "id": "palacio-1606623",
    "titulo": "1 - ROTEADOR MIKROTIK BRANCO CCR2004-16G-2S ...",
    "categoria": "Eletrônicos e eletrodomésticos",
-   "lance_atual": null,
+   "lance_atual": 50.0,
    "encerramento": "2026-12-09 10:00",
    "cidade": "Juatuba",
    "uf": "MG",
@@ -71133,7 +70515,12 @@
    "destaque": false,
    "coletor": "Palácio dos Leilões",
    "primeiro_visto": "2026-12-05",
-   "historico_precos": [],
+   "historico_precos": [
+    {
+     "data": "2026-12-05",
+     "preco": 50.0
+    }
+   ],
    "preco_anterior": null,
    "variacao": null,
    "variacao_pct": null,
@@ -71146,7 +70533,7 @@
    "id": "palacio-1606628",
    "titulo": "- 1 MÁQUINA DE LAVAR ROUPAS ELECTROLUX LDA13,...",
    "categoria": "Eletrônicos e eletrodomésticos",
-   "lance_atual": 100.0,
+   "lance_atual": 150.0,
    "encerramento": "2026-12-09 10:00",
    "cidade": "Juatuba",
    "uf": "MG",
@@ -71171,13 +70558,17 @@
     {
      "data": "2026-12-05",
      "preco": 100.0
+    },
+    {
+     "data": "2026-12-05",
+     "preco": 150.0
     }
    ],
-   "preco_anterior": 50.0,
+   "preco_anterior": 100.0,
    "variacao": 50.0,
-   "variacao_pct": 100.0,
+   "variacao_pct": 50.0,
    "variacao_em": "2026-12-05",
-   "variacao_total_pct": 100.0,
+   "variacao_total_pct": 200.0,
    "baixou_preco": false,
    "subiu_preco": true
   },
@@ -71186,7 +70577,7 @@
    "id": "palacio-1606627",
    "titulo": "- 1 SECADORA DE ROUPAS 10 KG, MODELO BSR10BBA...",
    "categoria": "Eletrônicos e eletrodomésticos",
-   "lance_atual": 100.0,
+   "lance_atual": 300.0,
    "encerramento": "2026-12-09 10:00",
    "cidade": "Juatuba",
    "uf": "MG",
@@ -71207,14 +70598,19 @@
     {
      "data": "2026-12-05",
      "preco": 100.0
+    },
+    {
+     "data": "2026-12-05",
+     "preco": 300.0
     }
    ],
-   "preco_anterior": null,
-   "variacao": null,
-   "variacao_pct": null,
-   "variacao_em": null,
+   "preco_anterior": 100.0,
+   "variacao": 200.0,
+   "variacao_pct": 200.0,
+   "variacao_em": "2026-12-05",
+   "variacao_total_pct": 200.0,
    "baixou_preco": false,
-   "subiu_preco": false
+   "subiu_preco": true
   },
   {
    "fonte": "Palácio dos Leilões",
@@ -71256,7 +70652,7 @@
    "id": "palacio-1606350",
    "titulo": "SMARTPHONE NUGLAS GTA30 PRO IMEI 3555822...",
    "categoria": "Eletrônicos e eletrodomésticos",
-   "lance_atual": 150.0,
+   "lance_atual": 200.0,
    "encerramento": "2026-12-09 10:00",
    "cidade": "Juatuba",
    "uf": "MG",
@@ -71281,13 +70677,17 @@
     {
      "data": "2026-12-05",
      "preco": 150.0
+    },
+    {
+     "data": "2026-12-05",
+     "preco": 200.0
     }
    ],
-   "preco_anterior": 50.0,
-   "variacao": 100.0,
-   "variacao_pct": 200.0,
+   "preco_anterior": 150.0,
+   "variacao": 50.0,
+   "variacao_pct": 33.3,
    "variacao_em": "2026-12-05",
-   "variacao_total_pct": 200.0,
+   "variacao_total_pct": 300.0,
    "baixou_preco": false,
    "subiu_preco": true
   },
@@ -71371,7 +70771,7 @@
    "id": "palacio-1606339",
    "titulo": "NOTEBOOK DELL LATITUDE 5490 INTEL CORE I5 ...",
    "categoria": "Eletrônicos e eletrodomésticos",
-   "lance_atual": 400.0,
+   "lance_atual": 500.0,
    "encerramento": "2026-12-09 10:00",
    "cidade": "Juatuba",
    "uf": "MG",
@@ -71400,13 +70800,17 @@
     {
      "data": "2026-12-05",
      "preco": 400.0
+    },
+    {
+     "data": "2026-12-05",
+     "preco": 500.0
     }
    ],
-   "preco_anterior": 200.0,
-   "variacao": 200.0,
-   "variacao_pct": 100.0,
+   "preco_anterior": 400.0,
+   "variacao": 100.0,
+   "variacao_pct": 25.0,
    "variacao_em": "2026-12-05",
-   "variacao_total_pct": 700.0,
+   "variacao_total_pct": 900.0,
    "baixou_preco": false,
    "subiu_preco": true
   },
@@ -72794,7 +72198,7 @@
    "id": "bolsa-110390",
    "titulo": "Refrigerador - 1 item",
    "categoria": "Eletrônicos e eletrodomésticos",
-   "lance_atual": 2650.0,
+   "lance_atual": 2750.0,
    "encerramento": "2026-12-10 10:00",
    "cidade": "Betim",
    "uf": "MG",
@@ -72828,13 +72232,17 @@
     {
      "data": "2026-12-05",
      "preco": 2650.0
+    },
+    {
+     "data": "2026-12-05",
+     "preco": 2750.0
     }
    ],
-   "preco_anterior": 2250.0,
-   "variacao": 400.0,
-   "variacao_pct": 17.8,
+   "preco_anterior": 2650.0,
+   "variacao": 100.0,
+   "variacao_pct": 3.8,
    "variacao_em": "2026-12-05",
-   "variacao_total_pct": 51.4,
+   "variacao_total_pct": 57.1,
    "baixou_preco": false,
    "subiu_preco": true
   },
@@ -73332,7 +72740,7 @@
    "id": "bolsa-110410",
    "titulo": "Refrigerador - 1 item",
    "categoria": "Eletrônicos e eletrodomésticos",
-   "lance_atual": 950.0,
+   "lance_atual": 1050.0,
    "encerramento": "2026-12-10 10:00",
    "cidade": "Betim",
    "uf": "MG",
@@ -73350,14 +72758,19 @@
     {
      "data": "2026-11-30",
      "preco": 950.0
+    },
+    {
+     "data": "2026-12-05",
+     "preco": 1050.0
     }
    ],
-   "preco_anterior": null,
-   "variacao": null,
-   "variacao_pct": null,
-   "variacao_em": null,
+   "preco_anterior": 950.0,
+   "variacao": 100.0,
+   "variacao_pct": 10.5,
+   "variacao_em": "2026-12-05",
+   "variacao_total_pct": 10.5,
    "baixou_preco": false,
-   "subiu_preco": false
+   "subiu_preco": true
   },
   {
    "fonte": "Bolsa de Leilões",
@@ -73566,7 +72979,7 @@
    "id": "bolsa-110419",
    "titulo": "Refrigerador - 1 item",
    "categoria": "Eletrônicos e eletrodomésticos",
-   "lance_atual": 800.0,
+   "lance_atual": 900.0,
    "encerramento": "2026-12-10 10:00",
    "cidade": "Betim",
    "uf": "MG",
@@ -73584,14 +72997,19 @@
     {
      "data": "2026-11-30",
      "preco": 800.0
+    },
+    {
+     "data": "2026-12-05",
+     "preco": 900.0
     }
    ],
-   "preco_anterior": null,
-   "variacao": null,
-   "variacao_pct": null,
-   "variacao_em": null,
+   "preco_anterior": 800.0,
+   "variacao": 100.0,
+   "variacao_pct": 12.5,
+   "variacao_em": "2026-12-05",
+   "variacao_total_pct": 12.5,
    "baixou_preco": false,
-   "subiu_preco": false
+   "subiu_preco": true
   },
   {
    "fonte": "Bolsa de Leilões",
@@ -73863,7 +73281,7 @@
    "id": "bolsa-110430",
    "titulo": "Lavadora - 2 itens",
    "categoria": "Eletrônicos e eletrodomésticos",
-   "lance_atual": 900.0,
+   "lance_atual": 1000.0,
    "encerramento": "2026-12-10 10:00",
    "cidade": "Betim",
    "uf": "MG",
@@ -73885,13 +73303,17 @@
     {
      "data": "2026-12-05",
      "preco": 900.0
+    },
+    {
+     "data": "2026-12-05",
+     "preco": 1000.0
     }
    ],
-   "preco_anterior": 800.0,
+   "preco_anterior": 900.0,
    "variacao": 100.0,
-   "variacao_pct": 12.5,
+   "variacao_pct": 11.1,
    "variacao_em": "2026-12-05",
-   "variacao_total_pct": 12.5,
+   "variacao_total_pct": 25.0,
    "baixou_preco": false,
    "subiu_preco": true
   },
@@ -74674,7 +74096,7 @@
    "id": "bolsa-111264",
    "titulo": "Refrigerador - 1 item",
    "categoria": "Eletrônicos e eletrodomésticos",
-   "lance_atual": 1750.0,
+   "lance_atual": 1850.0,
    "encerramento": "2026-12-11 10:00",
    "cidade": "Cabo de Santo Agostinho",
    "uf": "PE",
@@ -74692,14 +74114,19 @@
     {
      "data": "2026-12-03",
      "preco": 1750.0
+    },
+    {
+     "data": "2026-12-05",
+     "preco": 1850.0
     }
    ],
-   "preco_anterior": null,
-   "variacao": null,
-   "variacao_pct": null,
-   "variacao_em": null,
+   "preco_anterior": 1750.0,
+   "variacao": 100.0,
+   "variacao_pct": 5.7,
+   "variacao_em": "2026-12-05",
+   "variacao_total_pct": 5.7,
    "baixou_preco": false,
-   "subiu_preco": false
+   "subiu_preco": true
   },
   {
    "fonte": "Bolsa de Leilões",
@@ -79452,7 +78879,7 @@
     "Confirme nas condições do leilão se aceita pessoa física"
    ],
    "detalhes": {
-    "lances": 0,
+    "lances": 1,
     "leiloeiro": "SALA DE LEILÕES",
     "leilao": "Produtos com preços abaixo do custo"
    },
@@ -93538,7 +92965,7 @@
    "id": "superbid-5127341",
    "titulo": "01 APPLE IPHONE 16 PRO 256 GB (BLACK TITANIUM) MODELO A3293 - PARA RETIRADA DE PEÇAS - PODENDO CONTER BLOQUEIO - NO ESTADO - SEM GARANTIAS",
    "categoria": "Informática",
-   "lance_atual": 1109,
+   "lance_atual": 1209,
    "encerramento": "2027-01-16 14:00",
    "cidade": "Porto Alegre",
    "uf": "RS",
@@ -93550,7 +92977,7 @@
     "Confirme nas condições do leilão se aceita pessoa física"
    ],
    "detalhes": {
-    "lances": 0,
+    "lances": 1,
     "leiloeiro": "NP LEILÕES",
     "leilao": "GRANDE LEILÃO DE BENS ELETRONICOS E APPLE"
    },
@@ -93562,14 +92989,19 @@
     {
      "data": "2026-12-05",
      "preco": 1109
+    },
+    {
+     "data": "2026-12-05",
+     "preco": 1209
     }
    ],
-   "preco_anterior": null,
-   "variacao": null,
-   "variacao_pct": null,
-   "variacao_em": null,
+   "preco_anterior": 1109,
+   "variacao": 100,
+   "variacao_pct": 9.0,
+   "variacao_em": "2026-12-05",
+   "variacao_total_pct": 9.0,
    "baixou_preco": false,
-   "subiu_preco": false
+   "subiu_preco": true
   },
   {
    "fonte": "Superbid",
@@ -95149,6 +94581,1526 @@
     "lances": 0,
     "leiloeiro": "NP LEILÕES",
     "leilao": "GRANDE LEILÃO DE BENS ELETRONICOS E APPLE"
+   },
+   "prioridade": false,
+   "destaque": false,
+   "coletor": "Superbid",
+   "primeiro_visto": "2026-12-05",
+   "historico_precos": [
+    {
+     "data": "2026-12-05",
+     "preco": 1900
+    }
+   ],
+   "preco_anterior": null,
+   "variacao": null,
+   "variacao_pct": null,
+   "variacao_em": null,
+   "baixou_preco": false,
+   "subiu_preco": false
+  },
+  {
+   "fonte": "Superbid",
+   "id": "superbid-5127357",
+   "titulo": "01 APPLE AIRPODS 3ª GERAÇÃO COM ESTOJO DE CARREGAMENTO MAGSAFE - BRANCO - NO ESTADO - SEM GARANTIAS",
+   "categoria": "Informática",
+   "lance_atual": 500,
+   "encerramento": "2027-01-17 14:00",
+   "cidade": "Porto Alegre",
+   "uf": "RS",
+   "publico": "PF e PJ",
+   "link": "https://www.superbid.net/oferta/01-apple-airpods-3-geracao-com-estojo-de-carregamento-magsafe-branco-no-estado-s-5127357",
+   "valor_avaliacao": null,
+   "imagem": "https://ms.sbwebservices.net/photos/e18cf0dd-b882-4ec7-97df-3fb0145cb52b.jpg",
+   "observacoes": [
+    "Confirme nas condições do leilão se aceita pessoa física"
+   ],
+   "detalhes": {
+    "lances": 0,
+    "leiloeiro": "NP LEILÕES",
+    "leilao": "GRANDE LEILÃO DE BENS DIVERSOS E APPLE 2"
+   },
+   "prioridade": false,
+   "destaque": false,
+   "coletor": "Superbid",
+   "primeiro_visto": "2026-12-05",
+   "historico_precos": [
+    {
+     "data": "2026-12-05",
+     "preco": 500
+    }
+   ],
+   "preco_anterior": null,
+   "variacao": null,
+   "variacao_pct": null,
+   "variacao_em": null,
+   "baixou_preco": false,
+   "subiu_preco": false
+  },
+  {
+   "fonte": "Superbid",
+   "id": "superbid-5127358",
+   "titulo": "01 APPLE IPAD 11ª GERAÇÃO A16 128 GB WI-FI - ROSA - APARENTEMENTE LACRADO - SEM TESTES - NO ESTADO - SEM GARANTIAS",
+   "categoria": "Informática",
+   "lance_atual": 1850,
+   "encerramento": "2027-01-17 14:00",
+   "cidade": "Porto Alegre",
+   "uf": "RS",
+   "publico": "PF e PJ",
+   "link": "https://www.superbid.net/oferta/01-apple-ipad-11-geracao-a16-128-gb-wi-fi-rosa-aparentemente-lacrado-sem-testes--5127358",
+   "valor_avaliacao": null,
+   "imagem": "https://ms.sbwebservices.net/photos/f960155c-2e0d-47a8-8821-4bbe2d7fc415.jpg",
+   "observacoes": [
+    "Confirme nas condições do leilão se aceita pessoa física"
+   ],
+   "detalhes": {
+    "lances": 0,
+    "leiloeiro": "NP LEILÕES",
+    "leilao": "GRANDE LEILÃO DE BENS DIVERSOS E APPLE 2"
+   },
+   "prioridade": false,
+   "destaque": false,
+   "coletor": "Superbid",
+   "primeiro_visto": "2026-12-05",
+   "historico_precos": [
+    {
+     "data": "2026-12-05",
+     "preco": 1850
+    }
+   ],
+   "preco_anterior": null,
+   "variacao": null,
+   "variacao_pct": null,
+   "variacao_em": null,
+   "baixou_preco": false,
+   "subiu_preco": false
+  },
+  {
+   "fonte": "Superbid",
+   "id": "superbid-5127359",
+   "titulo": "01 APPLE AIRPODS 3ª GERAÇÃO COM ESTOJO DE CARREGAMENTO LIGHTNING - NO ESTADO - SEM GARANTIAS",
+   "categoria": "Informática",
+   "lance_atual": 500,
+   "encerramento": "2027-01-17 14:00",
+   "cidade": "Porto Alegre",
+   "uf": "RS",
+   "publico": "PF e PJ",
+   "link": "https://www.superbid.net/oferta/01-apple-airpods-3-geracao-com-estojo-de-carregamento-lightning-no-estado-sem-ga-5127359",
+   "valor_avaliacao": null,
+   "imagem": "https://ms.sbwebservices.net/photos/a61966c8-c75d-42df-b0df-8bee6d1ecba8.jpg",
+   "observacoes": [
+    "Confirme nas condições do leilão se aceita pessoa física"
+   ],
+   "detalhes": {
+    "lances": 0,
+    "leiloeiro": "NP LEILÕES",
+    "leilao": "GRANDE LEILÃO DE BENS DIVERSOS E APPLE 2"
+   },
+   "prioridade": false,
+   "destaque": false,
+   "coletor": "Superbid",
+   "primeiro_visto": "2026-12-05",
+   "historico_precos": [
+    {
+     "data": "2026-12-05",
+     "preco": 500
+    }
+   ],
+   "preco_anterior": null,
+   "variacao": null,
+   "variacao_pct": null,
+   "variacao_em": null,
+   "baixou_preco": false,
+   "subiu_preco": false
+  },
+  {
+   "fonte": "Superbid",
+   "id": "superbid-5127360",
+   "titulo": "01 APPLE IPAD AIR 5ª GERAÇÃO M1 256 GB WI-FI - CINZA ESPACIAL - APARENTEMENTE LACRADO - SEM TESTES - NO ESTADO - SEM GARANTIAS",
+   "categoria": "Informática",
+   "lance_atual": 3750,
+   "encerramento": "2027-01-17 14:00",
+   "cidade": "Porto Alegre",
+   "uf": "RS",
+   "publico": "PF e PJ",
+   "link": "https://www.superbid.net/oferta/01-apple-ipad-air-5-geracao-m1-256-gb-wi-fi-cinza-espacial-aparentemente-lacrado-5127360",
+   "valor_avaliacao": null,
+   "imagem": "https://ms.sbwebservices.net/photos/fc590d1a-4c4b-4aa7-9464-9a0ccb811365.jpg",
+   "observacoes": [
+    "Confirme nas condições do leilão se aceita pessoa física"
+   ],
+   "detalhes": {
+    "lances": 0,
+    "leiloeiro": "NP LEILÕES",
+    "leilao": "GRANDE LEILÃO DE BENS DIVERSOS E APPLE 2"
+   },
+   "prioridade": false,
+   "destaque": false,
+   "coletor": "Superbid",
+   "primeiro_visto": "2026-12-05",
+   "historico_precos": [
+    {
+     "data": "2026-12-05",
+     "preco": 3750
+    }
+   ],
+   "preco_anterior": null,
+   "variacao": null,
+   "variacao_pct": null,
+   "variacao_em": null,
+   "baixou_preco": false,
+   "subiu_preco": false
+  },
+  {
+   "fonte": "Superbid",
+   "id": "superbid-5127361",
+   "titulo": "01 APPLE IPAD 10ª GERAÇÃO 64 GB WI-FI - PRATA - DESBLOQUEADO - NO ESTADO - SEM GARANTIAS",
+   "categoria": "Informática",
+   "lance_atual": 1790,
+   "encerramento": "2027-01-17 14:00",
+   "cidade": "Porto Alegre",
+   "uf": "RS",
+   "publico": "PF e PJ",
+   "link": "https://www.superbid.net/oferta/01-apple-ipad-10-geracao-64-gb-wi-fi-prata-desbloqueado-no-estado-sem-garantias-5127361",
+   "valor_avaliacao": null,
+   "imagem": "https://ms.sbwebservices.net/photos/0ab63506-dc05-4cd4-81ea-f971367d2df5.jpg",
+   "observacoes": [
+    "Confirme nas condições do leilão se aceita pessoa física"
+   ],
+   "detalhes": {
+    "lances": 0,
+    "leiloeiro": "NP LEILÕES",
+    "leilao": "GRANDE LEILÃO DE BENS DIVERSOS E APPLE 2"
+   },
+   "prioridade": false,
+   "destaque": false,
+   "coletor": "Superbid",
+   "primeiro_visto": "2026-12-05",
+   "historico_precos": [
+    {
+     "data": "2026-12-05",
+     "preco": 1790
+    }
+   ],
+   "preco_anterior": null,
+   "variacao": null,
+   "variacao_pct": null,
+   "variacao_em": null,
+   "baixou_preco": false,
+   "subiu_preco": false
+  },
+  {
+   "fonte": "Superbid",
+   "id": "superbid-5127362",
+   "titulo": "01 APPLE WATCH SERIES 3 38MM - ALUMÍNIO CINZA-ESPACIAL - GPS - PARA RETIRADA DE PEÇAS - COM POSSÍVEIS RESTRIÇÕES DE USO - SEM TESTES - NO ESTADO - SEM GARANTIAS.",
+   "categoria": "Informática",
+   "lance_atual": 500,
+   "encerramento": "2027-01-17 14:00",
+   "cidade": "Porto Alegre",
+   "uf": "RS",
+   "publico": "PF e PJ",
+   "link": "https://www.superbid.net/oferta/01-apple-watch-series-3-38mm-aluminio-cinza-espacial-gps-para-retirada-de-pecas--5127362",
+   "valor_avaliacao": null,
+   "imagem": "https://ms.sbwebservices.net/photos/4c2591ed-8687-4c4b-ba1b-41259a5d2d93.jpg",
+   "observacoes": [
+    "Confirme nas condições do leilão se aceita pessoa física"
+   ],
+   "detalhes": {
+    "lances": 0,
+    "leiloeiro": "NP LEILÕES",
+    "leilao": "GRANDE LEILÃO DE BENS DIVERSOS E APPLE 2"
+   },
+   "prioridade": false,
+   "destaque": false,
+   "coletor": "Superbid",
+   "primeiro_visto": "2026-12-05",
+   "historico_precos": [
+    {
+     "data": "2026-12-05",
+     "preco": 500
+    }
+   ],
+   "preco_anterior": null,
+   "variacao": null,
+   "variacao_pct": null,
+   "variacao_em": null,
+   "baixou_preco": false,
+   "subiu_preco": false
+  },
+  {
+   "fonte": "Superbid",
+   "id": "superbid-5127363",
+   "titulo": "01 APPLE PENCIL PRO - BRANCA - MODELO A2538 - SEM TESTES - NO ESTADO - SEM GARANTIAS",
+   "categoria": "Informática",
+   "lance_atual": 350,
+   "encerramento": "2027-01-17 14:00",
+   "cidade": "Porto Alegre",
+   "uf": "RS",
+   "publico": "PF e PJ",
+   "link": "https://www.superbid.net/oferta/01-apple-pencil-pro-branca-modelo-a2538-sem-testes-no-estado-sem-garantias-5127363",
+   "valor_avaliacao": null,
+   "imagem": "https://ms.sbwebservices.net/photos/f9dc5d23-150e-4055-99de-7d813d2b7d45.jpg",
+   "observacoes": [
+    "Confirme nas condições do leilão se aceita pessoa física"
+   ],
+   "detalhes": {
+    "lances": 0,
+    "leiloeiro": "NP LEILÕES",
+    "leilao": "GRANDE LEILÃO DE BENS DIVERSOS E APPLE 2"
+   },
+   "prioridade": false,
+   "destaque": false,
+   "coletor": "Superbid",
+   "primeiro_visto": "2026-12-05",
+   "historico_precos": [
+    {
+     "data": "2026-12-05",
+     "preco": 350
+    }
+   ],
+   "preco_anterior": null,
+   "variacao": null,
+   "variacao_pct": null,
+   "variacao_em": null,
+   "baixou_preco": false,
+   "subiu_preco": false
+  },
+  {
+   "fonte": "Superbid",
+   "id": "superbid-5127364",
+   "titulo": "01 MACBOOK PRO APPLE M4 PRO - 16 - 24 GB RAM - SSD 512 GB - APARENTEMENTE LACRADO - SEM TESTES - NO ESTADO - SEM GARANTIAS",
+   "categoria": "Informática",
+   "lance_atual": 9999,
+   "encerramento": "2027-01-17 14:00",
+   "cidade": "Porto Alegre",
+   "uf": "RS",
+   "publico": "PF e PJ",
+   "link": "https://www.superbid.net/oferta/01-macbook-pro-apple-m4-pro-16-24-gb-ram-ssd-512-gb-aparentemente-lacrado-sem-te-5127364",
+   "valor_avaliacao": null,
+   "imagem": "https://ms.sbwebservices.net/photos/0541a467-62a9-4275-b5bf-d4305a8e5575.jpg",
+   "observacoes": [
+    "Confirme nas condições do leilão se aceita pessoa física"
+   ],
+   "detalhes": {
+    "lances": 0,
+    "leiloeiro": "NP LEILÕES",
+    "leilao": "GRANDE LEILÃO DE BENS DIVERSOS E APPLE 2"
+   },
+   "prioridade": false,
+   "destaque": false,
+   "coletor": "Superbid",
+   "primeiro_visto": "2026-12-05",
+   "historico_precos": [
+    {
+     "data": "2026-12-05",
+     "preco": 9999
+    }
+   ],
+   "preco_anterior": null,
+   "variacao": null,
+   "variacao_pct": null,
+   "variacao_em": null,
+   "baixou_preco": false,
+   "subiu_preco": false
+  },
+  {
+   "fonte": "Superbid",
+   "id": "superbid-5127365",
+   "titulo": "01 MACBOOK AIR APPLE M3 - 15,3 - 8 GB RAM - SSD 512 GB - DESBLOQUEADO - NO ESTADO - SEM GARANTIAS",
+   "categoria": "Informática",
+   "lance_atual": 3500,
+   "encerramento": "2027-01-17 14:00",
+   "cidade": "Porto Alegre",
+   "uf": "RS",
+   "publico": "PF e PJ",
+   "link": "https://www.superbid.net/oferta/01-macbook-air-apple-m3-15-3-8-gb-ram-ssd-512-gb-desbloqueado-no-estado-sem-gara-5127365",
+   "valor_avaliacao": null,
+   "imagem": "https://ms.sbwebservices.net/photos/e74a4dad-b44b-4c22-8f2c-d23a4c2b96a8.jpg",
+   "observacoes": [
+    "Confirme nas condições do leilão se aceita pessoa física"
+   ],
+   "detalhes": {
+    "lances": 0,
+    "leiloeiro": "NP LEILÕES",
+    "leilao": "GRANDE LEILÃO DE BENS DIVERSOS E APPLE 2"
+   },
+   "prioridade": false,
+   "destaque": false,
+   "coletor": "Superbid",
+   "primeiro_visto": "2026-12-05",
+   "historico_precos": [
+    {
+     "data": "2026-12-05",
+     "preco": 3500
+    }
+   ],
+   "preco_anterior": null,
+   "variacao": null,
+   "variacao_pct": null,
+   "variacao_em": null,
+   "baixou_preco": false,
+   "subiu_preco": false
+  },
+  {
+   "fonte": "Superbid",
+   "id": "superbid-5127366",
+   "titulo": "01 APPLE WATCH SE 2ª GERAÇÃO - 40 MM - GPS - DESBLOQUEADO - NO ESTADO - SEM GARANTIAS",
+   "categoria": "Informática",
+   "lance_atual": 500,
+   "encerramento": "2027-01-17 14:00",
+   "cidade": "Porto Alegre",
+   "uf": "RS",
+   "publico": "PF e PJ",
+   "link": "https://www.superbid.net/oferta/01-apple-watch-se-2-geracao-40-mm-gps-desbloqueado-no-estado-sem-garantias-5127366",
+   "valor_avaliacao": null,
+   "imagem": "https://ms.sbwebservices.net/photos/18c6d8e9-64f9-4b08-9dbd-94a514362aae.jpg",
+   "observacoes": [
+    "Confirme nas condições do leilão se aceita pessoa física"
+   ],
+   "detalhes": {
+    "lances": 0,
+    "leiloeiro": "NP LEILÕES",
+    "leilao": "GRANDE LEILÃO DE BENS DIVERSOS E APPLE 2"
+   },
+   "prioridade": false,
+   "destaque": false,
+   "coletor": "Superbid",
+   "primeiro_visto": "2026-12-05",
+   "historico_precos": [
+    {
+     "data": "2026-12-05",
+     "preco": 500
+    }
+   ],
+   "preco_anterior": null,
+   "variacao": null,
+   "variacao_pct": null,
+   "variacao_em": null,
+   "baixou_preco": false,
+   "subiu_preco": false
+  },
+  {
+   "fonte": "Superbid",
+   "id": "superbid-5127367",
+   "titulo": "01 APPLE MAGIC MOUSE 2 - BRANCO - A1657 - SEM TESTES - NO ESTADO - SEM GARANTIAS",
+   "categoria": "Informática",
+   "lance_atual": 250,
+   "encerramento": "2027-01-17 14:00",
+   "cidade": "Porto Alegre",
+   "uf": "RS",
+   "publico": "PF e PJ",
+   "link": "https://www.superbid.net/oferta/01-apple-magic-mouse-2-branco-a1657-sem-testes-no-estado-sem-garantias-5127367",
+   "valor_avaliacao": null,
+   "imagem": "https://ms.sbwebservices.net/photos/9ad58a46-0200-4c0c-aad6-e7821f0a0b70.jpg",
+   "observacoes": [
+    "Confirme nas condições do leilão se aceita pessoa física"
+   ],
+   "detalhes": {
+    "lances": 0,
+    "leiloeiro": "NP LEILÕES",
+    "leilao": "GRANDE LEILÃO DE BENS DIVERSOS E APPLE 2"
+   },
+   "prioridade": false,
+   "destaque": false,
+   "coletor": "Superbid",
+   "primeiro_visto": "2026-12-05",
+   "historico_precos": [
+    {
+     "data": "2026-12-05",
+     "preco": 250
+    }
+   ],
+   "preco_anterior": null,
+   "variacao": null,
+   "variacao_pct": null,
+   "variacao_em": null,
+   "baixou_preco": false,
+   "subiu_preco": false
+  },
+  {
+   "fonte": "Superbid",
+   "id": "superbid-5127368",
+   "titulo": "01 APPLE AIRPODS PRO 2ª GERAÇÃO - BRANCO - NO ESTADO - SEM GARANTIAS",
+   "categoria": "Informática",
+   "lance_atual": 500,
+   "encerramento": "2027-01-17 14:00",
+   "cidade": "Porto Alegre",
+   "uf": "RS",
+   "publico": "PF e PJ",
+   "link": "https://www.superbid.net/oferta/01-apple-airpods-pro-2-geracao-branco-no-estado-sem-garantias-5127368",
+   "valor_avaliacao": null,
+   "imagem": "https://ms.sbwebservices.net/photos/6ffae598-8a5e-4ecb-a4fb-70d6a4195f5c.jpg",
+   "observacoes": [
+    "Confirme nas condições do leilão se aceita pessoa física"
+   ],
+   "detalhes": {
+    "lances": 0,
+    "leiloeiro": "NP LEILÕES",
+    "leilao": "GRANDE LEILÃO DE BENS DIVERSOS E APPLE 2"
+   },
+   "prioridade": false,
+   "destaque": false,
+   "coletor": "Superbid",
+   "primeiro_visto": "2026-12-05",
+   "historico_precos": [
+    {
+     "data": "2026-12-05",
+     "preco": 500
+    }
+   ],
+   "preco_anterior": null,
+   "variacao": null,
+   "variacao_pct": null,
+   "variacao_em": null,
+   "baixou_preco": false,
+   "subiu_preco": false
+  },
+  {
+   "fonte": "Superbid",
+   "id": "superbid-5127369",
+   "titulo": "01 APPLE AIRPODS PRO 2ª GERAÇÃO - BRANCO - NO ESTADO - SEM GARANTIAS",
+   "categoria": "Informática",
+   "lance_atual": 500,
+   "encerramento": "2027-01-17 14:00",
+   "cidade": "Porto Alegre",
+   "uf": "RS",
+   "publico": "PF e PJ",
+   "link": "https://www.superbid.net/oferta/01-apple-airpods-pro-2-geracao-branco-no-estado-sem-garantias-5127369",
+   "valor_avaliacao": null,
+   "imagem": "https://ms.sbwebservices.net/photos/f74f657d-331e-4ebb-adf6-8695914cbffd.jpg",
+   "observacoes": [
+    "Confirme nas condições do leilão se aceita pessoa física"
+   ],
+   "detalhes": {
+    "lances": 0,
+    "leiloeiro": "NP LEILÕES",
+    "leilao": "GRANDE LEILÃO DE BENS DIVERSOS E APPLE 2"
+   },
+   "prioridade": false,
+   "destaque": false,
+   "coletor": "Superbid",
+   "primeiro_visto": "2026-12-05",
+   "historico_precos": [
+    {
+     "data": "2026-12-05",
+     "preco": 500
+    }
+   ],
+   "preco_anterior": null,
+   "variacao": null,
+   "variacao_pct": null,
+   "variacao_em": null,
+   "baixou_preco": false,
+   "subiu_preco": false
+  },
+  {
+   "fonte": "Superbid",
+   "id": "superbid-5127370",
+   "titulo": "01 APPLE AIRPODS PRO 2ª GERAÇÃO - BRANCO - NO ESTADO - SEM GARANTIAS",
+   "categoria": "Informática",
+   "lance_atual": 500,
+   "encerramento": "2027-01-17 14:00",
+   "cidade": "Porto Alegre",
+   "uf": "RS",
+   "publico": "PF e PJ",
+   "link": "https://www.superbid.net/oferta/01-apple-airpods-pro-2-geracao-branco-no-estado-sem-garantias-5127370",
+   "valor_avaliacao": null,
+   "imagem": "https://ms.sbwebservices.net/photos/8dddb2f2-9643-404c-959c-0670408c7552.jpg",
+   "observacoes": [
+    "Confirme nas condições do leilão se aceita pessoa física"
+   ],
+   "detalhes": {
+    "lances": 0,
+    "leiloeiro": "NP LEILÕES",
+    "leilao": "GRANDE LEILÃO DE BENS DIVERSOS E APPLE 2"
+   },
+   "prioridade": false,
+   "destaque": false,
+   "coletor": "Superbid",
+   "primeiro_visto": "2026-12-05",
+   "historico_precos": [
+    {
+     "data": "2026-12-05",
+     "preco": 500
+    }
+   ],
+   "preco_anterior": null,
+   "variacao": null,
+   "variacao_pct": null,
+   "variacao_em": null,
+   "baixou_preco": false,
+   "subiu_preco": false
+  },
+  {
+   "fonte": "Superbid",
+   "id": "superbid-5127371",
+   "titulo": "01 APPLE MACBOOK AIR M1 13,3 - 8 GB RAM - SSD 256 GB - DESBLOQUEADO - NO ESTADO - SEM GARANTIAS",
+   "categoria": "Informática",
+   "lance_atual": 3000,
+   "encerramento": "2027-01-17 14:00",
+   "cidade": "Porto Alegre",
+   "uf": "RS",
+   "publico": "PF e PJ",
+   "link": "https://www.superbid.net/oferta/01-apple-macbook-air-m1-13-3-8-gb-ram-ssd-256-gb-desbloqueado-no-estado-sem-gara-5127371",
+   "valor_avaliacao": null,
+   "imagem": "https://ms.sbwebservices.net/photos/bebc64f5-427b-489f-b8f9-784b793269ab.jpg",
+   "observacoes": [
+    "Confirme nas condições do leilão se aceita pessoa física"
+   ],
+   "detalhes": {
+    "lances": 0,
+    "leiloeiro": "NP LEILÕES",
+    "leilao": "GRANDE LEILÃO DE BENS DIVERSOS E APPLE 2"
+   },
+   "prioridade": false,
+   "destaque": false,
+   "coletor": "Superbid",
+   "primeiro_visto": "2026-12-05",
+   "historico_precos": [
+    {
+     "data": "2026-12-05",
+     "preco": 3000
+    }
+   ],
+   "preco_anterior": null,
+   "variacao": null,
+   "variacao_pct": null,
+   "variacao_em": null,
+   "baixou_preco": false,
+   "subiu_preco": false
+  },
+  {
+   "fonte": "Superbid",
+   "id": "superbid-5127372",
+   "titulo": "01 APPLE MACBOOK AIR M2 13,6 - 8 GB RAM - SSD 256 GB - DESBLOQUEADO - NO ESTADO - SEM GARANTIAS",
+   "categoria": "Informática",
+   "lance_atual": 3200,
+   "encerramento": "2027-01-17 14:00",
+   "cidade": "Porto Alegre",
+   "uf": "RS",
+   "publico": "PF e PJ",
+   "link": "https://www.superbid.net/oferta/01-apple-macbook-air-m2-13-6-8-gb-ram-ssd-256-gb-desbloqueado-no-estado-sem-gara-5127372",
+   "valor_avaliacao": null,
+   "imagem": "https://ms.sbwebservices.net/photos/3c6ccd44-85ca-4ecf-9bed-7cb86b50ede0.jpg",
+   "observacoes": [
+    "Confirme nas condições do leilão se aceita pessoa física"
+   ],
+   "detalhes": {
+    "lances": 0,
+    "leiloeiro": "NP LEILÕES",
+    "leilao": "GRANDE LEILÃO DE BENS DIVERSOS E APPLE 2"
+   },
+   "prioridade": false,
+   "destaque": false,
+   "coletor": "Superbid",
+   "primeiro_visto": "2026-12-05",
+   "historico_precos": [
+    {
+     "data": "2026-12-05",
+     "preco": 3200
+    }
+   ],
+   "preco_anterior": null,
+   "variacao": null,
+   "variacao_pct": null,
+   "variacao_em": null,
+   "baixou_preco": false,
+   "subiu_preco": false
+  },
+  {
+   "fonte": "Superbid",
+   "id": "superbid-5127373",
+   "titulo": "01 APPLE MACBOOK AIR 15 M3 - 24GB RAM - SSD 512GB - DESBLOQUEADO - NO ESTADO - SEM GARANTIAS",
+   "categoria": "Informática",
+   "lance_atual": 8500,
+   "encerramento": "2027-01-17 14:00",
+   "cidade": "Porto Alegre",
+   "uf": "RS",
+   "publico": "PF e PJ",
+   "link": "https://www.superbid.net/oferta/01-apple-macbook-air-15-m3-24gb-ram-ssd-512gb-desbloqueado-no-estado-sem-garanti-5127373",
+   "valor_avaliacao": null,
+   "imagem": "https://ms.sbwebservices.net/photos/81cd96a5-2434-4614-bc94-658b9ac3c227.jpg",
+   "observacoes": [
+    "Confirme nas condições do leilão se aceita pessoa física"
+   ],
+   "detalhes": {
+    "lances": 0,
+    "leiloeiro": "NP LEILÕES",
+    "leilao": "GRANDE LEILÃO DE BENS DIVERSOS E APPLE 2"
+   },
+   "prioridade": false,
+   "destaque": false,
+   "coletor": "Superbid",
+   "primeiro_visto": "2026-12-05",
+   "historico_precos": [
+    {
+     "data": "2026-12-05",
+     "preco": 8500
+    }
+   ],
+   "preco_anterior": null,
+   "variacao": null,
+   "variacao_pct": null,
+   "variacao_em": null,
+   "baixou_preco": false,
+   "subiu_preco": false
+  },
+  {
+   "fonte": "Superbid",
+   "id": "superbid-5127374",
+   "titulo": "01 APPLE AIRPODS MAX - NO ESTADO - SEM GARANTIAS",
+   "categoria": "Informática",
+   "lance_atual": 1900,
+   "encerramento": "2027-01-17 14:00",
+   "cidade": "Porto Alegre",
+   "uf": "RS",
+   "publico": "PF e PJ",
+   "link": "https://www.superbid.net/oferta/01-apple-airpods-max-no-estado-sem-garantias-5127374",
+   "valor_avaliacao": null,
+   "imagem": "https://ms.sbwebservices.net/photos/b9f2a950-5290-4b35-a707-8c5bc49503df.jpg",
+   "observacoes": [
+    "Confirme nas condições do leilão se aceita pessoa física"
+   ],
+   "detalhes": {
+    "lances": 0,
+    "leiloeiro": "NP LEILÕES",
+    "leilao": "GRANDE LEILÃO DE BENS DIVERSOS E APPLE 2"
+   },
+   "prioridade": false,
+   "destaque": false,
+   "coletor": "Superbid",
+   "primeiro_visto": "2026-12-05",
+   "historico_precos": [
+    {
+     "data": "2026-12-05",
+     "preco": 1900
+    }
+   ],
+   "preco_anterior": null,
+   "variacao": null,
+   "variacao_pct": null,
+   "variacao_em": null,
+   "baixou_preco": false,
+   "subiu_preco": false
+  },
+  {
+   "fonte": "Superbid",
+   "id": "superbid-5127375",
+   "titulo": "01 APPLE AIRPODS MAX - NO ESTADO - SEM GARANTIAS",
+   "categoria": "Informática",
+   "lance_atual": 1900,
+   "encerramento": "2027-01-17 14:00",
+   "cidade": "Porto Alegre",
+   "uf": "RS",
+   "publico": "PF e PJ",
+   "link": "https://www.superbid.net/oferta/01-apple-airpods-max-no-estado-sem-garantias-5127375",
+   "valor_avaliacao": null,
+   "imagem": "https://ms.sbwebservices.net/photos/d90adad5-fd13-4ea7-a0d6-b1486abecfd4.jpg",
+   "observacoes": [
+    "Confirme nas condições do leilão se aceita pessoa física"
+   ],
+   "detalhes": {
+    "lances": 0,
+    "leiloeiro": "NP LEILÕES",
+    "leilao": "GRANDE LEILÃO DE BENS DIVERSOS E APPLE 2"
+   },
+   "prioridade": false,
+   "destaque": false,
+   "coletor": "Superbid",
+   "primeiro_visto": "2026-12-05",
+   "historico_precos": [
+    {
+     "data": "2026-12-05",
+     "preco": 1900
+    }
+   ],
+   "preco_anterior": null,
+   "variacao": null,
+   "variacao_pct": null,
+   "variacao_em": null,
+   "baixou_preco": false,
+   "subiu_preco": false
+  },
+  {
+   "fonte": "Superbid",
+   "id": "superbid-5127376",
+   "titulo": "01 APPLE AIRPODS MAX - NO ESTADO - SEM GARANTIAS",
+   "categoria": "Informática",
+   "lance_atual": 1900,
+   "encerramento": "2027-01-17 14:00",
+   "cidade": "Porto Alegre",
+   "uf": "RS",
+   "publico": "PF e PJ",
+   "link": "https://www.superbid.net/oferta/01-apple-airpods-max-no-estado-sem-garantias-5127376",
+   "valor_avaliacao": null,
+   "imagem": "https://ms.sbwebservices.net/photos/4129ad5d-973d-4ef6-8ad6-a89e2d72ecb4.jpg",
+   "observacoes": [
+    "Confirme nas condições do leilão se aceita pessoa física"
+   ],
+   "detalhes": {
+    "lances": 0,
+    "leiloeiro": "NP LEILÕES",
+    "leilao": "GRANDE LEILÃO DE BENS DIVERSOS E APPLE 2"
+   },
+   "prioridade": false,
+   "destaque": false,
+   "coletor": "Superbid",
+   "primeiro_visto": "2026-12-05",
+   "historico_precos": [
+    {
+     "data": "2026-12-05",
+     "preco": 1900
+    }
+   ],
+   "preco_anterior": null,
+   "variacao": null,
+   "variacao_pct": null,
+   "variacao_em": null,
+   "baixou_preco": false,
+   "subiu_preco": false
+  },
+  {
+   "fonte": "Superbid",
+   "id": "superbid-5127377",
+   "titulo": "01 APPLE AIRPODS MAX COM SMART CASE - NO ESTADO - SEM GARANTIAS",
+   "categoria": "Informática",
+   "lance_atual": 1900,
+   "encerramento": "2027-01-17 14:00",
+   "cidade": "Porto Alegre",
+   "uf": "RS",
+   "publico": "PF e PJ",
+   "link": "https://www.superbid.net/oferta/01-apple-airpods-max-com-smart-case-no-estado-sem-garantias-5127377",
+   "valor_avaliacao": null,
+   "imagem": "https://ms.sbwebservices.net/photos/f02d13bb-b922-4830-a253-c569c49d3ff3.jpg",
+   "observacoes": [
+    "Confirme nas condições do leilão se aceita pessoa física"
+   ],
+   "detalhes": {
+    "lances": 0,
+    "leiloeiro": "NP LEILÕES",
+    "leilao": "GRANDE LEILÃO DE BENS DIVERSOS E APPLE 2"
+   },
+   "prioridade": false,
+   "destaque": false,
+   "coletor": "Superbid",
+   "primeiro_visto": "2026-12-05",
+   "historico_precos": [
+    {
+     "data": "2026-12-05",
+     "preco": 1900
+    }
+   ],
+   "preco_anterior": null,
+   "variacao": null,
+   "variacao_pct": null,
+   "variacao_em": null,
+   "baixou_preco": false,
+   "subiu_preco": false
+  },
+  {
+   "fonte": "Superbid",
+   "id": "superbid-5131253",
+   "titulo": "01 APPLE IPAD AIR M3 13 POLEGADAS 128 GB WI-FI - ESTELAR - APARENTEMENTE LACRADO - SEM TESTES - NO ESTADO - SEM GARANTIAS",
+   "categoria": "Informática",
+   "lance_atual": 2250,
+   "encerramento": "2027-01-17 14:00",
+   "cidade": "Porto Alegre",
+   "uf": "RS",
+   "publico": "PF e PJ",
+   "link": "https://www.superbid.net/oferta/01-apple-ipad-air-m3-13-polegadas-128-gb-wi-fi-estelar-aparentemente-lacrado-sem-5131253",
+   "valor_avaliacao": null,
+   "imagem": "https://ms.sbwebservices.net/photos/630ed230-c134-49e9-a57a-b91811f31dca.jpg",
+   "observacoes": [
+    "Confirme nas condições do leilão se aceita pessoa física"
+   ],
+   "detalhes": {
+    "lances": 0,
+    "leiloeiro": "NP LEILÕES",
+    "leilao": "GRANDE LEILÃO DE BENS DIVERSOS E APPLE 2"
+   },
+   "prioridade": false,
+   "destaque": false,
+   "coletor": "Superbid",
+   "primeiro_visto": "2026-12-05",
+   "historico_precos": [
+    {
+     "data": "2026-12-05",
+     "preco": 2250
+    }
+   ],
+   "preco_anterior": null,
+   "variacao": null,
+   "variacao_pct": null,
+   "variacao_em": null,
+   "baixou_preco": false,
+   "subiu_preco": false
+  },
+  {
+   "fonte": "Superbid",
+   "id": "superbid-5131254",
+   "titulo": "01 APPLE AIRPODS 3ª GERAÇÃO COM ESTOJO DE CARREGAMENTO MAGSAFE - BRANCO - NO ESTADO - SEM GARANTIAS",
+   "categoria": "Informática",
+   "lance_atual": 500,
+   "encerramento": "2027-01-17 14:00",
+   "cidade": "Porto Alegre",
+   "uf": "RS",
+   "publico": "PF e PJ",
+   "link": "https://www.superbid.net/oferta/01-apple-airpods-3-geracao-com-estojo-de-carregamento-magsafe-branco-no-estado-s-5131254",
+   "valor_avaliacao": null,
+   "imagem": "https://ms.sbwebservices.net/photos/f2f8ce35-2691-44c6-97e0-20b29d2e2953.jpg",
+   "observacoes": [
+    "Confirme nas condições do leilão se aceita pessoa física"
+   ],
+   "detalhes": {
+    "lances": 0,
+    "leiloeiro": "NP LEILÕES",
+    "leilao": "GRANDE LEILÃO DE BENS DIVERSOS E APPLE 2"
+   },
+   "prioridade": false,
+   "destaque": false,
+   "coletor": "Superbid",
+   "primeiro_visto": "2026-12-05",
+   "historico_precos": [
+    {
+     "data": "2026-12-05",
+     "preco": 500
+    }
+   ],
+   "preco_anterior": null,
+   "variacao": null,
+   "variacao_pct": null,
+   "variacao_em": null,
+   "baixou_preco": false,
+   "subiu_preco": false
+  },
+  {
+   "fonte": "Superbid",
+   "id": "superbid-5131255",
+   "titulo": "01 APPLE MACBOOK AIR M3 15,3 8 GB RAM SSD 256 GB - MEIA-NOITE - APARENTEMENTE LACRADO - SEM TESTES - NO ESTADO - SEM GARANTIAS",
+   "categoria": "Informática",
+   "lance_atual": 4400,
+   "encerramento": "2027-01-17 14:00",
+   "cidade": "Porto Alegre",
+   "uf": "RS",
+   "publico": "PF e PJ",
+   "link": "https://www.superbid.net/oferta/01-apple-macbook-air-m3-15-3-8-gb-ram-ssd-256-gb-meia-noite-aparentemente-lacrad-5131255",
+   "valor_avaliacao": null,
+   "imagem": "https://ms.sbwebservices.net/photos/fd87a905-2b43-4b7d-84fa-5d163cc42295.jpg",
+   "observacoes": [
+    "Confirme nas condições do leilão se aceita pessoa física"
+   ],
+   "detalhes": {
+    "lances": 0,
+    "leiloeiro": "NP LEILÕES",
+    "leilao": "GRANDE LEILÃO DE BENS DIVERSOS E APPLE 2"
+   },
+   "prioridade": false,
+   "destaque": false,
+   "coletor": "Superbid",
+   "primeiro_visto": "2026-12-05",
+   "historico_precos": [
+    {
+     "data": "2026-12-05",
+     "preco": 4400
+    }
+   ],
+   "preco_anterior": null,
+   "variacao": null,
+   "variacao_pct": null,
+   "variacao_em": null,
+   "baixou_preco": false,
+   "subiu_preco": false
+  },
+  {
+   "fonte": "Superbid",
+   "id": "superbid-5131256",
+   "titulo": "01 APPLE IPAD 11ª GERAÇÃO A16 128 GB WI-FI - ROSA - APARENTEMENTE LACRADO - SEM TESTES - NO ESTADO - SEM GARANTIAS",
+   "categoria": "Informática",
+   "lance_atual": 1850,
+   "encerramento": "2027-01-17 14:00",
+   "cidade": "Porto Alegre",
+   "uf": "RS",
+   "publico": "PF e PJ",
+   "link": "https://www.superbid.net/oferta/01-apple-ipad-11-geracao-a16-128-gb-wi-fi-rosa-aparentemente-lacrado-sem-testes--5131256",
+   "valor_avaliacao": null,
+   "imagem": "https://ms.sbwebservices.net/photos/7e31bde6-810f-431c-a4b9-d5d4d7771dbe.jpg",
+   "observacoes": [
+    "Confirme nas condições do leilão se aceita pessoa física"
+   ],
+   "detalhes": {
+    "lances": 0,
+    "leiloeiro": "NP LEILÕES",
+    "leilao": "GRANDE LEILÃO DE BENS DIVERSOS E APPLE 2"
+   },
+   "prioridade": false,
+   "destaque": false,
+   "coletor": "Superbid",
+   "primeiro_visto": "2026-12-05",
+   "historico_precos": [
+    {
+     "data": "2026-12-05",
+     "preco": 1850
+    }
+   ],
+   "preco_anterior": null,
+   "variacao": null,
+   "variacao_pct": null,
+   "variacao_em": null,
+   "baixou_preco": false,
+   "subiu_preco": false
+  },
+  {
+   "fonte": "Superbid",
+   "id": "superbid-5131257",
+   "titulo": "01 APPLE PENCIL PRO - BRANCA - MODELO A2538 - SEM TESTES - NO ESTADO - SEM GARANTIAS",
+   "categoria": "Informática",
+   "lance_atual": 550,
+   "encerramento": "2027-01-17 14:00",
+   "cidade": "Porto Alegre",
+   "uf": "RS",
+   "publico": "PF e PJ",
+   "link": "https://www.superbid.net/oferta/01-apple-pencil-pro-branca-modelo-a2538-sem-testes-no-estado-sem-garantias-5131257",
+   "valor_avaliacao": null,
+   "imagem": "https://ms.sbwebservices.net/photos/c35e752b-0d80-4591-baad-91569066e4e3.jpg",
+   "observacoes": [
+    "Confirme nas condições do leilão se aceita pessoa física"
+   ],
+   "detalhes": {
+    "lances": 0,
+    "leiloeiro": "NP LEILÕES",
+    "leilao": "GRANDE LEILÃO DE BENS DIVERSOS E APPLE 2"
+   },
+   "prioridade": false,
+   "destaque": false,
+   "coletor": "Superbid",
+   "primeiro_visto": "2026-12-05",
+   "historico_precos": [
+    {
+     "data": "2026-12-05",
+     "preco": 550
+    }
+   ],
+   "preco_anterior": null,
+   "variacao": null,
+   "variacao_pct": null,
+   "variacao_em": null,
+   "baixou_preco": false,
+   "subiu_preco": false
+  },
+  {
+   "fonte": "Superbid",
+   "id": "superbid-5131258",
+   "titulo": "01 APPLE PENCIL PRO - BRANCA - MODELO A2538 - SEM TESTES - NO ESTADO - SEM GARANTIAS",
+   "categoria": "Informática",
+   "lance_atual": 550,
+   "encerramento": "2027-01-17 14:00",
+   "cidade": "Porto Alegre",
+   "uf": "RS",
+   "publico": "PF e PJ",
+   "link": "https://www.superbid.net/oferta/01-apple-pencil-pro-branca-modelo-a2538-sem-testes-no-estado-sem-garantias-5131258",
+   "valor_avaliacao": null,
+   "imagem": "https://ms.sbwebservices.net/photos/0727c5c9-843e-404c-be5e-bd7d9cdd8e4c.jpg",
+   "observacoes": [
+    "Confirme nas condições do leilão se aceita pessoa física"
+   ],
+   "detalhes": {
+    "lances": 0,
+    "leiloeiro": "NP LEILÕES",
+    "leilao": "GRANDE LEILÃO DE BENS DIVERSOS E APPLE 2"
+   },
+   "prioridade": false,
+   "destaque": false,
+   "coletor": "Superbid",
+   "primeiro_visto": "2026-12-05",
+   "historico_precos": [
+    {
+     "data": "2026-12-05",
+     "preco": 550
+    }
+   ],
+   "preco_anterior": null,
+   "variacao": null,
+   "variacao_pct": null,
+   "variacao_em": null,
+   "baixou_preco": false,
+   "subiu_preco": false
+  },
+  {
+   "fonte": "Superbid",
+   "id": "superbid-5131259",
+   "titulo": "01 APPLE PENCIL - 1ª GERAÇÃO - BRANCA - A1603 - SEM TESTES - NO ESTADO - SEM GARANTIAS",
+   "categoria": "Informática",
+   "lance_atual": 450,
+   "encerramento": "2027-01-17 14:00",
+   "cidade": "Porto Alegre",
+   "uf": "RS",
+   "publico": "PF e PJ",
+   "link": "https://www.superbid.net/oferta/01-apple-pencil-1-geracao-branca-a1603-sem-testes-no-estado-sem-garantias-5131259",
+   "valor_avaliacao": null,
+   "imagem": "https://ms.sbwebservices.net/photos/08ebd6a3-4e7f-4a3c-a4fc-38a162db7dbb.jpg",
+   "observacoes": [
+    "Confirme nas condições do leilão se aceita pessoa física"
+   ],
+   "detalhes": {
+    "lances": 0,
+    "leiloeiro": "NP LEILÕES",
+    "leilao": "GRANDE LEILÃO DE BENS DIVERSOS E APPLE 2"
+   },
+   "prioridade": false,
+   "destaque": false,
+   "coletor": "Superbid",
+   "primeiro_visto": "2026-12-05",
+   "historico_precos": [
+    {
+     "data": "2026-12-05",
+     "preco": 450
+    }
+   ],
+   "preco_anterior": null,
+   "variacao": null,
+   "variacao_pct": null,
+   "variacao_em": null,
+   "baixou_preco": false,
+   "subiu_preco": false
+  },
+  {
+   "fonte": "Superbid",
+   "id": "superbid-5131260",
+   "titulo": "01 IPAD AIR APPLE M1 - 5ª GERAÇÃO - 10,9 - 64 GB - WI-FI - ESTELAR - DESBLOQUEADO - NO ESTADO - SEM GARANTIAS",
+   "categoria": "Informática",
+   "lance_atual": 1499,
+   "encerramento": "2027-01-17 14:00",
+   "cidade": "Porto Alegre",
+   "uf": "RS",
+   "publico": "PF e PJ",
+   "link": "https://www.superbid.net/oferta/01-ipad-air-apple-m1-5-geracao-10-9-64-gb-wi-fi-estelar-desbloqueado-no-estado-s-5131260",
+   "valor_avaliacao": null,
+   "imagem": "https://ms.sbwebservices.net/photos/2b1b0b83-ed41-4580-b2ed-e6817f51ecf9.jpg",
+   "observacoes": [
+    "Confirme nas condições do leilão se aceita pessoa física"
+   ],
+   "detalhes": {
+    "lances": 0,
+    "leiloeiro": "NP LEILÕES",
+    "leilao": "GRANDE LEILÃO DE BENS DIVERSOS E APPLE 2"
+   },
+   "prioridade": false,
+   "destaque": false,
+   "coletor": "Superbid",
+   "primeiro_visto": "2026-12-05",
+   "historico_precos": [
+    {
+     "data": "2026-12-05",
+     "preco": 1499
+    }
+   ],
+   "preco_anterior": null,
+   "variacao": null,
+   "variacao_pct": null,
+   "variacao_em": null,
+   "baixou_preco": false,
+   "subiu_preco": false
+  },
+  {
+   "fonte": "Superbid",
+   "id": "superbid-5131261",
+   "titulo": "01 IPAD AIR APPLE M3 - 11 - 256 GB - WI-FI - AZUL - DESBLOQUEADO - NO ESTADO - SEM GARANTIAS",
+   "categoria": "Informática",
+   "lance_atual": 2100,
+   "encerramento": "2027-01-17 14:00",
+   "cidade": "Porto Alegre",
+   "uf": "RS",
+   "publico": "PF e PJ",
+   "link": "https://www.superbid.net/oferta/01-ipad-air-apple-m3-11-256-gb-wi-fi-azul-desbloqueado-no-estado-sem-garantias-5131261",
+   "valor_avaliacao": null,
+   "imagem": "https://ms.sbwebservices.net/photos/f3173dc7-d72a-4e0c-82a1-a9205b2acaee.jpg",
+   "observacoes": [
+    "Confirme nas condições do leilão se aceita pessoa física"
+   ],
+   "detalhes": {
+    "lances": 1,
+    "leiloeiro": "NP LEILÕES",
+    "leilao": "GRANDE LEILÃO DE BENS DIVERSOS E APPLE 2"
+   },
+   "prioridade": false,
+   "destaque": false,
+   "coletor": "Superbid",
+   "primeiro_visto": "2026-12-05",
+   "historico_precos": [
+    {
+     "data": "2026-12-05",
+     "preco": 2100
+    }
+   ],
+   "preco_anterior": null,
+   "variacao": null,
+   "variacao_pct": null,
+   "variacao_em": null,
+   "baixou_preco": false,
+   "subiu_preco": false
+  },
+  {
+   "fonte": "Superbid",
+   "id": "superbid-5131262",
+   "titulo": "01 MACBOOK PRO APPLE M3 PRO - 16 - 36 GB RAM - SSD 512 GB - DESBLOQUEADO - NO ESTADO - SEM GARANTIAS",
+   "categoria": "Informática",
+   "lance_atual": 6999,
+   "encerramento": "2027-01-17 14:00",
+   "cidade": "Porto Alegre",
+   "uf": "RS",
+   "publico": "PF e PJ",
+   "link": "https://www.superbid.net/oferta/01-macbook-pro-apple-m3-pro-16-36-gb-ram-ssd-512-gb-desbloqueado-no-estado-sem-g-5131262",
+   "valor_avaliacao": null,
+   "imagem": "https://ms.sbwebservices.net/photos/1f7ebb9c-eaff-4b04-b5c2-f45c0780b8c6.jpg",
+   "observacoes": [
+    "Confirme nas condições do leilão se aceita pessoa física"
+   ],
+   "detalhes": {
+    "lances": 0,
+    "leiloeiro": "NP LEILÕES",
+    "leilao": "GRANDE LEILÃO DE BENS DIVERSOS E APPLE 2"
+   },
+   "prioridade": false,
+   "destaque": false,
+   "coletor": "Superbid",
+   "primeiro_visto": "2026-12-05",
+   "historico_precos": [
+    {
+     "data": "2026-12-05",
+     "preco": 6999
+    }
+   ],
+   "preco_anterior": null,
+   "variacao": null,
+   "variacao_pct": null,
+   "variacao_em": null,
+   "baixou_preco": false,
+   "subiu_preco": false
+  },
+  {
+   "fonte": "Superbid",
+   "id": "superbid-5131263",
+   "titulo": "01 MACBOOK AIR APPLE M3 - 15,3 - 8 GB RAM - SSD 512 GB - APARENTEMENTE LACRADO - SEM TESTES - NO ESTADO - SEM GARANTIAS",
+   "categoria": "Informática",
+   "lance_atual": 4500,
+   "encerramento": "2027-01-17 14:00",
+   "cidade": "Porto Alegre",
+   "uf": "RS",
+   "publico": "PF e PJ",
+   "link": "https://www.superbid.net/oferta/01-macbook-air-apple-m3-15-3-8-gb-ram-ssd-512-gb-aparentemente-lacrado-sem-teste-5131263",
+   "valor_avaliacao": null,
+   "imagem": "https://ms.sbwebservices.net/photos/89d19101-e58a-4882-abdf-06fc126af942.jpg",
+   "observacoes": [
+    "Confirme nas condições do leilão se aceita pessoa física"
+   ],
+   "detalhes": {
+    "lances": 0,
+    "leiloeiro": "NP LEILÕES",
+    "leilao": "GRANDE LEILÃO DE BENS DIVERSOS E APPLE 2"
+   },
+   "prioridade": false,
+   "destaque": false,
+   "coletor": "Superbid",
+   "primeiro_visto": "2026-12-05",
+   "historico_precos": [
+    {
+     "data": "2026-12-05",
+     "preco": 4500
+    }
+   ],
+   "preco_anterior": null,
+   "variacao": null,
+   "variacao_pct": null,
+   "variacao_em": null,
+   "baixou_preco": false,
+   "subiu_preco": false
+  },
+  {
+   "fonte": "Superbid",
+   "id": "superbid-5131264",
+   "titulo": "01 APPLE WATCH SERIES 10 - 42 MM - GPS + CELLULAR - DESBLOQUEADO - NO ESTADO - SEM GARANTIAS",
+   "categoria": "Informática",
+   "lance_atual": 1200,
+   "encerramento": "2027-01-17 14:00",
+   "cidade": "Porto Alegre",
+   "uf": "RS",
+   "publico": "PF e PJ",
+   "link": "https://www.superbid.net/oferta/01-apple-watch-series-10-42-mm-gps-cellular-desbloqueado-no-estado-sem-garantias-5131264",
+   "valor_avaliacao": null,
+   "imagem": "https://ms.sbwebservices.net/photos/44fc26e1-097c-453b-9c15-265fc7462661.jpg",
+   "observacoes": [
+    "Confirme nas condições do leilão se aceita pessoa física"
+   ],
+   "detalhes": {
+    "lances": 0,
+    "leiloeiro": "NP LEILÕES",
+    "leilao": "GRANDE LEILÃO DE BENS DIVERSOS E APPLE 2"
+   },
+   "prioridade": false,
+   "destaque": false,
+   "coletor": "Superbid",
+   "primeiro_visto": "2026-12-05",
+   "historico_precos": [
+    {
+     "data": "2026-12-05",
+     "preco": 1200
+    }
+   ],
+   "preco_anterior": null,
+   "variacao": null,
+   "variacao_pct": null,
+   "variacao_em": null,
+   "baixou_preco": false,
+   "subiu_preco": false
+  },
+  {
+   "fonte": "Superbid",
+   "id": "superbid-5131265",
+   "titulo": "01 APPLE MAGIC MOUSE 2 - BRANCO - A1657 - SEM TESTES - NO ESTADO - SEM GARANTIAS",
+   "categoria": "Informática",
+   "lance_atual": 250,
+   "encerramento": "2027-01-17 14:00",
+   "cidade": "Porto Alegre",
+   "uf": "RS",
+   "publico": "PF e PJ",
+   "link": "https://www.superbid.net/oferta/01-apple-magic-mouse-2-branco-a1657-sem-testes-no-estado-sem-garantias-5131265",
+   "valor_avaliacao": null,
+   "imagem": "https://ms.sbwebservices.net/photos/0724a3e3-2480-49b1-bae8-378f1b627d1e.jpg",
+   "observacoes": [
+    "Confirme nas condições do leilão se aceita pessoa física"
+   ],
+   "detalhes": {
+    "lances": 0,
+    "leiloeiro": "NP LEILÕES",
+    "leilao": "GRANDE LEILÃO DE BENS DIVERSOS E APPLE 2"
+   },
+   "prioridade": false,
+   "destaque": false,
+   "coletor": "Superbid",
+   "primeiro_visto": "2026-12-05",
+   "historico_precos": [
+    {
+     "data": "2026-12-05",
+     "preco": 250
+    }
+   ],
+   "preco_anterior": null,
+   "variacao": null,
+   "variacao_pct": null,
+   "variacao_em": null,
+   "baixou_preco": false,
+   "subiu_preco": false
+  },
+  {
+   "fonte": "Superbid",
+   "id": "superbid-5131266",
+   "titulo": "01 APPLE AIRPODS PRO 2ª GERAÇÃO - BRANCO - NO ESTADO - SEM GARANTIAS",
+   "categoria": "Informática",
+   "lance_atual": 500,
+   "encerramento": "2027-01-17 14:00",
+   "cidade": "Porto Alegre",
+   "uf": "RS",
+   "publico": "PF e PJ",
+   "link": "https://www.superbid.net/oferta/01-apple-airpods-pro-2-geracao-branco-no-estado-sem-garantias-5131266",
+   "valor_avaliacao": null,
+   "imagem": "https://ms.sbwebservices.net/photos/965d2335-16a6-45f5-ac6f-b33f30117f26.jpg",
+   "observacoes": [
+    "Confirme nas condições do leilão se aceita pessoa física"
+   ],
+   "detalhes": {
+    "lances": 0,
+    "leiloeiro": "NP LEILÕES",
+    "leilao": "GRANDE LEILÃO DE BENS DIVERSOS E APPLE 2"
+   },
+   "prioridade": false,
+   "destaque": false,
+   "coletor": "Superbid",
+   "primeiro_visto": "2026-12-05",
+   "historico_precos": [
+    {
+     "data": "2026-12-05",
+     "preco": 500
+    }
+   ],
+   "preco_anterior": null,
+   "variacao": null,
+   "variacao_pct": null,
+   "variacao_em": null,
+   "baixou_preco": false,
+   "subiu_preco": false
+  },
+  {
+   "fonte": "Superbid",
+   "id": "superbid-5131267",
+   "titulo": "01 APPLE IPAD 10ª GERAÇÃO - 256 GB - WI-FI - DESBLOQUEADO - NO ESTADO - SEM GARANTIAS",
+   "categoria": "Informática",
+   "lance_atual": 1790,
+   "encerramento": "2027-01-17 14:00",
+   "cidade": "Porto Alegre",
+   "uf": "RS",
+   "publico": "PF e PJ",
+   "link": "https://www.superbid.net/oferta/01-apple-ipad-10-geracao-256-gb-wi-fi-desbloqueado-no-estado-sem-garantias-5131267",
+   "valor_avaliacao": null,
+   "imagem": "https://ms.sbwebservices.net/photos/e5c6b075-2fef-4e9f-8933-77e463eddba3.jpg",
+   "observacoes": [
+    "Confirme nas condições do leilão se aceita pessoa física"
+   ],
+   "detalhes": {
+    "lances": 1,
+    "leiloeiro": "NP LEILÕES",
+    "leilao": "GRANDE LEILÃO DE BENS DIVERSOS E APPLE 2"
+   },
+   "prioridade": false,
+   "destaque": false,
+   "coletor": "Superbid",
+   "primeiro_visto": "2026-12-05",
+   "historico_precos": [
+    {
+     "data": "2026-12-05",
+     "preco": 1790
+    }
+   ],
+   "preco_anterior": null,
+   "variacao": null,
+   "variacao_pct": null,
+   "variacao_em": null,
+   "baixou_preco": false,
+   "subiu_preco": false
+  },
+  {
+   "fonte": "Superbid",
+   "id": "superbid-5131268",
+   "titulo": "01 APPLE MACBOOK AIR M1 13,3 - 8 GB RAM - SSD 256 GB - DESBLOQUEADO - NO ESTADO - SEM GARANTIAS",
+   "categoria": "Informática",
+   "lance_atual": 3000,
+   "encerramento": "2027-01-17 14:00",
+   "cidade": "Porto Alegre",
+   "uf": "RS",
+   "publico": "PF e PJ",
+   "link": "https://www.superbid.net/oferta/01-apple-macbook-air-m1-13-3-8-gb-ram-ssd-256-gb-desbloqueado-no-estado-sem-gara-5131268",
+   "valor_avaliacao": null,
+   "imagem": "https://ms.sbwebservices.net/photos/a4d468ef-d736-46e4-9e2f-5e6e90d73a36.jpg",
+   "observacoes": [
+    "Confirme nas condições do leilão se aceita pessoa física"
+   ],
+   "detalhes": {
+    "lances": 0,
+    "leiloeiro": "NP LEILÕES",
+    "leilao": "GRANDE LEILÃO DE BENS DIVERSOS E APPLE 2"
+   },
+   "prioridade": false,
+   "destaque": false,
+   "coletor": "Superbid",
+   "primeiro_visto": "2026-12-05",
+   "historico_precos": [
+    {
+     "data": "2026-12-05",
+     "preco": 3000
+    }
+   ],
+   "preco_anterior": null,
+   "variacao": null,
+   "variacao_pct": null,
+   "variacao_em": null,
+   "baixou_preco": false,
+   "subiu_preco": false
+  },
+  {
+   "fonte": "Superbid",
+   "id": "superbid-5131269",
+   "titulo": "01 APPLE MACBOOK PRO 14 M4 - 16GB RAM - SSD 512GB - DESBLOQUEADO - NO ESTADO - SEM GARANTIAS",
+   "categoria": "Informática",
+   "lance_atual": 9000,
+   "encerramento": "2027-01-17 14:00",
+   "cidade": "Porto Alegre",
+   "uf": "RS",
+   "publico": "PF e PJ",
+   "link": "https://www.superbid.net/oferta/01-apple-macbook-pro-14-m4-16gb-ram-ssd-512gb-desbloqueado-no-estado-sem-garanti-5131269",
+   "valor_avaliacao": null,
+   "imagem": "https://ms.sbwebservices.net/photos/bc5b05d6-8670-46dd-91b0-3b09c8707f2c.jpg",
+   "observacoes": [
+    "Confirme nas condições do leilão se aceita pessoa física"
+   ],
+   "detalhes": {
+    "lances": 0,
+    "leiloeiro": "NP LEILÕES",
+    "leilao": "GRANDE LEILÃO DE BENS DIVERSOS E APPLE 2"
+   },
+   "prioridade": false,
+   "destaque": false,
+   "coletor": "Superbid",
+   "primeiro_visto": "2026-12-05",
+   "historico_precos": [
+    {
+     "data": "2026-12-05",
+     "preco": 9000
+    }
+   ],
+   "preco_anterior": null,
+   "variacao": null,
+   "variacao_pct": null,
+   "variacao_em": null,
+   "baixou_preco": false,
+   "subiu_preco": false
+  },
+  {
+   "fonte": "Superbid",
+   "id": "superbid-5131270",
+   "titulo": "01 APPLE AIRPODS MAX - NO ESTADO - SEM GARANTIAS",
+   "categoria": "Informática",
+   "lance_atual": 1900,
+   "encerramento": "2027-01-17 14:00",
+   "cidade": "Porto Alegre",
+   "uf": "RS",
+   "publico": "PF e PJ",
+   "link": "https://www.superbid.net/oferta/01-apple-airpods-max-no-estado-sem-garantias-5131270",
+   "valor_avaliacao": null,
+   "imagem": "https://ms.sbwebservices.net/photos/4815d4e4-8a25-4664-bb01-351ebb9e2e27.jpg",
+   "observacoes": [
+    "Confirme nas condições do leilão se aceita pessoa física"
+   ],
+   "detalhes": {
+    "lances": 0,
+    "leiloeiro": "NP LEILÕES",
+    "leilao": "GRANDE LEILÃO DE BENS DIVERSOS E APPLE 2"
+   },
+   "prioridade": false,
+   "destaque": false,
+   "coletor": "Superbid",
+   "primeiro_visto": "2026-12-05",
+   "historico_precos": [
+    {
+     "data": "2026-12-05",
+     "preco": 1900
+    }
+   ],
+   "preco_anterior": null,
+   "variacao": null,
+   "variacao_pct": null,
+   "variacao_em": null,
+   "baixou_preco": false,
+   "subiu_preco": false
+  },
+  {
+   "fonte": "Superbid",
+   "id": "superbid-5131271",
+   "titulo": "01 APPLE AIRPODS MAX - NO ESTADO - SEM GARANTIAS",
+   "categoria": "Informática",
+   "lance_atual": 1900,
+   "encerramento": "2027-01-17 14:00",
+   "cidade": "Porto Alegre",
+   "uf": "RS",
+   "publico": "PF e PJ",
+   "link": "https://www.superbid.net/oferta/01-apple-airpods-max-no-estado-sem-garantias-5131271",
+   "valor_avaliacao": null,
+   "imagem": "https://ms.sbwebservices.net/photos/3654d332-69cd-4f1f-b8d1-61e4facd5791.jpg",
+   "observacoes": [
+    "Confirme nas condições do leilão se aceita pessoa física"
+   ],
+   "detalhes": {
+    "lances": 0,
+    "leiloeiro": "NP LEILÕES",
+    "leilao": "GRANDE LEILÃO DE BENS DIVERSOS E APPLE 2"
    },
    "prioridade": false,
    "destaque": false,
