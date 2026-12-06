@@ -45,10 +45,23 @@
   },
   "João Emílio / Leilão Prime / Tudo Leilão": {
    "ok": true,
-   "lotes": 99,
-   "dados_de": "2026-12-05 11:56",
+   "lotes": 47,
+   "dados_de": "2026-12-05 21:20",
    "local": true,
-   "segundos": 313
+   "novos_pendentes": [
+    "tudoleilao-20249",
+    "tudoleilao-20250",
+    "tudoleilao-20252"
+   ],
+   "precos_pendentes": {
+    "tudoleilao-20213": 768.26,
+    "tudoleilao-20214": 358.56,
+    "tudoleilao-20220": 1529.53,
+    "tudoleilao-20221": 2343.33,
+    "tudoleilao-20222": 1113.87,
+    "tudoleilao-20227": 4900.0,
+    "tudoleilao-20232": 647.57
+   }
   },
   "Bolsa de Leilões / Hisa": {
    "ok": true,
@@ -128820,1928 +128833,6 @@
    "subiu_preco": false
   },
   {
-   "fonte": "Leilão Prime",
-   "id": "leilaoprime-4590",
-   "titulo": "Micro-ondas Midea MRA S21 20L branco porta preta",
-   "categoria": "Eletrônicos e eletrodomésticos",
-   "lance_atual": 181.65,
-   "encerramento": null,
-   "cidade": "Vargem Grande Paulista",
-   "uf": "SP",
-   "publico": "PF e PJ",
-   "link": "https://www.leilaoprime.com.br/item/4590/detalhes",
-   "valor_avaliacao": null,
-   "imagem": "https://d14pr348cflhr7.cloudfront.net/bens/0000005017/img-5017-6af25b32f2888.jpg",
-   "observacoes": [
-    "Comissão do leiloeiro: 5%"
-   ],
-   "detalhes": {},
-   "prioridade": false,
-   "destaque": true,
-   "coletor": "João Emílio / Leilão Prime / Tudo Leilão",
-   "primeiro_visto": "2026-11-26",
-   "historico_precos": [
-    {
-     "data": "2026-11-26",
-     "preco": 181.65
-    }
-   ],
-   "preco_anterior": null,
-   "variacao": null,
-   "variacao_pct": null,
-   "variacao_em": null,
-   "baixou_preco": false,
-   "subiu_preco": false
-  },
-  {
-   "fonte": "Leilão Prime",
-   "id": "leilaoprime-4591",
-   "titulo": "Micro-ondas Midea MRA S21 20L branco porta preta",
-   "categoria": "Eletrônicos e eletrodomésticos",
-   "lance_atual": 181.65,
-   "encerramento": null,
-   "cidade": "Vargem Grande Paulista",
-   "uf": "SP",
-   "publico": "PF e PJ",
-   "link": "https://www.leilaoprime.com.br/item/4591/detalhes",
-   "valor_avaliacao": null,
-   "imagem": "https://d14pr348cflhr7.cloudfront.net/bens/0000005018/img-5018-6af25b4700c43.jpg",
-   "observacoes": [
-    "Comissão do leiloeiro: 5%"
-   ],
-   "detalhes": {},
-   "prioridade": false,
-   "destaque": true,
-   "coletor": "João Emílio / Leilão Prime / Tudo Leilão",
-   "primeiro_visto": "2026-11-26",
-   "historico_precos": [
-    {
-     "data": "2026-11-26",
-     "preco": 181.65
-    }
-   ],
-   "preco_anterior": null,
-   "variacao": null,
-   "variacao_pct": null,
-   "variacao_em": null,
-   "baixou_preco": false,
-   "subiu_preco": false
-  },
-  {
-   "fonte": "Leilão Prime",
-   "id": "leilaoprime-4592",
-   "titulo": "Micro-ondas Midea MRA S21 20L branco porta preta",
-   "categoria": "Eletrônicos e eletrodomésticos",
-   "lance_atual": 181.65,
-   "encerramento": null,
-   "cidade": "Vargem Grande Paulista",
-   "uf": "SP",
-   "publico": "PF e PJ",
-   "link": "https://www.leilaoprime.com.br/item/4592/detalhes",
-   "valor_avaliacao": null,
-   "imagem": "https://d14pr348cflhr7.cloudfront.net/bens/0000005019/img-5019-6af25b5f76365.jpg",
-   "observacoes": [
-    "Comissão do leiloeiro: 5%"
-   ],
-   "detalhes": {},
-   "prioridade": false,
-   "destaque": true,
-   "coletor": "João Emílio / Leilão Prime / Tudo Leilão",
-   "primeiro_visto": "2026-11-26",
-   "historico_precos": [
-    {
-     "data": "2026-11-26",
-     "preco": 181.65
-    }
-   ],
-   "preco_anterior": null,
-   "variacao": null,
-   "variacao_pct": null,
-   "variacao_em": null,
-   "baixou_preco": false,
-   "subiu_preco": false
-  },
-  {
-   "fonte": "Leilão Prime",
-   "id": "leilaoprime-4593",
-   "titulo": "Micro-ondas Midea MRA S21 20L branco porta preta",
-   "categoria": "Eletrônicos e eletrodomésticos",
-   "lance_atual": 181.65,
-   "encerramento": null,
-   "cidade": "Vargem Grande Paulista",
-   "uf": "SP",
-   "publico": "PF e PJ",
-   "link": "https://www.leilaoprime.com.br/item/4593/detalhes",
-   "valor_avaliacao": null,
-   "imagem": "https://d14pr348cflhr7.cloudfront.net/bens/0000005020/img-5020-6af25b8d4f0a5.jpg",
-   "observacoes": [
-    "Comissão do leiloeiro: 5%"
-   ],
-   "detalhes": {},
-   "prioridade": false,
-   "destaque": true,
-   "coletor": "João Emílio / Leilão Prime / Tudo Leilão",
-   "primeiro_visto": "2026-11-26",
-   "historico_precos": [
-    {
-     "data": "2026-11-26",
-     "preco": 181.65
-    }
-   ],
-   "preco_anterior": null,
-   "variacao": null,
-   "variacao_pct": null,
-   "variacao_em": null,
-   "baixou_preco": false,
-   "subiu_preco": false
-  },
-  {
-   "fonte": "Leilão Prime",
-   "id": "leilaoprime-4594",
-   "titulo": "Lavadora alta pressão Kärcher HD585 Profi 220V NR 032872",
-   "categoria": "Eletrônicos e eletrodomésticos",
-   "lance_atual": 1229.14,
-   "encerramento": null,
-   "cidade": "Vargem Grande Paulista",
-   "uf": "SP",
-   "publico": "PF e PJ",
-   "link": "https://www.leilaoprime.com.br/item/4594/detalhes",
-   "valor_avaliacao": null,
-   "imagem": "https://d14pr348cflhr7.cloudfront.net/bens/0000005022/img-5022-6af25bd14b0d3.jpg",
-   "observacoes": [
-    "Comissão do leiloeiro: 5%"
-   ],
-   "detalhes": {},
-   "prioridade": false,
-   "destaque": true,
-   "coletor": "João Emílio / Leilão Prime / Tudo Leilão",
-   "primeiro_visto": "2026-11-26",
-   "historico_precos": [
-    {
-     "data": "2026-11-26",
-     "preco": 1229.14
-    }
-   ],
-   "preco_anterior": null,
-   "variacao": null,
-   "variacao_pct": null,
-   "variacao_em": null,
-   "baixou_preco": false,
-   "subiu_preco": false
-  },
-  {
-   "fonte": "Leilão Prime",
-   "id": "leilaoprime-4595",
-   "titulo": "Lavadora alta pressão Kärcher HD585 profissional 127V",
-   "categoria": "Eletrônicos e eletrodomésticos",
-   "lance_atual": 1189.65,
-   "encerramento": null,
-   "cidade": "Vargem Grande Paulista",
-   "uf": "SP",
-   "publico": "PF e PJ",
-   "link": "https://www.leilaoprime.com.br/item/4595/detalhes",
-   "valor_avaliacao": null,
-   "imagem": "https://d14pr348cflhr7.cloudfront.net/bens/0000005023/img-5023-6af25c0f5a306.jpg",
-   "observacoes": [
-    "Comissão do leiloeiro: 5%"
-   ],
-   "detalhes": {},
-   "prioridade": false,
-   "destaque": true,
-   "coletor": "João Emílio / Leilão Prime / Tudo Leilão",
-   "primeiro_visto": "2026-11-26",
-   "historico_precos": [
-    {
-     "data": "2026-11-26",
-     "preco": 1189.65
-    }
-   ],
-   "preco_anterior": null,
-   "variacao": null,
-   "variacao_pct": null,
-   "variacao_em": null,
-   "baixou_preco": false,
-   "subiu_preco": false
-  },
-  {
-   "fonte": "Leilão Prime",
-   "id": "leilaoprime-4597",
-   "titulo": "Caixa de som Bluetooth JBL Boombox 4 azul",
-   "categoria": "Eletrônicos e eletrodomésticos",
-   "lance_atual": 1340.28,
-   "encerramento": null,
-   "cidade": "Vargem Grande Paulista",
-   "uf": "SP",
-   "publico": "PF e PJ",
-   "link": "https://www.leilaoprime.com.br/item/4597/detalhes",
-   "valor_avaliacao": null,
-   "imagem": "https://d14pr348cflhr7.cloudfront.net/bens/0000005026/img-5026-6af25c576e5ab.jpg",
-   "observacoes": [
-    "Comissão do leiloeiro: 5%"
-   ],
-   "detalhes": {},
-   "prioridade": false,
-   "destaque": true,
-   "coletor": "João Emílio / Leilão Prime / Tudo Leilão",
-   "primeiro_visto": "2026-11-26",
-   "historico_precos": [
-    {
-     "data": "2026-11-26",
-     "preco": 740.28
-    },
-    {
-     "data": "2026-12-01",
-     "preco": 830.28
-    },
-    {
-     "data": "2026-12-01",
-     "preco": 1070.28
-    },
-    {
-     "data": "2026-12-02",
-     "preco": 1160.28
-    },
-    {
-     "data": "2026-12-03",
-     "preco": 1220.28
-    },
-    {
-     "data": "2026-12-05",
-     "preco": 1340.28
-    }
-   ],
-   "preco_anterior": 1220.28,
-   "variacao": 120.0,
-   "variacao_pct": 9.8,
-   "variacao_em": "2026-12-05",
-   "variacao_total_pct": 81.1,
-   "baixou_preco": false,
-   "subiu_preco": true
-  },
-  {
-   "fonte": "Leilão Prime",
-   "id": "leilaoprime-4598",
-   "titulo": "Lavadora alta pressão Kärcher K3.98 1500W 127V",
-   "categoria": "Eletrônicos e eletrodomésticos",
-   "lance_atual": 497.0,
-   "encerramento": null,
-   "cidade": "Vargem Grande Paulista",
-   "uf": "SP",
-   "publico": "PF e PJ",
-   "link": "https://www.leilaoprime.com.br/item/4598/detalhes",
-   "valor_avaliacao": null,
-   "imagem": "https://d14pr348cflhr7.cloudfront.net/bens/0000005028/img-5028-6af25c8145670.jpg",
-   "observacoes": [
-    "Comissão do leiloeiro: 5%"
-   ],
-   "detalhes": {},
-   "prioridade": false,
-   "destaque": true,
-   "coletor": "João Emílio / Leilão Prime / Tudo Leilão",
-   "primeiro_visto": "2026-11-26",
-   "historico_precos": [
-    {
-     "data": "2026-11-26",
-     "preco": 497.0
-    }
-   ],
-   "preco_anterior": null,
-   "variacao": null,
-   "variacao_pct": null,
-   "variacao_em": null,
-   "baixou_preco": false,
-   "subiu_preco": false
-  },
-  {
-   "fonte": "Leilão Prime",
-   "id": "leilaoprime-4602",
-   "titulo": "Scanner Canon LiDE 300 USB + Nobreak TS Shara UPS Mini 600VA bivolt 6 tomadas + Kit 3 fans PCYes Sangue Frio 3 ARGB White Ghost 120mm",
-   "categoria": "Eletrônicos e eletrodomésticos",
-   "lance_atual": 347.52,
-   "encerramento": null,
-   "cidade": "Vargem Grande Paulista",
-   "uf": "SP",
-   "publico": "PF e PJ",
-   "link": "https://www.leilaoprime.com.br/item/4602/detalhes",
-   "valor_avaliacao": null,
-   "imagem": "https://d14pr348cflhr7.cloudfront.net/bens/0000005034/img-5034-6af25d3dc3e6f.jpg",
-   "observacoes": [
-    "Comissão do leiloeiro: 5%"
-   ],
-   "detalhes": {},
-   "prioridade": false,
-   "destaque": true,
-   "coletor": "João Emílio / Leilão Prime / Tudo Leilão",
-   "primeiro_visto": "2026-11-26",
-   "historico_precos": [
-    {
-     "data": "2026-11-26",
-     "preco": 347.52
-    }
-   ],
-   "preco_anterior": null,
-   "variacao": null,
-   "variacao_pct": null,
-   "variacao_em": null,
-   "baixou_preco": false,
-   "subiu_preco": false
-  },
-  {
-   "fonte": "Leilão Prime",
-   "id": "leilaoprime-4604",
-   "titulo": "Smart TV TCL 65 polegadas QLED 4K P7K Google TV",
-   "categoria": "Eletrônicos e eletrodomésticos",
-   "lance_atual": 1115.73,
-   "encerramento": null,
-   "cidade": "Vargem Grande Paulista",
-   "uf": "SP",
-   "publico": "PF e PJ",
-   "link": "https://www.leilaoprime.com.br/item/4604/detalhes",
-   "valor_avaliacao": null,
-   "imagem": "https://d14pr348cflhr7.cloudfront.net/bens/0000005037/img-5037-6af25dab6db41.jpg",
-   "observacoes": [
-    "Comissão do leiloeiro: 5%"
-   ],
-   "detalhes": {},
-   "prioridade": false,
-   "destaque": true,
-   "coletor": "João Emílio / Leilão Prime / Tudo Leilão",
-   "primeiro_visto": "2026-11-26",
-   "historico_precos": [
-    {
-     "data": "2026-11-26",
-     "preco": 1025.73
-    },
-    {
-     "data": "2026-12-02",
-     "preco": 1085.73
-    },
-    {
-     "data": "2026-12-05",
-     "preco": 1115.73
-    }
-   ],
-   "preco_anterior": 1085.73,
-   "variacao": 30.0,
-   "variacao_pct": 2.8,
-   "variacao_em": "2026-12-05",
-   "variacao_total_pct": 8.8,
-   "baixou_preco": false,
-   "subiu_preco": true
-  },
-  {
-   "fonte": "Leilão Prime",
-   "id": "leilaoprime-4605",
-   "titulo": "Smart TV TCL 65 polegadas QLED 4K P7K Google TV",
-   "categoria": "Eletrônicos e eletrodomésticos",
-   "lance_atual": 1622.66,
-   "encerramento": null,
-   "cidade": "Vargem Grande Paulista",
-   "uf": "SP",
-   "publico": "PF e PJ",
-   "link": "https://www.leilaoprime.com.br/item/4605/detalhes",
-   "valor_avaliacao": null,
-   "imagem": "https://d14pr348cflhr7.cloudfront.net/bens/0000005038/img-5038-6af4a8ddd6d1f.jpg",
-   "observacoes": [
-    "Comissão do leiloeiro: 5%"
-   ],
-   "detalhes": {},
-   "prioridade": false,
-   "destaque": true,
-   "coletor": "João Emílio / Leilão Prime / Tudo Leilão",
-   "primeiro_visto": "2026-11-26",
-   "historico_precos": [
-    {
-     "data": "2026-11-26",
-     "preco": 1562.66
-    },
-    {
-     "data": "2026-11-26",
-     "preco": 1592.66
-    },
-    {
-     "data": "2026-12-05",
-     "preco": 1622.66
-    }
-   ],
-   "preco_anterior": 1592.66,
-   "variacao": 30.0,
-   "variacao_pct": 1.9,
-   "variacao_em": "2026-12-05",
-   "variacao_total_pct": 3.8,
-   "baixou_preco": false,
-   "subiu_preco": true
-  },
-  {
-   "fonte": "Leilão Prime",
-   "id": "leilaoprime-4606",
-   "titulo": "Smart TV TCL 65 polegadas QLED 4K P7K Google TV",
-   "categoria": "Eletrônicos e eletrodomésticos",
-   "lance_atual": 1562.66,
-   "encerramento": null,
-   "cidade": "Vargem Grande Paulista",
-   "uf": "SP",
-   "publico": "PF e PJ",
-   "link": "https://www.leilaoprime.com.br/item/4606/detalhes",
-   "valor_avaliacao": null,
-   "imagem": "https://d14pr348cflhr7.cloudfront.net/bens/0000005039/img-5039-6af4a8f46bfdd.jpg",
-   "observacoes": [
-    "Comissão do leiloeiro: 5%"
-   ],
-   "detalhes": {},
-   "prioridade": false,
-   "destaque": true,
-   "coletor": "João Emílio / Leilão Prime / Tudo Leilão",
-   "primeiro_visto": "2026-11-26",
-   "historico_precos": [
-    {
-     "data": "2026-11-26",
-     "preco": 1562.66
-    }
-   ],
-   "preco_anterior": null,
-   "variacao": null,
-   "variacao_pct": null,
-   "variacao_em": null,
-   "baixou_preco": false,
-   "subiu_preco": false
-  },
-  {
-   "fonte": "Leilão Prime",
-   "id": "leilaoprime-4607",
-   "titulo": "Smart TV TCL 65 polegadas QLED 4K P7K Google TV",
-   "categoria": "Eletrônicos e eletrodomésticos",
-   "lance_atual": 1562.66,
-   "encerramento": null,
-   "cidade": "Vargem Grande Paulista",
-   "uf": "SP",
-   "publico": "PF e PJ",
-   "link": "https://www.leilaoprime.com.br/item/4607/detalhes",
-   "valor_avaliacao": null,
-   "imagem": "https://d14pr348cflhr7.cloudfront.net/bens/0000005040/img-5040-6af879f381730.jpg",
-   "observacoes": [
-    "Comissão do leiloeiro: 5%"
-   ],
-   "detalhes": {},
-   "prioridade": false,
-   "destaque": true,
-   "coletor": "João Emílio / Leilão Prime / Tudo Leilão",
-   "primeiro_visto": "2026-11-26",
-   "historico_precos": [
-    {
-     "data": "2026-11-26",
-     "preco": 1562.66
-    }
-   ],
-   "preco_anterior": null,
-   "variacao": null,
-   "variacao_pct": null,
-   "variacao_em": null,
-   "baixou_preco": false,
-   "subiu_preco": false
-  },
-  {
-   "fonte": "Leilão Prime",
-   "id": "leilaoprime-4608",
-   "titulo": "Smart TV TCL 65 polegadas QLED 4K P7K Google TV",
-   "categoria": "Eletrônicos e eletrodomésticos",
-   "lance_atual": 1562.66,
-   "encerramento": null,
-   "cidade": "Vargem Grande Paulista",
-   "uf": "SP",
-   "publico": "PF e PJ",
-   "link": "https://www.leilaoprime.com.br/item/4608/detalhes",
-   "valor_avaliacao": null,
-   "imagem": "https://d14pr348cflhr7.cloudfront.net/bens/0000005041/img-5041-6af87a06e57dd.jpg",
-   "observacoes": [
-    "Comissão do leiloeiro: 5%"
-   ],
-   "detalhes": {},
-   "prioridade": false,
-   "destaque": true,
-   "coletor": "João Emílio / Leilão Prime / Tudo Leilão",
-   "primeiro_visto": "2026-11-26",
-   "historico_precos": [
-    {
-     "data": "2026-11-26",
-     "preco": 1562.66
-    }
-   ],
-   "preco_anterior": null,
-   "variacao": null,
-   "variacao_pct": null,
-   "variacao_em": null,
-   "baixou_preco": false,
-   "subiu_preco": false
-  },
-  {
-   "fonte": "Leilão Prime",
-   "id": "leilaoprime-4609",
-   "titulo": "Smart TV TCL 65 polegadas QLED 4K P7K Google TV",
-   "categoria": "Eletrônicos e eletrodomésticos",
-   "lance_atual": 1562.66,
-   "encerramento": null,
-   "cidade": "Vargem Grande Paulista",
-   "uf": "SP",
-   "publico": "PF e PJ",
-   "link": "https://www.leilaoprime.com.br/item/4609/detalhes",
-   "valor_avaliacao": null,
-   "imagem": "https://d14pr348cflhr7.cloudfront.net/bens/0000005042/img-5042-6af87a1b4d774.jpg",
-   "observacoes": [
-    "Comissão do leiloeiro: 5%"
-   ],
-   "detalhes": {},
-   "prioridade": false,
-   "destaque": true,
-   "coletor": "João Emílio / Leilão Prime / Tudo Leilão",
-   "primeiro_visto": "2026-11-26",
-   "historico_precos": [
-    {
-     "data": "2026-11-26",
-     "preco": 1562.66
-    }
-   ],
-   "preco_anterior": null,
-   "variacao": null,
-   "variacao_pct": null,
-   "variacao_em": null,
-   "baixou_preco": false,
-   "subiu_preco": false
-  },
-  {
-   "fonte": "Leilão Prime",
-   "id": "leilaoprime-4610",
-   "titulo": "Smart TV TCL 65 polegadas QLED 4K P7K Google TV",
-   "categoria": "Eletrônicos e eletrodomésticos",
-   "lance_atual": 1562.66,
-   "encerramento": null,
-   "cidade": "Vargem Grande Paulista",
-   "uf": "SP",
-   "publico": "PF e PJ",
-   "link": "https://www.leilaoprime.com.br/item/4610/detalhes",
-   "valor_avaliacao": null,
-   "imagem": "https://d14pr348cflhr7.cloudfront.net/bens/0000005043/img-5043-6af87a2f0ff2a.jpg",
-   "observacoes": [
-    "Comissão do leiloeiro: 5%"
-   ],
-   "detalhes": {},
-   "prioridade": false,
-   "destaque": true,
-   "coletor": "João Emílio / Leilão Prime / Tudo Leilão",
-   "primeiro_visto": "2026-11-26",
-   "historico_precos": [
-    {
-     "data": "2026-11-26",
-     "preco": 1562.66
-    }
-   ],
-   "preco_anterior": null,
-   "variacao": null,
-   "variacao_pct": null,
-   "variacao_em": null,
-   "baixou_preco": false,
-   "subiu_preco": false
-  },
-  {
-   "fonte": "Leilão Prime",
-   "id": "leilaoprime-4612",
-   "titulo": "CAFETEIRA ELÉTRICA DIGITAL MALLORY EASY COFFEE 900W MODELO B92000701 CAIXA DE SOM BLUETOOTH HOOPSON 100W MODELO RBM-018 CAIXA DE SOM BLUETOOTH HOOPSON 100W MODELO RBM-019 CALCULADORA FUNCIONAL MODELO OS-837X CALCULADORA FUNCIONAL MODELO OS-837X CENTR",
-   "categoria": "Eletrônicos e eletrodomésticos",
-   "lance_atual": 3200.0,
-   "encerramento": null,
-   "cidade": "Vargem Grande Paulista",
-   "uf": "SP",
-   "publico": "PF e PJ",
-   "link": "https://www.leilaoprime.com.br/item/4612/detalhes",
-   "valor_avaliacao": null,
-   "imagem": "https://d14pr348cflhr7.cloudfront.net/bens/0000005005/img-5005-6b04d1e8919c9.jpeg",
-   "observacoes": [
-    "Comissão do leiloeiro: 5%"
-   ],
-   "detalhes": {},
-   "prioridade": false,
-   "destaque": true,
-   "coletor": "João Emílio / Leilão Prime / Tudo Leilão",
-   "primeiro_visto": "2026-11-26",
-   "historico_precos": [
-    {
-     "data": "2026-11-26",
-     "preco": 3200.0
-    }
-   ],
-   "preco_anterior": null,
-   "variacao": null,
-   "variacao_pct": null,
-   "variacao_em": null,
-   "baixou_preco": false,
-   "subiu_preco": false
-  },
-  {
-   "fonte": "Leilão Prime",
-   "id": "leilaoprime-4613",
-   "titulo": "FOGÃO DE CHÃO BRASLAR 5 BOCAS CARINA BLACK MODELO 10020080 CLIMATIZADOR PHILCO 4 EM 1 MODELO PCL05A REFIL ESCOVA DENTAL ELÉTRICA VITALLYS MODELO VRB-1 CAFETEIRA TRADICIONAL MARCHESONI 10L 1300W MODELO CF 2.102 PURIFICADOR DE ÁGUA GELADA BASIC ACQUABI",
-   "categoria": "Eletrônicos e eletrodomésticos",
-   "lance_atual": 3000.0,
-   "encerramento": null,
-   "cidade": "Vargem Grande Paulista",
-   "uf": "SP",
-   "publico": "PF e PJ",
-   "link": "https://www.leilaoprime.com.br/item/4613/detalhes",
-   "valor_avaliacao": null,
-   "imagem": "https://d14pr348cflhr7.cloudfront.net/bens/0000005007/img-5007-6b04d27d76f2c.jpeg",
-   "observacoes": [
-    "Comissão do leiloeiro: 5%"
-   ],
-   "detalhes": {},
-   "prioridade": false,
-   "destaque": true,
-   "coletor": "João Emílio / Leilão Prime / Tudo Leilão",
-   "primeiro_visto": "2026-11-26",
-   "historico_precos": [
-    {
-     "data": "2026-11-26",
-     "preco": 3000.0
-    }
-   ],
-   "preco_anterior": null,
-   "variacao": null,
-   "variacao_pct": null,
-   "variacao_em": null,
-   "baixou_preco": false,
-   "subiu_preco": false
-  },
-  {
-   "fonte": "Leilão Prime",
-   "id": "leilaoprime-4614",
-   "titulo": "FORNO ELÉTRICO DE EMBUTIR MIDEA 80L 2750W MODELO TSD80P2 FORNO ELÉTRICO DE BANCADA SUGGAR 50L 1800W MODELO FE5012PT PLUVIÔMETRO MULTITEC FORNO ELÉTRICO DE BANCADA LAYR JOY BRANCO COOKTOP DE INDUÇÃO 2 EM 1 COM COIFA INTEGRADA ELECTROLUX EXPERT MODELO ",
-   "categoria": "Eletrônicos e eletrodomésticos",
-   "lance_atual": 4900.0,
-   "encerramento": null,
-   "cidade": "Vargem Grande Paulista",
-   "uf": "SP",
-   "publico": "PF e PJ",
-   "link": "https://www.leilaoprime.com.br/item/4614/detalhes",
-   "valor_avaliacao": null,
-   "imagem": "https://d14pr348cflhr7.cloudfront.net/bens/0000005044/img-5044-6af25c7c73d87.jpeg",
-   "observacoes": [
-    "Comissão do leiloeiro: 5%"
-   ],
-   "detalhes": {},
-   "prioridade": false,
-   "destaque": true,
-   "coletor": "João Emílio / Leilão Prime / Tudo Leilão",
-   "primeiro_visto": "2026-11-26",
-   "historico_precos": [
-    {
-     "data": "2026-11-26",
-     "preco": 4900.0
-    }
-   ],
-   "preco_anterior": null,
-   "variacao": null,
-   "variacao_pct": null,
-   "variacao_em": null,
-   "baixou_preco": false,
-   "subiu_preco": false
-  },
-  {
-   "fonte": "Leilão Prime",
-   "id": "leilaoprime-4643",
-   "titulo": "Frigobar Philco",
-   "categoria": "Eletrônicos e eletrodomésticos",
-   "lance_atual": 840.0,
-   "encerramento": "2026-12-15 14:00",
-   "cidade": "São Caetano do Sul",
-   "uf": "SP",
-   "publico": "PF e PJ",
-   "link": "https://www.leilaoprime.com.br/item/4643/detalhes",
-   "valor_avaliacao": null,
-   "imagem": "https://d14pr348cflhr7.cloudfront.net/bens/0000004443/img-4443-6ac925de88a24.jpg",
-   "observacoes": [
-    "Comissão do leiloeiro: 5%"
-   ],
-   "detalhes": {},
-   "prioridade": false,
-   "destaque": true,
-   "coletor": "João Emílio / Leilão Prime / Tudo Leilão",
-   "primeiro_visto": "2026-12-02",
-   "historico_precos": [
-    {
-     "data": "2026-12-02",
-     "preco": 840.0
-    }
-   ],
-   "preco_anterior": null,
-   "variacao": null,
-   "variacao_pct": null,
-   "variacao_em": null,
-   "baixou_preco": false,
-   "subiu_preco": false
-  },
-  {
-   "fonte": "Leilão Prime",
-   "id": "leilaoprime-4644",
-   "titulo": "Fogão 4 bocas Neo coock",
-   "categoria": "Eletrônicos e eletrodomésticos",
-   "lance_atual": 266.0,
-   "encerramento": "2026-12-15 14:00",
-   "cidade": "São Caetano do Sul",
-   "uf": "SP",
-   "publico": "PF e PJ",
-   "link": "https://www.leilaoprime.com.br/item/4644/detalhes",
-   "valor_avaliacao": null,
-   "imagem": "https://d14pr348cflhr7.cloudfront.net/bens/0000004444/img-4444-6ac925f03d82d.jpg",
-   "observacoes": [
-    "Comissão do leiloeiro: 5%"
-   ],
-   "detalhes": {},
-   "prioridade": false,
-   "destaque": true,
-   "coletor": "João Emílio / Leilão Prime / Tudo Leilão",
-   "primeiro_visto": "2026-12-02",
-   "historico_precos": [
-    {
-     "data": "2026-12-02",
-     "preco": 266.0
-    }
-   ],
-   "preco_anterior": null,
-   "variacao": null,
-   "variacao_pct": null,
-   "variacao_em": null,
-   "baixou_preco": false,
-   "subiu_preco": false
-  },
-  {
-   "fonte": "Leilão Prime",
-   "id": "leilaoprime-4645",
-   "titulo": "Fogão 4 bocas Esmaltec",
-   "categoria": "Eletrônicos e eletrodomésticos",
-   "lance_atual": 196.0,
-   "encerramento": "2026-12-15 14:00",
-   "cidade": "São Caetano do Sul",
-   "uf": "SP",
-   "publico": "PF e PJ",
-   "link": "https://www.leilaoprime.com.br/item/4645/detalhes",
-   "valor_avaliacao": null,
-   "imagem": "https://d14pr348cflhr7.cloudfront.net/bens/0000004445/img-4445-6ac9260a42bf8.jpg",
-   "observacoes": [
-    "Comissão do leiloeiro: 5%"
-   ],
-   "detalhes": {},
-   "prioridade": false,
-   "destaque": true,
-   "coletor": "João Emílio / Leilão Prime / Tudo Leilão",
-   "primeiro_visto": "2026-12-02",
-   "historico_precos": [
-    {
-     "data": "2026-12-02",
-     "preco": 196.0
-    }
-   ],
-   "preco_anterior": null,
-   "variacao": null,
-   "variacao_pct": null,
-   "variacao_em": null,
-   "baixou_preco": false,
-   "subiu_preco": false
-  },
-  {
-   "fonte": "Leilão Prime",
-   "id": "leilaoprime-4647",
-   "titulo": "Fogão 4 bocas Esmaltec",
-   "categoria": "Eletrônicos e eletrodomésticos",
-   "lance_atual": 140.0,
-   "encerramento": "2026-12-15 14:00",
-   "cidade": "São Caetano do Sul",
-   "uf": "SP",
-   "publico": "PF e PJ",
-   "link": "https://www.leilaoprime.com.br/item/4647/detalhes",
-   "valor_avaliacao": null,
-   "imagem": "https://d14pr348cflhr7.cloudfront.net/bens/0000004447/img-4447-6ac9262fd5f8e.jpg",
-   "observacoes": [
-    "Comissão do leiloeiro: 5%"
-   ],
-   "detalhes": {},
-   "prioridade": false,
-   "destaque": true,
-   "coletor": "João Emílio / Leilão Prime / Tudo Leilão",
-   "primeiro_visto": "2026-12-02",
-   "historico_precos": [
-    {
-     "data": "2026-12-02",
-     "preco": 140.0
-    }
-   ],
-   "preco_anterior": null,
-   "variacao": null,
-   "variacao_pct": null,
-   "variacao_em": null,
-   "baixou_preco": false,
-   "subiu_preco": false
-  },
-  {
-   "fonte": "Leilão Prime",
-   "id": "leilaoprime-4648",
-   "titulo": "Fogão 4 bocas Mueller",
-   "categoria": "Eletrônicos e eletrodomésticos",
-   "lance_atual": 230.0,
-   "encerramento": "2026-12-15 14:00",
-   "cidade": "São Caetano do Sul",
-   "uf": "SP",
-   "publico": "PF e PJ",
-   "link": "https://www.leilaoprime.com.br/item/4648/detalhes",
-   "valor_avaliacao": null,
-   "imagem": "https://d14pr348cflhr7.cloudfront.net/bens/0000004448/img-4448-6ac9268544c2b.jpg",
-   "observacoes": [
-    "Comissão do leiloeiro: 5%"
-   ],
-   "detalhes": {},
-   "prioridade": false,
-   "destaque": true,
-   "coletor": "João Emílio / Leilão Prime / Tudo Leilão",
-   "primeiro_visto": "2026-12-02",
-   "historico_precos": [
-    {
-     "data": "2026-12-02",
-     "preco": 230.0
-    }
-   ],
-   "preco_anterior": null,
-   "variacao": null,
-   "variacao_pct": null,
-   "variacao_em": null,
-   "baixou_preco": false,
-   "subiu_preco": false
-  },
-  {
-   "fonte": "Leilão Prime",
-   "id": "leilaoprime-4649",
-   "titulo": "Coifa Fisher de ilha em inox 90cm",
-   "categoria": "Eletrônicos e eletrodomésticos",
-   "lance_atual": 900.0,
-   "encerramento": "2026-12-15 14:00",
-   "cidade": "São Caetano do Sul",
-   "uf": "SP",
-   "publico": "PF e PJ",
-   "link": "https://www.leilaoprime.com.br/item/4649/detalhes",
-   "valor_avaliacao": null,
-   "imagem": "https://d14pr348cflhr7.cloudfront.net/bens/0000004449/img-4449-6ac9269ad4b47.jpg",
-   "observacoes": [
-    "Comissão do leiloeiro: 5%"
-   ],
-   "detalhes": {},
-   "prioridade": false,
-   "destaque": true,
-   "coletor": "João Emílio / Leilão Prime / Tudo Leilão",
-   "primeiro_visto": "2026-12-02",
-   "historico_precos": [
-    {
-     "data": "2026-12-02",
-     "preco": 900.0
-    }
-   ],
-   "preco_anterior": null,
-   "variacao": null,
-   "variacao_pct": null,
-   "variacao_em": null,
-   "baixou_preco": false,
-   "subiu_preco": false
-  },
-  {
-   "fonte": "Tudo Leilão",
-   "id": "tudoleilao-20175",
-   "titulo": "LOTE. 42 1 PALETE LACRADO — Eletrônicos, Eletros e Diversos de Plataforma Digital Líder de Mercado ( Premium ). Itens provenientes de logística reversa. Produtos não testados. Leia o edital para mais informações.",
-   "categoria": "Eletrônicos e eletrodomésticos",
-   "lance_atual": 4800.0,
-   "encerramento": "2026-12-05 11:00",
-   "cidade": "Cotia",
-   "uf": "SP",
-   "publico": "PF e PJ",
-   "link": "https://www.tudoleilao.com.br/item/20175/detalhes",
-   "valor_avaliacao": null,
-   "imagem": "https://d2hmn75ryniytp.cloudfront.net/bens/0000016998/img-16998-6b04bc28d784e.jpeg",
-   "observacoes": [
-    "Comissão do leiloeiro: 5%"
-   ],
-   "detalhes": {},
-   "prioridade": false,
-   "destaque": true,
-   "coletor": "João Emílio / Leilão Prime / Tudo Leilão",
-   "primeiro_visto": "2026-12-01",
-   "historico_precos": [
-    {
-     "data": "2026-12-01",
-     "preco": 4800.0
-    }
-   ],
-   "preco_anterior": null,
-   "variacao": null,
-   "variacao_pct": null,
-   "variacao_em": null,
-   "baixou_preco": false,
-   "subiu_preco": false
-  },
-  {
-   "fonte": "Tudo Leilão",
-   "id": "tudoleilao-20176",
-   "titulo": "LOTE. 45 1 PALETE LACRADO — Eletrônicos, Eletros e Diversos de Plataforma Digital Líder de Mercado ( Premium ). Itens provenientes de logística reversa. Produtos não testados. Leia o edital para mais informações.",
-   "categoria": "Eletrônicos e eletrodomésticos",
-   "lance_atual": 5000.0,
-   "encerramento": "2026-12-05 11:00",
-   "cidade": "Cotia",
-   "uf": "SP",
-   "publico": "PF e PJ",
-   "link": "https://www.tudoleilao.com.br/item/20176/detalhes",
-   "valor_avaliacao": null,
-   "imagem": "https://d2hmn75ryniytp.cloudfront.net/bens/0000017001/img-17001-6b04bc5d278bc.jpeg",
-   "observacoes": [
-    "Comissão do leiloeiro: 5%"
-   ],
-   "detalhes": {},
-   "prioridade": false,
-   "destaque": true,
-   "coletor": "João Emílio / Leilão Prime / Tudo Leilão",
-   "primeiro_visto": "2026-12-01",
-   "historico_precos": [
-    {
-     "data": "2026-12-01",
-     "preco": 4800.0
-    },
-    {
-     "data": "2026-12-05",
-     "preco": 5000.0
-    }
-   ],
-   "preco_anterior": 4800.0,
-   "variacao": 200.0,
-   "variacao_pct": 4.2,
-   "variacao_em": "2026-12-05",
-   "variacao_total_pct": 4.2,
-   "baixou_preco": false,
-   "subiu_preco": true
-  },
-  {
-   "fonte": "Tudo Leilão",
-   "id": "tudoleilao-20177",
-   "titulo": "LOTE. 46 1 PALETE LACRADO — Eletrônicos, Eletros e Diversos de Plataforma Digital Líder de Mercado ( Premium ). Itens provenientes de logística reversa. Produtos não testados. Leia o edital para mais informações.",
-   "categoria": "Eletrônicos e eletrodomésticos",
-   "lance_atual": 4800.0,
-   "encerramento": "2026-12-05 11:00",
-   "cidade": "Cotia",
-   "uf": "SP",
-   "publico": "PF e PJ",
-   "link": "https://www.tudoleilao.com.br/item/20177/detalhes",
-   "valor_avaliacao": null,
-   "imagem": "https://d2hmn75ryniytp.cloudfront.net/bens/0000017002/img-17002-6b04bc790d253.jpeg",
-   "observacoes": [
-    "Comissão do leiloeiro: 5%"
-   ],
-   "detalhes": {},
-   "prioridade": false,
-   "destaque": true,
-   "coletor": "João Emílio / Leilão Prime / Tudo Leilão",
-   "primeiro_visto": "2026-12-01",
-   "historico_precos": [
-    {
-     "data": "2026-12-01",
-     "preco": 4800.0
-    }
-   ],
-   "preco_anterior": null,
-   "variacao": null,
-   "variacao_pct": null,
-   "variacao_em": null,
-   "baixou_preco": false,
-   "subiu_preco": false
-  },
-  {
-   "fonte": "Tudo Leilão",
-   "id": "tudoleilao-20178",
-   "titulo": "LOTE. 47 1 PALETE LACRADO — Eletrônicos, Eletros e Diversos de Plataforma Digital Líder de Mercado ( Premium ). Itens provenientes de logística reversa. Produtos não testados. Leia o edital para mais informações.",
-   "categoria": "Eletrônicos e eletrodomésticos",
-   "lance_atual": 5000.0,
-   "encerramento": "2026-12-05 11:00",
-   "cidade": "Cotia",
-   "uf": "SP",
-   "publico": "PF e PJ",
-   "link": "https://www.tudoleilao.com.br/item/20178/detalhes",
-   "valor_avaliacao": null,
-   "imagem": "https://d2hmn75ryniytp.cloudfront.net/bens/0000017003/img-17003-6b04bc92e2bb6.jpeg",
-   "observacoes": [
-    "Comissão do leiloeiro: 5%"
-   ],
-   "detalhes": {},
-   "prioridade": false,
-   "destaque": true,
-   "coletor": "João Emílio / Leilão Prime / Tudo Leilão",
-   "primeiro_visto": "2026-12-01",
-   "historico_precos": [
-    {
-     "data": "2026-12-01",
-     "preco": 4800.0
-    },
-    {
-     "data": "2026-12-05",
-     "preco": 5000.0
-    }
-   ],
-   "preco_anterior": 4800.0,
-   "variacao": 200.0,
-   "variacao_pct": 4.2,
-   "variacao_em": "2026-12-05",
-   "variacao_total_pct": 4.2,
-   "baixou_preco": false,
-   "subiu_preco": true
-  },
-  {
-   "fonte": "Tudo Leilão",
-   "id": "tudoleilao-20179",
-   "titulo": "LOTE. 48 1 PALETE LACRADO — Eletrônicos, Eletros e Diversos de Plataforma Digital Líder de Mercado ( Premium ). Itens provenientes de logística reversa. Produtos não testados. Leia o edital para mais informações.",
-   "categoria": "Eletrônicos e eletrodomésticos",
-   "lance_atual": 4800.0,
-   "encerramento": "2026-12-05 11:00",
-   "cidade": "Cotia",
-   "uf": "SP",
-   "publico": "PF e PJ",
-   "link": "https://www.tudoleilao.com.br/item/20179/detalhes",
-   "valor_avaliacao": null,
-   "imagem": "https://d2hmn75ryniytp.cloudfront.net/bens/0000017004/img-17004-6b04bcb0aa321.jpeg",
-   "observacoes": [
-    "Comissão do leiloeiro: 5%"
-   ],
-   "detalhes": {},
-   "prioridade": false,
-   "destaque": true,
-   "coletor": "João Emílio / Leilão Prime / Tudo Leilão",
-   "primeiro_visto": "2026-12-01",
-   "historico_precos": [
-    {
-     "data": "2026-12-01",
-     "preco": 4800.0
-    }
-   ],
-   "preco_anterior": null,
-   "variacao": null,
-   "variacao_pct": null,
-   "variacao_em": null,
-   "baixou_preco": false,
-   "subiu_preco": false
-  },
-  {
-   "fonte": "Tudo Leilão",
-   "id": "tudoleilao-20180",
-   "titulo": "LOTE. 49 1 PALETE LACRADO — Eletrônicos, Eletros e Diversos de Plataforma Digital Líder de Mercado ( Premium ). Itens provenientes de logística reversa. Produtos não testados. Leia o edital para mais informações.",
-   "categoria": "Eletrônicos e eletrodomésticos",
-   "lance_atual": 4800.0,
-   "encerramento": "2026-12-05 11:00",
-   "cidade": "Cotia",
-   "uf": "SP",
-   "publico": "PF e PJ",
-   "link": "https://www.tudoleilao.com.br/item/20180/detalhes",
-   "valor_avaliacao": null,
-   "imagem": "https://d2hmn75ryniytp.cloudfront.net/bens/0000017005/img-17005-6b04bcc044e3f.jpeg",
-   "observacoes": [
-    "Comissão do leiloeiro: 5%"
-   ],
-   "detalhes": {},
-   "prioridade": false,
-   "destaque": true,
-   "coletor": "João Emílio / Leilão Prime / Tudo Leilão",
-   "primeiro_visto": "2026-12-01",
-   "historico_precos": [
-    {
-     "data": "2026-12-01",
-     "preco": 4800.0
-    }
-   ],
-   "preco_anterior": null,
-   "variacao": null,
-   "variacao_pct": null,
-   "variacao_em": null,
-   "baixou_preco": false,
-   "subiu_preco": false
-  },
-  {
-   "fonte": "Tudo Leilão",
-   "id": "tudoleilao-20181",
-   "titulo": "LOTE. 51 1 PALETE LACRADO — Eletrônicos, Eletros e Diversos de Plataforma Digital Líder de Mercado ( Premium ). Itens Itens provenientes de logística reversa. Produtos não testados. Leia o edital para mais informações.",
-   "categoria": "Eletrônicos e eletrodomésticos",
-   "lance_atual": 4800.0,
-   "encerramento": null,
-   "cidade": "",
-   "uf": "",
-   "publico": "PF e PJ",
-   "link": "https://www.tudoleilao.com.br/item/20181/detalhes",
-   "valor_avaliacao": null,
-   "imagem": "https://d2hmn75ryniytp.cloudfront.net/bens/0000017007/img-17007-6b04bd01983aa.jpeg",
-   "observacoes": [],
-   "detalhes": {},
-   "prioridade": false,
-   "destaque": false,
-   "coletor": "João Emílio / Leilão Prime / Tudo Leilão",
-   "primeiro_visto": "2026-12-01",
-   "historico_precos": [
-    {
-     "data": "2026-12-01",
-     "preco": 4800.0
-    }
-   ],
-   "preco_anterior": null,
-   "variacao": null,
-   "variacao_pct": null,
-   "variacao_em": null,
-   "baixou_preco": false,
-   "subiu_preco": false
-  },
-  {
-   "fonte": "Tudo Leilão",
-   "id": "tudoleilao-20182",
-   "titulo": "LOTE. 53 1 PALETE LACRADO — Eletrônicos, Eletros e Diversos de Plataforma Digital Líder de Mercado ( Premium ). Itens provenientes de logística reversa. Produtos não testados. Leia o edital para mais informações.",
-   "categoria": "Eletrônicos e eletrodomésticos",
-   "lance_atual": 4800.0,
-   "encerramento": "2026-12-05 11:00",
-   "cidade": "Cotia",
-   "uf": "SP",
-   "publico": "PF e PJ",
-   "link": "https://www.tudoleilao.com.br/item/20182/detalhes",
-   "valor_avaliacao": null,
-   "imagem": "https://d2hmn75ryniytp.cloudfront.net/bens/0000017009/img-17009-6b04bd24316be.jpeg",
-   "observacoes": [
-    "Comissão do leiloeiro: 5%"
-   ],
-   "detalhes": {},
-   "prioridade": false,
-   "destaque": true,
-   "coletor": "João Emílio / Leilão Prime / Tudo Leilão",
-   "primeiro_visto": "2026-12-01",
-   "historico_precos": [
-    {
-     "data": "2026-12-01",
-     "preco": 4800.0
-    }
-   ],
-   "preco_anterior": null,
-   "variacao": null,
-   "variacao_pct": null,
-   "variacao_em": null,
-   "baixou_preco": false,
-   "subiu_preco": false
-  },
-  {
-   "fonte": "Tudo Leilão",
-   "id": "tudoleilao-20183",
-   "titulo": "LOTE. 54 1 PALETE LACRADO — Eletrônicos, Eletros e Diversos de Plataforma Digital Líder de Mercado ( Premium ). Itens provenientes de logística reversa. Produtos não testados. Leia o edital para mais informações.",
-   "categoria": "Eletrônicos e eletrodomésticos",
-   "lance_atual": 4800.0,
-   "encerramento": "2026-12-05 11:00",
-   "cidade": "Cotia",
-   "uf": "SP",
-   "publico": "PF e PJ",
-   "link": "https://www.tudoleilao.com.br/item/20183/detalhes",
-   "valor_avaliacao": null,
-   "imagem": "https://d2hmn75ryniytp.cloudfront.net/bens/0000017010/img-17010-6b04bd35aec4e.jpeg",
-   "observacoes": [
-    "Comissão do leiloeiro: 5%"
-   ],
-   "detalhes": {},
-   "prioridade": false,
-   "destaque": true,
-   "coletor": "João Emílio / Leilão Prime / Tudo Leilão",
-   "primeiro_visto": "2026-12-01",
-   "historico_precos": [
-    {
-     "data": "2026-12-01",
-     "preco": 4800.0
-    }
-   ],
-   "preco_anterior": null,
-   "variacao": null,
-   "variacao_pct": null,
-   "variacao_em": null,
-   "baixou_preco": false,
-   "subiu_preco": false
-  },
-  {
-   "fonte": "Tudo Leilão",
-   "id": "tudoleilao-20184",
-   "titulo": "LOTE. 56 1 PALETE LACRADO — Eletrônicos, Eletros e Diversos de Plataforma Digital Líder de Mercado ( Premium ). Itens provenientes de logística reversa. Produtos não testados. Leia o edital para mais informações.",
-   "categoria": "Eletrônicos e eletrodomésticos",
-   "lance_atual": 4800.0,
-   "encerramento": "2026-12-05 11:00",
-   "cidade": "Cotia",
-   "uf": "SP",
-   "publico": "PF e PJ",
-   "link": "https://www.tudoleilao.com.br/item/20184/detalhes",
-   "valor_avaliacao": null,
-   "imagem": "https://d2hmn75ryniytp.cloudfront.net/bens/0000017012/img-17012-6b04bd68e5e35.jpeg",
-   "observacoes": [
-    "Comissão do leiloeiro: 5%"
-   ],
-   "detalhes": {},
-   "prioridade": false,
-   "destaque": true,
-   "coletor": "João Emílio / Leilão Prime / Tudo Leilão",
-   "primeiro_visto": "2026-12-01",
-   "historico_precos": [
-    {
-     "data": "2026-12-01",
-     "preco": 4800.0
-    }
-   ],
-   "preco_anterior": null,
-   "variacao": null,
-   "variacao_pct": null,
-   "variacao_em": null,
-   "baixou_preco": false,
-   "subiu_preco": false
-  },
-  {
-   "fonte": "Tudo Leilão",
-   "id": "tudoleilao-20185",
-   "titulo": "LOTE. 58 1 PALETE LACRADO — Eletrônicos, Eletros e Diversos de Plataforma Digital Líder de Mercado ( Premium ). Itens provenientes de logística reversa. Produtos não testados. Leia o edital para mais informações.",
-   "categoria": "Eletrônicos e eletrodomésticos",
-   "lance_atual": 4900.0,
-   "encerramento": "2026-12-05 11:00",
-   "cidade": "Cotia",
-   "uf": "SP",
-   "publico": "PF e PJ",
-   "link": "https://www.tudoleilao.com.br/item/20185/detalhes",
-   "valor_avaliacao": null,
-   "imagem": "https://d2hmn75ryniytp.cloudfront.net/bens/0000017014/img-17014-6b04bda66a910.jpeg",
-   "observacoes": [
-    "Comissão do leiloeiro: 5%"
-   ],
-   "detalhes": {},
-   "prioridade": false,
-   "destaque": true,
-   "coletor": "João Emílio / Leilão Prime / Tudo Leilão",
-   "primeiro_visto": "2026-12-01",
-   "historico_precos": [
-    {
-     "data": "2026-12-01",
-     "preco": 4800.0
-    },
-    {
-     "data": "2026-12-03",
-     "preco": 4900.0
-    }
-   ],
-   "preco_anterior": 4800.0,
-   "variacao": 100.0,
-   "variacao_pct": 2.1,
-   "variacao_em": "2026-12-03",
-   "variacao_total_pct": 2.1,
-   "baixou_preco": false,
-   "subiu_preco": true
-  },
-  {
-   "fonte": "Tudo Leilão",
-   "id": "tudoleilao-20186",
-   "titulo": "LOTE. 59 1 PALETE LACRADO — Eletrônicos, Eletros e Diversos de Plataforma Digital Líder de Mercado ( Premium ). Itens provenientes de logística reversa. Produtos não testados. Leia o edital para mais informações.",
-   "categoria": "Eletrônicos e eletrodomésticos",
-   "lance_atual": 4800.0,
-   "encerramento": "2026-12-05 11:00",
-   "cidade": "Cotia",
-   "uf": "SP",
-   "publico": "PF e PJ",
-   "link": "https://www.tudoleilao.com.br/item/20186/detalhes",
-   "valor_avaliacao": null,
-   "imagem": "https://d2hmn75ryniytp.cloudfront.net/bens/0000017015/img-17015-6b04bdb958e60.jpeg",
-   "observacoes": [
-    "Comissão do leiloeiro: 5%"
-   ],
-   "detalhes": {},
-   "prioridade": false,
-   "destaque": true,
-   "coletor": "João Emílio / Leilão Prime / Tudo Leilão",
-   "primeiro_visto": "2026-12-01",
-   "historico_precos": [
-    {
-     "data": "2026-12-01",
-     "preco": 4800.0
-    }
-   ],
-   "preco_anterior": null,
-   "variacao": null,
-   "variacao_pct": null,
-   "variacao_em": null,
-   "baixou_preco": false,
-   "subiu_preco": false
-  },
-  {
-   "fonte": "Tudo Leilão",
-   "id": "tudoleilao-20187",
-   "titulo": "LOTE. 60 1 PALETE LACRADO — Eletrônicos, Eletros e Diversos de Plataforma Digital Líder de Mercado ( Premium ). Itens provenientes de logística reversa. Produtos não testados. Leia o edital para mais informações.",
-   "categoria": "Eletrônicos e eletrodomésticos",
-   "lance_atual": 4800.0,
-   "encerramento": "2026-12-05 11:00",
-   "cidade": "Cotia",
-   "uf": "SP",
-   "publico": "PF e PJ",
-   "link": "https://www.tudoleilao.com.br/item/20187/detalhes",
-   "valor_avaliacao": null,
-   "imagem": "https://d2hmn75ryniytp.cloudfront.net/bens/0000017016/img-17016-6b04be1d19a0b.jpeg",
-   "observacoes": [
-    "Comissão do leiloeiro: 5%"
-   ],
-   "detalhes": {},
-   "prioridade": false,
-   "destaque": true,
-   "coletor": "João Emílio / Leilão Prime / Tudo Leilão",
-   "primeiro_visto": "2026-12-01",
-   "historico_precos": [
-    {
-     "data": "2026-12-01",
-     "preco": 4800.0
-    }
-   ],
-   "preco_anterior": null,
-   "variacao": null,
-   "variacao_pct": null,
-   "variacao_em": null,
-   "baixou_preco": false,
-   "subiu_preco": false
-  },
-  {
-   "fonte": "Tudo Leilão",
-   "id": "tudoleilao-20188",
-   "titulo": "LOTE. 63 1 PALETE LACRADO — Eletrônicos, Eletros e Diversos de Plataforma Digital Líder de Mercado ( Premium ). Itens provenientes de logística reversa. Produtos não testados. Leia o edital para mais informações.",
-   "categoria": "Eletrônicos e eletrodomésticos",
-   "lance_atual": 4800.0,
-   "encerramento": "2026-12-05 11:00",
-   "cidade": "Cotia",
-   "uf": "SP",
-   "publico": "PF e PJ",
-   "link": "https://www.tudoleilao.com.br/item/20188/detalhes",
-   "valor_avaliacao": null,
-   "imagem": "https://d2hmn75ryniytp.cloudfront.net/bens/0000017019/img-17019-6b04be56c93e0.jpeg",
-   "observacoes": [
-    "Comissão do leiloeiro: 5%"
-   ],
-   "detalhes": {},
-   "prioridade": false,
-   "destaque": true,
-   "coletor": "João Emílio / Leilão Prime / Tudo Leilão",
-   "primeiro_visto": "2026-12-01",
-   "historico_precos": [
-    {
-     "data": "2026-12-01",
-     "preco": 4800.0
-    }
-   ],
-   "preco_anterior": null,
-   "variacao": null,
-   "variacao_pct": null,
-   "variacao_em": null,
-   "baixou_preco": false,
-   "subiu_preco": false
-  },
-  {
-   "fonte": "Tudo Leilão",
-   "id": "tudoleilao-20189",
-   "titulo": "LOTE. 65 1 PALETE LACRADO — Eletrônicos, Eletros e Diversos de Plataforma Digital Líder de Mercado ( Premium ). Itens provenientes de logística reversa. Produtos não testados. Leia o edital para mais informações.",
-   "categoria": "Eletrônicos e eletrodomésticos",
-   "lance_atual": 4800.0,
-   "encerramento": "2026-12-05 11:00",
-   "cidade": "Cotia",
-   "uf": "SP",
-   "publico": "PF e PJ",
-   "link": "https://www.tudoleilao.com.br/item/20189/detalhes",
-   "valor_avaliacao": null,
-   "imagem": "https://d2hmn75ryniytp.cloudfront.net/bens/0000017021/img-17021-6b04bea896c74.jpeg",
-   "observacoes": [
-    "Comissão do leiloeiro: 5%"
-   ],
-   "detalhes": {},
-   "prioridade": false,
-   "destaque": true,
-   "coletor": "João Emílio / Leilão Prime / Tudo Leilão",
-   "primeiro_visto": "2026-12-01",
-   "historico_precos": [
-    {
-     "data": "2026-12-01",
-     "preco": 4800.0
-    }
-   ],
-   "preco_anterior": null,
-   "variacao": null,
-   "variacao_pct": null,
-   "variacao_em": null,
-   "baixou_preco": false,
-   "subiu_preco": false
-  },
-  {
-   "fonte": "Tudo Leilão",
-   "id": "tudoleilao-20190",
-   "titulo": "LOTE. 66 1 PALETE LACRADO — Eletrônicos, Eletros e Diversos de Plataforma Digital Líder de Mercado ( Premium ). Itens provenientes de logística reversa. Produtos não testados. Leia o edital para mais informações.",
-   "categoria": "Eletrônicos e eletrodomésticos",
-   "lance_atual": 4800.0,
-   "encerramento": "2026-12-05 11:00",
-   "cidade": "Cotia",
-   "uf": "SP",
-   "publico": "PF e PJ",
-   "link": "https://www.tudoleilao.com.br/item/20190/detalhes",
-   "valor_avaliacao": null,
-   "imagem": "https://d2hmn75ryniytp.cloudfront.net/bens/0000017022/img-17022-6b04beeceb6ad.jpeg",
-   "observacoes": [
-    "Comissão do leiloeiro: 5%"
-   ],
-   "detalhes": {},
-   "prioridade": false,
-   "destaque": true,
-   "coletor": "João Emílio / Leilão Prime / Tudo Leilão",
-   "primeiro_visto": "2026-12-01",
-   "historico_precos": [
-    {
-     "data": "2026-12-01",
-     "preco": 4800.0
-    }
-   ],
-   "preco_anterior": null,
-   "variacao": null,
-   "variacao_pct": null,
-   "variacao_em": null,
-   "baixou_preco": false,
-   "subiu_preco": false
-  },
-  {
-   "fonte": "Tudo Leilão",
-   "id": "tudoleilao-20191",
-   "titulo": "LOTE. 67 1 PALETE LACRADO — Eletrônicos, Eletros e Diversos de Plataforma Digital Líder de Mercado ( Premium ). Itens provenientes de logística reversa. Produtos não testados. Leia o edital para mais informações.",
-   "categoria": "Eletrônicos e eletrodomésticos",
-   "lance_atual": 4800.0,
-   "encerramento": "2026-12-05 11:00",
-   "cidade": "Cotia",
-   "uf": "SP",
-   "publico": "PF e PJ",
-   "link": "https://www.tudoleilao.com.br/item/20191/detalhes",
-   "valor_avaliacao": null,
-   "imagem": "https://d2hmn75ryniytp.cloudfront.net/bens/0000017023/img-17023-6b04bf00a7d9e.jpeg",
-   "observacoes": [
-    "Comissão do leiloeiro: 5%"
-   ],
-   "detalhes": {},
-   "prioridade": false,
-   "destaque": true,
-   "coletor": "João Emílio / Leilão Prime / Tudo Leilão",
-   "primeiro_visto": "2026-12-01",
-   "historico_precos": [
-    {
-     "data": "2026-12-01",
-     "preco": 4800.0
-    }
-   ],
-   "preco_anterior": null,
-   "variacao": null,
-   "variacao_pct": null,
-   "variacao_em": null,
-   "baixou_preco": false,
-   "subiu_preco": false
-  },
-  {
-   "fonte": "Tudo Leilão",
-   "id": "tudoleilao-20254",
-   "titulo": "LOTE. 68 1 PALETE LACRADO — Eletrônicos, Eletros e Diversos de Plataforma Digital Líder de Mercado ( Premium ). Itens provenientes de logística reversa. Produtos não testados. Leia o edital para mais informações.",
-   "categoria": "Eletrônicos e eletrodomésticos",
-   "lance_atual": 4900.0,
-   "encerramento": "2026-12-05 11:00",
-   "cidade": "Cotia",
-   "uf": "SP",
-   "publico": "PF e PJ",
-   "link": "https://www.tudoleilao.com.br/item/20254/detalhes",
-   "valor_avaliacao": null,
-   "imagem": "https://d2hmn75ryniytp.cloudfront.net/bens/0000017524/img-17524-6b13134d5454a.jpeg",
-   "observacoes": [
-    "Comissão do leiloeiro: 5%"
-   ],
-   "detalhes": {},
-   "prioridade": false,
-   "destaque": true,
-   "coletor": "João Emílio / Leilão Prime / Tudo Leilão",
-   "primeiro_visto": "2026-12-05",
-   "historico_precos": [
-    {
-     "data": "2026-12-05",
-     "preco": 4900.0
-    }
-   ],
-   "preco_anterior": null,
-   "variacao": null,
-   "variacao_pct": null,
-   "variacao_em": null,
-   "baixou_preco": false,
-   "subiu_preco": false
-  },
-  {
-   "fonte": "Tudo Leilão",
-   "id": "tudoleilao-20192",
-   "titulo": "LOTE. 69 1 PALETE LACRADO — Eletrônicos, Eletros e Diversos de Plataforma Digital Líder de Mercado ( Premium ). Itens provenientes de logística reversa. Produtos não testados. Leia o edital para mais informações.",
-   "categoria": "Eletrônicos e eletrodomésticos",
-   "lance_atual": 4800.0,
-   "encerramento": "2026-12-05 11:00",
-   "cidade": "Cotia",
-   "uf": "SP",
-   "publico": "PF e PJ",
-   "link": "https://www.tudoleilao.com.br/item/20192/detalhes",
-   "valor_avaliacao": null,
-   "imagem": "https://d2hmn75ryniytp.cloudfront.net/bens/0000017025/img-17025-6b04bf2f519f4.jpeg",
-   "observacoes": [
-    "Comissão do leiloeiro: 5%"
-   ],
-   "detalhes": {},
-   "prioridade": false,
-   "destaque": true,
-   "coletor": "João Emílio / Leilão Prime / Tudo Leilão",
-   "primeiro_visto": "2026-12-01",
-   "historico_precos": [
-    {
-     "data": "2026-12-01",
-     "preco": 4800.0
-    }
-   ],
-   "preco_anterior": null,
-   "variacao": null,
-   "variacao_pct": null,
-   "variacao_em": null,
-   "baixou_preco": false,
-   "subiu_preco": false
-  },
-  {
-   "fonte": "Tudo Leilão",
-   "id": "tudoleilao-20104",
-   "titulo": "LOTE 13. 1 - Lavadora De Alta Pressão Kärcher K5 2100 Psi 380l/h 1900w Motor Indução Com Jato Turbo Rotativo E Lança Leque Preto 220v 60 Hz 1 - Aparelho De Jantar 20 Peças Roma Branco 1 - Assento Booster Burigotto Protege Para Carro, Preto, De 15 A 3",
-   "categoria": "Eletrônicos e eletrodomésticos",
-   "lance_atual": 3300.0,
-   "encerramento": "2026-12-05 15:00",
-   "cidade": "Cotia",
-   "uf": "SP",
-   "publico": "PF e PJ",
-   "link": "https://www.tudoleilao.com.br/item/20104/detalhes",
-   "valor_avaliacao": null,
-   "imagem": "https://d2hmn75ryniytp.cloudfront.net/bens/0000016696/img-16696-6af4d679afa37.jpeg",
-   "observacoes": [
-    "Comissão do leiloeiro: 5%"
-   ],
-   "detalhes": {},
-   "prioridade": false,
-   "destaque": true,
-   "coletor": "João Emílio / Leilão Prime / Tudo Leilão",
-   "primeiro_visto": "2026-12-01",
-   "historico_precos": [
-    {
-     "data": "2026-12-01",
-     "preco": 3300.0
-    }
-   ],
-   "preco_anterior": null,
-   "variacao": null,
-   "variacao_pct": null,
-   "variacao_em": null,
-   "baixou_preco": false,
-   "subiu_preco": false
-  },
-  {
-   "fonte": "Tudo Leilão",
-   "id": "tudoleilao-20106",
-   "titulo": "LOTE 15. 1 - Pressurizador Lorenzetti Pl20 Pl 20 Mca 350w Água 127v 1 - Lavadora De Alta Pressão Wap Wl 1820 Com Stop Total, Jato Leque E Concentrado Cinza 220v 220v 1 - Lavadora De Alta Pressão Kärcher K5 2100 Psi 380l/h 1900w Motor Indução Com Jato",
-   "categoria": "Eletrônicos e eletrodomésticos",
-   "lance_atual": 3300.0,
-   "encerramento": "2026-12-05 15:00",
-   "cidade": "Cotia",
-   "uf": "SP",
-   "publico": "PF e PJ",
-   "link": "https://www.tudoleilao.com.br/item/20106/detalhes",
-   "valor_avaliacao": null,
-   "imagem": "https://d2hmn75ryniytp.cloudfront.net/bens/0000016698/img-16698-6af4d852886e9.jpeg",
-   "observacoes": [
-    "Comissão do leiloeiro: 5%"
-   ],
-   "detalhes": {},
-   "prioridade": false,
-   "destaque": true,
-   "coletor": "João Emílio / Leilão Prime / Tudo Leilão",
-   "primeiro_visto": "2026-12-01",
-   "historico_precos": [
-    {
-     "data": "2026-12-01",
-     "preco": 3300.0
-    }
-   ],
-   "preco_anterior": null,
-   "variacao": null,
-   "variacao_pct": null,
-   "variacao_em": null,
-   "baixou_preco": false,
-   "subiu_preco": false
-  },
-  {
-   "fonte": "Tudo Leilão",
-   "id": "tudoleilao-20108",
-   "titulo": "LOTE 25. 1 - Maxi Baby Bauhaus Cadeira Infantil Cinza 0-36kg 5 Posições 1 - Bicicleta De Equilibrio Rosa Com Som Sem Pedal 18824 - Buba 1 - Aparelho De Jantar 20 Peças Roma Branco 1 - Câmera Inteligente Im7+3mp De Resolução Intelbras Branco 1 - Secad",
-   "categoria": "Eletrônicos e eletrodomésticos",
-   "lance_atual": 3000.0,
-   "encerramento": "2026-12-05 15:00",
-   "cidade": "Cotia",
-   "uf": "SP",
-   "publico": "PF e PJ",
-   "link": "https://www.tudoleilao.com.br/item/20108/detalhes",
-   "valor_avaliacao": null,
-   "imagem": "https://d2hmn75ryniytp.cloudfront.net/bens/0000016933/img-16933-6aff788ae992b.jpeg",
-   "observacoes": [
-    "Comissão do leiloeiro: 5%"
-   ],
-   "detalhes": {},
-   "prioridade": false,
-   "destaque": true,
-   "coletor": "João Emílio / Leilão Prime / Tudo Leilão",
-   "primeiro_visto": "2026-12-01",
-   "historico_precos": [
-    {
-     "data": "2026-12-01",
-     "preco": 3000.0
-    }
-   ],
-   "preco_anterior": null,
-   "variacao": null,
-   "variacao_pct": null,
-   "variacao_em": null,
-   "baixou_preco": false,
-   "subiu_preco": false
-  },
-  {
-   "fonte": "Tudo Leilão",
-   "id": "tudoleilao-20109",
-   "titulo": "LOTE 26. 1 - Chuveiro Lorenzetti Acqua Duo Ultra Preto Cromado 5500w 127v 5.5 Kw 1 - Parafusadeira E Furadeira De Impacto Wap K21 Id03 Sem Fio Com Maleta Organizadora Bivolt Preto/amarelo 127/220v 50/60 Hz 1 - Mercusys Mc510 Câmera De Segurança Wi-fi",
-   "categoria": "Eletrônicos e eletrodomésticos",
-   "lance_atual": 2300.0,
-   "encerramento": "2026-12-05 15:00",
-   "cidade": "Cotia",
-   "uf": "SP",
-   "publico": "PF e PJ",
-   "link": "https://www.tudoleilao.com.br/item/20109/detalhes",
-   "valor_avaliacao": null,
-   "imagem": "https://d2hmn75ryniytp.cloudfront.net/bens/0000016934/img-16934-6aff7a7c4fc70.jpeg",
-   "observacoes": [
-    "Comissão do leiloeiro: 5%"
-   ],
-   "detalhes": {},
-   "prioridade": false,
-   "destaque": true,
-   "coletor": "João Emílio / Leilão Prime / Tudo Leilão",
-   "primeiro_visto": "2026-12-01",
-   "historico_precos": [
-    {
-     "data": "2026-12-01",
-     "preco": 2300.0
-    }
-   ],
-   "preco_anterior": null,
-   "variacao": null,
-   "variacao_pct": null,
-   "variacao_em": null,
-   "baixou_preco": false,
-   "subiu_preco": false
-  },
-  {
-   "fonte": "Tudo Leilão",
-   "id": "tudoleilao-20110",
-   "titulo": "LOTE 27. 1 - Desobstruidora De Alta Pressão Profissional Wap Wl 4500 Ultra 1500w 1650psi 420l/h Motor Indução 127v Cinza 60hz 1 - Câmera Inteligente Intelbras Im5sc Con Wi-fi Full Hd Color Branca Branco 1 - Mercusys Mc510 Câmera De Segurança Wi-fi Ex",
-   "categoria": "Eletrônicos e eletrodomésticos",
-   "lance_atual": 2800.0,
-   "encerramento": "2026-12-05 15:00",
-   "cidade": "Cotia",
-   "uf": "SP",
-   "publico": "PF e PJ",
-   "link": "https://www.tudoleilao.com.br/item/20110/detalhes",
-   "valor_avaliacao": null,
-   "imagem": "https://d2hmn75ryniytp.cloudfront.net/bens/0000016935/img-16935-6aff7b1231d22.jpeg",
-   "observacoes": [
-    "Comissão do leiloeiro: 5%"
-   ],
-   "detalhes": {},
-   "prioridade": false,
-   "destaque": true,
-   "coletor": "João Emílio / Leilão Prime / Tudo Leilão",
-   "primeiro_visto": "2026-12-01",
-   "historico_precos": [
-    {
-     "data": "2026-12-01",
-     "preco": 2800.0
-    }
-   ],
-   "preco_anterior": null,
-   "variacao": null,
-   "variacao_pct": null,
-   "variacao_em": null,
-   "baixou_preco": false,
-   "subiu_preco": false
-  },
-  {
-   "fonte": "Tudo Leilão",
-   "id": "tudoleilao-20111",
-   "titulo": "LOTE 32. 1 - Lavadora E Desobstruidora De Alta Pressão Wap Wl 4200 Ultra 5 Pistões 2200w 1305psi 510l/h Com Jato Regulável E Motor De Indução 220v Cinza 60 Hz 1 - Lavadora De Alta Pressão Desobstruidora Wap Ousada Wl 2600 Ultra 1500w De Potência 1750",
-   "categoria": "Eletrônicos e eletrodomésticos",
-   "lance_atual": 2100.0,
-   "encerramento": "2026-12-05 15:00",
-   "cidade": "Cotia",
-   "uf": "SP",
-   "publico": "PF e PJ",
-   "link": "https://www.tudoleilao.com.br/item/20111/detalhes",
-   "valor_avaliacao": null,
-   "imagem": "https://d2hmn75ryniytp.cloudfront.net/bens/0000016964/img-16964-6b0046bdede59.jpeg",
-   "observacoes": [
-    "Comissão do leiloeiro: 5%"
-   ],
-   "detalhes": {},
-   "prioridade": false,
-   "destaque": true,
-   "coletor": "João Emílio / Leilão Prime / Tudo Leilão",
-   "primeiro_visto": "2026-12-01",
-   "historico_precos": [
-    {
-     "data": "2026-12-01",
-     "preco": 2100.0
-    }
-   ],
-   "preco_anterior": null,
-   "variacao": null,
-   "variacao_pct": null,
-   "variacao_em": null,
-   "baixou_preco": false,
-   "subiu_preco": false
-  },
-  {
-   "fonte": "Tudo Leilão",
-   "id": "tudoleilao-20113",
-   "titulo": "LOTE 34. 1 - Aparador De Grama Elétrico Bipartido Apb1000t Com Diâmetro De Corte De 280 Mm 1000 W Tramontina 220v Laranja-escuro 1 - Chuveiro Loren Shower Eletronico Ducha Lorenzetti Cor Branco Potência 5500 W Voltagem 127 127v 5.5 Kw 1 - Aparelho De",
-   "categoria": "Eletrônicos e eletrodomésticos",
-   "lance_atual": 1800.0,
-   "encerramento": "2026-12-05 15:00",
-   "cidade": "Cotia",
-   "uf": "SP",
-   "publico": "PF e PJ",
-   "link": "https://www.tudoleilao.com.br/item/20113/detalhes",
-   "valor_avaliacao": null,
-   "imagem": "https://d2hmn75ryniytp.cloudfront.net/bens/0000016966/img-16966-6b0033e5d2599.jpeg",
-   "observacoes": [
-    "Comissão do leiloeiro: 5%"
-   ],
-   "detalhes": {},
-   "prioridade": false,
-   "destaque": true,
-   "coletor": "João Emílio / Leilão Prime / Tudo Leilão",
-   "primeiro_visto": "2026-12-01",
-   "historico_precos": [
-    {
-     "data": "2026-12-01",
-     "preco": 1800.0
-    }
-   ],
-   "preco_anterior": null,
-   "variacao": null,
-   "variacao_pct": null,
-   "variacao_em": null,
-   "baixou_preco": false,
-   "subiu_preco": false
-  },
-  {
-   "fonte": "Tudo Leilão",
-   "id": "tudoleilao-20114",
-   "titulo": "LOTE 35. 1 - Jogo De Panelas De Cerâmica Clear 5 Peças Pomodoro Ceraflame Vermelho 1 - Desobstruidora De Alta Pressão Wap Atacama Smart Ultra Com Potência De 1400w 1500psi Amarelo/preto 127v 1 - Chuveiro Loren Shower Eletronico Ducha Lorenzetti Cor B",
-   "categoria": "Eletrônicos e eletrodomésticos",
-   "lance_atual": 2400.0,
-   "encerramento": "2026-12-05 15:00",
-   "cidade": "Cotia",
-   "uf": "SP",
-   "publico": "PF e PJ",
-   "link": "https://www.tudoleilao.com.br/item/20114/detalhes",
-   "valor_avaliacao": null,
-   "imagem": "https://d2hmn75ryniytp.cloudfront.net/bens/0000016967/img-16967-6b003655a8b47.jpeg",
-   "observacoes": [
-    "Comissão do leiloeiro: 5%"
-   ],
-   "detalhes": {},
-   "prioridade": false,
-   "destaque": true,
-   "coletor": "João Emílio / Leilão Prime / Tudo Leilão",
-   "primeiro_visto": "2026-12-01",
-   "historico_precos": [
-    {
-     "data": "2026-12-01",
-     "preco": 2400.0
-    }
-   ],
-   "preco_anterior": null,
-   "variacao": null,
-   "variacao_pct": null,
-   "variacao_em": null,
-   "baixou_preco": false,
-   "subiu_preco": false
-  },
-  {
-   "fonte": "Tudo Leilão",
-   "id": "tudoleilao-20115",
-   "titulo": "LOTE 37. 1 - Lavadora De Alta Pressão Profissional 5100 Turbo Wap Cinza Cor Cinza/amarelo Frequência 60 Hz 127v 1 - Jogo De 6 Xícaras Grandes 200 Ml Com Pires Unni Brisa Oxford Marrom / Off White Liso 1 - Furadeira Philco Force 3000 Rpm Mandril 13mm ",
-   "categoria": "Eletrônicos e eletrodomésticos",
-   "lance_atual": 2500.0,
-   "encerramento": "2026-12-05 15:00",
-   "cidade": "Cotia",
-   "uf": "SP",
-   "publico": "PF e PJ",
-   "link": "https://www.tudoleilao.com.br/item/20115/detalhes",
-   "valor_avaliacao": null,
-   "imagem": "https://d2hmn75ryniytp.cloudfront.net/bens/0000016969/img-16969-6b0041f242c54.jpeg",
-   "observacoes": [
-    "Comissão do leiloeiro: 5%"
-   ],
-   "detalhes": {},
-   "prioridade": false,
-   "destaque": true,
-   "coletor": "João Emílio / Leilão Prime / Tudo Leilão",
-   "primeiro_visto": "2026-12-01",
-   "historico_precos": [
-    {
-     "data": "2026-12-01",
-     "preco": 2500.0
-    }
-   ],
-   "preco_anterior": null,
-   "variacao": null,
-   "variacao_pct": null,
-   "variacao_em": null,
-   "baixou_preco": false,
-   "subiu_preco": false
-  },
-  {
-   "fonte": "Tudo Leilão",
-   "id": "tudoleilao-20116",
-   "titulo": "LOTE 38. 1 - Aparelho Monitor Medidor Pressão Arterial Omron Hem-7142 Monitor Digital Branco 1 - Copo Stanley Quencher Frost 887ml Branco Liso 1 - Chuveiro Loren Shower Eletronico Ducha Lorenzetti Cor Branco Potência 5500 W Voltagem 127 127v 5.5 Kw 1",
-   "categoria": "Eletrônicos e eletrodomésticos",
-   "lance_atual": 2300.0,
-   "encerramento": "2026-12-05 15:00",
-   "cidade": "Cotia",
-   "uf": "SP",
-   "publico": "PF e PJ",
-   "link": "https://www.tudoleilao.com.br/item/20116/detalhes",
-   "valor_avaliacao": null,
-   "imagem": "https://d2hmn75ryniytp.cloudfront.net/bens/0000016970/img-16970-6b0042b3e7b9a.jpeg",
-   "observacoes": [
-    "Comissão do leiloeiro: 5%"
-   ],
-   "detalhes": {},
-   "prioridade": false,
-   "destaque": true,
-   "coletor": "João Emílio / Leilão Prime / Tudo Leilão",
-   "primeiro_visto": "2026-12-01",
-   "historico_precos": [
-    {
-     "data": "2026-12-01",
-     "preco": 2300.0
-    }
-   ],
-   "preco_anterior": null,
-   "variacao": null,
-   "variacao_pct": null,
-   "variacao_em": null,
-   "baixou_preco": false,
-   "subiu_preco": false
-  },
-  {
-   "fonte": "Tudo Leilão",
-   "id": "tudoleilao-20117",
-   "titulo": "LOTE 39. 1 - Conjunto C/ 6 Ramequim Médio Orgânico Litchi Ø9x3cm 70ml Porto Brasil 1 - Jogo De Jantar E Chá 20 Peças Biona Donna Cerâmica Amarelo Florido Multicolor 1 - Kit Duplo Mamadeiras Pétala 125ml E 260ml - Scd838/26 Avent 1 - Lavadora De Alta ",
-   "categoria": "Eletrônicos e eletrodomésticos",
-   "lance_atual": 3900.0,
-   "encerramento": "2026-12-05 15:00",
-   "cidade": "Cotia",
-   "uf": "SP",
-   "publico": "PF e PJ",
-   "link": "https://www.tudoleilao.com.br/item/20117/detalhes",
-   "valor_avaliacao": null,
-   "imagem": "https://d2hmn75ryniytp.cloudfront.net/bens/0000016971/img-16971-6b0044a6cfff2.jpeg",
-   "observacoes": [
-    "Comissão do leiloeiro: 5%"
-   ],
-   "detalhes": {},
-   "prioridade": false,
-   "destaque": true,
-   "coletor": "João Emílio / Leilão Prime / Tudo Leilão",
-   "primeiro_visto": "2026-12-01",
-   "historico_precos": [
-    {
-     "data": "2026-12-01",
-     "preco": 3900.0
-    }
-   ],
-   "preco_anterior": null,
-   "variacao": null,
-   "variacao_pct": null,
-   "variacao_em": null,
-   "baixou_preco": false,
-   "subiu_preco": false
-  },
-  {
    "fonte": "Tudo Leilão",
    "id": "tudoleilao-19789",
    "titulo": "LOTE. 4 1 LIQ 3VEL MONDIAL L99 500W VM 110V 1 MAQ CORT CABELO MONDIAL CR02 PR/PRT 110V 1 SAND/GRILL MONDIAL MASTER S-20 PT/INOX 110V 1 AQUECEDOR HALOGENO MONDIAL A16 QUARTZO BR/CZ 110V 1 ESCOVA SECADORA MONDIAL ERB-01 PTO/GOLD ROSE BIV 1 PAN ELETR MO",
@@ -131154,7 +129245,7 @@
    "id": "tudoleilao-20213",
    "titulo": "LOTE 02 1 - Monitor Gamer Curvo Samsung Odyssey 34 G5 165 Hz 1ms Ultrawide Preto 127/220v Itens provenientes de logística reversa. Não fazemos entregas. Ler o edital para mais informações.",
    "categoria": "Eletrônicos e eletrodomésticos",
-   "lance_atual": 768.26,
+   "lance_atual": 868.26,
    "encerramento": "2026-12-10 11:00",
    "cidade": "Cotia",
    "uf": "SP",
@@ -131174,21 +129265,26 @@
     {
      "data": "2026-12-03",
      "preco": 768.26
+    },
+    {
+     "data": "2026-12-05",
+     "preco": 868.26
     }
    ],
-   "preco_anterior": null,
-   "variacao": null,
-   "variacao_pct": null,
-   "variacao_em": null,
+   "preco_anterior": 768.26,
+   "variacao": 100.0,
+   "variacao_pct": 13.0,
+   "variacao_em": "2026-12-05",
+   "variacao_total_pct": 13.0,
    "baixou_preco": false,
-   "subiu_preco": false
+   "subiu_preco": true
   },
   {
    "fonte": "Tudo Leilão",
    "id": "tudoleilao-20214",
    "titulo": "LOTE 03. 1 - Monitor LG Ultragear Gamer 27 Ips 200hz, 1ms (gtg), Full Hd (1920x1080), Hdr10, Nvidia G-sync Amd, Freesync Premium, Srgb 99%, Preto - 27g523b 127/220v Itens provenientes de logística reversa. Não fazemos entregas. Ler o edital para mais",
    "categoria": "Eletrônicos e eletrodomésticos",
-   "lance_atual": 358.56,
+   "lance_atual": 408.56,
    "encerramento": "2026-12-10 11:00",
    "cidade": "Cotia",
    "uf": "SP",
@@ -131208,14 +129304,19 @@
     {
      "data": "2026-12-03",
      "preco": 358.56
+    },
+    {
+     "data": "2026-12-05",
+     "preco": 408.56
     }
    ],
-   "preco_anterior": null,
-   "variacao": null,
-   "variacao_pct": null,
-   "variacao_em": null,
+   "preco_anterior": 358.56,
+   "variacao": 50.0,
+   "variacao_pct": 13.9,
+   "variacao_em": "2026-12-05",
+   "variacao_total_pct": 13.9,
    "baixou_preco": false,
-   "subiu_preco": false
+   "subiu_preco": true
   },
   {
    "fonte": "Tudo Leilão",
@@ -131397,7 +129498,7 @@
    "id": "tudoleilao-20220",
    "titulo": "LOTE 09. 1 - Notebook Asus Vivobook Go 15 E1504, Amd Ryzen 5 7520u 2,8 Ghz, 8gb Ram, 256gb Ssd, Windows 11 Home, Tela 15,6 Fhd, Black - E1504fa-nj825w Preto Itens provenientes de logística reversa. Não fazemos entregas. Ler o edital para mais informa",
    "categoria": "Eletrônicos e eletrodomésticos",
-   "lance_atual": 1529.53,
+   "lance_atual": 1729.53,
    "encerramento": "2026-12-10 11:00",
    "cidade": "Cotia",
    "uf": "SP",
@@ -131421,13 +129522,17 @@
     {
      "data": "2026-12-05",
      "preco": 1529.53
+    },
+    {
+     "data": "2026-12-05",
+     "preco": 1729.53
     }
    ],
-   "preco_anterior": 1429.53,
-   "variacao": 100.0,
-   "variacao_pct": 7.0,
+   "preco_anterior": 1529.53,
+   "variacao": 200.0,
+   "variacao_pct": 13.1,
    "variacao_em": "2026-12-05",
-   "variacao_total_pct": 7.0,
+   "variacao_total_pct": 21.0,
    "baixou_preco": false,
    "subiu_preco": true
   },
@@ -131436,7 +129541,7 @@
    "id": "tudoleilao-20221",
    "titulo": "LOTE 10. 1 - Notebook Gamer Lenovo Loq 15irx9 Intel Core I5-13450hx Rtx 3050 8gb 512gb Ssd Windows 11 Luna Grey Itens provenientes de logística reversa. Não fazemos entregas. Ler o edital para mais informações.",
    "categoria": "Eletrônicos e eletrodomésticos",
-   "lance_atual": 2343.33,
+   "lance_atual": 2543.33,
    "encerramento": "2026-12-10 11:00",
    "cidade": "Cotia",
    "uf": "SP",
@@ -131460,13 +129565,17 @@
     {
      "data": "2026-12-05",
      "preco": 2343.33
+    },
+    {
+     "data": "2026-12-05",
+     "preco": 2543.33
     }
    ],
-   "preco_anterior": 2243.33,
-   "variacao": 100.0,
-   "variacao_pct": 4.5,
+   "preco_anterior": 2343.33,
+   "variacao": 200.0,
+   "variacao_pct": 8.5,
    "variacao_em": "2026-12-05",
-   "variacao_total_pct": 4.5,
+   "variacao_total_pct": 13.4,
    "baixou_preco": false,
    "subiu_preco": true
   },
@@ -131475,7 +129584,7 @@
    "id": "tudoleilao-20222",
    "titulo": "LOTE 11. 1 - Notebook Samsung Galaxy Book Go, Windows 11 Home, Snapdragon® 7c, 4gb, 128gb Ufs, 14'' Full Hd Led, 1.38kg Com Copilot Integrado Prata Itens provenientes de logística reversa. Não fazemos entregas. Ler o edital para mais informações.",
    "categoria": "Eletrônicos e eletrodomésticos",
-   "lance_atual": 1113.87,
+   "lance_atual": 1213.87,
    "encerramento": "2026-12-10 11:00",
    "cidade": "Cotia",
    "uf": "SP",
@@ -131499,13 +129608,17 @@
     {
      "data": "2026-12-05",
      "preco": 1113.87
+    },
+    {
+     "data": "2026-12-05",
+     "preco": 1213.87
     }
    ],
-   "preco_anterior": 913.87,
-   "variacao": 200.0,
-   "variacao_pct": 21.9,
+   "preco_anterior": 1113.87,
+   "variacao": 100.0,
+   "variacao_pct": 9.0,
    "variacao_em": "2026-12-05",
-   "variacao_total_pct": 21.9,
+   "variacao_total_pct": 32.8,
    "baixou_preco": false,
    "subiu_preco": true
   },
@@ -131655,7 +129768,7 @@
    "id": "tudoleilao-20227",
    "titulo": "LOTE 16. 1 - Console Playstation®5 Slim Digital - Pacote Astro Bot E Gran Turismo 7 - Branco 1 - Dualsense Wireless Control Limited Edition Lisa Branco 1 - Dualsense Wireless Control Limited Edition Lisa Branco 1 - Volante Gamer Logitech G29 Driving ",
    "categoria": "Eletrônicos e eletrodomésticos",
-   "lance_atual": 4900.0,
+   "lance_atual": 5000.0,
    "encerramento": "2026-12-10 11:00",
    "cidade": "Cotia",
    "uf": "SP",
@@ -131679,13 +129792,17 @@
     {
      "data": "2026-12-05",
      "preco": 4900.0
+    },
+    {
+     "data": "2026-12-05",
+     "preco": 5000.0
     }
    ],
-   "preco_anterior": 4400.0,
-   "variacao": 500.0,
-   "variacao_pct": 11.4,
+   "preco_anterior": 4900.0,
+   "variacao": 100.0,
+   "variacao_pct": 2.0,
    "variacao_em": "2026-12-05",
-   "variacao_total_pct": 11.4,
+   "variacao_total_pct": 13.6,
    "baixou_preco": false,
    "subiu_preco": true
   },
@@ -131830,7 +129947,7 @@
    "id": "tudoleilao-20232",
    "titulo": "LOTE 21. 1 - Tablet Vaio Tl10 8gb 128gb Octa-core, Tela 10.4 2k, 4g Wifi, Câmera 8mp + Selfie 5mp, 7000mah, Android 13, Com Teclado De Conexão Inteligente Preto Itens provenientes de logística reversa. Não fazemos entregas. Ler o edital para mais inf",
    "categoria": "Eletrônicos e eletrodomésticos",
-   "lance_atual": 647.57,
+   "lance_atual": 697.57,
    "encerramento": "2026-12-10 11:00",
    "cidade": "Cotia",
    "uf": "SP",
@@ -131850,14 +129967,19 @@
     {
      "data": "2026-12-03",
      "preco": 647.57
+    },
+    {
+     "data": "2026-12-05",
+     "preco": 697.57
     }
    ],
-   "preco_anterior": null,
-   "variacao": null,
-   "variacao_pct": null,
-   "variacao_em": null,
+   "preco_anterior": 647.57,
+   "variacao": 50.0,
+   "variacao_pct": 7.7,
+   "variacao_em": "2026-12-05",
+   "variacao_total_pct": 7.7,
    "baixou_preco": false,
-   "subiu_preco": false
+   "subiu_preco": true
   },
   {
    "fonte": "Tudo Leilão",
@@ -132258,6 +130380,108 @@
     {
      "data": "2026-12-05",
      "preco": 3400.0
+    }
+   ],
+   "preco_anterior": null,
+   "variacao": null,
+   "variacao_pct": null,
+   "variacao_em": null,
+   "baixou_preco": false,
+   "subiu_preco": false
+  },
+  {
+   "fonte": "Tudo Leilão",
+   "id": "tudoleilao-20249",
+   "titulo": "LOTE 34. 1 - Headset Sem Fio Pulse Elite Sony Ps5 Midnight Black Preto 1 - Havit Gamer H2002d H2002db Preto 1 - Headset Logitech H390 Usb-a Com Microfone E Controle De Volume Preto 1 - Controlador Com Fio Advantage - Interruptor De Controle Com Fio 2",
+   "categoria": "Eletrônicos e eletrodomésticos",
+   "lance_atual": 700.0,
+   "encerramento": "2026-12-10 11:00",
+   "cidade": "Cotia",
+   "uf": "SP",
+   "publico": "PF e PJ",
+   "link": "https://www.tudoleilao.com.br/item/20249/detalhes",
+   "valor_avaliacao": null,
+   "imagem": "https://d2hmn75ryniytp.cloudfront.net/bens/0000017504/img-17504-6b11f8e273f7c.jpeg",
+   "observacoes": [
+    "Comissão do leiloeiro: 5%"
+   ],
+   "detalhes": {},
+   "prioridade": false,
+   "destaque": true,
+   "coletor": "João Emílio / Leilão Prime / Tudo Leilão",
+   "primeiro_visto": "2026-12-05",
+   "historico_precos": [
+    {
+     "data": "2026-12-05",
+     "preco": 700.0
+    }
+   ],
+   "preco_anterior": null,
+   "variacao": null,
+   "variacao_pct": null,
+   "variacao_em": null,
+   "baixou_preco": false,
+   "subiu_preco": false
+  },
+  {
+   "fonte": "Tudo Leilão",
+   "id": "tudoleilao-20250",
+   "titulo": "LOTE 35. 1 - Tp-link Deco X10(3-pack) Roteador Mesh Wifi6 Ax1500 Cobre Até 520m² 1 - Conjunto Roteador Mesh Wifi 6 Intelbras Twibi Force Ax 2 Uni Branco 1 - Roteador Wi-fi 7 Mesh Tp-link Deco Be22 Dual Band Be3600 Backhaul Gigabit (pack Com 2) 1 - Ro",
+   "categoria": "Eletrônicos e eletrodomésticos",
+   "lance_atual": 1200.0,
+   "encerramento": "2026-12-10 11:00",
+   "cidade": "Cotia",
+   "uf": "SP",
+   "publico": "PF e PJ",
+   "link": "https://www.tudoleilao.com.br/item/20250/detalhes",
+   "valor_avaliacao": null,
+   "imagem": "https://d2hmn75ryniytp.cloudfront.net/bens/0000017505/img-17505-6b11fa4800da3.jpeg",
+   "observacoes": [
+    "Comissão do leiloeiro: 5%"
+   ],
+   "detalhes": {},
+   "prioridade": false,
+   "destaque": true,
+   "coletor": "João Emílio / Leilão Prime / Tudo Leilão",
+   "primeiro_visto": "2026-12-05",
+   "historico_precos": [
+    {
+     "data": "2026-12-05",
+     "preco": 1200.0
+    }
+   ],
+   "preco_anterior": null,
+   "variacao": null,
+   "variacao_pct": null,
+   "variacao_em": null,
+   "baixou_preco": false,
+   "subiu_preco": false
+  },
+  {
+   "fonte": "Tudo Leilão",
+   "id": "tudoleilao-20252",
+   "titulo": "LOTE 37. 1 - Monitor Gamer Samsung Odyssey G5, 32 ,qhd, 165hz,1ms,hdmi,dp Preto 1 - Monitor Gamer Samsung Essential S3, 24 Fhd, 120 Hz, Hdmi, Preto 1 - Monitor Gamer Samsung Essential S3, 24 Fhd, 120 Hz, Hdmi, Preto 1 - Monitor Gamer Aoc Agon G50 24 ",
+   "categoria": "Eletrônicos e eletrodomésticos",
+   "lance_atual": 1350.0,
+   "encerramento": "2026-12-10 11:00",
+   "cidade": "Cotia",
+   "uf": "SP",
+   "publico": "PF e PJ",
+   "link": "https://www.tudoleilao.com.br/item/20252/detalhes",
+   "valor_avaliacao": null,
+   "imagem": "https://d2hmn75ryniytp.cloudfront.net/bens/0000017507/img-17507-6b11fca483c5a.jpeg",
+   "observacoes": [
+    "Comissão do leiloeiro: 5%"
+   ],
+   "detalhes": {},
+   "prioridade": false,
+   "destaque": true,
+   "coletor": "João Emílio / Leilão Prime / Tudo Leilão",
+   "primeiro_visto": "2026-12-05",
+   "historico_precos": [
+    {
+     "data": "2026-12-05",
+     "preco": 1350.0
     }
    ],
    "preco_anterior": null,
