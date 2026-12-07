@@ -1,64 +1,64 @@
 {
- "atualizado_em": "2026-12-06 15:02",
+ "atualizado_em": "2026-12-06 23:42",
  "fontes": {
   "Receita Federal": {
    "ok": true,
    "lotes": 398,
-   "segundos": 365
+   "segundos": 400
   },
   "Superbid": {
    "ok": true,
    "lotes": 1377,
-   "segundos": 365
+   "segundos": 400
   },
   "Caixa": {
    "ok": true,
    "lotes": 778,
    "dados_de": "2026-11-16 08:21",
    "local": true,
-   "segundos": 365
+   "segundos": 400
   },
   "Kwara": {
    "ok": true,
    "lotes": 133,
-   "segundos": 365
+   "segundos": 400
   },
   "Mega Leilões": {
    "ok": true,
    "lotes": 22,
-   "segundos": 365
+   "segundos": 400
   },
   "Freitas": {
    "ok": true,
    "lotes": 137,
-   "segundos": 365
+   "segundos": 400
   },
   "Palácio dos Leilões": {
    "ok": true,
    "lotes": 167,
-   "segundos": 365
+   "segundos": 400
   },
   "Parque dos Leilões": {
    "ok": true,
    "lotes": 3,
-   "segundos": 365
+   "segundos": 400
   },
   "João Emílio / Leilão Prime / Tudo Leilão": {
    "ok": true,
    "lotes": 47,
    "dados_de": "2026-12-06 11:03",
    "local": true,
-   "segundos": 365
+   "segundos": 400
   },
   "Bolsa de Leilões / Hisa": {
    "ok": true,
    "lotes": 330,
-   "segundos": 365
+   "segundos": 400
   },
   "Zuk / Frazão (imóveis BA)": {
    "ok": true,
    "lotes": 40,
-   "segundos": 365
+   "segundos": 400
   }
  },
  "lotes": [
@@ -1054,7 +1054,7 @@
    "imagem": "https://cdn.kwara.com.br/lot-images/02711ebd-2aa0-4ba5-b6f0-5b69f8a92dc5.thumbnail.jpg",
    "observacoes": [],
    "detalhes": {
-    "lances": 0,
+    "lances": 1,
     "vendedor": null
    },
    "prioridade": false,
@@ -3033,7 +3033,7 @@
    "id": "kwara-1750754104386258929",
    "titulo": "Aprox 70 cabos de rede diversos",
    "categoria": "Eletrônicos e eletrodomésticos",
-   "lance_atual": 122.0,
+   "lance_atual": 142.0,
    "encerramento": "2026-12-07 10:29",
    "cidade": "Taboão da Serra",
    "uf": "SP",
@@ -3043,7 +3043,7 @@
    "imagem": "https://cdn.kwara.com.br/lot-images/50cc72d7-8ea1-40d5-bb77-bef3af6fe518.thumbnail.jpg",
    "observacoes": [],
    "detalhes": {
-    "lances": 6,
+    "lances": 7,
     "vendedor": null
    },
    "prioridade": false,
@@ -3070,13 +3070,17 @@
     {
      "data": "2026-12-05",
      "preco": 122.0
+    },
+    {
+     "data": "2026-12-06",
+     "preco": 142.0
     }
    ],
-   "preco_anterior": 102.0,
+   "preco_anterior": 122.0,
    "variacao": 20.0,
-   "variacao_pct": 19.6,
-   "variacao_em": "2026-12-05",
-   "variacao_total_pct": 190.5,
+   "variacao_pct": 16.4,
+   "variacao_em": "2026-12-06",
+   "variacao_total_pct": 238.1,
    "baixou_preco": false,
    "subiu_preco": true
   },
@@ -4303,7 +4307,7 @@
    "id": "superbid-5124618",
    "titulo": "MINI ROTEADOR E KIT STARLINK MINI (03 UN) (Ref.: SB0033757)",
    "categoria": "Telefonia",
-   "lance_atual": 680,
+   "lance_atual": 780,
    "encerramento": "2026-12-07 16:08",
    "cidade": "Embu das Artes",
    "uf": "SP",
@@ -4315,7 +4319,7 @@
     "Confirme nas condições do leilão se aceita pessoa física"
    ],
    "detalhes": {
-    "lances": 4,
+    "lances": 5,
     "leiloeiro": "SOLD",
     "leilao": "Logística Reversa"
    },
@@ -4339,13 +4343,17 @@
     {
      "data": "2026-12-05",
      "preco": 680
+    },
+    {
+     "data": "2026-12-06",
+     "preco": 780
     }
    ],
-   "preco_anterior": 580,
+   "preco_anterior": 680,
    "variacao": 100,
-   "variacao_pct": 17.2,
-   "variacao_em": "2026-12-05",
-   "variacao_total_pct": 78.9,
+   "variacao_pct": 14.7,
+   "variacao_em": "2026-12-06",
+   "variacao_total_pct": 105.3,
    "baixou_preco": false,
    "subiu_preco": true
   },
@@ -4556,7 +4564,7 @@
     "Confirme nas condições do leilão se aceita pessoa física"
    ],
    "detalhes": {
-    "lances": 0,
+    "lances": 1,
     "leiloeiro": "SOLD",
     "leilao": "Logística Reversa"
    },
@@ -4963,7 +4971,7 @@
    "id": "bolsa-109845",
    "titulo": "Refrigerador - 1 item",
    "categoria": "Eletrônicos e eletrodomésticos",
-   "lance_atual": 818.0,
+   "lance_atual": 918.0,
    "encerramento": "2026-12-08 10:00",
    "cidade": "Jundiai",
    "uf": "SP",
@@ -4989,13 +4997,17 @@
     {
      "data": "2026-12-05",
      "preco": 818.0
+    },
+    {
+     "data": "2026-12-06",
+     "preco": 918.0
     }
    ],
-   "preco_anterior": 718.0,
+   "preco_anterior": 818.0,
    "variacao": 100.0,
-   "variacao_pct": 13.9,
-   "variacao_em": "2026-12-05",
-   "variacao_total_pct": 32.4,
+   "variacao_pct": 12.2,
+   "variacao_em": "2026-12-06",
+   "variacao_total_pct": 48.5,
    "baixou_preco": false,
    "subiu_preco": true
   },
@@ -5004,7 +5016,7 @@
    "id": "bolsa-109846",
    "titulo": "Refrigerador - 1 item",
    "categoria": "Eletrônicos e eletrodomésticos",
-   "lance_atual": 693.0,
+   "lance_atual": 793.0,
    "encerramento": "2026-12-08 10:00",
    "cidade": "Jundiai",
    "uf": "SP",
@@ -5022,14 +5034,19 @@
     {
      "data": "2026-11-26",
      "preco": 693.0
+    },
+    {
+     "data": "2026-12-06",
+     "preco": 793.0
     }
    ],
-   "preco_anterior": null,
-   "variacao": null,
-   "variacao_pct": null,
-   "variacao_em": null,
+   "preco_anterior": 693.0,
+   "variacao": 100.0,
+   "variacao_pct": 14.4,
+   "variacao_em": "2026-12-06",
+   "variacao_total_pct": 14.4,
    "baixou_preco": false,
-   "subiu_preco": false
+   "subiu_preco": true
   },
   {
    "fonte": "Bolsa de Leilões",
@@ -5137,7 +5154,7 @@
    "id": "bolsa-109850",
    "titulo": "Refrigerador - 1 item",
    "categoria": "Eletrônicos e eletrodomésticos",
-   "lance_atual": 1532.0,
+   "lance_atual": 1632.0,
    "encerramento": "2026-12-08 10:00",
    "cidade": "Jundiai",
    "uf": "SP",
@@ -5171,13 +5188,17 @@
     {
      "data": "2026-12-03",
      "preco": 1532.0
+    },
+    {
+     "data": "2026-12-06",
+     "preco": 1632.0
     }
    ],
-   "preco_anterior": 1332.0,
-   "variacao": 200.0,
-   "variacao_pct": 15.0,
-   "variacao_em": "2026-12-03",
-   "variacao_total_pct": 48.4,
+   "preco_anterior": 1532.0,
+   "variacao": 100.0,
+   "variacao_pct": 6.5,
+   "variacao_em": "2026-12-06",
+   "variacao_total_pct": 58.1,
    "baixou_preco": false,
    "subiu_preco": true
   },
@@ -5260,7 +5281,7 @@
    "id": "bolsa-109853",
    "titulo": "Refrigerador - 1 item",
    "categoria": "Eletrônicos e eletrodomésticos",
-   "lance_atual": 744.0,
+   "lance_atual": 944.0,
    "encerramento": "2026-12-08 10:00",
    "cidade": "Jundiai",
    "uf": "SP",
@@ -5278,14 +5299,19 @@
     {
      "data": "2026-11-26",
      "preco": 744.0
+    },
+    {
+     "data": "2026-12-06",
+     "preco": 944.0
     }
    ],
-   "preco_anterior": null,
-   "variacao": null,
-   "variacao_pct": null,
-   "variacao_em": null,
+   "preco_anterior": 744.0,
+   "variacao": 200.0,
+   "variacao_pct": 26.9,
+   "variacao_em": "2026-12-06",
+   "variacao_total_pct": 26.9,
    "baixou_preco": false,
-   "subiu_preco": false
+   "subiu_preco": true
   },
   {
    "fonte": "Bolsa de Leilões",
@@ -5555,7 +5581,7 @@
    "id": "bolsa-109861",
    "titulo": "Refrigerador - 1 item",
    "categoria": "Eletrônicos e eletrodomésticos",
-   "lance_atual": 2209.0,
+   "lance_atual": 2409.0,
    "encerramento": "2026-12-08 10:00",
    "cidade": "Jundiai",
    "uf": "SP",
@@ -5593,13 +5619,17 @@
     {
      "data": "2026-12-03",
      "preco": 2209.0
+    },
+    {
+     "data": "2026-12-06",
+     "preco": 2409.0
     }
    ],
-   "preco_anterior": 2009.0,
+   "preco_anterior": 2209.0,
    "variacao": 200.0,
-   "variacao_pct": 10.0,
-   "variacao_em": "2026-12-03",
-   "variacao_total_pct": 46.4,
+   "variacao_pct": 9.1,
+   "variacao_em": "2026-12-06",
+   "variacao_total_pct": 59.6,
    "baixou_preco": false,
    "subiu_preco": true
   },
@@ -5762,7 +5792,7 @@
    "id": "bolsa-109866",
    "titulo": "Refrigerador - 1 item",
    "categoria": "Eletrônicos e eletrodomésticos",
-   "lance_atual": 566.0,
+   "lance_atual": 616.0,
    "encerramento": "2026-12-08 10:00",
    "cidade": "Jundiai",
    "uf": "SP",
@@ -5788,13 +5818,17 @@
     {
      "data": "2026-12-04",
      "preco": 566.0
+    },
+    {
+     "data": "2026-12-06",
+     "preco": 616.0
     }
    ],
-   "preco_anterior": 516.0,
+   "preco_anterior": 566.0,
    "variacao": 50.0,
-   "variacao_pct": 9.7,
-   "variacao_em": "2026-12-04",
-   "variacao_total_pct": 21.5,
+   "variacao_pct": 8.8,
+   "variacao_em": "2026-12-06",
+   "variacao_total_pct": 32.2,
    "baixou_preco": false,
    "subiu_preco": true
   },
@@ -6192,7 +6226,7 @@
    "id": "bolsa-109879",
    "titulo": "Refrigerador - 1 item",
    "categoria": "Eletrônicos e eletrodomésticos",
-   "lance_atual": 736.0,
+   "lance_atual": 836.0,
    "encerramento": "2026-12-08 10:00",
    "cidade": "Jundiai",
    "uf": "SP",
@@ -6210,14 +6244,19 @@
     {
      "data": "2026-11-26",
      "preco": 736.0
+    },
+    {
+     "data": "2026-12-06",
+     "preco": 836.0
     }
    ],
-   "preco_anterior": null,
-   "variacao": null,
-   "variacao_pct": null,
-   "variacao_em": null,
+   "preco_anterior": 736.0,
+   "variacao": 100.0,
+   "variacao_pct": 13.6,
+   "variacao_em": "2026-12-06",
+   "variacao_total_pct": 13.6,
    "baixou_preco": false,
-   "subiu_preco": false
+   "subiu_preco": true
   },
   {
    "fonte": "Bolsa de Leilões",
@@ -6352,7 +6391,7 @@
    "id": "bolsa-109884",
    "titulo": "Refrigerador - 1 item",
    "categoria": "Eletrônicos e eletrodomésticos",
-   "lance_atual": 1658.0,
+   "lance_atual": 1858.0,
    "encerramento": "2026-12-08 10:00",
    "cidade": "Jundiai",
    "uf": "SP",
@@ -6386,13 +6425,17 @@
     {
      "data": "2026-12-03",
      "preco": 1658.0
+    },
+    {
+     "data": "2026-12-06",
+     "preco": 1858.0
     }
    ],
-   "preco_anterior": 1458.0,
+   "preco_anterior": 1658.0,
    "variacao": 200.0,
-   "variacao_pct": 13.7,
-   "variacao_em": "2026-12-03",
-   "variacao_total_pct": 43.2,
+   "variacao_pct": 12.1,
+   "variacao_em": "2026-12-06",
+   "variacao_total_pct": 60.4,
    "baixou_preco": false,
    "subiu_preco": true
   },
@@ -6634,7 +6677,7 @@
    "id": "bolsa-109892",
    "titulo": "Lava e seca - 1 item",
    "categoria": "Eletrônicos e eletrodomésticos",
-   "lance_atual": 1073.0,
+   "lance_atual": 1173.0,
    "encerramento": "2026-12-08 10:00",
    "cidade": "Jundiai",
    "uf": "SP",
@@ -6664,13 +6707,17 @@
     {
      "data": "2026-12-04",
      "preco": 1073.0
+    },
+    {
+     "data": "2026-12-06",
+     "preco": 1173.0
     }
    ],
-   "preco_anterior": 973.0,
+   "preco_anterior": 1073.0,
    "variacao": 100.0,
-   "variacao_pct": 10.3,
-   "variacao_em": "2026-12-04",
-   "variacao_total_pct": 38.8,
+   "variacao_pct": 9.3,
+   "variacao_em": "2026-12-06",
+   "variacao_total_pct": 51.7,
    "baixou_preco": false,
    "subiu_preco": true
   },
@@ -6888,7 +6935,7 @@
    "id": "kwara-1745046073799345189",
    "titulo": "2 No-breaks",
    "categoria": "Eletrônicos e eletrodomésticos",
-   "lance_atual": 230.0,
+   "lance_atual": 250.0,
    "encerramento": "2026-12-08 10:13",
    "cidade": "São Paulo",
    "uf": "SP",
@@ -6898,7 +6945,7 @@
    "imagem": "https://cdn.kwara.com.br/lot-images/538627d1-0d44-499c-bc91-aabc218b5291.thumbnail.jpg",
    "observacoes": [],
    "detalhes": {
-    "lances": 10,
+    "lances": 11,
     "vendedor": "Tendenza Planejados"
    },
    "prioridade": false,
@@ -6909,14 +6956,19 @@
     {
      "data": "2026-12-04",
      "preco": 230.0
+    },
+    {
+     "data": "2026-12-06",
+     "preco": 250.0
     }
    ],
-   "preco_anterior": null,
-   "variacao": null,
-   "variacao_pct": null,
-   "variacao_em": null,
+   "preco_anterior": 230.0,
+   "variacao": 20.0,
+   "variacao_pct": 8.7,
+   "variacao_em": "2026-12-06",
+   "variacao_total_pct": 8.7,
    "baixou_preco": false,
-   "subiu_preco": false
+   "subiu_preco": true
   },
   {
    "fonte": "Kwara",
@@ -6993,7 +7045,7 @@
    "id": "kwara-1745046073723847685",
    "titulo": "Impressora Brother",
    "categoria": "Eletrônicos e eletrodomésticos",
-   "lance_atual": 160.0,
+   "lance_atual": 200.0,
    "encerramento": "2026-12-08 10:21",
    "cidade": "São Paulo",
    "uf": "SP",
@@ -7003,7 +7055,7 @@
    "imagem": "https://cdn.kwara.com.br/lot-images/82e7fe1c-e5eb-47ce-a2b1-0b79262a530c.thumbnail.jpg",
    "observacoes": [],
    "detalhes": {
-    "lances": 6,
+    "lances": 8,
     "vendedor": "Tendenza Planejados"
    },
    "prioridade": false,
@@ -7018,13 +7070,17 @@
     {
      "data": "2026-12-05",
      "preco": 160.0
+    },
+    {
+     "data": "2026-12-06",
+     "preco": 200.0
     }
    ],
-   "preco_anterior": 140.0,
-   "variacao": 20.0,
-   "variacao_pct": 14.3,
-   "variacao_em": "2026-12-05",
-   "variacao_total_pct": 14.3,
+   "preco_anterior": 160.0,
+   "variacao": 40.0,
+   "variacao_pct": 25.0,
+   "variacao_em": "2026-12-06",
+   "variacao_total_pct": 42.9,
    "baixou_preco": false,
    "subiu_preco": true
   },
@@ -7100,7 +7156,7 @@
    "id": "hisa-65180",
    "titulo": "APROXIMADAMENTE 7 ITENS ELETRÔNICOS: GABINETE GAMER RISE MODE GALAXY GLASS M MINI, NO...",
    "categoria": "Eletrônicos e eletrodomésticos",
-   "lance_atual": 361.9,
+   "lance_atual": 411.9,
    "encerramento": "2026-12-08 11:00",
    "cidade": "Sao Caetano do Sul",
    "uf": "SP",
@@ -7122,13 +7178,17 @@
     {
      "data": "2026-12-05",
      "preco": 361.9
+    },
+    {
+     "data": "2026-12-06",
+     "preco": 411.9
     }
    ],
-   "preco_anterior": 311.9,
+   "preco_anterior": 361.9,
    "variacao": 50.0,
-   "variacao_pct": 16.0,
-   "variacao_em": "2026-12-05",
-   "variacao_total_pct": 16.0,
+   "variacao_pct": 13.8,
+   "variacao_em": "2026-12-06",
+   "variacao_total_pct": 32.1,
    "baixou_preco": false,
    "subiu_preco": true
   },
@@ -7247,7 +7307,7 @@
    "id": "hisa-65184",
    "titulo": "SOUNDBAR JBL CINEMA SB350 COM SUBWOOFER, CONECTIVIDADE BLUETOOTH E TECNOLOGIA DE SOM ...",
    "categoria": "Eletrônicos e eletrodomésticos",
-   "lance_atual": 331.9,
+   "lance_atual": 361.9,
    "encerramento": "2026-12-08 11:00",
    "cidade": "Sao Caetano do Sul",
    "uf": "SP",
@@ -7277,13 +7337,17 @@
     {
      "data": "2026-12-04",
      "preco": 331.9
+    },
+    {
+     "data": "2026-12-06",
+     "preco": 361.9
     }
    ],
-   "preco_anterior": 301.9,
+   "preco_anterior": 331.9,
    "variacao": 30.0,
-   "variacao_pct": 9.9,
-   "variacao_em": "2026-12-04",
-   "variacao_total_pct": 56.6,
+   "variacao_pct": 9.0,
+   "variacao_em": "2026-12-06",
+   "variacao_total_pct": 70.8,
    "baixou_preco": false,
    "subiu_preco": true
   },
@@ -8384,7 +8448,7 @@
    "id": "kwara-1745569760185156929",
    "titulo": "Adega com porta de vidro",
    "categoria": "Eletrônicos e eletrodomésticos",
-   "lance_atual": 430.0,
+   "lance_atual": 450.0,
    "encerramento": "2026-12-08 14:07",
    "cidade": "São Paulo",
    "uf": "SP",
@@ -8394,7 +8458,7 @@
    "imagem": "https://cdn.kwara.com.br/lot-images/ac34e671-2c6b-490d-8927-a8e9002ac947.thumbnail.jpg",
    "observacoes": [],
    "detalhes": {
-    "lances": 9,
+    "lances": 10,
     "vendedor": "Cyrela La Galerie Moema (Gaivota)"
    },
    "prioridade": false,
@@ -8409,13 +8473,17 @@
     {
      "data": "2026-12-05",
      "preco": 430.0
+    },
+    {
+     "data": "2026-12-06",
+     "preco": 450.0
     }
    ],
-   "preco_anterior": 410.0,
+   "preco_anterior": 430.0,
    "variacao": 20.0,
-   "variacao_pct": 4.9,
-   "variacao_em": "2026-12-05",
-   "variacao_total_pct": 4.9,
+   "variacao_pct": 4.7,
+   "variacao_em": "2026-12-06",
+   "variacao_total_pct": 9.8,
    "baixou_preco": false,
    "subiu_preco": true
   },
@@ -12483,7 +12551,7 @@
    "id": "kwara-1765874736761406785",
    "titulo": "4 Catracas Dimep",
    "categoria": "Eletrônicos e eletrodomésticos",
-   "lance_atual": 190.0,
+   "lance_atual": 210.0,
    "encerramento": "2026-12-09 14:31",
    "cidade": "São Paulo",
    "uf": "SP",
@@ -12493,7 +12561,7 @@
    "imagem": "https://cdn.kwara.com.br/lot-images/ff1c02c3-0863-4dcc-ab0b-05953a8809a2.thumbnail.jpg",
    "observacoes": [],
    "detalhes": {
-    "lances": 7,
+    "lances": 8,
     "vendedor": "ANHANGUERA EDUCACIONAL (COGNA)"
    },
    "prioridade": false,
@@ -12508,13 +12576,17 @@
     {
      "data": "2026-12-06",
      "preco": 190.0
+    },
+    {
+     "data": "2026-12-06",
+     "preco": 210.0
     }
    ],
-   "preco_anterior": 170.0,
+   "preco_anterior": 190.0,
    "variacao": 20.0,
-   "variacao_pct": 11.8,
+   "variacao_pct": 10.5,
    "variacao_em": "2026-12-06",
-   "variacao_total_pct": 11.8,
+   "variacao_total_pct": 23.5,
    "baixou_preco": false,
    "subiu_preco": true
   },
@@ -12704,7 +12776,7 @@
    "id": "kwara-1765874736769795395",
    "titulo": "3 Catracas Dimep",
    "categoria": "Eletrônicos e eletrodomésticos",
-   "lance_atual": 200.0,
+   "lance_atual": 220.0,
    "encerramento": "2026-12-09 14:39",
    "cidade": "São Paulo",
    "uf": "SP",
@@ -12714,7 +12786,7 @@
    "imagem": "https://cdn.kwara.com.br/lot-images/4b9859ed-1125-4e2a-a125-c722757d037f.thumbnail.jpg",
    "observacoes": [],
    "detalhes": {
-    "lances": 7,
+    "lances": 8,
     "vendedor": "ANHANGUERA EDUCACIONAL (COGNA)"
    },
    "prioridade": false,
@@ -12729,13 +12801,17 @@
     {
      "data": "2026-12-06",
      "preco": 200.0
+    },
+    {
+     "data": "2026-12-06",
+     "preco": 220.0
     }
    ],
-   "preco_anterior": 180.0,
+   "preco_anterior": 200.0,
    "variacao": 20.0,
-   "variacao_pct": 11.1,
+   "variacao_pct": 10.0,
    "variacao_em": "2026-12-06",
-   "variacao_total_pct": 11.1,
+   "variacao_total_pct": 22.2,
    "baixou_preco": false,
    "subiu_preco": true
   },
@@ -12820,7 +12896,7 @@
    "id": "kwara-1765874736769795394",
    "titulo": "3 Catracas Dimep",
    "categoria": "Eletrônicos e eletrodomésticos",
-   "lance_atual": 260.0,
+   "lance_atual": 280.0,
    "encerramento": "2026-12-09 14:41",
    "cidade": "São Paulo",
    "uf": "SP",
@@ -12830,7 +12906,7 @@
    "imagem": "https://cdn.kwara.com.br/lot-images/188fb9e4-be40-48e1-b828-70d5dce255b4.thumbnail.jpg",
    "observacoes": [],
    "detalhes": {
-    "lances": 11,
+    "lances": 12,
     "vendedor": "ANHANGUERA EDUCACIONAL (COGNA)"
    },
    "prioridade": false,
@@ -12849,13 +12925,17 @@
     {
      "data": "2026-12-06",
      "preco": 260.0
+    },
+    {
+     "data": "2026-12-06",
+     "preco": 280.0
     }
    ],
-   "preco_anterior": 240.0,
+   "preco_anterior": 260.0,
    "variacao": 20.0,
-   "variacao_pct": 8.3,
+   "variacao_pct": 7.7,
    "variacao_em": "2026-12-06",
-   "variacao_total_pct": 30.0,
+   "variacao_total_pct": 40.0,
    "baixou_preco": false,
    "subiu_preco": true
   },
@@ -14829,7 +14909,7 @@
     "Confirme nas condições do leilão se aceita pessoa física"
    ],
    "detalhes": {
-    "lances": 0,
+    "lances": 1,
     "leiloeiro": "SOLD",
     "leilao": "Gold Way"
    },
@@ -15115,7 +15195,7 @@
    "id": "freitas-8200-4",
    "titulo": "LOTE COM 01 DRONE DJI MINI 3 PRO 4K HDR VÍDEO ACOMPANHA CONTROLE / CAB...",
    "categoria": "Eletrônicos",
-   "lance_atual": 3160.0,
+   "lance_atual": 3240.0,
    "encerramento": "2026-12-10 14:00",
    "cidade": "Santo André",
    "uf": "SP",
@@ -15155,13 +15235,17 @@
     {
      "data": "2026-11-28",
      "preco": 3160.0
+    },
+    {
+     "data": "2026-12-06",
+     "preco": 3240.0
     }
    ],
-   "preco_anterior": 2840.0,
-   "variacao": 320.0,
-   "variacao_pct": 11.3,
-   "variacao_em": "2026-11-28",
-   "variacao_total_pct": 61.2,
+   "preco_anterior": 3160.0,
+   "variacao": 80.0,
+   "variacao_pct": 2.5,
+   "variacao_em": "2026-12-06",
+   "variacao_total_pct": 65.3,
    "baixou_preco": false,
    "subiu_preco": true
   },
@@ -15651,7 +15735,7 @@
    "imagem": "https://cdn.kwara.com.br/lot-images/fd40583a-efda-4cd8-a393-0e8b4df9637f.thumbnail.jpg",
    "observacoes": [],
    "detalhes": {
-    "lances": 0,
+    "lances": 1,
     "vendedor": "LetSmart"
    },
    "prioridade": false,
@@ -17976,7 +18060,7 @@
    "id": "freitas-8202-96",
    "titulo": "LOTE COM 01 SMARTPHONE SAMSUNG GALAXY S21 FE 5G SM-G990E/DS 256GB 8GB ...",
    "categoria": "Celulares / Tablets",
-   "lance_atual": 690.0,
+   "lance_atual": 740.0,
    "encerramento": "2026-12-10 16:00",
    "cidade": "Santo André",
    "uf": "SP",
@@ -18004,13 +18088,17 @@
     {
      "data": "2026-12-05",
      "preco": 690.0
+    },
+    {
+     "data": "2026-12-06",
+     "preco": 740.0
     }
    ],
-   "preco_anterior": 640.0,
+   "preco_anterior": 690.0,
    "variacao": 50.0,
-   "variacao_pct": 7.8,
-   "variacao_em": "2026-12-05",
-   "variacao_total_pct": 16.9,
+   "variacao_pct": 7.2,
+   "variacao_em": "2026-12-06",
+   "variacao_total_pct": 25.4,
    "baixou_preco": false,
    "subiu_preco": true
   },
@@ -18058,7 +18146,7 @@
    "id": "freitas-8202-98",
    "titulo": "LOTE COM 01 SMARTPHONE SAMSUNG GALAXY S20 FE SM-G780F 128GB 6GB RAM CO...",
    "categoria": "Celulares / Tablets",
-   "lance_atual": 540.0,
+   "lance_atual": 590.0,
    "encerramento": "2026-12-10 16:00",
    "cidade": "Santo André",
    "uf": "SP",
@@ -18082,13 +18170,17 @@
     {
      "data": "2026-12-05",
      "preco": 540.0
+    },
+    {
+     "data": "2026-12-06",
+     "preco": 590.0
     }
    ],
-   "preco_anterior": 490.0,
+   "preco_anterior": 540.0,
    "variacao": 50.0,
-   "variacao_pct": 10.2,
-   "variacao_em": "2026-12-05",
-   "variacao_total_pct": 10.2,
+   "variacao_pct": 9.3,
+   "variacao_em": "2026-12-06",
+   "variacao_total_pct": 20.4,
    "baixou_preco": false,
    "subiu_preco": true
   },
@@ -19389,7 +19481,7 @@
    "id": "bolsa-110862",
    "titulo": "Refrigerador - 1 item",
    "categoria": "Eletrônicos e eletrodomésticos",
-   "lance_atual": 900.0,
+   "lance_atual": 1100.0,
    "encerramento": "2026-12-11 11:00",
    "cidade": "Camacari",
    "uf": "BA",
@@ -19415,13 +19507,17 @@
     {
      "data": "2026-12-05",
      "preco": 900.0
+    },
+    {
+     "data": "2026-12-06",
+     "preco": 1100.0
     }
    ],
-   "preco_anterior": 800.0,
-   "variacao": 100.0,
-   "variacao_pct": 12.5,
-   "variacao_em": "2026-12-05",
-   "variacao_total_pct": 28.6,
+   "preco_anterior": 900.0,
+   "variacao": 200.0,
+   "variacao_pct": 22.2,
+   "variacao_em": "2026-12-06",
+   "variacao_total_pct": 57.1,
    "baixou_preco": false,
    "subiu_preco": true
   },
@@ -19600,7 +19696,7 @@
    "id": "bolsa-110871",
    "titulo": "Refrigerador - 1 item",
    "categoria": "Eletrônicos e eletrodomésticos",
-   "lance_atual": 600.0,
+   "lance_atual": 700.0,
    "encerramento": "2026-12-11 11:00",
    "cidade": "Camacari",
    "uf": "BA",
@@ -19622,13 +19718,17 @@
     {
      "data": "2026-12-05",
      "preco": 600.0
+    },
+    {
+     "data": "2026-12-06",
+     "preco": 700.0
     }
    ],
-   "preco_anterior": 500.0,
+   "preco_anterior": 600.0,
    "variacao": 100.0,
-   "variacao_pct": 20.0,
-   "variacao_em": "2026-12-05",
-   "variacao_total_pct": 20.0,
+   "variacao_pct": 16.7,
+   "variacao_em": "2026-12-06",
+   "variacao_total_pct": 40.0,
    "baixou_preco": false,
    "subiu_preco": true
   },
@@ -25797,7 +25897,7 @@
     "Confirme nas condições do leilão se aceita pessoa física"
    ],
    "detalhes": {
-    "lances": 0,
+    "lances": 1,
     "leiloeiro": "SOLD",
     "leilao": "Ceretti"
    },
@@ -30030,7 +30130,7 @@
     "Confirme nas condições do leilão se aceita pessoa física"
    ],
    "detalhes": {
-    "lances": 0,
+    "lances": 1,
     "leiloeiro": "SOLD",
     "leilao": "Casas Bahia"
    },
@@ -30289,7 +30389,7 @@
    "id": "superbid-5130981",
    "titulo": "LAV 18KG BRASTEMP BWF18AB 220V BC | LAV 14KG BRASTEMP BWF14AB 110V BRANCA | LAV 14KG BRASTEMP BWF14AB 110V BRANCA E OUTROS (4 UN)(REF.:SB0000090)",
    "categoria": "Limpeza",
-   "lance_atual": 820,
+   "lance_atual": 920,
    "encerramento": "2026-12-15 13:29",
    "cidade": "null",
    "uf": "SP",
@@ -30301,7 +30401,7 @@
     "Confirme nas condições do leilão se aceita pessoa física"
    ],
    "detalhes": {
-    "lances": 2,
+    "lances": 3,
     "leiloeiro": "SOLD",
     "leilao": "Casas Bahia"
    },
@@ -30317,13 +30417,17 @@
     {
      "data": "2026-12-06",
      "preco": 820
+    },
+    {
+     "data": "2026-12-06",
+     "preco": 920
     }
    ],
-   "preco_anterior": 720,
+   "preco_anterior": 820,
    "variacao": 100,
-   "variacao_pct": 13.9,
+   "variacao_pct": 12.2,
    "variacao_em": "2026-12-06",
-   "variacao_total_pct": 13.9,
+   "variacao_total_pct": 27.8,
    "baixou_preco": false,
    "subiu_preco": true
   },
@@ -35284,7 +35388,7 @@
    "id": "superbid-5126838",
    "titulo": "TELEVISOR SAMSUNG 32\" LN32D400E1G (05 UN)(Ref.: SB0033427)",
    "categoria": "Eletrônicos",
-   "lance_atual": 32,
+   "lance_atual": 132,
    "encerramento": "2026-12-15 16:20",
    "cidade": "Embu das Artes",
    "uf": "SP",
@@ -35296,7 +35400,7 @@
     "Confirme nas condições do leilão se aceita pessoa física"
    ],
    "detalhes": {
-    "lances": 1,
+    "lances": 7,
     "leiloeiro": "SOLD",
     "leilao": "Compartilhado Reversa"
    },
@@ -35308,14 +35412,19 @@
     {
      "data": "2026-12-04",
      "preco": 32
+    },
+    {
+     "data": "2026-12-06",
+     "preco": 132
     }
    ],
-   "preco_anterior": null,
-   "variacao": null,
-   "variacao_pct": null,
-   "variacao_em": null,
+   "preco_anterior": 32,
+   "variacao": 100,
+   "variacao_pct": 312.5,
+   "variacao_em": "2026-12-06",
+   "variacao_total_pct": 312.5,
    "baixou_preco": false,
-   "subiu_preco": false
+   "subiu_preco": true
   },
   {
    "fonte": "Superbid",
@@ -36424,7 +36533,7 @@
    "id": "superbid-5126851",
    "titulo": "TELEVISOR SAMSUNG 32\" LN32D400E1G (03 UN) (Ref.: SB0033999)",
    "categoria": "Eletrônicos",
-   "lance_atual": 80,
+   "lance_atual": 120,
    "encerramento": "2026-12-15 16:35",
    "cidade": "Embu das Artes",
    "uf": "SP",
@@ -36436,7 +36545,7 @@
     "Confirme nas condições do leilão se aceita pessoa física"
    ],
    "detalhes": {
-    "lances": 1,
+    "lances": 3,
     "leiloeiro": "SOLD",
     "leilao": "Compartilhado Reversa"
    },
@@ -36448,14 +36557,19 @@
     {
      "data": "2026-12-04",
      "preco": 80
+    },
+    {
+     "data": "2026-12-06",
+     "preco": 120
     }
    ],
-   "preco_anterior": null,
-   "variacao": null,
-   "variacao_pct": null,
-   "variacao_em": null,
+   "preco_anterior": 80,
+   "variacao": 40,
+   "variacao_pct": 50.0,
+   "variacao_em": "2026-12-06",
+   "variacao_total_pct": 50.0,
    "baixou_preco": false,
-   "subiu_preco": false
+   "subiu_preco": true
   },
   {
    "fonte": "Superbid",
@@ -37575,7 +37689,7 @@
    "id": "kwara-1767339100962031578",
    "titulo": "Projetor Epson e projetor Sony",
    "categoria": "Eletrônicos e eletrodomésticos",
-   "lance_atual": 200.0,
+   "lance_atual": 220.0,
    "encerramento": "2026-12-17 14:00",
    "cidade": "São Paulo",
    "uf": "SP",
@@ -37585,7 +37699,7 @@
    "imagem": "https://cdn.kwara.com.br/lot-images/fa32ae07-0e30-45b7-a43b-ee6ee17387ef.thumbnail.jpg",
    "observacoes": [],
    "detalhes": {
-    "lances": 1,
+    "lances": 2,
     "vendedor": "PRATA"
    },
    "prioridade": false,
@@ -37600,13 +37714,17 @@
     {
      "data": "2026-12-05",
      "preco": 200.0
+    },
+    {
+     "data": "2026-12-06",
+     "preco": 220.0
     }
    ],
-   "preco_anterior": 100.0,
-   "variacao": 100.0,
-   "variacao_pct": 100.0,
-   "variacao_em": "2026-12-05",
-   "variacao_total_pct": 100.0,
+   "preco_anterior": 200.0,
+   "variacao": 20.0,
+   "variacao_pct": 10.0,
+   "variacao_em": "2026-12-06",
+   "variacao_total_pct": 120.0,
    "baixou_preco": false,
    "subiu_preco": true
   },
@@ -39807,7 +39925,7 @@
     "Confirme nas condições do leilão se aceita pessoa física"
    ],
    "detalhes": {
-    "lances": 0,
+    "lances": 1,
     "leiloeiro": "MANRUBIA LEILÕES",
     "leilao": "Leilão de Eletrônicos"
    },
@@ -39845,7 +39963,7 @@
     "Confirme nas condições do leilão se aceita pessoa física"
    ],
    "detalhes": {
-    "lances": 0,
+    "lances": 1,
     "leiloeiro": "MANRUBIA LEILÕES",
     "leilao": "Leilão de Eletrônicos"
    },
@@ -40679,7 +40797,7 @@
    "id": "superbid-5130059",
    "titulo": "Notebook Sony i7-3 geração -500hd-4gb memoria",
    "categoria": "Informática",
-   "lance_atual": 100,
+   "lance_atual": 140,
    "encerramento": "2026-12-17 15:19",
    "cidade": "São Paulo",
    "uf": "SP",
@@ -40691,7 +40809,7 @@
     "Confirme nas condições do leilão se aceita pessoa física"
    ],
    "detalhes": {
-    "lances": 6,
+    "lances": 10,
     "leiloeiro": "MANRUBIA LEILÕES",
     "leilao": "Leilão de Eletrônicos"
    },
@@ -40707,13 +40825,17 @@
     {
      "data": "2026-12-06",
      "preco": 100
+    },
+    {
+     "data": "2026-12-06",
+     "preco": 140
     }
    ],
-   "preco_anterior": 50,
-   "variacao": 50,
-   "variacao_pct": 100.0,
+   "preco_anterior": 100,
+   "variacao": 40,
+   "variacao_pct": 40.0,
    "variacao_em": "2026-12-06",
-   "variacao_total_pct": 100.0,
+   "variacao_total_pct": 180.0,
    "baixou_preco": false,
    "subiu_preco": true
   },
@@ -41608,7 +41730,7 @@
     "Confirme nas condições do leilão se aceita pessoa física"
    ],
    "detalhes": {
-    "lances": 0,
+    "lances": 1,
     "leiloeiro": "MANRUBIA LEILÕES",
     "leilao": "Leilão de Eletrônicos"
    },
@@ -41684,7 +41806,7 @@
     "Confirme nas condições do leilão se aceita pessoa física"
    ],
    "detalhes": {
-    "lances": 0,
+    "lances": 1,
     "leiloeiro": "MANRUBIA LEILÕES",
     "leilao": "Leilão de Eletrônicos"
    },
@@ -42052,7 +42174,7 @@
    "id": "superbid-5130084",
    "titulo": "Plotter de recorte de vinil ioline s/60",
    "categoria": "Eletrônicos",
-   "lance_atual": 200,
+   "lance_atual": 240,
    "encerramento": "2026-12-17 15:32",
    "cidade": "São Paulo",
    "uf": "SP",
@@ -42064,7 +42186,7 @@
     "Confirme nas condições do leilão se aceita pessoa física"
    ],
    "detalhes": {
-    "lances": 1,
+    "lances": 3,
     "leiloeiro": "MANRUBIA LEILÕES",
     "leilao": "Leilão de Eletrônicos"
    },
@@ -42076,14 +42198,19 @@
     {
      "data": "2026-12-04",
      "preco": 200
+    },
+    {
+     "data": "2026-12-06",
+     "preco": 240
     }
    ],
-   "preco_anterior": null,
-   "variacao": null,
-   "variacao_pct": null,
-   "variacao_em": null,
+   "preco_anterior": 200,
+   "variacao": 40,
+   "variacao_pct": 20.0,
+   "variacao_em": "2026-12-06",
+   "variacao_total_pct": 20.0,
    "baixou_preco": false,
-   "subiu_preco": false
+   "subiu_preco": true
   },
   {
    "fonte": "Superbid",
@@ -64526,14 +64653,14 @@
    "id": "palacio-1606633",
    "titulo": "PURIFICADOR COLORMAQ PREM CPUHFB BR 110V 1...",
    "categoria": "Eletrônicos e eletrodomésticos",
-   "lance_atual": 200.0,
+   "lance_atual": 250.0,
    "encerramento": "2026-12-07 10:00",
    "cidade": "Juatuba",
    "uf": "MG",
    "publico": "PF e PJ",
    "link": "https://www.palaciodosleiloes.com.br/site/index.php?leilao_pesquisa=8956",
    "valor_avaliacao": null,
-   "imagem": "https://www.palaciodosleiloes.com.br/site/imagens_lote/500375/001_ddcde12e2943f21733ec5ac40d11f8fc.webp",
+   "imagem": null,
    "observacoes": [
     "Lote 301 do leilão 8956 (horário aproximado; confira no site)"
    ],
@@ -64557,13 +64684,17 @@
     {
      "data": "2026-12-05",
      "preco": 200.0
+    },
+    {
+     "data": "2026-12-06",
+     "preco": 250.0
     }
    ],
-   "preco_anterior": 100.0,
-   "variacao": 100.0,
-   "variacao_pct": 100.0,
-   "variacao_em": "2026-12-05",
-   "variacao_total_pct": 300.0,
+   "preco_anterior": 200.0,
+   "variacao": 50.0,
+   "variacao_pct": 25.0,
+   "variacao_em": "2026-12-06",
+   "variacao_total_pct": 400.0,
    "baixou_preco": false,
    "subiu_preco": true
   },
@@ -64579,7 +64710,7 @@
    "publico": "PF e PJ",
    "link": "https://www.palaciodosleiloes.com.br/site/index.php?leilao_pesquisa=8956",
    "valor_avaliacao": null,
-   "imagem": "https://www.palaciodosleiloes.com.br/site/imagens_lote/500375/a62f26bb9c7bccd84e9f4e8856f2c3c8.webp",
+   "imagem": null,
    "observacoes": [
     "Lote 1 do leilão 8956 (horário aproximado; confira no site)"
    ],
@@ -64629,7 +64760,7 @@
    "publico": "PF e PJ",
    "link": "https://www.palaciodosleiloes.com.br/site/index.php?leilao_pesquisa=8956",
    "valor_avaliacao": null,
-   "imagem": "https://www.palaciodosleiloes.com.br/site/imagens_lote/500375/002_5b0adde809817e5518ad7bb496b5050d.webp",
+   "imagem": null,
    "observacoes": [
     "Lote 6 do leilão 8956 (horário aproximado; confira no site)"
    ],
@@ -64679,7 +64810,7 @@
    "publico": "PF e PJ",
    "link": "https://www.palaciodosleiloes.com.br/site/index.php?leilao_pesquisa=8956",
    "valor_avaliacao": null,
-   "imagem": "https://www.palaciodosleiloes.com.br/site/imagens_lote/500375/002_825485a9b906871e13a44c9764747b79.webp",
+   "imagem": null,
    "observacoes": [
     "Lote 7 do leilão 8956 (horário aproximado; confira no site)"
    ],
@@ -64722,14 +64853,14 @@
    "id": "palacio-1604889",
    "titulo": "1 - LAVADORA DE ALTA PRESSÃO PROFISSIONAL 510...",
    "categoria": "Eletrônicos e eletrodomésticos",
-   "lance_atual": 750.0,
+   "lance_atual": 800.0,
    "encerramento": "2026-12-07 10:00",
    "cidade": "Juatuba",
    "uf": "MG",
    "publico": "PF e PJ",
    "link": "https://www.palaciodosleiloes.com.br/site/index.php?leilao_pesquisa=8956",
    "valor_avaliacao": null,
-   "imagem": "https://www.palaciodosleiloes.com.br/site/imagens_lote/500375/002_f119b949adbe1aa1f37ccb420e04f1ca.webp",
+   "imagem": null,
    "observacoes": [
     "Lote 8 do leilão 8956 (horário aproximado; confira no site)"
    ],
@@ -64761,13 +64892,17 @@
     {
      "data": "2026-12-05",
      "preco": 750.0
+    },
+    {
+     "data": "2026-12-06",
+     "preco": 800.0
     }
    ],
-   "preco_anterior": 700.0,
+   "preco_anterior": 750.0,
    "variacao": 50.0,
-   "variacao_pct": 7.1,
-   "variacao_em": "2026-12-05",
-   "variacao_total_pct": 650.0,
+   "variacao_pct": 6.7,
+   "variacao_em": "2026-12-06",
+   "variacao_total_pct": 700.0,
    "baixou_preco": false,
    "subiu_preco": true
   },
@@ -64776,14 +64911,14 @@
    "id": "palacio-1605626",
    "titulo": "TABLET KIDS PC- ( LIGANDO, DEMAIS FUNCIONA...",
    "categoria": "Eletrônicos e eletrodomésticos",
-   "lance_atual": 650.0,
+   "lance_atual": 750.0,
    "encerramento": "2026-12-07 10:00",
    "cidade": "Juatuba",
    "uf": "MG",
    "publico": "PF e PJ",
    "link": "https://www.palaciodosleiloes.com.br/site/index.php?leilao_pesquisa=8956",
    "valor_avaliacao": null,
-   "imagem": "https://www.palaciodosleiloes.com.br/site/imagens_lote/500375/002_60be08b92eda532faa0dd4f7ac9d5d1e.webp",
+   "imagem": null,
    "observacoes": [
     "Lote 202 do leilão 8956 (horário aproximado; confira no site)"
    ],
@@ -64815,13 +64950,17 @@
     {
      "data": "2026-12-06",
      "preco": 650.0
+    },
+    {
+     "data": "2026-12-06",
+     "preco": 750.0
     }
    ],
-   "preco_anterior": 550.0,
+   "preco_anterior": 650.0,
    "variacao": 100.0,
-   "variacao_pct": 18.2,
+   "variacao_pct": 15.4,
    "variacao_em": "2026-12-06",
-   "variacao_total_pct": 225.0,
+   "variacao_total_pct": 275.0,
    "baixou_preco": false,
    "subiu_preco": true
   },
@@ -64830,14 +64969,14 @@
    "id": "palacio-1605629",
    "titulo": "MONITOR PORTABLE TRI-SCREEN 16 INCH (P...",
    "categoria": "Eletrônicos e eletrodomésticos",
-   "lance_atual": 450.0,
+   "lance_atual": 500.0,
    "encerramento": "2026-12-07 10:00",
    "cidade": "Juatuba",
    "uf": "MG",
    "publico": "PF e PJ",
    "link": "https://www.palaciodosleiloes.com.br/site/index.php?leilao_pesquisa=8956",
    "valor_avaliacao": null,
-   "imagem": "https://www.palaciodosleiloes.com.br/site/imagens_lote/500375/002_76ce2a59f8f53fe55162897c92eabc49.webp",
+   "imagem": null,
    "observacoes": [
     "Lote 203 do leilão 8956 (horário aproximado; confira no site)"
    ],
@@ -64861,13 +65000,17 @@
     {
      "data": "2026-12-05",
      "preco": 450.0
+    },
+    {
+     "data": "2026-12-06",
+     "preco": 500.0
     }
    ],
-   "preco_anterior": 400.0,
+   "preco_anterior": 450.0,
    "variacao": 50.0,
-   "variacao_pct": 12.5,
-   "variacao_em": "2026-12-05",
-   "variacao_total_pct": 200.0,
+   "variacao_pct": 11.1,
+   "variacao_em": "2026-12-06",
+   "variacao_total_pct": 233.3,
    "baixou_preco": false,
    "subiu_preco": true
   },
@@ -64883,7 +65026,7 @@
    "publico": "PF e PJ",
    "link": "https://www.palaciodosleiloes.com.br/site/index.php?leilao_pesquisa=8956",
    "valor_avaliacao": null,
-   "imagem": "https://www.palaciodosleiloes.com.br/site/imagens_lote/500375/d82c81210968d848904345c31764737a.webp",
+   "imagem": null,
    "observacoes": [
     "Lote 12 do leilão 8956 (horário aproximado; confira no site)"
    ],
@@ -64930,14 +65073,14 @@
    "id": "palacio-1606201",
    "titulo": "- 2 SMART TVS EFL WHALE TV, 32 POLEGADAS, HD ...",
    "categoria": "Eletrônicos e eletrodomésticos",
-   "lance_atual": 1000.0,
+   "lance_atual": 1150.0,
    "encerramento": "2026-12-07 10:00",
    "cidade": "Juatuba",
    "uf": "MG",
    "publico": "PF e PJ",
    "link": "https://www.palaciodosleiloes.com.br/site/index.php?leilao_pesquisa=8956",
    "valor_avaliacao": null,
-   "imagem": "https://www.palaciodosleiloes.com.br/site/imagens_lote/500375/0a3c0148d1e51c4b29c2ca9615d22ae3.webp",
+   "imagem": null,
    "observacoes": [
     "Lote 13 do leilão 8956 (horário aproximado; confira no site)"
    ],
@@ -64965,13 +65108,17 @@
     {
      "data": "2026-12-05",
      "preco": 1000.0
+    },
+    {
+     "data": "2026-12-06",
+     "preco": 1150.0
     }
    ],
-   "preco_anterior": 950.0,
-   "variacao": 50.0,
-   "variacao_pct": 5.3,
-   "variacao_em": "2026-12-05",
-   "variacao_total_pct": 122.2,
+   "preco_anterior": 1000.0,
+   "variacao": 150.0,
+   "variacao_pct": 15.0,
+   "variacao_em": "2026-12-06",
+   "variacao_total_pct": 155.6,
    "baixou_preco": false,
    "subiu_preco": true
   },
@@ -64980,14 +65127,14 @@
    "id": "palacio-1604893",
    "titulo": "- 1 LAVADORA DE ALTA PRESSÃO WAP OUSADA WL 26...",
    "categoria": "Eletrônicos e eletrodomésticos",
-   "lance_atual": 750.0,
+   "lance_atual": 800.0,
    "encerramento": "2026-12-07 10:00",
    "cidade": "Juatuba",
    "uf": "MG",
    "publico": "PF e PJ",
    "link": "https://www.palaciodosleiloes.com.br/site/index.php?leilao_pesquisa=8956",
    "valor_avaliacao": null,
-   "imagem": "https://www.palaciodosleiloes.com.br/site/imagens_lote/500375/c46a438a38849a27482acc89b93a12ab.webp",
+   "imagem": null,
    "observacoes": [
     "Lote 14 do leilão 8956 (horário aproximado; confira no site)"
    ],
@@ -65027,13 +65174,17 @@
     {
      "data": "2026-12-06",
      "preco": 750.0
+    },
+    {
+     "data": "2026-12-06",
+     "preco": 800.0
     }
    ],
-   "preco_anterior": 650.0,
-   "variacao": 100.0,
-   "variacao_pct": 15.4,
+   "preco_anterior": 750.0,
+   "variacao": 50.0,
+   "variacao_pct": 6.7,
    "variacao_em": "2026-12-06",
-   "variacao_total_pct": 275.0,
+   "variacao_total_pct": 300.0,
    "baixou_preco": false,
    "subiu_preco": true
   },
@@ -65049,7 +65200,7 @@
    "publico": "PF e PJ",
    "link": "https://www.palaciodosleiloes.com.br/site/index.php?leilao_pesquisa=8956",
    "valor_avaliacao": null,
-   "imagem": "https://www.palaciodosleiloes.com.br/site/imagens_lote/500375/b27fd3f16604fd3c531aefc894ea6872.webp",
+   "imagem": null,
    "observacoes": [
     "Lote 23 do leilão 8956 (horário aproximado; confira no site)"
    ],
@@ -65100,14 +65251,14 @@
    "id": "palacio-1605203",
    "titulo": "- 2 CÂMERAS EXTERNAS INTELIGENTES INTELBRAS W...",
    "categoria": "Eletrônicos e eletrodomésticos",
-   "lance_atual": 500.0,
+   "lance_atual": 600.0,
    "encerramento": "2026-12-07 10:00",
    "cidade": "Juatuba",
    "uf": "MG",
    "publico": "PF e PJ",
    "link": "https://www.palaciodosleiloes.com.br/site/index.php?leilao_pesquisa=8956",
    "valor_avaliacao": null,
-   "imagem": "https://www.palaciodosleiloes.com.br/site/imagens_lote/500375/001_38f19a677852aaa4eb7752f6f908b48d.webp",
+   "imagem": null,
    "observacoes": [
     "Lote 26 do leilão 8956 (horário aproximado; confira no site)"
    ],
@@ -65135,13 +65286,17 @@
     {
      "data": "2026-12-06",
      "preco": 500.0
+    },
+    {
+     "data": "2026-12-06",
+     "preco": 600.0
     }
    ],
-   "preco_anterior": 450.0,
-   "variacao": 50.0,
-   "variacao_pct": 11.1,
+   "preco_anterior": 500.0,
+   "variacao": 100.0,
+   "variacao_pct": 20.0,
    "variacao_em": "2026-12-06",
-   "variacao_total_pct": 66.7,
+   "variacao_total_pct": 100.0,
    "baixou_preco": false,
    "subiu_preco": true
   },
@@ -65157,7 +65312,7 @@
    "publico": "PF e PJ",
    "link": "https://www.palaciodosleiloes.com.br/site/index.php?leilao_pesquisa=8956",
    "valor_avaliacao": null,
-   "imagem": "https://www.palaciodosleiloes.com.br/site/imagens_lote/500375/002_68b0279154581209bf52f20a2c16252f.webp",
+   "imagem": null,
    "observacoes": [
     "Lote 27 do leilão 8956 (horário aproximado; confira no site)"
    ],
@@ -65211,7 +65366,7 @@
    "publico": "PF e PJ",
    "link": "https://www.palaciodosleiloes.com.br/site/index.php?leilao_pesquisa=8956",
    "valor_avaliacao": null,
-   "imagem": "https://www.palaciodosleiloes.com.br/site/imagens_lote/500375/001_b40858cdcac07dda0769264d6683ecc8.webp",
+   "imagem": null,
    "observacoes": [
     "Lote 32 do leilão 8956 (horário aproximado; confira no site)"
    ],
@@ -65250,14 +65405,14 @@
    "id": "palacio-1605191",
    "titulo": "- 1 LAVADORA DE ALTA PRESSÃO KARCHER K5, 2100...",
    "categoria": "Eletrônicos e eletrodomésticos",
-   "lance_atual": 250.0,
+   "lance_atual": 350.0,
    "encerramento": "2026-12-07 10:00",
    "cidade": "Juatuba",
    "uf": "MG",
    "publico": "PF e PJ",
    "link": "https://www.palaciodosleiloes.com.br/site/index.php?leilao_pesquisa=8956",
    "valor_avaliacao": null,
-   "imagem": "https://www.palaciodosleiloes.com.br/site/imagens_lote/500375/001_4fac72edcc807b12de926f6db2c2011e.webp",
+   "imagem": null,
    "observacoes": [
     "Lote 36 do leilão 8956 (horário aproximado; confira no site)"
    ],
@@ -65285,13 +65440,17 @@
     {
      "data": "2026-12-06",
      "preco": 250.0
+    },
+    {
+     "data": "2026-12-06",
+     "preco": 350.0
     }
    ],
-   "preco_anterior": 200.0,
-   "variacao": 50.0,
-   "variacao_pct": 25.0,
+   "preco_anterior": 250.0,
+   "variacao": 100.0,
+   "variacao_pct": 40.0,
    "variacao_em": "2026-12-06",
-   "variacao_total_pct": 150.0,
+   "variacao_total_pct": 250.0,
    "baixou_preco": false,
    "subiu_preco": true
   },
@@ -65300,14 +65459,14 @@
    "id": "palacio-1606604",
    "titulo": "PURIFICADOR DE AGUA CPB34AF REFRIG PLACA C...",
    "categoria": "Eletrônicos e eletrodomésticos",
-   "lance_atual": 450.0,
+   "lance_atual": 500.0,
    "encerramento": "2026-12-07 10:00",
    "cidade": "Juatuba",
    "uf": "MG",
    "publico": "PF e PJ",
    "link": "https://www.palaciodosleiloes.com.br/site/index.php?leilao_pesquisa=8956",
    "valor_avaliacao": null,
-   "imagem": "https://www.palaciodosleiloes.com.br/site/imagens_lote/500375/001_fcd734c0e783322e82cfbc4f92bfd20b.webp",
+   "imagem": null,
    "observacoes": [
     "Lote 303 do leilão 8956 (horário aproximado; confira no site)"
    ],
@@ -65331,13 +65490,17 @@
     {
      "data": "2026-12-05",
      "preco": 450.0
+    },
+    {
+     "data": "2026-12-06",
+     "preco": 500.0
     }
    ],
-   "preco_anterior": 350.0,
-   "variacao": 100.0,
-   "variacao_pct": 28.6,
-   "variacao_em": "2026-12-05",
-   "variacao_total_pct": 350.0,
+   "preco_anterior": 450.0,
+   "variacao": 50.0,
+   "variacao_pct": 11.1,
+   "variacao_em": "2026-12-06",
+   "variacao_total_pct": 400.0,
    "baixou_preco": false,
    "subiu_preco": true
   },
@@ -65346,14 +65509,14 @@
    "id": "palacio-1605633",
    "titulo": "NOTEBOOK POSITIVO MOTION Q232B 1- NOTEBOO...",
    "categoria": "Eletrônicos e eletrodomésticos",
-   "lance_atual": 150.0,
+   "lance_atual": 200.0,
    "encerramento": "2026-12-07 10:00",
    "cidade": "Juatuba",
    "uf": "MG",
    "publico": "PF e PJ",
    "link": "https://www.palaciodosleiloes.com.br/site/index.php?leilao_pesquisa=8956",
    "valor_avaliacao": null,
-   "imagem": "https://www.palaciodosleiloes.com.br/site/imagens_lote/500375/002_87eabda2b2c92dec026c5cf53767a270.webp",
+   "imagem": null,
    "observacoes": [
     "Lote 204 do leilão 8956 (horário aproximado; confira no site)"
    ],
@@ -65377,13 +65540,17 @@
     {
      "data": "2026-12-05",
      "preco": 150.0
+    },
+    {
+     "data": "2026-12-06",
+     "preco": 200.0
     }
    ],
-   "preco_anterior": 100.0,
+   "preco_anterior": 150.0,
    "variacao": 50.0,
-   "variacao_pct": 50.0,
-   "variacao_em": "2026-12-05",
-   "variacao_total_pct": 200.0,
+   "variacao_pct": 33.3,
+   "variacao_em": "2026-12-06",
+   "variacao_total_pct": 300.0,
    "baixou_preco": false,
    "subiu_preco": true
   },
@@ -65399,7 +65566,7 @@
    "publico": "PF e PJ",
    "link": "https://www.palaciodosleiloes.com.br/site/index.php?leilao_pesquisa=8956",
    "valor_avaliacao": null,
-   "imagem": "https://www.palaciodosleiloes.com.br/site/imagens_lote/500375/001_564cdf7d935bcde51cbeaf95cfdd8ea5.webp",
+   "imagem": null,
    "observacoes": [
     "Lote 40 do leilão 8956 (horário aproximado; confira no site)"
    ],
@@ -65453,7 +65620,7 @@
    "publico": "PF e PJ",
    "link": "https://www.palaciodosleiloes.com.br/site/index.php?leilao_pesquisa=8956",
    "valor_avaliacao": null,
-   "imagem": "https://www.palaciodosleiloes.com.br/site/imagens_lote/500375/001_c8c8b2c1e9902aa3318377fb89abdfd9.webp",
+   "imagem": null,
    "observacoes": [
     "Lote 41 do leilão 8956 (horário aproximado; confira no site)"
    ],
@@ -65499,7 +65666,7 @@
    "publico": "PF e PJ",
    "link": "https://www.palaciodosleiloes.com.br/site/index.php?leilao_pesquisa=8956",
    "valor_avaliacao": null,
-   "imagem": "https://www.palaciodosleiloes.com.br/site/imagens_lote/500375/e3c098aa56b0f0796f2a37fcabb6db2c.webp",
+   "imagem": null,
    "observacoes": [
     "Lote 49 do leilão 8956 (horário aproximado; confira no site)"
    ],
@@ -65545,7 +65712,7 @@
    "publico": "PF e PJ",
    "link": "https://www.palaciodosleiloes.com.br/site/index.php?leilao_pesquisa=8956",
    "valor_avaliacao": null,
-   "imagem": "https://www.palaciodosleiloes.com.br/site/imagens_lote/500375/d0266696f0acafc3b41e96e5dc473479.webp",
+   "imagem": null,
    "observacoes": [
     "Lote 54 do leilão 8956 (horário aproximado; confira no site)"
    ],
@@ -65584,14 +65751,14 @@
    "id": "palacio-1605208",
    "titulo": "- 1 LAVADORA DE ALTA PRESSÃO ELECTROLUX EXPER...",
    "categoria": "Eletrônicos e eletrodomésticos",
-   "lance_atual": 350.0,
+   "lance_atual": 450.0,
    "encerramento": "2026-12-07 10:00",
    "cidade": "Juatuba",
    "uf": "MG",
    "publico": "PF e PJ",
    "link": "https://www.palaciodosleiloes.com.br/site/index.php?leilao_pesquisa=8956",
    "valor_avaliacao": null,
-   "imagem": "https://www.palaciodosleiloes.com.br/site/imagens_lote/500375/cb353a0c9afcd1bd49b49896c03b2c03.webp",
+   "imagem": null,
    "observacoes": [
     "Lote 58 do leilão 8956 (horário aproximado; confira no site)"
    ],
@@ -65619,13 +65786,17 @@
     {
      "data": "2026-12-06",
      "preco": 350.0
+    },
+    {
+     "data": "2026-12-06",
+     "preco": 450.0
     }
    ],
-   "preco_anterior": 250.0,
+   "preco_anterior": 350.0,
    "variacao": 100.0,
-   "variacao_pct": 40.0,
+   "variacao_pct": 28.6,
    "variacao_em": "2026-12-06",
-   "variacao_total_pct": 133.3,
+   "variacao_total_pct": 200.0,
    "baixou_preco": false,
    "subiu_preco": true
   },
@@ -65641,7 +65812,7 @@
    "publico": "PF e PJ",
    "link": "https://www.palaciodosleiloes.com.br/site/index.php?leilao_pesquisa=8956",
    "valor_avaliacao": null,
-   "imagem": "https://www.palaciodosleiloes.com.br/site/imagens_lote/500375/9610fb7ed65c5f2c9f708e8d356e08a5.webp",
+   "imagem": null,
    "observacoes": [
     "Lote 63 do leilão 8956 (horário aproximado; confira no site)"
    ],
@@ -65684,14 +65855,14 @@
    "id": "palacio-1605209",
    "titulo": "- 1 ALTO-FALANTE EROS HAMMER 4.0K; - 1 ALTO-F...",
    "categoria": "Eletrônicos e eletrodomésticos",
-   "lance_atual": 850.0,
+   "lance_atual": 900.0,
    "encerramento": "2026-12-07 10:00",
    "cidade": "Juatuba",
    "uf": "MG",
    "publico": "PF e PJ",
    "link": "https://www.palaciodosleiloes.com.br/site/index.php?leilao_pesquisa=8956",
    "valor_avaliacao": null,
-   "imagem": "https://www.palaciodosleiloes.com.br/site/imagens_lote/500375/69229ea933c3610464c816616b2d2998.webp",
+   "imagem": null,
    "observacoes": [
     "Lote 66 do leilão 8956 (horário aproximado; confira no site)"
    ],
@@ -65727,13 +65898,17 @@
     {
      "data": "2026-12-06",
      "preco": 850.0
+    },
+    {
+     "data": "2026-12-06",
+     "preco": 900.0
     }
    ],
-   "preco_anterior": 800.0,
+   "preco_anterior": 850.0,
    "variacao": 50.0,
-   "variacao_pct": 6.2,
+   "variacao_pct": 5.9,
    "variacao_em": "2026-12-06",
-   "variacao_total_pct": 112.5,
+   "variacao_total_pct": 125.0,
    "baixou_preco": false,
    "subiu_preco": true
   },
@@ -65749,7 +65924,7 @@
    "publico": "PF e PJ",
    "link": "https://www.palaciodosleiloes.com.br/site/index.php?leilao_pesquisa=8956",
    "valor_avaliacao": null,
-   "imagem": "https://www.palaciodosleiloes.com.br/site/imagens_lote/500375/001_e5459e642c855d837359198fe1d865a7.webp",
+   "imagem": null,
    "observacoes": [
     "Lote 304 do leilão 8956 (horário aproximado; confira no site)"
    ],
@@ -65779,7 +65954,7 @@
    "id": "palacio-1606606",
    "titulo": "1 - AR CONDICIONADO JANELA SPRINGER MIDEA 750...",
    "categoria": "Eletrônicos e eletrodomésticos",
-   "lance_atual": 400.0,
+   "lance_atual": 500.0,
    "encerramento": "2026-12-07 10:00",
    "cidade": "Juatuba",
    "uf": "MG",
@@ -65814,13 +65989,17 @@
     {
      "data": "2026-12-06",
      "preco": 400.0
+    },
+    {
+     "data": "2026-12-06",
+     "preco": 500.0
     }
    ],
-   "preco_anterior": 300.0,
+   "preco_anterior": 400.0,
    "variacao": 100.0,
-   "variacao_pct": 33.3,
+   "variacao_pct": 25.0,
    "variacao_em": "2026-12-06",
-   "variacao_total_pct": 300.0,
+   "variacao_total_pct": 400.0,
    "baixou_preco": false,
    "subiu_preco": true
   },
@@ -65829,14 +66008,14 @@
    "id": "palacio-1606621",
    "titulo": "1 - FORNO ELETRICO FISCHER GRILL BR 220V - 1 ...",
    "categoria": "Eletrônicos e eletrodomésticos",
-   "lance_atual": 150.0,
+   "lance_atual": 300.0,
    "encerramento": "2026-12-07 10:00",
    "cidade": "Juatuba",
    "uf": "MG",
    "publico": "PF e PJ",
    "link": "https://www.palaciodosleiloes.com.br/site/index.php?leilao_pesquisa=8956",
    "valor_avaliacao": null,
-   "imagem": "https://www.palaciodosleiloes.com.br/site/imagens_lote/500375/001_ddc0fc619c44145da154af0f683016fb.webp",
+   "imagem": null,
    "observacoes": [
     "Lote 320 do leilão 8956 (horário aproximado; confira no site)"
    ],
@@ -65856,13 +66035,17 @@
     {
      "data": "2026-12-06",
      "preco": 150.0
+    },
+    {
+     "data": "2026-12-06",
+     "preco": 300.0
     }
    ],
-   "preco_anterior": 50.0,
-   "variacao": 100.0,
-   "variacao_pct": 200.0,
+   "preco_anterior": 150.0,
+   "variacao": 150.0,
+   "variacao_pct": 100.0,
    "variacao_em": "2026-12-06",
-   "variacao_total_pct": 200.0,
+   "variacao_total_pct": 500.0,
    "baixou_preco": false,
    "subiu_preco": true
   },
@@ -65878,7 +66061,7 @@
    "publico": "PF e PJ",
    "link": "https://www.palaciodosleiloes.com.br/site/index.php?leilao_pesquisa=8956",
    "valor_avaliacao": null,
-   "imagem": "https://www.palaciodosleiloes.com.br/site/imagens_lote/500375/001_fe3f7cf55d54ea82747d10b778145b0f.webp",
+   "imagem": null,
    "observacoes": [
     "Lote 307 do leilão 8956 (horário aproximado; confira no site)"
    ],
@@ -65928,7 +66111,7 @@
    "publico": "PF e PJ",
    "link": "https://www.palaciodosleiloes.com.br/site/index.php?leilao_pesquisa=8956",
    "valor_avaliacao": null,
-   "imagem": "https://www.palaciodosleiloes.com.br/site/imagens_lote/500375/002_744b85fe785179963d8aff1830474d8c.webp",
+   "imagem": null,
    "observacoes": [
     "Lote 209 do leilão 8956 (horário aproximado; confira no site)"
    ],
@@ -65971,14 +66154,14 @@
    "id": "palacio-1606231",
    "titulo": "- 1 MONITOR AOC LCD, MODELO 25G4S/P/57, ALIME...",
    "categoria": "Eletrônicos e eletrodomésticos",
-   "lance_atual": 400.0,
+   "lance_atual": 500.0,
    "encerramento": "2026-12-07 10:00",
    "cidade": "Juatuba",
    "uf": "MG",
    "publico": "PF e PJ",
    "link": "https://www.palaciodosleiloes.com.br/site/index.php?leilao_pesquisa=8956",
    "valor_avaliacao": null,
-   "imagem": "https://www.palaciodosleiloes.com.br/site/imagens_lote/500375/001_ecb369ca3b1fd5e4ec16931e332ba5f3.webp",
+   "imagem": null,
    "observacoes": [
     "Lote 81 do leilão 8956 (horário aproximado; confira no site)"
    ],
@@ -66002,13 +66185,17 @@
     {
      "data": "2026-12-06",
      "preco": 400.0
+    },
+    {
+     "data": "2026-12-06",
+     "preco": 500.0
     }
    ],
-   "preco_anterior": 350.0,
-   "variacao": 50.0,
-   "variacao_pct": 14.3,
+   "preco_anterior": 400.0,
+   "variacao": 100.0,
+   "variacao_pct": 25.0,
    "variacao_em": "2026-12-06",
-   "variacao_total_pct": 60.0,
+   "variacao_total_pct": 100.0,
    "baixou_preco": false,
    "subiu_preco": true
   },
@@ -66024,7 +66211,7 @@
    "publico": "PF e PJ",
    "link": "https://www.palaciodosleiloes.com.br/site/index.php?leilao_pesquisa=8956",
    "valor_avaliacao": null,
-   "imagem": "https://www.palaciodosleiloes.com.br/site/imagens_lote/500375/001_3f94bb3861fb13c5da94829a54ed9735.webp",
+   "imagem": null,
    "observacoes": [
     "Lote 83 do leilão 8956 (horário aproximado; confira no site)"
    ],
@@ -66108,7 +66295,7 @@
    "publico": "PF e PJ",
    "link": "https://www.palaciodosleiloes.com.br/site/index.php?leilao_pesquisa=8956",
    "valor_avaliacao": null,
-   "imagem": "https://www.palaciodosleiloes.com.br/site/imagens_lote/500375/6624c2beeb9a25f40aab26d6465946c2.webp",
+   "imagem": null,
    "observacoes": [
     "Lote 102 do leilão 8956 (horário aproximado; confira no site)"
    ],
@@ -66151,14 +66338,14 @@
    "id": "palacio-1606330",
    "titulo": "1 - SMART TV TCL 50 POLEGADAS QLED 4K P7L WIF...",
    "categoria": "Eletrônicos e eletrodomésticos",
-   "lance_atual": 1050.0,
+   "lance_atual": 1200.0,
    "encerramento": "2026-12-07 10:00",
    "cidade": "Juatuba",
    "uf": "MG",
    "publico": "PF e PJ",
    "link": "https://www.palaciodosleiloes.com.br/site/index.php?leilao_pesquisa=8956",
    "valor_avaliacao": null,
-   "imagem": "https://www.palaciodosleiloes.com.br/site/imagens_lote/500375/f71ee9c762bf79b523a4a18d5e0effb9.webp",
+   "imagem": null,
    "observacoes": [
     "Lote 113 do leilão 8956 (horário aproximado; confira no site)"
    ],
@@ -66182,13 +66369,17 @@
     {
      "data": "2026-12-05",
      "preco": 1050.0
+    },
+    {
+     "data": "2026-12-06",
+     "preco": 1200.0
     }
    ],
-   "preco_anterior": 1000.0,
-   "variacao": 50.0,
-   "variacao_pct": 5.0,
-   "variacao_em": "2026-12-05",
-   "variacao_total_pct": 320.0,
+   "preco_anterior": 1050.0,
+   "variacao": 150.0,
+   "variacao_pct": 14.3,
+   "variacao_em": "2026-12-06",
+   "variacao_total_pct": 380.0,
    "baixou_preco": false,
    "subiu_preco": true
   },
@@ -66197,7 +66388,7 @@
    "id": "palacio-1606635",
    "titulo": "FOGAO BRASTEMP 4B BFO4NBB BR BIVOLT 1- TAN...",
    "categoria": "Eletrônicos e eletrodomésticos",
-   "lance_atual": 19.0,
+   "lance_atual": 50.0,
    "encerramento": "2026-12-07 10:00",
    "cidade": "Juatuba",
    "uf": "MG",
@@ -66210,7 +66401,7 @@
    ],
    "detalhes": {
     "comitente": "V10 SOL Serv LTDA",
-    "tipo_lance": "lance inicial"
+    "tipo_lance": "último lance"
    },
    "prioridade": false,
    "destaque": false,
@@ -66220,28 +66411,33 @@
     {
      "data": "2026-12-05",
      "preco": 19.0
+    },
+    {
+     "data": "2026-12-06",
+     "preco": 50.0
     }
    ],
-   "preco_anterior": null,
-   "variacao": null,
-   "variacao_pct": null,
-   "variacao_em": null,
+   "preco_anterior": 19.0,
+   "variacao": 31.0,
+   "variacao_pct": 163.2,
+   "variacao_em": "2026-12-06",
+   "variacao_total_pct": 163.2,
    "baixou_preco": false,
-   "subiu_preco": false
+   "subiu_preco": true
   },
   {
    "fonte": "Palácio dos Leilões",
    "id": "palacio-1606607",
    "titulo": "COIFA 90CM LIVA INOX MECANICA INOX NA 1- C...",
    "categoria": "Eletrônicos e eletrodomésticos",
-   "lance_atual": 300.0,
+   "lance_atual": 400.0,
    "encerramento": "2026-12-07 10:00",
    "cidade": "Juatuba",
    "uf": "MG",
    "publico": "PF e PJ",
    "link": "https://www.palaciodosleiloes.com.br/site/index.php?leilao_pesquisa=8956",
    "valor_avaliacao": null,
-   "imagem": "https://www.palaciodosleiloes.com.br/site/imagens_lote/500375/002_90d4a4ecbd061592813afb206f943d26.webp",
+   "imagem": null,
    "observacoes": [
     "Lote 306 do leilão 8956 (horário aproximado; confira no site)"
    ],
@@ -66265,13 +66461,17 @@
     {
      "data": "2026-12-05",
      "preco": 300.0
+    },
+    {
+     "data": "2026-12-06",
+     "preco": 400.0
     }
    ],
-   "preco_anterior": 200.0,
+   "preco_anterior": 300.0,
    "variacao": 100.0,
-   "variacao_pct": 50.0,
-   "variacao_em": "2026-12-05",
-   "variacao_total_pct": 500.0,
+   "variacao_pct": 33.3,
+   "variacao_em": "2026-12-06",
+   "variacao_total_pct": 700.0,
    "baixou_preco": false,
    "subiu_preco": true
   },
@@ -66280,14 +66480,14 @@
    "id": "palacio-1606634",
    "titulo": "COIFA CARTESIO PAREDE 90CM FRANKE INOX NA ...",
    "categoria": "Eletrônicos e eletrodomésticos",
-   "lance_atual": 100.0,
+   "lance_atual": 300.0,
    "encerramento": "2026-12-07 10:00",
    "cidade": "Juatuba",
    "uf": "MG",
    "publico": "PF e PJ",
    "link": "https://www.palaciodosleiloes.com.br/site/index.php?leilao_pesquisa=8956",
    "valor_avaliacao": null,
-   "imagem": "https://www.palaciodosleiloes.com.br/site/imagens_lote/500375/001_2799329d4a37f80e0c835fca938fe3a4.webp",
+   "imagem": null,
    "observacoes": [
     "Lote 302 do leilão 8956 (horário aproximado; confira no site)"
    ],
@@ -66311,13 +66511,17 @@
     {
      "data": "2026-12-06",
      "preco": 100.0
+    },
+    {
+     "data": "2026-12-06",
+     "preco": 300.0
     }
    ],
-   "preco_anterior": 50.0,
-   "variacao": 50.0,
-   "variacao_pct": 100.0,
+   "preco_anterior": 100.0,
+   "variacao": 200.0,
+   "variacao_pct": 200.0,
    "variacao_em": "2026-12-06",
-   "variacao_total_pct": 316.7,
+   "variacao_total_pct": 1150.0,
    "baixou_preco": false,
    "subiu_preco": true
   },
@@ -66333,7 +66537,7 @@
    "publico": "PF e PJ",
    "link": "https://www.palaciodosleiloes.com.br/site/index.php?leilao_pesquisa=8956",
    "valor_avaliacao": null,
-   "imagem": "https://www.palaciodosleiloes.com.br/site/imagens_lote/500375/002_d6c99a82c00845e687595624d9cca250.webp",
+   "imagem": null,
    "observacoes": [
     "Lote 212 do leilão 8956 (horário aproximado; confira no site)"
    ],
@@ -66380,14 +66584,14 @@
    "id": "palacio-1605567",
    "titulo": "- 1 CÂMERA EXTERNA INTELIGENTE INTELBRAS IM9M...",
    "categoria": "Eletrônicos e eletrodomésticos",
-   "lance_atual": 500.0,
+   "lance_atual": 550.0,
    "encerramento": "2026-12-07 10:00",
    "cidade": "Juatuba",
    "uf": "MG",
    "publico": "PF e PJ",
    "link": "https://www.palaciodosleiloes.com.br/site/index.php?leilao_pesquisa=8956",
    "valor_avaliacao": null,
-   "imagem": "https://www.palaciodosleiloes.com.br/site/imagens_lote/500375/07e2c86dc7f9a568376175314125d165.webp",
+   "imagem": null,
    "observacoes": [
     "Lote 126 do leilão 8956 (horário aproximado; confira no site)"
    ],
@@ -66411,13 +66615,17 @@
     {
      "data": "2026-12-06",
      "preco": 500.0
+    },
+    {
+     "data": "2026-12-06",
+     "preco": 550.0
     }
    ],
-   "preco_anterior": 410.0,
-   "variacao": 90.0,
-   "variacao_pct": 22.0,
+   "preco_anterior": 500.0,
+   "variacao": 50.0,
+   "variacao_pct": 10.0,
    "variacao_em": "2026-12-06",
-   "variacao_total_pct": 42.9,
+   "variacao_total_pct": 57.1,
    "baixou_preco": false,
    "subiu_preco": true
   },
@@ -66426,14 +66634,14 @@
    "id": "palacio-1606234",
    "titulo": "APROXIMADAMENTE 25 ELETRÔNICOS , SENDO ELES: ...",
    "categoria": "Eletrônicos e eletrodomésticos",
-   "lance_atual": 650.0,
+   "lance_atual": 720.0,
    "encerramento": "2026-12-07 10:00",
    "cidade": "Juatuba",
    "uf": "MG",
    "publico": "PF e PJ",
    "link": "https://www.palaciodosleiloes.com.br/site/index.php?leilao_pesquisa=8956",
    "valor_avaliacao": null,
-   "imagem": "https://www.palaciodosleiloes.com.br/site/imagens_lote/500375/d9885f3d2bbe9d8265a56051d70e277c.webp",
+   "imagem": null,
    "observacoes": [
     "Lote 133 do leilão 8956 (horário aproximado; confira no site)"
    ],
@@ -66461,13 +66669,17 @@
     {
      "data": "2026-12-06",
      "preco": 650.0
+    },
+    {
+     "data": "2026-12-06",
+     "preco": 720.0
     }
    ],
-   "preco_anterior": 500.0,
-   "variacao": 150.0,
-   "variacao_pct": 30.0,
+   "preco_anterior": 650.0,
+   "variacao": 70.0,
+   "variacao_pct": 10.8,
    "variacao_em": "2026-12-06",
-   "variacao_total_pct": 225.0,
+   "variacao_total_pct": 260.0,
    "baixou_preco": false,
    "subiu_preco": true
   },
@@ -66483,7 +66695,7 @@
    "publico": "PF e PJ",
    "link": "https://www.palaciodosleiloes.com.br/site/index.php?leilao_pesquisa=8956",
    "valor_avaliacao": null,
-   "imagem": "https://www.palaciodosleiloes.com.br/site/imagens_lote/500375/ff35dbae569d3a53dcadce7ac8df8337.webp",
+   "imagem": null,
    "observacoes": [
     "Lote 138 do leilão 8956 (horário aproximado; confira no site)"
    ],
@@ -66526,14 +66738,14 @@
    "id": "palacio-1605571",
    "titulo": "- 1 LAVADORA DE ALTA PRESSÃO PHILCO PLP2300, ...",
    "categoria": "Eletrônicos e eletrodomésticos",
-   "lance_atual": 200.0,
+   "lance_atual": 350.0,
    "encerramento": "2026-12-07 10:00",
    "cidade": "Juatuba",
    "uf": "MG",
    "publico": "PF e PJ",
    "link": "https://www.palaciodosleiloes.com.br/site/index.php?leilao_pesquisa=8956",
    "valor_avaliacao": null,
-   "imagem": "https://www.palaciodosleiloes.com.br/site/imagens_lote/500375/b4536d47a62a589fe892bf1da2104fcc.webp",
+   "imagem": null,
    "observacoes": [
     "Lote 140 do leilão 8956 (horário aproximado; confira no site)"
    ],
@@ -66553,13 +66765,17 @@
     {
      "data": "2026-12-05",
      "preco": 200.0
+    },
+    {
+     "data": "2026-12-06",
+     "preco": 350.0
     }
    ],
-   "preco_anterior": 100.0,
-   "variacao": 100.0,
-   "variacao_pct": 100.0,
-   "variacao_em": "2026-12-05",
-   "variacao_total_pct": 100.0,
+   "preco_anterior": 200.0,
+   "variacao": 150.0,
+   "variacao_pct": 75.0,
+   "variacao_em": "2026-12-06",
+   "variacao_total_pct": 250.0,
    "baixou_preco": false,
    "subiu_preco": true
   },
@@ -66568,14 +66784,14 @@
    "id": "palacio-1605605",
    "titulo": "- 1 NOBREAK SMS PRO 1500BI/BI, 1500 VA, ENTRA...",
    "categoria": "Eletrônicos e eletrodomésticos",
-   "lance_atual": 360.0,
+   "lance_atual": 560.0,
    "encerramento": "2026-12-07 10:00",
    "cidade": "Juatuba",
    "uf": "MG",
    "publico": "PF e PJ",
    "link": "https://www.palaciodosleiloes.com.br/site/index.php?leilao_pesquisa=8956",
    "valor_avaliacao": null,
-   "imagem": "https://www.palaciodosleiloes.com.br/site/imagens_lote/500375/001_aaa725da22f7e8e2926ce55f26c045d8.webp",
+   "imagem": null,
    "observacoes": [
     "Lote 144 do leilão 8956 (horário aproximado; confira no site)"
    ],
@@ -66595,13 +66811,17 @@
     {
      "data": "2026-12-05",
      "preco": 360.0
+    },
+    {
+     "data": "2026-12-06",
+     "preco": 560.0
     }
    ],
-   "preco_anterior": 250.0,
-   "variacao": 110.0,
-   "variacao_pct": 44.0,
-   "variacao_em": "2026-12-05",
-   "variacao_total_pct": 44.0,
+   "preco_anterior": 360.0,
+   "variacao": 200.0,
+   "variacao_pct": 55.6,
+   "variacao_em": "2026-12-06",
+   "variacao_total_pct": 124.0,
    "baixou_preco": false,
    "subiu_preco": true
   },
@@ -66610,14 +66830,14 @@
    "id": "palacio-1605830",
    "titulo": "- SMART TV TCL 50 POLEGADAS 4K PREMIUM QLED C...",
    "categoria": "Eletrônicos e eletrodomésticos",
-   "lance_atual": 1200.0,
+   "lance_atual": 1250.0,
    "encerramento": "2026-12-07 10:00",
    "cidade": "Juatuba",
    "uf": "MG",
    "publico": "PF e PJ",
    "link": "https://www.palaciodosleiloes.com.br/site/index.php?leilao_pesquisa=8956",
    "valor_avaliacao": null,
-   "imagem": "https://www.palaciodosleiloes.com.br/site/imagens_lote/500375/ec374fd4ba793e1d51bd3f1bbfcd7347.webp",
+   "imagem": null,
    "observacoes": [
     "Lote 146 do leilão 8956 (horário aproximado; confira no site)"
    ],
@@ -66645,13 +66865,17 @@
     {
      "data": "2026-12-05",
      "preco": 1200.0
+    },
+    {
+     "data": "2026-12-06",
+     "preco": 1250.0
     }
    ],
-   "preco_anterior": 1050.0,
-   "variacao": 150.0,
-   "variacao_pct": 14.3,
-   "variacao_em": "2026-12-05",
-   "variacao_total_pct": 50.0,
+   "preco_anterior": 1200.0,
+   "variacao": 50.0,
+   "variacao_pct": 4.2,
+   "variacao_em": "2026-12-06",
+   "variacao_total_pct": 56.2,
    "baixou_preco": false,
    "subiu_preco": true
   },
@@ -66667,7 +66891,7 @@
    "publico": "PF e PJ",
    "link": "https://www.palaciodosleiloes.com.br/site/index.php?leilao_pesquisa=8956",
    "valor_avaliacao": null,
-   "imagem": "https://www.palaciodosleiloes.com.br/site/imagens_lote/500375/001_5edeaccd5dcfe38b27a23965b2dd1ac7.webp",
+   "imagem": null,
    "observacoes": [
     "Lote 308 do leilão 8956 (horário aproximado; confira no site)"
    ],
@@ -66702,7 +66926,7 @@
    "id": "palacio-1606637",
    "titulo": "AR CONDICIONADO PHILCO 9000 BTUS F PAC9 BR...",
    "categoria": "Eletrônicos e eletrodomésticos",
-   "lance_atual": 50.0,
+   "lance_atual": 100.0,
    "encerramento": "2026-12-07 10:00",
    "cidade": "Juatuba",
    "uf": "MG",
@@ -66725,21 +66949,26 @@
     {
      "data": "2026-12-05",
      "preco": 50.0
+    },
+    {
+     "data": "2026-12-06",
+     "preco": 100.0
     }
    ],
-   "preco_anterior": null,
-   "variacao": null,
-   "variacao_pct": null,
-   "variacao_em": null,
+   "preco_anterior": 50.0,
+   "variacao": 50.0,
+   "variacao_pct": 100.0,
+   "variacao_em": "2026-12-06",
+   "variacao_total_pct": 100.0,
    "baixou_preco": false,
-   "subiu_preco": false
+   "subiu_preco": true
   },
   {
    "fonte": "Palácio dos Leilões",
    "id": "palacio-1606636",
    "titulo": "AR CONDICIONADO GREE G-SIDE INV 12.000 FRI...",
    "categoria": "Eletrônicos e eletrodomésticos",
-   "lance_atual": 100.0,
+   "lance_atual": 250.0,
    "encerramento": "2026-12-07 10:00",
    "cidade": "Juatuba",
    "uf": "MG",
@@ -66766,13 +66995,17 @@
     {
      "data": "2026-12-06",
      "preco": 100.0
+    },
+    {
+     "data": "2026-12-06",
+     "preco": 250.0
     }
    ],
-   "preco_anterior": 50.0,
-   "variacao": 50.0,
-   "variacao_pct": 100.0,
+   "preco_anterior": 100.0,
+   "variacao": 150.0,
+   "variacao_pct": 150.0,
    "variacao_em": "2026-12-06",
-   "variacao_total_pct": 100.0,
+   "variacao_total_pct": 400.0,
    "baixou_preco": false,
    "subiu_preco": true
   },
@@ -66788,7 +67021,7 @@
    "publico": "PF e PJ",
    "link": "https://www.palaciodosleiloes.com.br/site/index.php?leilao_pesquisa=8956",
    "valor_avaliacao": null,
-   "imagem": "https://www.palaciodosleiloes.com.br/site/imagens_lote/500375/001_3ff4c9db08573fd0ce2de78f898b65d8.webp",
+   "imagem": null,
    "observacoes": [
     "Lote 153 do leilão 8956 (horário aproximado; confira no site)"
    ],
@@ -66831,14 +67064,14 @@
    "id": "palacio-1605831",
    "titulo": "- 1 LAVADORA DE ALTA PRESSÃO WAP WL 1800, 140...",
    "categoria": "Eletrônicos e eletrodomésticos",
-   "lance_atual": 300.0,
+   "lance_atual": 500.0,
    "encerramento": "2026-12-07 10:00",
    "cidade": "Juatuba",
    "uf": "MG",
    "publico": "PF e PJ",
    "link": "https://www.palaciodosleiloes.com.br/site/index.php?leilao_pesquisa=8956",
    "valor_avaliacao": null,
-   "imagem": "https://www.palaciodosleiloes.com.br/site/imagens_lote/500375/001_473f8246e8bb49d09cf3d9f39341d66f.webp",
+   "imagem": null,
    "observacoes": [
     "Lote 158 do leilão 8956 (horário aproximado; confira no site)"
    ],
@@ -66858,13 +67091,17 @@
     {
      "data": "2026-12-04",
      "preco": 300.0
+    },
+    {
+     "data": "2026-12-06",
+     "preco": 500.0
     }
    ],
-   "preco_anterior": 250.0,
-   "variacao": 50.0,
-   "variacao_pct": 20.0,
-   "variacao_em": "2026-12-04",
-   "variacao_total_pct": 20.0,
+   "preco_anterior": 300.0,
+   "variacao": 200.0,
+   "variacao_pct": 66.7,
+   "variacao_em": "2026-12-06",
+   "variacao_total_pct": 100.0,
    "baixou_preco": false,
    "subiu_preco": true
   },
@@ -66873,14 +67110,14 @@
    "id": "palacio-1605827",
    "titulo": "- 1 FORNO ELÉTRICO DE EMBUTIR PHILCO, CAPACID...",
    "categoria": "Eletrônicos e eletrodomésticos",
-   "lance_atual": 300.0,
+   "lance_atual": 350.0,
    "encerramento": "2026-12-07 10:00",
    "cidade": "Juatuba",
    "uf": "MG",
    "publico": "PF e PJ",
    "link": "https://www.palaciodosleiloes.com.br/site/index.php?leilao_pesquisa=8956",
    "valor_avaliacao": null,
-   "imagem": "https://www.palaciodosleiloes.com.br/site/imagens_lote/500375/f18c0428a6bbae7d3f99c3b7b7b42deb.webp",
+   "imagem": null,
    "observacoes": [
     "Lote 159 do leilão 8956 (horário aproximado; confira no site)"
    ],
@@ -66904,13 +67141,17 @@
     {
      "data": "2026-12-05",
      "preco": 300.0
+    },
+    {
+     "data": "2026-12-06",
+     "preco": 350.0
     }
    ],
-   "preco_anterior": 200.0,
-   "variacao": 100.0,
-   "variacao_pct": 50.0,
-   "variacao_em": "2026-12-05",
-   "variacao_total_pct": 200.0,
+   "preco_anterior": 300.0,
+   "variacao": 50.0,
+   "variacao_pct": 16.7,
+   "variacao_em": "2026-12-06",
+   "variacao_total_pct": 250.0,
    "baixou_preco": false,
    "subiu_preco": true
   },
@@ -66926,7 +67167,7 @@
    "publico": "PF e PJ",
    "link": "https://www.palaciodosleiloes.com.br/site/index.php?leilao_pesquisa=8956",
    "valor_avaliacao": null,
-   "imagem": "https://www.palaciodosleiloes.com.br/site/imagens_lote/500375/471f23134ae6ff9d4a56bc4f09fbfd62.webp",
+   "imagem": null,
    "observacoes": [
     "Lote 161 do leilão 8956 (horário aproximado; confira no site)"
    ],
@@ -66980,7 +67221,7 @@
    "publico": "PF e PJ",
    "link": "https://www.palaciodosleiloes.com.br/site/index.php?leilao_pesquisa=8956",
    "valor_avaliacao": null,
-   "imagem": "https://www.palaciodosleiloes.com.br/site/imagens_lote/500375/94761224b7c7f06a3cee537904c75cf8.webp",
+   "imagem": null,
    "observacoes": [
     "Lote 166 do leilão 8956 (horário aproximado; confira no site)"
    ],
@@ -67026,7 +67267,7 @@
    "publico": "PF e PJ",
    "link": "https://www.palaciodosleiloes.com.br/site/index.php?leilao_pesquisa=8956",
    "valor_avaliacao": null,
-   "imagem": "https://www.palaciodosleiloes.com.br/site/imagens_lote/500375/ea239e450092cd06cf7b73024e9b8fc6.webp",
+   "imagem": null,
    "observacoes": [
     "Lote 168 do leilão 8956 (horário aproximado; confira no site)"
    ],
@@ -67072,7 +67313,7 @@
    "publico": "PF e PJ",
    "link": "https://www.palaciodosleiloes.com.br/site/index.php?leilao_pesquisa=8956",
    "valor_avaliacao": null,
-   "imagem": "https://www.palaciodosleiloes.com.br/site/imagens_lote/500375/e13207ca915f26d82b7cc2dae639a547.webp",
+   "imagem": null,
    "observacoes": [
     "Lote 170 do leilão 8956 (horário aproximado; confira no site)"
    ],
@@ -67119,14 +67360,14 @@
    "id": "palacio-1605841",
    "titulo": "- 1 MÓDULO AMPLIFICADOR TARAMPS TS 1200X4, 12...",
    "categoria": "Eletrônicos e eletrodomésticos",
-   "lance_atual": 400.0,
+   "lance_atual": 450.0,
    "encerramento": "2026-12-07 10:00",
    "cidade": "Juatuba",
    "uf": "MG",
    "publico": "PF e PJ",
    "link": "https://www.palaciodosleiloes.com.br/site/index.php?leilao_pesquisa=8956",
    "valor_avaliacao": null,
-   "imagem": "https://www.palaciodosleiloes.com.br/site/imagens_lote/500375/48b5bbb95c10a4777cbad64d625fbc26.webp",
+   "imagem": null,
    "observacoes": [
     "Lote 174 do leilão 8956 (horário aproximado; confira no site)"
    ],
@@ -67150,13 +67391,17 @@
     {
      "data": "2026-12-05",
      "preco": 400.0
+    },
+    {
+     "data": "2026-12-06",
+     "preco": 450.0
     }
    ],
-   "preco_anterior": 300.0,
-   "variacao": 100.0,
-   "variacao_pct": 33.3,
-   "variacao_em": "2026-12-05",
-   "variacao_total_pct": 100.0,
+   "preco_anterior": 400.0,
+   "variacao": 50.0,
+   "variacao_pct": 12.5,
+   "variacao_em": "2026-12-06",
+   "variacao_total_pct": 125.0,
    "baixou_preco": false,
    "subiu_preco": true
   },
@@ -67165,14 +67410,14 @@
    "id": "palacio-1605630",
    "titulo": "- 01 NOTEBOOK POSITIVO VISION R15M, AMD RYZEN...",
    "categoria": "Eletrônicos e eletrodomésticos",
-   "lance_atual": 600.0,
+   "lance_atual": 650.0,
    "encerramento": "2026-12-07 10:00",
    "cidade": "Juatuba",
    "uf": "MG",
    "publico": "PF e PJ",
    "link": "https://www.palaciodosleiloes.com.br/site/index.php?leilao_pesquisa=8956",
    "valor_avaliacao": null,
-   "imagem": "https://www.palaciodosleiloes.com.br/site/imagens_lote/500375/002_e91244e4942c54a644b80f323a478a87.webp",
+   "imagem": null,
    "observacoes": [
     "Lote 213 do leilão 8956 (horário aproximado; confira no site)"
    ],
@@ -67196,13 +67441,17 @@
     {
      "data": "2026-12-06",
      "preco": 600.0
+    },
+    {
+     "data": "2026-12-06",
+     "preco": 650.0
     }
    ],
-   "preco_anterior": 550.0,
+   "preco_anterior": 600.0,
    "variacao": 50.0,
-   "variacao_pct": 9.1,
+   "variacao_pct": 8.3,
    "variacao_em": "2026-12-06",
-   "variacao_total_pct": 33.3,
+   "variacao_total_pct": 44.4,
    "baixou_preco": false,
    "subiu_preco": true
   },
@@ -67211,14 +67460,14 @@
    "id": "palacio-1606357",
    "titulo": "SMARTPHONE MOTOROLA EEDGE 60 XT2505-3- (LI...",
    "categoria": "Eletrônicos e eletrodomésticos",
-   "lance_atual": 1350.0,
+   "lance_atual": 1600.0,
    "encerramento": "2026-12-07 10:00",
    "cidade": "Juatuba",
    "uf": "MG",
    "publico": "PF e PJ",
    "link": "https://www.palaciodosleiloes.com.br/site/index.php?leilao_pesquisa=8956",
    "valor_avaliacao": null,
-   "imagem": "https://www.palaciodosleiloes.com.br/site/imagens_lote/500375/002_5342518007ea3c8dd5a175eb4cb4318d.webp",
+   "imagem": null,
    "observacoes": [
     "Lote 214 do leilão 8956 (horário aproximado; confira no site)"
    ],
@@ -67250,13 +67499,17 @@
     {
      "data": "2026-12-06",
      "preco": 1350.0
+    },
+    {
+     "data": "2026-12-06",
+     "preco": 1600.0
     }
    ],
-   "preco_anterior": 1100.0,
+   "preco_anterior": 1350.0,
    "variacao": 250.0,
-   "variacao_pct": 22.7,
+   "variacao_pct": 18.5,
    "variacao_em": "2026-12-06",
-   "variacao_total_pct": 1250.0,
+   "variacao_total_pct": 1500.0,
    "baixou_preco": false,
    "subiu_preco": true
   },
@@ -67272,7 +67525,7 @@
    "publico": "PF e PJ",
    "link": "https://www.palaciodosleiloes.com.br/site/index.php?leilao_pesquisa=8956",
    "valor_avaliacao": null,
-   "imagem": "https://www.palaciodosleiloes.com.br/site/imagens_lote/500375/fec632f9ec9c318e22bd6a9b6c81a75c.webp",
+   "imagem": null,
    "observacoes": [
     "Lote 175 do leilão 8956 (horário aproximado; confira no site)"
    ],
@@ -67318,7 +67571,7 @@
    "publico": "PF e PJ",
    "link": "https://www.palaciodosleiloes.com.br/site/index.php?leilao_pesquisa=8956",
    "valor_avaliacao": null,
-   "imagem": "https://www.palaciodosleiloes.com.br/site/imagens_lote/500375/001_e6f00b4ff1dabca2953de89be69b592b.webp",
+   "imagem": null,
    "observacoes": [
     "Lote 184 do leilão 8956 (horário aproximado; confira no site)"
    ],
@@ -67353,14 +67606,14 @@
    "id": "palacio-1606329",
    "titulo": "MONITOR FMAXX, MODELO FT24, LED FULL HD DE...",
    "categoria": "Eletrônicos e eletrodomésticos",
-   "lance_atual": 200.0,
+   "lance_atual": 350.0,
    "encerramento": "2026-12-07 10:00",
    "cidade": "Juatuba",
    "uf": "MG",
    "publico": "PF e PJ",
    "link": "https://www.palaciodosleiloes.com.br/site/index.php?leilao_pesquisa=8956",
    "valor_avaliacao": null,
-   "imagem": "https://www.palaciodosleiloes.com.br/site/imagens_lote/500375/001_f70d2200a3733224577508f09b522159.webp",
+   "imagem": null,
    "observacoes": [
     "Lote 187 do leilão 8956 (horário aproximado; confira no site)"
    ],
@@ -67384,13 +67637,17 @@
     {
      "data": "2026-12-06",
      "preco": 200.0
+    },
+    {
+     "data": "2026-12-06",
+     "preco": 350.0
     }
    ],
-   "preco_anterior": 150.0,
-   "variacao": 50.0,
-   "variacao_pct": 33.3,
+   "preco_anterior": 200.0,
+   "variacao": 150.0,
+   "variacao_pct": 75.0,
    "variacao_em": "2026-12-06",
-   "variacao_total_pct": 100.0,
+   "variacao_total_pct": 250.0,
    "baixou_preco": false,
    "subiu_preco": true
   },
@@ -67406,7 +67663,7 @@
    "publico": "PF e PJ",
    "link": "https://www.palaciodosleiloes.com.br/site/index.php?leilao_pesquisa=8956",
    "valor_avaliacao": null,
-   "imagem": "https://www.palaciodosleiloes.com.br/site/imagens_lote/500375/001_f597c9a5c040b1792a1e492d508623d0.webp",
+   "imagem": null,
    "observacoes": [
     "Lote 188 do leilão 8956 (horário aproximado; confira no site)"
    ],
@@ -67452,7 +67709,7 @@
    "publico": "PF e PJ",
    "link": "https://www.palaciodosleiloes.com.br/site/index.php?leilao_pesquisa=8956",
    "valor_avaliacao": null,
-   "imagem": "https://www.palaciodosleiloes.com.br/site/imagens_lote/500375/001_60ef50f9c4a440cfa52b6ea546e97bf2.webp",
+   "imagem": null,
    "observacoes": [
     "Lote 189 do leilão 8956 (horário aproximado; confira no site)"
    ],
@@ -67495,14 +67752,14 @@
    "id": "palacio-1606503",
    "titulo": "- 1 SMART TV PHILCO ROKU TV, MODELO TV P50V1K...",
    "categoria": "Eletrônicos e eletrodomésticos",
-   "lance_atual": 850.0,
+   "lance_atual": 900.0,
    "encerramento": "2026-12-07 10:00",
    "cidade": "Juatuba",
    "uf": "MG",
    "publico": "PF e PJ",
    "link": "https://www.palaciodosleiloes.com.br/site/index.php?leilao_pesquisa=8956",
    "valor_avaliacao": null,
-   "imagem": "https://www.palaciodosleiloes.com.br/site/imagens_lote/500375/001_7aa3dcfd07c310fd1f8298c1d7676d58.webp",
+   "imagem": null,
    "observacoes": [
     "Lote 191 do leilão 8956 (horário aproximado; confira no site)"
    ],
@@ -67534,13 +67791,17 @@
     {
      "data": "2026-12-06",
      "preco": 850.0
+    },
+    {
+     "data": "2026-12-06",
+     "preco": 900.0
     }
    ],
-   "preco_anterior": 800.0,
+   "preco_anterior": 850.0,
    "variacao": 50.0,
-   "variacao_pct": 6.2,
+   "variacao_pct": 5.9,
    "variacao_em": "2026-12-06",
-   "variacao_total_pct": 466.7,
+   "variacao_total_pct": 500.0,
    "baixou_preco": false,
    "subiu_preco": true
   },
@@ -67561,7 +67822,7 @@
     "Confirme nas condições do leilão se aceita pessoa física"
    ],
    "detalhes": {
-    "lances": 0,
+    "lances": 1,
     "leiloeiro": "KRON LEILÕES",
     "leilao": "Vara Criminal de São Mateus do Sul/PR"
    },
@@ -67587,14 +67848,14 @@
    "id": "palacio-1603925",
    "titulo": "- TABLET SAMSUNG GALAXY TAB A11, 4GB RAM, 64G...",
    "categoria": "Eletrônicos e eletrodomésticos",
-   "lance_atual": 600.0,
+   "lance_atual": 650.0,
    "encerramento": "2026-12-08 10:00",
    "cidade": "Juatuba",
    "uf": "MG",
    "publico": "PF e PJ",
    "link": "https://www.palaciodosleiloes.com.br/site/index.php?leilao_pesquisa=8961",
    "valor_avaliacao": null,
-   "imagem": "https://www.palaciodosleiloes.com.br/site/imagens_lote/500375/4e64c78a0fc443918ef4786e16c15e00.webp",
+   "imagem": null,
    "observacoes": [],
    "detalhes": {
     "comitente": "MDL",
@@ -67624,13 +67885,17 @@
     {
      "data": "2026-12-05",
      "preco": 600.0
+    },
+    {
+     "data": "2026-12-06",
+     "preco": 650.0
     }
    ],
-   "preco_anterior": 500.0,
-   "variacao": 100.0,
-   "variacao_pct": 20.0,
-   "variacao_em": "2026-12-05",
-   "variacao_total_pct": 140.0,
+   "preco_anterior": 600.0,
+   "variacao": 50.0,
+   "variacao_pct": 8.3,
+   "variacao_em": "2026-12-06",
+   "variacao_total_pct": 160.0,
    "baixou_preco": false,
    "subiu_preco": true
   },
@@ -67646,7 +67911,7 @@
    "publico": "PF e PJ",
    "link": "https://www.palaciodosleiloes.com.br/site/index.php?leilao_pesquisa=8961",
    "valor_avaliacao": null,
-   "imagem": "https://www.palaciodosleiloes.com.br/site/imagens_lote/500375/384ebb02d3a1196c16dab3962fc08711.webp",
+   "imagem": null,
    "observacoes": [],
    "detalhes": {
     "comitente": "MDL",
@@ -67683,14 +67948,14 @@
    "id": "palacio-1603928",
    "titulo": "- TABLET SAMSUNG GALAXY TAB A11, MODELO SM-X1...",
    "categoria": "Eletrônicos e eletrodomésticos",
-   "lance_atual": 450.0,
+   "lance_atual": 500.0,
    "encerramento": "2026-12-08 10:00",
    "cidade": "Juatuba",
    "uf": "MG",
    "publico": "PF e PJ",
    "link": "https://www.palaciodosleiloes.com.br/site/index.php?leilao_pesquisa=8961",
    "valor_avaliacao": null,
-   "imagem": "https://www.palaciodosleiloes.com.br/site/imagens_lote/500375/8a154f37bdd2f4bcd2f8f47a69c1a50e.webp",
+   "imagem": null,
    "observacoes": [],
    "detalhes": {
     "comitente": "MDL",
@@ -67712,13 +67977,17 @@
     {
      "data": "2026-12-04",
      "preco": 450.0
+    },
+    {
+     "data": "2026-12-06",
+     "preco": 500.0
     }
    ],
-   "preco_anterior": 400.0,
+   "preco_anterior": 450.0,
    "variacao": 50.0,
-   "variacao_pct": 12.5,
-   "variacao_em": "2026-12-04",
-   "variacao_total_pct": 50.0,
+   "variacao_pct": 11.1,
+   "variacao_em": "2026-12-06",
+   "variacao_total_pct": 66.7,
    "baixou_preco": false,
    "subiu_preco": true
   },
@@ -67734,7 +68003,7 @@
    "publico": "PF e PJ",
    "link": "https://www.palaciodosleiloes.com.br/site/index.php?leilao_pesquisa=8961",
    "valor_avaliacao": null,
-   "imagem": "https://www.palaciodosleiloes.com.br/site/imagens_lote/500375/d807eab104ea7b237ca1dbf5b0aea72e.webp",
+   "imagem": null,
    "observacoes": [],
    "detalhes": {
     "comitente": "MDL",
@@ -67774,7 +68043,7 @@
    "publico": "PF e PJ",
    "link": "https://www.palaciodosleiloes.com.br/site/index.php?leilao_pesquisa=8961",
    "valor_avaliacao": null,
-   "imagem": "https://www.palaciodosleiloes.com.br/site/imagens_lote/500375/d8af20b9dd85843df13fea8235e8beb6.webp",
+   "imagem": null,
    "observacoes": [],
    "detalhes": {
     "comitente": "MDL",
@@ -67807,14 +68076,14 @@
    "id": "palacio-1603931",
    "titulo": "- TABLET SAMSUNG GALAXY TAB A11, 4GB RAM, 64G...",
    "categoria": "Eletrônicos e eletrodomésticos",
-   "lance_atual": 450.0,
+   "lance_atual": 500.0,
    "encerramento": "2026-12-08 10:00",
    "cidade": "Juatuba",
    "uf": "MG",
    "publico": "PF e PJ",
    "link": "https://www.palaciodosleiloes.com.br/site/index.php?leilao_pesquisa=8961",
    "valor_avaliacao": null,
-   "imagem": "https://www.palaciodosleiloes.com.br/site/imagens_lote/500375/611dd2dcb7e8bd9e12847b32c4dbb9e1.webp",
+   "imagem": null,
    "observacoes": [],
    "detalhes": {
     "comitente": "MDL",
@@ -67836,13 +68105,17 @@
     {
      "data": "2026-12-04",
      "preco": 450.0
+    },
+    {
+     "data": "2026-12-06",
+     "preco": 500.0
     }
    ],
-   "preco_anterior": 350.0,
-   "variacao": 100.0,
-   "variacao_pct": 28.6,
-   "variacao_em": "2026-12-04",
-   "variacao_total_pct": 80.0,
+   "preco_anterior": 450.0,
+   "variacao": 50.0,
+   "variacao_pct": 11.1,
+   "variacao_em": "2026-12-06",
+   "variacao_total_pct": 100.0,
    "baixou_preco": false,
    "subiu_preco": true
   },
@@ -67858,7 +68131,7 @@
    "publico": "PF e PJ",
    "link": "https://www.palaciodosleiloes.com.br/site/index.php?leilao_pesquisa=8961",
    "valor_avaliacao": null,
-   "imagem": "https://www.palaciodosleiloes.com.br/site/imagens_lote/500375/dded393b8ce2b9cc386b530a7e0248a0.webp",
+   "imagem": null,
    "observacoes": [],
    "detalhes": {
     "comitente": "MDL",
@@ -67898,7 +68171,7 @@
    "publico": "PF e PJ",
    "link": "https://www.palaciodosleiloes.com.br/site/index.php?leilao_pesquisa=8961",
    "valor_avaliacao": null,
-   "imagem": "https://www.palaciodosleiloes.com.br/site/imagens_lote/500375/a48faa65cc4560123c1814cb25ac03b8.webp",
+   "imagem": null,
    "observacoes": [],
    "detalhes": {
     "comitente": "MDL",
@@ -67933,7 +68206,7 @@
    "publico": "PF e PJ",
    "link": "https://www.palaciodosleiloes.com.br/site/index.php?leilao_pesquisa=8961",
    "valor_avaliacao": null,
-   "imagem": "https://www.palaciodosleiloes.com.br/site/imagens_lote/500375/a4fb8aac006bf53017dfcb02f0819994.webp",
+   "imagem": null,
    "observacoes": [],
    "detalhes": {
     "comitente": "MDL",
@@ -67973,7 +68246,7 @@
    "publico": "PF e PJ",
    "link": "https://www.palaciodosleiloes.com.br/site/index.php?leilao_pesquisa=8961",
    "valor_avaliacao": null,
-   "imagem": "https://www.palaciodosleiloes.com.br/site/imagens_lote/500375/7ce011f28ce322176de753bf495b027a.webp",
+   "imagem": null,
    "observacoes": [],
    "detalhes": {
     "comitente": "MDL",
@@ -68013,7 +68286,7 @@
    "publico": "PF e PJ",
    "link": "https://www.palaciodosleiloes.com.br/site/index.php?leilao_pesquisa=8961",
    "valor_avaliacao": null,
-   "imagem": "https://www.palaciodosleiloes.com.br/site/imagens_lote/500375/532bb0e5bc4f8010da1659ed8f582506.webp",
+   "imagem": null,
    "observacoes": [],
    "detalhes": {
     "comitente": "MDL",
@@ -68057,7 +68330,7 @@
    "publico": "PF e PJ",
    "link": "https://www.palaciodosleiloes.com.br/site/index.php?leilao_pesquisa=8961",
    "valor_avaliacao": null,
-   "imagem": "https://www.palaciodosleiloes.com.br/site/imagens_lote/500375/u376Oya9icmy5cWy.webp",
+   "imagem": null,
    "observacoes": [
     "Lote 301 do leilão 8961 (horário aproximado; confira no site)"
    ],
@@ -68119,7 +68392,7 @@
    "publico": "PF e PJ",
    "link": "https://www.palaciodosleiloes.com.br/site/index.php?leilao_pesquisa=8961",
    "valor_avaliacao": null,
-   "imagem": "https://www.palaciodosleiloes.com.br/site/imagens_lote/500375/etbrnvXABFilkh2E.webp",
+   "imagem": null,
    "observacoes": [
     "Lote 302 do leilão 8961 (horário aproximado; confira no site)"
    ],
@@ -68173,7 +68446,7 @@
    "publico": "PF e PJ",
    "link": "https://www.palaciodosleiloes.com.br/site/index.php?leilao_pesquisa=8961",
    "valor_avaliacao": null,
-   "imagem": "https://www.palaciodosleiloes.com.br/site/imagens_lote/500375/qlV5IX0NipeZSFid.webp",
+   "imagem": null,
    "observacoes": [
     "Lote 303 do leilão 8961 (horário aproximado; confira no site)"
    ],
@@ -68220,14 +68493,14 @@
    "id": "palacio-1603527",
    "titulo": "3UN LAVADORA LIBELL 20,5KG BRANCA VOLTAGENS V...",
    "categoria": "Eletrônicos e eletrodomésticos",
-   "lance_atual": 400.0,
+   "lance_atual": 450.0,
    "encerramento": "2026-12-08 10:00",
    "cidade": "Juatuba",
    "uf": "MG",
    "publico": "PF e PJ",
    "link": "https://www.palaciodosleiloes.com.br/site/index.php?leilao_pesquisa=8961",
    "valor_avaliacao": null,
-   "imagem": "https://www.palaciodosleiloes.com.br/site/imagens_lote/500375/rOnuZTTZ5nq05GOU.webp",
+   "imagem": null,
    "observacoes": [
     "Lote 304 do leilão 8961 (horário aproximado; confira no site)"
    ],
@@ -68255,13 +68528,17 @@
     {
      "data": "2026-12-04",
      "preco": 400.0
+    },
+    {
+     "data": "2026-12-06",
+     "preco": 450.0
     }
    ],
-   "preco_anterior": 350.0,
+   "preco_anterior": 400.0,
    "variacao": 50.0,
-   "variacao_pct": 14.3,
-   "variacao_em": "2026-12-04",
-   "variacao_total_pct": 2566.7,
+   "variacao_pct": 12.5,
+   "variacao_em": "2026-12-06",
+   "variacao_total_pct": 2900.0,
    "baixou_preco": false,
    "subiu_preco": true
   },
@@ -68277,7 +68554,7 @@
    "publico": "PF e PJ",
    "link": "https://www.palaciodosleiloes.com.br/site/index.php?leilao_pesquisa=8961",
    "valor_avaliacao": null,
-   "imagem": "https://www.palaciodosleiloes.com.br/site/imagens_lote/500375/zfECoKBCQfVl03CO.webp",
+   "imagem": null,
    "observacoes": [
     "Lote 305 do leilão 8961 (horário aproximado; confira no site)"
    ],
@@ -68331,7 +68608,7 @@
    "publico": "PF e PJ",
    "link": "https://www.palaciodosleiloes.com.br/site/index.php?leilao_pesquisa=8961",
    "valor_avaliacao": null,
-   "imagem": "https://www.palaciodosleiloes.com.br/site/imagens_lote/500375/ElzsnD0qhrqFUJw5.webp",
+   "imagem": null,
    "observacoes": [
     "Lote 306 do leilão 8961 (horário aproximado; confira no site)"
    ],
@@ -68378,14 +68655,14 @@
    "id": "palacio-1603517",
    "titulo": "4UN LAVADORA LIBELL 20,5KG BRANCA VOLTAGEM DI...",
    "categoria": "Eletrônicos e eletrodomésticos",
-   "lance_atual": 500.0,
+   "lance_atual": 550.0,
    "encerramento": "2026-12-08 10:00",
    "cidade": "Juatuba",
    "uf": "MG",
    "publico": "PF e PJ",
    "link": "https://www.palaciodosleiloes.com.br/site/index.php?leilao_pesquisa=8961",
    "valor_avaliacao": null,
-   "imagem": "https://www.palaciodosleiloes.com.br/site/imagens_lote/500375/MabmcUn3oiVHseGp.webp",
+   "imagem": null,
    "observacoes": [
     "Lote 307 do leilão 8961 (horário aproximado; confira no site)"
    ],
@@ -68421,13 +68698,17 @@
     {
      "data": "2026-12-06",
      "preco": 500.0
+    },
+    {
+     "data": "2026-12-06",
+     "preco": 550.0
     }
    ],
-   "preco_anterior": 400.0,
-   "variacao": 100.0,
-   "variacao_pct": 25.0,
+   "preco_anterior": 500.0,
+   "variacao": 50.0,
+   "variacao_pct": 10.0,
    "variacao_em": "2026-12-06",
-   "variacao_total_pct": 3471.4,
+   "variacao_total_pct": 3828.6,
    "baixou_preco": false,
    "subiu_preco": true
   },
@@ -68443,7 +68724,7 @@
    "publico": "PF e PJ",
    "link": "https://www.palaciodosleiloes.com.br/site/index.php?leilao_pesquisa=8961",
    "valor_avaliacao": null,
-   "imagem": "https://www.palaciodosleiloes.com.br/site/imagens_lote/500375/9ebz7wlE9aBz1BF4.webp",
+   "imagem": null,
    "observacoes": [
     "Lote 308 do leilão 8961 (horário aproximado; confira no site)"
    ],
@@ -68490,14 +68771,14 @@
    "id": "palacio-1603518",
    "titulo": "4UN LAVADORA LIBELL 20,5KG BRANCA VOLTAGEM DI...",
    "categoria": "Eletrônicos e eletrodomésticos",
-   "lance_atual": 350.0,
+   "lance_atual": 450.0,
    "encerramento": "2026-12-08 10:00",
    "cidade": "Juatuba",
    "uf": "MG",
    "publico": "PF e PJ",
    "link": "https://www.palaciodosleiloes.com.br/site/index.php?leilao_pesquisa=8961",
    "valor_avaliacao": null,
-   "imagem": "https://www.palaciodosleiloes.com.br/site/imagens_lote/500375/2DeGOPZeBlrwtqgM.webp",
+   "imagem": null,
    "observacoes": [
     "Lote 309 do leilão 8961 (horário aproximado; confira no site)"
    ],
@@ -68529,13 +68810,17 @@
     {
      "data": "2026-12-05",
      "preco": 350.0
+    },
+    {
+     "data": "2026-12-06",
+     "preco": 450.0
     }
    ],
-   "preco_anterior": 200.0,
-   "variacao": 150.0,
-   "variacao_pct": 75.0,
-   "variacao_em": "2026-12-05",
-   "variacao_total_pct": 2233.3,
+   "preco_anterior": 350.0,
+   "variacao": 100.0,
+   "variacao_pct": 28.6,
+   "variacao_em": "2026-12-06",
+   "variacao_total_pct": 2900.0,
    "baixou_preco": false,
    "subiu_preco": true
   },
@@ -68551,7 +68836,7 @@
    "publico": "PF e PJ",
    "link": "https://www.palaciodosleiloes.com.br/site/index.php?leilao_pesquisa=8961",
    "valor_avaliacao": null,
-   "imagem": "https://www.palaciodosleiloes.com.br/site/imagens_lote/500375/Zbt3QIgTQRThTQ2q.webp",
+   "imagem": null,
    "observacoes": [
     "Lote 310 do leilão 8961 (horário aproximado; confira no site)"
    ],
@@ -68602,14 +68887,14 @@
    "id": "palacio-1603531",
    "titulo": "3UN LAVADORA LIBELL 20,5KG BRANCO VOLTAGENS D...",
    "categoria": "Eletrônicos e eletrodomésticos",
-   "lance_atual": 350.0,
+   "lance_atual": 550.0,
    "encerramento": "2026-12-08 10:00",
    "cidade": "Juatuba",
    "uf": "MG",
    "publico": "PF e PJ",
    "link": "https://www.palaciodosleiloes.com.br/site/index.php?leilao_pesquisa=8961",
    "valor_avaliacao": null,
-   "imagem": "https://www.palaciodosleiloes.com.br/site/imagens_lote/500375/eQT6rgTHPTyUIg7z.webp",
+   "imagem": null,
    "observacoes": [
     "Lote 311 do leilão 8961 (horário aproximado; confira no site)"
    ],
@@ -68641,13 +68926,17 @@
     {
      "data": "2026-12-05",
      "preco": 350.0
+    },
+    {
+     "data": "2026-12-06",
+     "preco": 550.0
     }
    ],
-   "preco_anterior": 300.0,
-   "variacao": 50.0,
-   "variacao_pct": 16.7,
-   "variacao_em": "2026-12-05",
-   "variacao_total_pct": 2233.3,
+   "preco_anterior": 350.0,
+   "variacao": 200.0,
+   "variacao_pct": 57.1,
+   "variacao_em": "2026-12-06",
+   "variacao_total_pct": 3566.7,
    "baixou_preco": false,
    "subiu_preco": true
   },
@@ -68656,14 +68945,14 @@
    "id": "palacio-1603530",
    "titulo": "3UN LAVADORA LIBELL 20,5KG BRANCO VOLTAGENS D...",
    "categoria": "Eletrônicos e eletrodomésticos",
-   "lance_atual": 400.0,
+   "lance_atual": 600.0,
    "encerramento": "2026-12-08 10:00",
    "cidade": "Juatuba",
    "uf": "MG",
    "publico": "PF e PJ",
    "link": "https://www.palaciodosleiloes.com.br/site/index.php?leilao_pesquisa=8961",
    "valor_avaliacao": null,
-   "imagem": "https://www.palaciodosleiloes.com.br/site/imagens_lote/500375/gdpYTmFu6PMTAqre.webp",
+   "imagem": null,
    "observacoes": [
     "Lote 312 do leilão 8961 (horário aproximado; confira no site)"
    ],
@@ -68691,13 +68980,17 @@
     {
      "data": "2026-12-05",
      "preco": 400.0
+    },
+    {
+     "data": "2026-12-06",
+     "preco": 600.0
     }
    ],
-   "preco_anterior": 200.0,
+   "preco_anterior": 400.0,
    "variacao": 200.0,
-   "variacao_pct": 100.0,
-   "variacao_em": "2026-12-05",
-   "variacao_total_pct": 2566.7,
+   "variacao_pct": 50.0,
+   "variacao_em": "2026-12-06",
+   "variacao_total_pct": 3900.0,
    "baixou_preco": false,
    "subiu_preco": true
   },
@@ -68713,7 +69006,7 @@
    "publico": "PF e PJ",
    "link": "https://www.palaciodosleiloes.com.br/site/index.php?leilao_pesquisa=8961",
    "valor_avaliacao": null,
-   "imagem": "https://www.palaciodosleiloes.com.br/site/imagens_lote/500375/xmTRIsOJrpB0JUq0.webp",
+   "imagem": null,
    "observacoes": [
     "Lote 313 do leilão 8961 (horário aproximado; confira no site)"
    ],
@@ -68763,7 +69056,7 @@
    "publico": "PF e PJ",
    "link": "https://www.palaciodosleiloes.com.br/site/index.php?leilao_pesquisa=8961",
    "valor_avaliacao": null,
-   "imagem": "https://www.palaciodosleiloes.com.br/site/imagens_lote/500375/d3lGx9MumlGM4EZu.webp",
+   "imagem": null,
    "observacoes": [
     "Lote 314 do leilão 8961 (horário aproximado; confira no site)"
    ],
@@ -68810,14 +69103,14 @@
    "id": "palacio-1603541",
    "titulo": "3UN LAVADORA LIBELL 20,5KG BRANCA VOLTAGENS ...",
    "categoria": "Eletrônicos e eletrodomésticos",
-   "lance_atual": 200.0,
+   "lance_atual": 300.0,
    "encerramento": "2026-12-08 10:00",
    "cidade": "Juatuba",
    "uf": "MG",
    "publico": "PF e PJ",
    "link": "https://www.palaciodosleiloes.com.br/site/index.php?leilao_pesquisa=8961",
    "valor_avaliacao": null,
-   "imagem": "https://www.palaciodosleiloes.com.br/site/imagens_lote/500375/GUX19fsC7p8EjdXE.webp",
+   "imagem": null,
    "observacoes": [
     "Lote 315 do leilão 8961 (horário aproximado; confira no site)"
    ],
@@ -68845,13 +69138,17 @@
     {
      "data": "2026-12-05",
      "preco": 200.0
+    },
+    {
+     "data": "2026-12-06",
+     "preco": 300.0
     }
    ],
-   "preco_anterior": 150.0,
-   "variacao": 50.0,
-   "variacao_pct": 33.3,
-   "variacao_em": "2026-12-05",
-   "variacao_total_pct": 1233.3,
+   "preco_anterior": 200.0,
+   "variacao": 100.0,
+   "variacao_pct": 50.0,
+   "variacao_em": "2026-12-06",
+   "variacao_total_pct": 1900.0,
    "baixou_preco": false,
    "subiu_preco": true
   },
@@ -68867,7 +69164,7 @@
    "publico": "PF e PJ",
    "link": "https://www.palaciodosleiloes.com.br/site/index.php?leilao_pesquisa=8961",
    "valor_avaliacao": null,
-   "imagem": "https://www.palaciodosleiloes.com.br/site/imagens_lote/500375/m8Et5DISCYTUOI92.webp",
+   "imagem": null,
    "observacoes": [
     "Lote 316 do leilão 8961 (horário aproximado; confira no site)"
    ],
@@ -68921,7 +69218,7 @@
    "publico": "PF e PJ",
    "link": "https://www.palaciodosleiloes.com.br/site/index.php?leilao_pesquisa=8961",
    "valor_avaliacao": null,
-   "imagem": "https://www.palaciodosleiloes.com.br/site/imagens_lote/500375/am4gjA4HvHLsPcJP.webp",
+   "imagem": null,
    "observacoes": [
     "Lote 317 do leilão 8961 (horário aproximado; confira no site)"
    ],
@@ -68960,14 +69257,14 @@
    "id": "palacio-1603526",
    "titulo": "3UN LAVADORA LIBELL 20,5KG BRANCA VOLTAGEM DI...",
    "categoria": "Eletrônicos e eletrodomésticos",
-   "lance_atual": 400.0,
+   "lance_atual": 450.0,
    "encerramento": "2026-12-08 10:00",
    "cidade": "Juatuba",
    "uf": "MG",
    "publico": "PF e PJ",
    "link": "https://www.palaciodosleiloes.com.br/site/index.php?leilao_pesquisa=8961",
    "valor_avaliacao": null,
-   "imagem": "https://www.palaciodosleiloes.com.br/site/imagens_lote/500375/qYkPYG2PgWT2R7Q2.webp",
+   "imagem": null,
    "observacoes": [
     "Lote 318 do leilão 8961 (horário aproximado; confira no site)"
    ],
@@ -68991,13 +69288,17 @@
     {
      "data": "2026-12-04",
      "preco": 400.0
+    },
+    {
+     "data": "2026-12-06",
+     "preco": 450.0
     }
    ],
-   "preco_anterior": 50.0,
-   "variacao": 350.0,
-   "variacao_pct": 700.0,
-   "variacao_em": "2026-12-04",
-   "variacao_total_pct": 2566.7,
+   "preco_anterior": 400.0,
+   "variacao": 50.0,
+   "variacao_pct": 12.5,
+   "variacao_em": "2026-12-06",
+   "variacao_total_pct": 2900.0,
    "baixou_preco": false,
    "subiu_preco": true
   },
@@ -69006,14 +69307,14 @@
    "id": "palacio-1603529",
    "titulo": "3UN LAVADORA LIBELL 20,5KG VOLTAGEM VARIADAS ...",
    "categoria": "Eletrônicos e eletrodomésticos",
-   "lance_atual": 300.0,
+   "lance_atual": 550.0,
    "encerramento": "2026-12-08 10:00",
    "cidade": "Juatuba",
    "uf": "MG",
    "publico": "PF e PJ",
    "link": "https://www.palaciodosleiloes.com.br/site/index.php?leilao_pesquisa=8961",
    "valor_avaliacao": null,
-   "imagem": "https://www.palaciodosleiloes.com.br/site/imagens_lote/500375/YBCusjQdWau6f4Vg.webp",
+   "imagem": null,
    "observacoes": [
     "Lote 319 do leilão 8961 (horário aproximado; confira no site)"
    ],
@@ -69041,13 +69342,17 @@
     {
      "data": "2026-12-05",
      "preco": 300.0
+    },
+    {
+     "data": "2026-12-06",
+     "preco": 550.0
     }
    ],
-   "preco_anterior": 250.0,
-   "variacao": 50.0,
-   "variacao_pct": 20.0,
-   "variacao_em": "2026-12-05",
-   "variacao_total_pct": 1900.0,
+   "preco_anterior": 300.0,
+   "variacao": 250.0,
+   "variacao_pct": 83.3,
+   "variacao_em": "2026-12-06",
+   "variacao_total_pct": 3566.7,
    "baixou_preco": false,
    "subiu_preco": true
   },
@@ -69063,7 +69368,7 @@
    "publico": "PF e PJ",
    "link": "https://www.palaciodosleiloes.com.br/site/index.php?leilao_pesquisa=8961",
    "valor_avaliacao": null,
-   "imagem": "https://www.palaciodosleiloes.com.br/site/imagens_lote/500375/gEX0f16s32tVTwdC.webp",
+   "imagem": null,
    "observacoes": [
     "Lote 320 do leilão 8961 (horário aproximado; confira no site)"
    ],
@@ -69110,14 +69415,14 @@
    "id": "palacio-1603537",
    "titulo": "3UN LAVADORA LIBEEL 20,5KG BRANCA VOLTAGEM VA...",
    "categoria": "Eletrônicos e eletrodomésticos",
-   "lance_atual": 450.0,
+   "lance_atual": 550.0,
    "encerramento": "2026-12-08 10:00",
    "cidade": "Juatuba",
    "uf": "MG",
    "publico": "PF e PJ",
    "link": "https://www.palaciodosleiloes.com.br/site/index.php?leilao_pesquisa=8961",
    "valor_avaliacao": null,
-   "imagem": "https://www.palaciodosleiloes.com.br/site/imagens_lote/500375/mW0jEVuKSzbzYvvH.webp",
+   "imagem": null,
    "observacoes": [
     "Lote 321 do leilão 8961 (horário aproximado; confira no site)"
    ],
@@ -69145,13 +69450,17 @@
     {
      "data": "2026-12-06",
      "preco": 450.0
+    },
+    {
+     "data": "2026-12-06",
+     "preco": 550.0
     }
    ],
-   "preco_anterior": 400.0,
-   "variacao": 50.0,
-   "variacao_pct": 12.5,
+   "preco_anterior": 450.0,
+   "variacao": 100.0,
+   "variacao_pct": 22.2,
    "variacao_em": "2026-12-06",
-   "variacao_total_pct": 3361.5,
+   "variacao_total_pct": 4130.8,
    "baixou_preco": false,
    "subiu_preco": true
   },
@@ -69167,7 +69476,7 @@
    "publico": "PF e PJ",
    "link": "https://www.palaciodosleiloes.com.br/site/index.php?leilao_pesquisa=8961",
    "valor_avaliacao": null,
-   "imagem": "https://www.palaciodosleiloes.com.br/site/imagens_lote/500375/BOi4afaq9gD4k7ym.webp",
+   "imagem": null,
    "observacoes": [
     "Lote 351 do leilão 8961 (horário aproximado; confira no site)"
    ],
@@ -69213,7 +69522,7 @@
    "publico": "PF e PJ",
    "link": "https://www.palaciodosleiloes.com.br/site/index.php?leilao_pesquisa=8961",
    "valor_avaliacao": null,
-   "imagem": "https://www.palaciodosleiloes.com.br/site/imagens_lote/500375/6zzhO4bfmHGeJegC.webp",
+   "imagem": null,
    "observacoes": [
     "Lote 352 do leilão 8961 (horário aproximado; confira no site)"
    ],
@@ -69252,14 +69561,14 @@
    "id": "palacio-1604008",
    "titulo": "4 - LAVADORA LIBELL BRANCA VOLTAGEM DIVERSA -...",
    "categoria": "Eletrônicos e eletrodomésticos",
-   "lance_atual": 400.0,
+   "lance_atual": 450.0,
    "encerramento": "2026-12-08 10:00",
    "cidade": "Juatuba",
    "uf": "MG",
    "publico": "PF e PJ",
    "link": "https://www.palaciodosleiloes.com.br/site/index.php?leilao_pesquisa=8961",
    "valor_avaliacao": null,
-   "imagem": "https://www.palaciodosleiloes.com.br/site/imagens_lote/500375/ghkbxjsYavJZvaZG.webp",
+   "imagem": null,
    "observacoes": [
     "Lote 353 do leilão 8961 (horário aproximado; confira no site)"
    ],
@@ -69279,13 +69588,17 @@
     {
      "data": "2026-12-04",
      "preco": 400.0
+    },
+    {
+     "data": "2026-12-06",
+     "preco": 450.0
     }
    ],
-   "preco_anterior": 200.0,
-   "variacao": 200.0,
-   "variacao_pct": 100.0,
-   "variacao_em": "2026-12-04",
-   "variacao_total_pct": 100.0,
+   "preco_anterior": 400.0,
+   "variacao": 50.0,
+   "variacao_pct": 12.5,
+   "variacao_em": "2026-12-06",
+   "variacao_total_pct": 125.0,
    "baixou_preco": false,
    "subiu_preco": true
   },
@@ -69301,7 +69614,7 @@
    "publico": "PF e PJ",
    "link": "https://www.palaciodosleiloes.com.br/site/index.php?leilao_pesquisa=8961",
    "valor_avaliacao": null,
-   "imagem": "https://www.palaciodosleiloes.com.br/site/imagens_lote/500375/wV5bnNxfmb39kd0W.webp",
+   "imagem": null,
    "observacoes": [
     "Lote 355 do leilão 8961 (horário aproximado; confira no site)"
    ],
@@ -69347,7 +69660,7 @@
    "publico": "PF e PJ",
    "link": "https://www.palaciodosleiloes.com.br/site/index.php?leilao_pesquisa=8961",
    "valor_avaliacao": null,
-   "imagem": "https://www.palaciodosleiloes.com.br/site/imagens_lote/500375/JT0qqQGQZJS6Lujc.webp",
+   "imagem": null,
    "observacoes": [
     "Lote 356 do leilão 8961 (horário aproximado; confira no site)"
    ],
@@ -69386,14 +69699,14 @@
    "id": "palacio-1604078",
    "titulo": "2 - LAVADORA LIBELL 20,5KG BRANCA VOLTAGEM DI...",
    "categoria": "Eletrônicos e eletrodomésticos",
-   "lance_atual": 700.0,
+   "lance_atual": 750.0,
    "encerramento": "2026-12-08 10:00",
    "cidade": "Juatuba",
    "uf": "MG",
    "publico": "PF e PJ",
    "link": "https://www.palaciodosleiloes.com.br/site/index.php?leilao_pesquisa=8961",
    "valor_avaliacao": null,
-   "imagem": "https://www.palaciodosleiloes.com.br/site/imagens_lote/500375/kFraUCQQYxmqGEFJ.webp",
+   "imagem": null,
    "observacoes": [
     "Lote 357 do leilão 8961 (horário aproximado; confira no site)"
    ],
@@ -69425,13 +69738,17 @@
     {
      "data": "2026-12-06",
      "preco": 700.0
+    },
+    {
+     "data": "2026-12-06",
+     "preco": 750.0
     }
    ],
-   "preco_anterior": 650.0,
+   "preco_anterior": 700.0,
    "variacao": 50.0,
-   "variacao_pct": 7.7,
+   "variacao_pct": 7.1,
    "variacao_em": "2026-12-06",
-   "variacao_total_pct": 1300.0,
+   "variacao_total_pct": 1400.0,
    "baixou_preco": false,
    "subiu_preco": true
   },
@@ -69447,7 +69764,7 @@
    "publico": "PF e PJ",
    "link": "https://www.palaciodosleiloes.com.br/site/index.php?leilao_pesquisa=8961",
    "valor_avaliacao": null,
-   "imagem": "https://www.palaciodosleiloes.com.br/site/imagens_lote/500375/tJqChLTDQaZf19JG.webp",
+   "imagem": null,
    "observacoes": [
     "Lote 358 do leilão 8961 (horário aproximado; confira no site)"
    ],
@@ -69489,7 +69806,7 @@
    "publico": "PF e PJ",
    "link": "https://www.palaciodosleiloes.com.br/site/index.php?leilao_pesquisa=8961",
    "valor_avaliacao": null,
-   "imagem": "https://www.palaciodosleiloes.com.br/site/imagens_lote/500375/ILeDvVegC2y3iMb9.webp",
+   "imagem": null,
    "observacoes": [
     "Lote 359 do leilão 8961 (horário aproximado; confira no site)"
    ],
@@ -69531,7 +69848,7 @@
    "publico": "PF e PJ",
    "link": "https://www.palaciodosleiloes.com.br/site/index.php?leilao_pesquisa=8961",
    "valor_avaliacao": null,
-   "imagem": "https://www.palaciodosleiloes.com.br/site/imagens_lote/500375/mRdoIRmYaTOpJHKQ.webp",
+   "imagem": null,
    "observacoes": [
     "Lote 360 do leilão 8961 (horário aproximado; confira no site)"
    ],
@@ -69566,14 +69883,14 @@
    "id": "palacio-1604061",
    "titulo": "1 - LAVADORA SUGGAR 10KG BRANCA 127V 1 - LAVA...",
    "categoria": "Eletrônicos e eletrodomésticos",
-   "lance_atual": 350.0,
+   "lance_atual": 500.0,
    "encerramento": "2026-12-08 10:00",
    "cidade": "Juatuba",
    "uf": "MG",
    "publico": "PF e PJ",
    "link": "https://www.palaciodosleiloes.com.br/site/index.php?leilao_pesquisa=8961",
    "valor_avaliacao": null,
-   "imagem": "https://www.palaciodosleiloes.com.br/site/imagens_lote/500375/HZ0GPMvc43Ca8ZkW.webp",
+   "imagem": null,
    "observacoes": [
     "Lote 361 do leilão 8961 (horário aproximado; confira no site)"
    ],
@@ -69597,13 +69914,17 @@
     {
      "data": "2026-12-05",
      "preco": 350.0
+    },
+    {
+     "data": "2026-12-06",
+     "preco": 500.0
     }
    ],
-   "preco_anterior": 300.0,
-   "variacao": 50.0,
-   "variacao_pct": 16.7,
-   "variacao_em": "2026-12-05",
-   "variacao_total_pct": 40.0,
+   "preco_anterior": 350.0,
+   "variacao": 150.0,
+   "variacao_pct": 42.9,
+   "variacao_em": "2026-12-06",
+   "variacao_total_pct": 100.0,
    "baixou_preco": false,
    "subiu_preco": true
   },
@@ -69612,14 +69933,14 @@
    "id": "palacio-1604073",
    "titulo": "1 - LAVADORA SUGGAR BRANCA 1 - LAVADORA ARNO...",
    "categoria": "Eletrônicos e eletrodomésticos",
-   "lance_atual": 300.0,
+   "lance_atual": 450.0,
    "encerramento": "2026-12-08 10:00",
    "cidade": "Juatuba",
    "uf": "MG",
    "publico": "PF e PJ",
    "link": "https://www.palaciodosleiloes.com.br/site/index.php?leilao_pesquisa=8961",
    "valor_avaliacao": null,
-   "imagem": "https://www.palaciodosleiloes.com.br/site/imagens_lote/500375/4r5UM3WRe0Dko8sS.webp",
+   "imagem": null,
    "observacoes": [
     "Lote 362 do leilão 8961 (horário aproximado; confira no site)"
    ],
@@ -69639,13 +69960,17 @@
     {
      "data": "2026-12-05",
      "preco": 300.0
+    },
+    {
+     "data": "2026-12-06",
+     "preco": 450.0
     }
    ],
-   "preco_anterior": 250.0,
-   "variacao": 50.0,
-   "variacao_pct": 20.0,
-   "variacao_em": "2026-12-05",
-   "variacao_total_pct": 20.0,
+   "preco_anterior": 300.0,
+   "variacao": 150.0,
+   "variacao_pct": 50.0,
+   "variacao_em": "2026-12-06",
+   "variacao_total_pct": 80.0,
    "baixou_preco": false,
    "subiu_preco": true
   },
@@ -69661,7 +69986,7 @@
    "publico": "PF e PJ",
    "link": "https://www.palaciodosleiloes.com.br/site/index.php?leilao_pesquisa=8961",
    "valor_avaliacao": null,
-   "imagem": "https://www.palaciodosleiloes.com.br/site/imagens_lote/500375/Q0nH1QZrsMo0NeCD.webp",
+   "imagem": null,
    "observacoes": [
     "Lote 363 do leilão 8961 (horário aproximado; confira no site)"
    ],
@@ -69703,7 +70028,7 @@
    "publico": "PF e PJ",
    "link": "https://www.palaciodosleiloes.com.br/site/index.php?leilao_pesquisa=8961",
    "valor_avaliacao": null,
-   "imagem": "https://www.palaciodosleiloes.com.br/site/imagens_lote/500375/62wMpzqUAJulL0k1.webp",
+   "imagem": null,
    "observacoes": [
     "Lote 364 do leilão 8961 (horário aproximado; confira no site)"
    ],
@@ -69753,7 +70078,7 @@
    "publico": "PF e PJ",
    "link": "https://www.palaciodosleiloes.com.br/site/index.php?leilao_pesquisa=8961",
    "valor_avaliacao": null,
-   "imagem": "https://www.palaciodosleiloes.com.br/site/imagens_lote/500375/G2TAxbJYD0l5Psdw.webp",
+   "imagem": null,
    "observacoes": [
     "Lote 365 do leilão 8961 (horário aproximado; confira no site)"
    ],
@@ -69788,14 +70113,14 @@
    "id": "palacio-1604063",
    "titulo": "3 - LAVADORA SUGGAR 10KG BRANCA 127V 1 - LAVA...",
    "categoria": "Eletrônicos e eletrodomésticos",
-   "lance_atual": 250.0,
+   "lance_atual": 300.0,
    "encerramento": "2026-12-08 10:00",
    "cidade": "Juatuba",
    "uf": "MG",
    "publico": "PF e PJ",
    "link": "https://www.palaciodosleiloes.com.br/site/index.php?leilao_pesquisa=8961",
    "valor_avaliacao": null,
-   "imagem": "https://www.palaciodosleiloes.com.br/site/imagens_lote/500375/i7OQ2EMzVRkoQQtJ.webp",
+   "imagem": null,
    "observacoes": [
     "Lote 366 do leilão 8961 (horário aproximado; confira no site)"
    ],
@@ -69815,13 +70140,17 @@
     {
      "data": "2026-12-06",
      "preco": 250.0
+    },
+    {
+     "data": "2026-12-06",
+     "preco": 300.0
     }
    ],
-   "preco_anterior": 200.0,
+   "preco_anterior": 250.0,
    "variacao": 50.0,
-   "variacao_pct": 25.0,
+   "variacao_pct": 20.0,
    "variacao_em": "2026-12-06",
-   "variacao_total_pct": 25.0,
+   "variacao_total_pct": 50.0,
    "baixou_preco": false,
    "subiu_preco": true
   },
@@ -69837,7 +70166,7 @@
    "publico": "PF e PJ",
    "link": "https://www.palaciodosleiloes.com.br/site/index.php?leilao_pesquisa=8961",
    "valor_avaliacao": null,
-   "imagem": "https://www.palaciodosleiloes.com.br/site/imagens_lote/500375/hvoEFz196koPfgM5.webp",
+   "imagem": null,
    "observacoes": [
     "Lote 367 do leilão 8961 (horário aproximado; confira no site)"
    ],
@@ -69872,14 +70201,14 @@
    "id": "palacio-1604043",
    "titulo": "4 - LAVADORA LIBELL 20,5 KG VOLTAGEM VARIADA ...",
    "categoria": "Eletrônicos e eletrodomésticos",
-   "lance_atual": 200.0,
+   "lance_atual": 250.0,
    "encerramento": "2026-12-08 10:00",
    "cidade": "Juatuba",
    "uf": "MG",
    "publico": "PF e PJ",
    "link": "https://www.palaciodosleiloes.com.br/site/index.php?leilao_pesquisa=8961",
    "valor_avaliacao": null,
-   "imagem": "https://www.palaciodosleiloes.com.br/site/imagens_lote/500375/0XCY4c9EbT3J6GHm.webp",
+   "imagem": null,
    "observacoes": [
     "Lote 368 do leilão 8961 (horário aproximado; confira no site)"
    ],
@@ -69899,13 +70228,17 @@
     {
      "data": "2026-12-04",
      "preco": 200.0
+    },
+    {
+     "data": "2026-12-06",
+     "preco": 250.0
     }
    ],
-   "preco_anterior": 50.0,
-   "variacao": 150.0,
-   "variacao_pct": 300.0,
-   "variacao_em": "2026-12-04",
-   "variacao_total_pct": 300.0,
+   "preco_anterior": 200.0,
+   "variacao": 50.0,
+   "variacao_pct": 25.0,
+   "variacao_em": "2026-12-06",
+   "variacao_total_pct": 400.0,
    "baixou_preco": false,
    "subiu_preco": true
   },
@@ -69921,7 +70254,7 @@
    "publico": "PF e PJ",
    "link": "https://www.palaciodosleiloes.com.br/site/index.php?leilao_pesquisa=8961",
    "valor_avaliacao": null,
-   "imagem": "https://www.palaciodosleiloes.com.br/site/imagens_lote/500375/gWgpN0S3lJKrXzEQ.webp",
+   "imagem": null,
    "observacoes": [
     "Lote 369 do leilão 8961 (horário aproximado; confira no site)"
    ],
@@ -69963,7 +70296,7 @@
    "publico": "PF e PJ",
    "link": "https://www.palaciodosleiloes.com.br/site/index.php?leilao_pesquisa=8961",
    "valor_avaliacao": null,
-   "imagem": "https://www.palaciodosleiloes.com.br/site/imagens_lote/500375/fc4d13c0665041aed47fc1b9ae8f9eed.webp",
+   "imagem": null,
    "observacoes": [],
    "detalhes": {
     "comitente": "MDL",
@@ -70000,14 +70333,14 @@
    "id": "palacio-1606025",
    "titulo": "- BATEDEIRA PLANETÁRIA MONDIAL, 700 W, CAPACI...",
    "categoria": "Eletrônicos e eletrodomésticos",
-   "lance_atual": 150.0,
+   "lance_atual": 200.0,
    "encerramento": "2026-12-08 10:00",
    "cidade": "Juatuba",
    "uf": "MG",
    "publico": "PF e PJ",
    "link": "https://www.palaciodosleiloes.com.br/site/index.php?leilao_pesquisa=8961",
    "valor_avaliacao": null,
-   "imagem": "https://www.palaciodosleiloes.com.br/site/imagens_lote/500375/d2bfa928f09d9238918195ee4ddd80e0.webp",
+   "imagem": null,
    "observacoes": [],
    "detalhes": {
     "comitente": "Outlet MIX",
@@ -70021,14 +70354,19 @@
     {
      "data": "2026-12-04",
      "preco": 150.0
+    },
+    {
+     "data": "2026-12-06",
+     "preco": 200.0
     }
    ],
-   "preco_anterior": null,
-   "variacao": null,
-   "variacao_pct": null,
-   "variacao_em": null,
+   "preco_anterior": 150.0,
+   "variacao": 50.0,
+   "variacao_pct": 33.3,
+   "variacao_em": "2026-12-06",
+   "variacao_total_pct": 33.3,
    "baixou_preco": false,
-   "subiu_preco": false
+   "subiu_preco": true
   },
   {
    "fonte": "Palácio dos Leilões",
@@ -70072,7 +70410,7 @@
    "publico": "PF e PJ",
    "link": "https://www.palaciodosleiloes.com.br/site/index.php?leilao_pesquisa=8961",
    "valor_avaliacao": null,
-   "imagem": "https://www.palaciodosleiloes.com.br/site/imagens_lote/500375/de32ae6c9f12ddd396a5e0c3ebb7fc02.webp",
+   "imagem": null,
    "observacoes": [],
    "detalhes": {
     "comitente": "MDL",
@@ -70120,7 +70458,7 @@
    "publico": "PF e PJ",
    "link": "https://www.palaciodosleiloes.com.br/site/index.php?leilao_pesquisa=8961",
    "valor_avaliacao": null,
-   "imagem": "https://www.palaciodosleiloes.com.br/site/imagens_lote/500375/81185b1e140d0d2bb363bff58b0e3152.webp",
+   "imagem": null,
    "observacoes": [],
    "detalhes": {
     "comitente": "MDL",
@@ -70161,14 +70499,14 @@
    "id": "palacio-1606015",
    "titulo": "- IMPRESSORA MULTIFUNCIONAL EPSON ECOTANK L32...",
    "categoria": "Eletrônicos e eletrodomésticos",
-   "lance_atual": 500.0,
+   "lance_atual": 550.0,
    "encerramento": "2026-12-08 10:00",
    "cidade": "Juatuba",
    "uf": "MG",
    "publico": "PF e PJ",
    "link": "https://www.palaciodosleiloes.com.br/site/index.php?leilao_pesquisa=8961",
    "valor_avaliacao": null,
-   "imagem": "https://www.palaciodosleiloes.com.br/site/imagens_lote/500375/c62c26400b355f6ac94f648d145e3e07.webp",
+   "imagem": null,
    "observacoes": [],
    "detalhes": {
     "comitente": "Outlet MIX",
@@ -70194,13 +70532,17 @@
     {
      "data": "2026-12-05",
      "preco": 500.0
+    },
+    {
+     "data": "2026-12-06",
+     "preco": 550.0
     }
    ],
-   "preco_anterior": 400.0,
-   "variacao": 100.0,
-   "variacao_pct": 25.0,
-   "variacao_em": "2026-12-05",
-   "variacao_total_pct": 66.7,
+   "preco_anterior": 500.0,
+   "variacao": 50.0,
+   "variacao_pct": 10.0,
+   "variacao_em": "2026-12-06",
+   "variacao_total_pct": 83.3,
    "baixou_preco": false,
    "subiu_preco": true
   },
@@ -70216,7 +70558,7 @@
    "publico": "PF e PJ",
    "link": "https://www.palaciodosleiloes.com.br/site/index.php?leilao_pesquisa=8961",
    "valor_avaliacao": null,
-   "imagem": "https://www.palaciodosleiloes.com.br/site/imagens_lote/500375/7f0e7a4db07418c5977d2746a1e8c38a.webp",
+   "imagem": null,
    "observacoes": [],
    "detalhes": {
     "comitente": "Outlet MIX",
@@ -70260,7 +70602,7 @@
    "publico": "PF e PJ",
    "link": "https://www.palaciodosleiloes.com.br/site/index.php?leilao_pesquisa=8961",
    "valor_avaliacao": null,
-   "imagem": "https://www.palaciodosleiloes.com.br/site/imagens_lote/500375/9d83c76bd274df9887dc5e7787b5e313.webp",
+   "imagem": null,
    "observacoes": [],
    "detalhes": {
     "comitente": "Outlet MIX",
@@ -70295,7 +70637,7 @@
    "publico": "PF e PJ",
    "link": "https://www.palaciodosleiloes.com.br/site/index.php?leilao_pesquisa=8961",
    "valor_avaliacao": null,
-   "imagem": "https://www.palaciodosleiloes.com.br/site/imagens_lote/500375/f6bf7ef2732afe6e9f67ebacacb42a52.webp",
+   "imagem": null,
    "observacoes": [],
    "detalhes": {
     "comitente": "Outlet MIX",
@@ -70330,7 +70672,7 @@
    "publico": "PF e PJ",
    "link": "https://www.palaciodosleiloes.com.br/site/index.php?leilao_pesquisa=8961",
    "valor_avaliacao": null,
-   "imagem": "https://www.palaciodosleiloes.com.br/site/imagens_lote/500375/35bb0f83a9c27572ce4f13f4428c141c.webp",
+   "imagem": null,
    "observacoes": [],
    "detalhes": {
     "comitente": "MDL",
@@ -70371,14 +70713,14 @@
    "id": "palacio-1603562",
    "titulo": "- MONITOR SAMSUNG S3 DE 24 POLEGADAS, MODELO ...",
    "categoria": "Eletrônicos e eletrodomésticos",
-   "lance_atual": 300.0,
+   "lance_atual": 400.0,
    "encerramento": "2026-12-08 10:00",
    "cidade": "Juatuba",
    "uf": "MG",
    "publico": "PF e PJ",
    "link": "https://www.palaciodosleiloes.com.br/site/index.php?leilao_pesquisa=8961",
    "valor_avaliacao": null,
-   "imagem": "https://www.palaciodosleiloes.com.br/site/imagens_lote/500375/8c22d268b52926df8dca81415c385f3a.webp",
+   "imagem": null,
    "observacoes": [],
    "detalhes": {
     "comitente": "MDL",
@@ -70400,13 +70742,17 @@
     {
      "data": "2026-12-04",
      "preco": 300.0
+    },
+    {
+     "data": "2026-12-06",
+     "preco": 400.0
     }
    ],
-   "preco_anterior": 200.0,
+   "preco_anterior": 300.0,
    "variacao": 100.0,
-   "variacao_pct": 50.0,
-   "variacao_em": "2026-12-04",
-   "variacao_total_pct": 500.0,
+   "variacao_pct": 33.3,
+   "variacao_em": "2026-12-06",
+   "variacao_total_pct": 700.0,
    "baixou_preco": false,
    "subiu_preco": true
   },
@@ -70422,7 +70768,7 @@
    "publico": "PF e PJ",
    "link": "https://www.palaciodosleiloes.com.br/site/index.php?leilao_pesquisa=8961",
    "valor_avaliacao": null,
-   "imagem": "https://www.palaciodosleiloes.com.br/site/imagens_lote/500375/c5d1f9db3f4dea250bce0be3b3d2a98c.webp",
+   "imagem": null,
    "observacoes": [],
    "detalhes": {
     "comitente": "MDL",
@@ -70459,14 +70805,14 @@
    "id": "palacio-1604848",
    "titulo": "- IMPRESSORA 3D CREALITY K1 MAX, VOLUME DE IM...",
    "categoria": "Eletrônicos e eletrodomésticos",
-   "lance_atual": 1400.0,
+   "lance_atual": 1500.0,
    "encerramento": "2026-12-08 10:00",
    "cidade": "Juatuba",
    "uf": "MG",
    "publico": "PF e PJ",
    "link": "https://www.palaciodosleiloes.com.br/site/index.php?leilao_pesquisa=8961",
    "valor_avaliacao": null,
-   "imagem": "https://www.palaciodosleiloes.com.br/site/imagens_lote/500375/6e6e400a1e0dde889d839c830fba53f7.webp",
+   "imagem": null,
    "observacoes": [],
    "detalhes": {
     "comitente": "MDL",
@@ -70500,13 +70846,17 @@
     {
      "data": "2026-12-06",
      "preco": 1400.0
+    },
+    {
+     "data": "2026-12-06",
+     "preco": 1500.0
     }
    ],
-   "preco_anterior": 1300.0,
+   "preco_anterior": 1400.0,
    "variacao": 100.0,
-   "variacao_pct": 7.7,
+   "variacao_pct": 7.1,
    "variacao_em": "2026-12-06",
-   "variacao_total_pct": 154.5,
+   "variacao_total_pct": 172.7,
    "baixou_preco": false,
    "subiu_preco": true
   },
@@ -70522,7 +70872,7 @@
    "publico": "PF e PJ",
    "link": "https://www.palaciodosleiloes.com.br/site/index.php?leilao_pesquisa=8961",
    "valor_avaliacao": null,
-   "imagem": "https://www.palaciodosleiloes.com.br/site/imagens_lote/500375/acee0fb7ab84bd38d9ce3c954abf2895.webp",
+   "imagem": null,
    "observacoes": [],
    "detalhes": {
     "comitente": "MDL",
@@ -70552,7 +70902,7 @@
    "publico": "PF e PJ",
    "link": "https://www.palaciodosleiloes.com.br/site/index.php?leilao_pesquisa=8961",
    "valor_avaliacao": null,
-   "imagem": "https://www.palaciodosleiloes.com.br/site/imagens_lote/500375/e621f695366ba8e245a0392a5614750e.webp",
+   "imagem": null,
    "observacoes": [],
    "detalhes": {
     "comitente": "MDL",
@@ -70582,7 +70932,7 @@
    "publico": "PF e PJ",
    "link": "https://www.palaciodosleiloes.com.br/site/index.php?leilao_pesquisa=8961",
    "valor_avaliacao": null,
-   "imagem": "https://www.palaciodosleiloes.com.br/site/imagens_lote/500375/64b914f7149b5411c43601c75f47e31e.webp",
+   "imagem": null,
    "observacoes": [],
    "detalhes": {
     "comitente": "MDL",
@@ -70634,7 +70984,7 @@
    "publico": "PF e PJ",
    "link": "https://www.palaciodosleiloes.com.br/site/index.php?leilao_pesquisa=8961",
    "valor_avaliacao": null,
-   "imagem": "https://www.palaciodosleiloes.com.br/site/imagens_lote/500375/402c57777ce538eaa1bfb6c04e692659.webp",
+   "imagem": null,
    "observacoes": [],
    "detalhes": {
     "comitente": "MDL",
@@ -70669,7 +71019,7 @@
    "publico": "PF e PJ",
    "link": "https://www.palaciodosleiloes.com.br/site/index.php?leilao_pesquisa=8961",
    "valor_avaliacao": null,
-   "imagem": "https://www.palaciodosleiloes.com.br/site/imagens_lote/500375/001_5ff2426ba55ed70e59a61b7096abf2ab.webp",
+   "imagem": null,
    "observacoes": [],
    "detalhes": {
     "comitente": "MDL",
@@ -70702,14 +71052,14 @@
    "id": "palacio-1605564",
    "titulo": "APROXIMADAMENTE 15 ITENS ELETRÔNICOS,ENTRE OU...",
    "categoria": "Eletrônicos e eletrodomésticos",
-   "lance_atual": 400.0,
+   "lance_atual": 450.0,
    "encerramento": "2026-12-08 10:00",
    "cidade": "Juatuba",
    "uf": "MG",
    "publico": "PF e PJ",
    "link": "https://www.palaciodosleiloes.com.br/site/index.php?leilao_pesquisa=8961",
    "valor_avaliacao": null,
-   "imagem": "https://www.palaciodosleiloes.com.br/site/imagens_lote/500375/f16a210de264ab58c39f8dabe29d68bc.webp",
+   "imagem": null,
    "observacoes": [],
    "detalhes": {
     "comitente": "MDL",
@@ -70731,13 +71081,17 @@
     {
      "data": "2026-12-05",
      "preco": 400.0
+    },
+    {
+     "data": "2026-12-06",
+     "preco": 450.0
     }
    ],
-   "preco_anterior": 300.0,
-   "variacao": 100.0,
-   "variacao_pct": 33.3,
-   "variacao_em": "2026-12-05",
-   "variacao_total_pct": 60.0,
+   "preco_anterior": 400.0,
+   "variacao": 50.0,
+   "variacao_pct": 12.5,
+   "variacao_em": "2026-12-06",
+   "variacao_total_pct": 80.0,
    "baixou_preco": false,
    "subiu_preco": true
   },
@@ -70746,14 +71100,14 @@
    "id": "palacio-1605997",
    "titulo": "- CAIXA DE SOM PORTÁTIL BLUETOOTH JBL BOOMBOX...",
    "categoria": "Eletrônicos e eletrodomésticos",
-   "lance_atual": 1400.0,
+   "lance_atual": 1450.0,
    "encerramento": "2026-12-08 10:00",
    "cidade": "Juatuba",
    "uf": "MG",
    "publico": "PF e PJ",
    "link": "https://www.palaciodosleiloes.com.br/site/index.php?leilao_pesquisa=8961",
    "valor_avaliacao": null,
-   "imagem": "https://www.palaciodosleiloes.com.br/site/imagens_lote/500375/d4358f6119dd5d631722732f5d6112b0.webp",
+   "imagem": null,
    "observacoes": [],
    "detalhes": {
     "comitente": "Outlet MIX",
@@ -70779,13 +71133,17 @@
     {
      "data": "2026-12-05",
      "preco": 1400.0
+    },
+    {
+     "data": "2026-12-06",
+     "preco": 1450.0
     }
    ],
-   "preco_anterior": 1350.0,
+   "preco_anterior": 1400.0,
    "variacao": 50.0,
-   "variacao_pct": 3.7,
-   "variacao_em": "2026-12-05",
-   "variacao_total_pct": 21.7,
+   "variacao_pct": 3.6,
+   "variacao_em": "2026-12-06",
+   "variacao_total_pct": 26.1,
    "baixou_preco": false,
    "subiu_preco": true
   },
@@ -70801,7 +71159,7 @@
    "publico": "PF e PJ",
    "link": "https://www.palaciodosleiloes.com.br/site/index.php?leilao_pesquisa=8961",
    "valor_avaliacao": null,
-   "imagem": "https://www.palaciodosleiloes.com.br/site/imagens_lote/500375/a2067910cff011cd7dbcd2c5596fadf7.webp",
+   "imagem": null,
    "observacoes": [],
    "detalhes": {
     "comitente": "Outlet MIX",
@@ -70838,14 +71196,14 @@
    "id": "palacio-1606027",
    "titulo": "- FORNO ELÉTRICO DE BANCADA BRANCO, 52 L, MOD...",
    "categoria": "Eletrônicos e eletrodomésticos",
-   "lance_atual": 300.0,
+   "lance_atual": 350.0,
    "encerramento": "2026-12-08 10:00",
    "cidade": "Juatuba",
    "uf": "MG",
    "publico": "PF e PJ",
    "link": "https://www.palaciodosleiloes.com.br/site/index.php?leilao_pesquisa=8961",
    "valor_avaliacao": null,
-   "imagem": "https://www.palaciodosleiloes.com.br/site/imagens_lote/500375/53c14241eda452192b23d7bc3ea69c4d.webp",
+   "imagem": null,
    "observacoes": [],
    "detalhes": {
     "comitente": "Outlet MIX",
@@ -70871,13 +71229,17 @@
     {
      "data": "2026-12-05",
      "preco": 300.0
+    },
+    {
+     "data": "2026-12-06",
+     "preco": 350.0
     }
    ],
-   "preco_anterior": 200.0,
-   "variacao": 100.0,
-   "variacao_pct": 50.0,
-   "variacao_em": "2026-12-05",
-   "variacao_total_pct": 200.0,
+   "preco_anterior": 300.0,
+   "variacao": 50.0,
+   "variacao_pct": 16.7,
+   "variacao_em": "2026-12-06",
+   "variacao_total_pct": 250.0,
    "baixou_preco": false,
    "subiu_preco": true
   },
@@ -70893,7 +71255,7 @@
    "publico": "PF e PJ",
    "link": "https://www.palaciodosleiloes.com.br/site/index.php?leilao_pesquisa=8961",
    "valor_avaliacao": null,
-   "imagem": "https://www.palaciodosleiloes.com.br/site/imagens_lote/500375/dcee96f527c16b2918119f479635c5ea.webp",
+   "imagem": null,
    "observacoes": [],
    "detalhes": {
     "comitente": "Outlet MIX",
@@ -70937,7 +71299,7 @@
    "publico": "PF e PJ",
    "link": "https://www.palaciodosleiloes.com.br/site/index.php?leilao_pesquisa=8961",
    "valor_avaliacao": null,
-   "imagem": "https://www.palaciodosleiloes.com.br/site/imagens_lote/500375/6cbe1da9cb7b42a6125f61036714ddfe.webp",
+   "imagem": null,
    "observacoes": [],
    "detalhes": {
     "comitente": "Outlet MIX",
@@ -70977,7 +71339,7 @@
    "publico": "PF e PJ",
    "link": "https://www.palaciodosleiloes.com.br/site/index.php?leilao_pesquisa=8961",
    "valor_avaliacao": null,
-   "imagem": "https://www.palaciodosleiloes.com.br/site/imagens_lote/500375/294af6bf246d610911c80f9852f898c8.webp",
+   "imagem": null,
    "observacoes": [],
    "detalhes": {
     "comitente": "MDL",
@@ -71007,7 +71369,7 @@
    "publico": "PF e PJ",
    "link": "https://www.palaciodosleiloes.com.br/site/index.php?leilao_pesquisa=8961",
    "valor_avaliacao": null,
-   "imagem": "https://www.palaciodosleiloes.com.br/site/imagens_lote/500375/2777008eb9f4191c529d688c312ebc56.webp",
+   "imagem": null,
    "observacoes": [],
    "detalhes": {
     "comitente": "Outlet MIX",
@@ -71047,7 +71409,7 @@
    "publico": "PF e PJ",
    "link": "https://www.palaciodosleiloes.com.br/site/index.php?leilao_pesquisa=8961",
    "valor_avaliacao": null,
-   "imagem": "https://www.palaciodosleiloes.com.br/site/imagens_lote/500375/1cd6e8cf58409573a292597389ec17ac.webp",
+   "imagem": null,
    "observacoes": [],
    "detalhes": {
     "comitente": "Outlet MIX",
@@ -71082,7 +71444,7 @@
    "publico": "PF e PJ",
    "link": "https://www.palaciodosleiloes.com.br/site/index.php?leilao_pesquisa=8961",
    "valor_avaliacao": null,
-   "imagem": "https://www.palaciodosleiloes.com.br/site/imagens_lote/500375/c72bf5bdbd73d0a274161ece20815027.webp",
+   "imagem": null,
    "observacoes": [],
    "detalhes": {
     "comitente": "MDL",
@@ -71110,14 +71472,14 @@
    "id": "palacio-1606262",
    "titulo": "- FOGÃO ATLAS COLISEUM PLUS, 4 BOCAS, A GÁS G...",
    "categoria": "Eletrônicos e eletrodomésticos",
-   "lance_atual": 250.0,
+   "lance_atual": 300.0,
    "encerramento": "2026-12-08 10:00",
    "cidade": "Juatuba",
    "uf": "MG",
    "publico": "PF e PJ",
    "link": "https://www.palaciodosleiloes.com.br/site/index.php?leilao_pesquisa=8961",
    "valor_avaliacao": null,
-   "imagem": "https://www.palaciodosleiloes.com.br/site/imagens_lote/500375/001_96ed07dc47ba1bade0cd762dad24d02e.webp",
+   "imagem": null,
    "observacoes": [],
    "detalhes": {
     "comitente": "MDL",
@@ -71131,14 +71493,19 @@
     {
      "data": "2026-12-05",
      "preco": 250.0
+    },
+    {
+     "data": "2026-12-06",
+     "preco": 300.0
     }
    ],
-   "preco_anterior": null,
-   "variacao": null,
-   "variacao_pct": null,
-   "variacao_em": null,
+   "preco_anterior": 250.0,
+   "variacao": 50.0,
+   "variacao_pct": 20.0,
+   "variacao_em": "2026-12-06",
+   "variacao_total_pct": 20.0,
    "baixou_preco": false,
-   "subiu_preco": false
+   "subiu_preco": true
   },
   {
    "fonte": "Palácio dos Leilões",
@@ -71152,7 +71519,7 @@
    "publico": "PF e PJ",
    "link": "https://www.palaciodosleiloes.com.br/site/index.php?leilao_pesquisa=8961",
    "valor_avaliacao": null,
-   "imagem": "https://www.palaciodosleiloes.com.br/site/imagens_lote/500375/8d5fbac1a27f382fe9659528bd61f1dd.webp",
+   "imagem": null,
    "observacoes": [],
    "detalhes": {
     "comitente": "MDL",
@@ -71192,7 +71559,7 @@
    "publico": "PF e PJ",
    "link": "https://www.palaciodosleiloes.com.br/site/index.php?leilao_pesquisa=8961",
    "valor_avaliacao": null,
-   "imagem": "https://www.palaciodosleiloes.com.br/site/imagens_lote/500375/6b3ea4e542fc63275285d4e703a3bd1e.webp",
+   "imagem": null,
    "observacoes": [],
    "detalhes": {
     "comitente": "Outlet MIX",
@@ -71227,7 +71594,7 @@
    "publico": "PF e PJ",
    "link": "https://www.palaciodosleiloes.com.br/site/index.php?leilao_pesquisa=8961",
    "valor_avaliacao": null,
-   "imagem": "https://www.palaciodosleiloes.com.br/site/imagens_lote/500375/b4d8f5019b23169667edb58a3bec9015.webp",
+   "imagem": null,
    "observacoes": [],
    "detalhes": {
     "comitente": "MDL",
@@ -71257,7 +71624,7 @@
    "publico": "PF e PJ",
    "link": "https://www.palaciodosleiloes.com.br/site/index.php?leilao_pesquisa=8961",
    "valor_avaliacao": null,
-   "imagem": "https://www.palaciodosleiloes.com.br/site/imagens_lote/500375/71559ca33f524ee306b8ffd6ec92f296.webp",
+   "imagem": null,
    "observacoes": [],
    "detalhes": {
     "comitente": "MDL",
@@ -71287,7 +71654,7 @@
    "publico": "PF e PJ",
    "link": "https://www.palaciodosleiloes.com.br/site/index.php?leilao_pesquisa=8961",
    "valor_avaliacao": null,
-   "imagem": "https://www.palaciodosleiloes.com.br/site/imagens_lote/500375/54078c2dace9addb468f759bd17397f1.webp",
+   "imagem": null,
    "observacoes": [],
    "detalhes": {
     "comitente": "Auto Vende",
@@ -71331,7 +71698,7 @@
    "publico": "PF e PJ",
    "link": "https://www.palaciodosleiloes.com.br/site/index.php?leilao_pesquisa=8961",
    "valor_avaliacao": null,
-   "imagem": "https://www.palaciodosleiloes.com.br/site/imagens_lote/500375/001_9e5250cdf462b2fedca9715d37e0a3f5.webp",
+   "imagem": null,
    "observacoes": [],
    "detalhes": {
     "comitente": "Outlet MIX",
@@ -71366,7 +71733,7 @@
    "publico": "PF e PJ",
    "link": "https://www.palaciodosleiloes.com.br/site/index.php?leilao_pesquisa=8961",
    "valor_avaliacao": null,
-   "imagem": "https://www.palaciodosleiloes.com.br/site/imagens_lote/500375/001_d61104252564716323ee5801c56597d3.webp",
+   "imagem": null,
    "observacoes": [],
    "detalhes": {
     "comitente": "MDL",
@@ -71389,14 +71756,14 @@
    "id": "palacio-1606310",
    "titulo": "GELADEIRA SAMSUNG, VOLUME TOTAL 682 LITROS...",
    "categoria": "Eletrônicos e eletrodomésticos",
-   "lance_atual": 450.0,
+   "lance_atual": 600.0,
    "encerramento": "2026-12-08 10:00",
    "cidade": "Juatuba",
    "uf": "MG",
    "publico": "PF e PJ",
    "link": "https://www.palaciodosleiloes.com.br/site/index.php?leilao_pesquisa=8961",
    "valor_avaliacao": null,
-   "imagem": "https://www.palaciodosleiloes.com.br/site/imagens_lote/500375/001_d6d8ca977bba6e9e29159cee9390ad33.webp",
+   "imagem": null,
    "observacoes": [],
    "detalhes": {
     "comitente": "Outlet MIX",
@@ -71422,13 +71789,17 @@
     {
      "data": "2026-12-06",
      "preco": 450.0
+    },
+    {
+     "data": "2026-12-06",
+     "preco": 600.0
     }
    ],
-   "preco_anterior": 400.0,
-   "variacao": 50.0,
-   "variacao_pct": 12.5,
+   "preco_anterior": 450.0,
+   "variacao": 150.0,
+   "variacao_pct": 33.3,
    "variacao_em": "2026-12-06",
-   "variacao_total_pct": 80.0,
+   "variacao_total_pct": 140.0,
    "baixou_preco": false,
    "subiu_preco": true
   },
@@ -71437,14 +71808,14 @@
    "id": "palacio-1606314",
    "titulo": "1 - LAVA E SECA WASH/DRY 13/8KG HISENSE WD5Q1...",
    "categoria": "Eletrônicos e eletrodomésticos",
-   "lance_atual": 500.0,
+   "lance_atual": 750.0,
    "encerramento": "2026-12-08 10:00",
    "cidade": "Juatuba",
    "uf": "MG",
    "publico": "PF e PJ",
    "link": "https://www.palaciodosleiloes.com.br/site/index.php?leilao_pesquisa=8961",
    "valor_avaliacao": null,
-   "imagem": "https://www.palaciodosleiloes.com.br/site/imagens_lote/500375/001_b262d9d3afac0c7ab73d623213206b73.webp",
+   "imagem": null,
    "observacoes": [],
    "detalhes": {
     "comitente": "Auto Vende",
@@ -71470,13 +71841,17 @@
     {
      "data": "2026-12-05",
      "preco": 500.0
+    },
+    {
+     "data": "2026-12-06",
+     "preco": 750.0
     }
    ],
-   "preco_anterior": 450.0,
-   "variacao": 50.0,
-   "variacao_pct": 11.1,
-   "variacao_em": "2026-12-05",
-   "variacao_total_pct": 233.3,
+   "preco_anterior": 500.0,
+   "variacao": 250.0,
+   "variacao_pct": 50.0,
+   "variacao_em": "2026-12-06",
+   "variacao_total_pct": 400.0,
    "baixou_preco": false,
    "subiu_preco": true
   },
@@ -71492,7 +71867,7 @@
    "publico": "PF e PJ",
    "link": "https://www.palaciodosleiloes.com.br/site/index.php?leilao_pesquisa=8961",
    "valor_avaliacao": null,
-   "imagem": "https://www.palaciodosleiloes.com.br/site/imagens_lote/500375/ce72fa5b8c3952fe15550b1b89caf832.webp",
+   "imagem": null,
    "observacoes": [],
    "detalhes": {
     "comitente": "Outlet MIX",
@@ -71527,7 +71902,7 @@
    "publico": "PF e PJ",
    "link": "https://www.palaciodosleiloes.com.br/site/index.php?leilao_pesquisa=8961",
    "valor_avaliacao": null,
-   "imagem": "https://www.palaciodosleiloes.com.br/site/imagens_lote/500375/001_f3a8435a88c149b077c992925433a867.webp",
+   "imagem": null,
    "observacoes": [],
    "detalhes": {
     "comitente": "Ferreira Barbosa",
@@ -71562,7 +71937,7 @@
    "publico": "PF e PJ",
    "link": "https://www.palaciodosleiloes.com.br/site/index.php?leilao_pesquisa=8961",
    "valor_avaliacao": null,
-   "imagem": "https://www.palaciodosleiloes.com.br/site/imagens_lote/500375/001_97d826e2ed8102aff2e3e9ec24b24942.webp",
+   "imagem": null,
    "observacoes": [],
    "detalhes": {
     "comitente": "Ferreira Barbosa",
@@ -71710,7 +72085,7 @@
    "id": "palacio-1606623",
    "titulo": "1 - ROTEADOR MIKROTIK BRANCO CCR2004-16G-2S ...",
    "categoria": "Eletrônicos e eletrodomésticos",
-   "lance_atual": 50.0,
+   "lance_atual": 200.0,
    "encerramento": "2026-12-09 10:00",
    "cidade": "Juatuba",
    "uf": "MG",
@@ -71731,21 +72106,26 @@
     {
      "data": "2026-12-05",
      "preco": 50.0
+    },
+    {
+     "data": "2026-12-06",
+     "preco": 200.0
     }
    ],
-   "preco_anterior": null,
-   "variacao": null,
-   "variacao_pct": null,
-   "variacao_em": null,
+   "preco_anterior": 50.0,
+   "variacao": 150.0,
+   "variacao_pct": 300.0,
+   "variacao_em": "2026-12-06",
+   "variacao_total_pct": 300.0,
    "baixou_preco": false,
-   "subiu_preco": false
+   "subiu_preco": true
   },
   {
    "fonte": "Palácio dos Leilões",
    "id": "palacio-1606628",
    "titulo": "- 1 MÁQUINA DE LAVAR ROUPAS ELECTROLUX LDA13,...",
    "categoria": "Eletrônicos e eletrodomésticos",
-   "lance_atual": 250.0,
+   "lance_atual": 300.0,
    "encerramento": "2026-12-09 10:00",
    "cidade": "Juatuba",
    "uf": "MG",
@@ -71778,13 +72158,17 @@
     {
      "data": "2026-12-06",
      "preco": 250.0
+    },
+    {
+     "data": "2026-12-06",
+     "preco": 300.0
     }
    ],
-   "preco_anterior": 150.0,
-   "variacao": 100.0,
-   "variacao_pct": 66.7,
+   "preco_anterior": 250.0,
+   "variacao": 50.0,
+   "variacao_pct": 20.0,
    "variacao_em": "2026-12-06",
-   "variacao_total_pct": 400.0,
+   "variacao_total_pct": 500.0,
    "baixou_preco": false,
    "subiu_preco": true
   },
@@ -71868,14 +72252,14 @@
    "id": "palacio-1606350",
    "titulo": "SMARTPHONE NUGLAS GTA30 PRO IMEI 3555822...",
    "categoria": "Eletrônicos e eletrodomésticos",
-   "lance_atual": 350.0,
+   "lance_atual": 550.0,
    "encerramento": "2026-12-09 10:00",
    "cidade": "Juatuba",
    "uf": "MG",
    "publico": "PF e PJ",
    "link": "https://www.palaciodosleiloes.com.br/site/index.php?leilao_pesquisa=8977",
    "valor_avaliacao": null,
-   "imagem": "https://www.palaciodosleiloes.com.br/site/imagens_lote/500375/002_238f17e7bd3851c5cbf469b81f40fee5.webp",
+   "imagem": null,
    "observacoes": [],
    "detalhes": {
     "comitente": "MDL",
@@ -71901,13 +72285,17 @@
     {
      "data": "2026-12-06",
      "preco": 350.0
+    },
+    {
+     "data": "2026-12-06",
+     "preco": 550.0
     }
    ],
-   "preco_anterior": 200.0,
-   "variacao": 150.0,
-   "variacao_pct": 75.0,
+   "preco_anterior": 350.0,
+   "variacao": 200.0,
+   "variacao_pct": 57.1,
    "variacao_em": "2026-12-06",
-   "variacao_total_pct": 600.0,
+   "variacao_total_pct": 1000.0,
    "baixou_preco": false,
    "subiu_preco": true
   },
@@ -71916,14 +72304,14 @@
    "id": "palacio-1606336",
    "titulo": "SMART FONE SAMSUNG GALAXY A17 4GB/128GB- ...",
    "categoria": "Eletrônicos e eletrodomésticos",
-   "lance_atual": 300.0,
+   "lance_atual": 550.0,
    "encerramento": "2026-12-09 10:00",
    "cidade": "Juatuba",
    "uf": "MG",
    "publico": "PF e PJ",
    "link": "https://www.palaciodosleiloes.com.br/site/index.php?leilao_pesquisa=8977",
    "valor_avaliacao": null,
-   "imagem": "https://www.palaciodosleiloes.com.br/site/imagens_lote/500375/002_a5b447616f8fcaab0bda28ad6eedd117.webp",
+   "imagem": null,
    "observacoes": [],
    "detalhes": {
     "comitente": "MDL",
@@ -71937,14 +72325,19 @@
     {
      "data": "2026-12-05",
      "preco": 300.0
+    },
+    {
+     "data": "2026-12-06",
+     "preco": 550.0
     }
    ],
-   "preco_anterior": null,
-   "variacao": null,
-   "variacao_pct": null,
-   "variacao_em": null,
+   "preco_anterior": 300.0,
+   "variacao": 250.0,
+   "variacao_pct": 83.3,
+   "variacao_em": "2026-12-06",
+   "variacao_total_pct": 83.3,
    "baixou_preco": false,
-   "subiu_preco": false
+   "subiu_preco": true
   },
   {
    "fonte": "Palácio dos Leilões",
@@ -71958,7 +72351,7 @@
    "publico": "PF e PJ",
    "link": "https://www.palaciodosleiloes.com.br/site/index.php?leilao_pesquisa=8977",
    "valor_avaliacao": null,
-   "imagem": "https://www.palaciodosleiloes.com.br/site/imagens_lote/500375/002_eee73d0ffbe4186be3290a3ac94454d8.webp",
+   "imagem": null,
    "observacoes": [],
    "detalhes": {
     "comitente": "MDL",
@@ -71998,7 +72391,7 @@
    "publico": "PF e PJ",
    "link": "https://www.palaciodosleiloes.com.br/site/index.php?leilao_pesquisa=8977",
    "valor_avaliacao": null,
-   "imagem": "https://www.palaciodosleiloes.com.br/site/imagens_lote/500375/002_15cf2be6f1bf52223f13c835ca25241b.webp",
+   "imagem": null,
    "observacoes": [],
    "detalhes": {
     "comitente": "MDL",
@@ -73103,7 +73496,7 @@
    "id": "superbid-5118513",
    "titulo": "01 COMPUTADOR LENOVO THINKCENTRE NEO 50Q GEN 5 INTEL CORE I5 16GB RAM E 256GB SSD - (VALOR APROXIMADO DE MERCADO R$6.000) - APRESENTA FUNCIONAMENTO ATÉ O PRESENTE MOMENTO - NO ESTADO - SEM GARANTIAS",
    "categoria": "Informática",
-   "lance_atual": 4000,
+   "lance_atual": 3000,
    "encerramento": "2026-12-09 20:00",
    "cidade": "Espumoso",
    "uf": "RS",
@@ -73127,13 +73520,18 @@
     {
      "data": "2026-11-28",
      "preco": 4000
+    },
+    {
+     "data": "2026-12-06",
+     "preco": 3000
     }
    ],
-   "preco_anterior": null,
-   "variacao": null,
-   "variacao_pct": null,
-   "variacao_em": null,
-   "baixou_preco": false,
+   "preco_anterior": 4000,
+   "variacao": -1000,
+   "variacao_pct": -25.0,
+   "variacao_em": "2026-12-06",
+   "variacao_total_pct": -25.0,
+   "baixou_preco": true,
    "subiu_preco": false
   },
   {
@@ -73141,7 +73539,7 @@
    "id": "superbid-5118512",
    "titulo": "01 COMPUTADOR LENOVO THINKCENTRE NEO 50Q GEN 5 INTEL CORE I5 16GB RAM E 256GB SSD - (VALOR APROXIMADO DE MERCADO R$6.000) - APRESENTA FUNCIONAMENTO ATÉ O PRESENTE MOMENTO - NO ESTADO - SEM GARANTIAS",
    "categoria": "Informática",
-   "lance_atual": 4000,
+   "lance_atual": 3000,
    "encerramento": "2026-12-09 20:00",
    "cidade": "Espumoso",
    "uf": "RS",
@@ -73165,13 +73563,18 @@
     {
      "data": "2026-11-28",
      "preco": 4000
+    },
+    {
+     "data": "2026-12-06",
+     "preco": 3000
     }
    ],
-   "preco_anterior": null,
-   "variacao": null,
-   "variacao_pct": null,
-   "variacao_em": null,
-   "baixou_preco": false,
+   "preco_anterior": 4000,
+   "variacao": -1000,
+   "variacao_pct": -25.0,
+   "variacao_em": "2026-12-06",
+   "variacao_total_pct": -25.0,
+   "baixou_preco": true,
    "subiu_preco": false
   },
   {
@@ -73179,7 +73582,7 @@
    "id": "superbid-5122246",
    "titulo": "01 COMPUTADOR LENOVO THINKCENTRE NEO 50Q GEN 5 INTEL CORE I5 16GB RAM E 256GB SSD - (VALOR APROXIMADO DE MERCADO R$6.000) - APRESENTA FUNCIONAMENTO ATÉ O PRESENTE MOMENTO - NO ESTADO - SEM GARANTIAS",
    "categoria": "Informática",
-   "lance_atual": 4000,
+   "lance_atual": 3000,
    "encerramento": "2026-12-09 20:00",
    "cidade": "Espumoso",
    "uf": "RS",
@@ -73203,13 +73606,18 @@
     {
      "data": "2026-11-28",
      "preco": 4000
+    },
+    {
+     "data": "2026-12-06",
+     "preco": 3000
     }
    ],
-   "preco_anterior": null,
-   "variacao": null,
-   "variacao_pct": null,
-   "variacao_em": null,
-   "baixou_preco": false,
+   "preco_anterior": 4000,
+   "variacao": -1000,
+   "variacao_pct": -25.0,
+   "variacao_em": "2026-12-06",
+   "variacao_total_pct": -25.0,
+   "baixou_preco": true,
    "subiu_preco": false
   },
   {
@@ -73217,7 +73625,7 @@
    "id": "superbid-5118511",
    "titulo": "01 COMPUTADOR LENOVO THINKCENTRE NEO 50Q GEN 5 INTEL CORE I5 16GB RAM E 256GB SSD - (VALOR APROXIMADO DE MERCADO R$6.000) - APRESENTA FUNCIONAMENTO ATÉ O PRESENTE MOMENTO - NO ESTADO - SEM GARANTIAS",
    "categoria": "Informática",
-   "lance_atual": 4000,
+   "lance_atual": 3000,
    "encerramento": "2026-12-09 20:00",
    "cidade": "Espumoso",
    "uf": "RS",
@@ -73241,13 +73649,18 @@
     {
      "data": "2026-11-28",
      "preco": 4000
+    },
+    {
+     "data": "2026-12-06",
+     "preco": 3000
     }
    ],
-   "preco_anterior": null,
-   "variacao": null,
-   "variacao_pct": null,
-   "variacao_em": null,
-   "baixou_preco": false,
+   "preco_anterior": 4000,
+   "variacao": -1000,
+   "variacao_pct": -25.0,
+   "variacao_em": "2026-12-06",
+   "variacao_total_pct": -25.0,
+   "baixou_preco": true,
    "subiu_preco": false
   },
   {
@@ -73255,7 +73668,7 @@
    "id": "superbid-5122245",
    "titulo": "01 COMPUTADOR LENOVO THINKCENTRE NEO 50Q GEN 5 INTEL CORE I5 16GB RAM E 256GB SSD - (VALOR APROXIMADO DE MERCADO R$6.000) - APRESENTA FUNCIONAMENTO ATÉ O PRESENTE MOMENTO - NO ESTADO - SEM GARANTIAS",
    "categoria": "Informática",
-   "lance_atual": 4000,
+   "lance_atual": 3000,
    "encerramento": "2026-12-09 20:00",
    "cidade": "Espumoso",
    "uf": "RS",
@@ -73279,13 +73692,18 @@
     {
      "data": "2026-11-28",
      "preco": 4000
+    },
+    {
+     "data": "2026-12-06",
+     "preco": 3000
     }
    ],
-   "preco_anterior": null,
-   "variacao": null,
-   "variacao_pct": null,
-   "variacao_em": null,
-   "baixou_preco": false,
+   "preco_anterior": 4000,
+   "variacao": -1000,
+   "variacao_pct": -25.0,
+   "variacao_em": "2026-12-06",
+   "variacao_total_pct": -25.0,
+   "baixou_preco": true,
    "subiu_preco": false
   },
   {
@@ -73418,7 +73836,7 @@
    "id": "bolsa-110390",
    "titulo": "Refrigerador - 1 item",
    "categoria": "Eletrônicos e eletrodomésticos",
-   "lance_atual": 2850.0,
+   "lance_atual": 2950.0,
    "encerramento": "2026-12-10 10:00",
    "cidade": "Betim",
    "uf": "MG",
@@ -73460,13 +73878,17 @@
     {
      "data": "2026-12-06",
      "preco": 2850.0
+    },
+    {
+     "data": "2026-12-06",
+     "preco": 2950.0
     }
    ],
-   "preco_anterior": 2750.0,
+   "preco_anterior": 2850.0,
    "variacao": 100.0,
-   "variacao_pct": 3.6,
+   "variacao_pct": 3.5,
    "variacao_em": "2026-12-06",
-   "variacao_total_pct": 62.9,
+   "variacao_total_pct": 68.6,
    "baixou_preco": false,
    "subiu_preco": true
   },
@@ -73717,7 +74139,7 @@
    "id": "bolsa-110401",
    "titulo": "Refrigerador - 1 item",
    "categoria": "Eletrônicos e eletrodomésticos",
-   "lance_atual": 800.0,
+   "lance_atual": 900.0,
    "encerramento": "2026-12-10 10:00",
    "cidade": "Betim",
    "uf": "MG",
@@ -73735,14 +74157,19 @@
     {
      "data": "2026-11-30",
      "preco": 800.0
+    },
+    {
+     "data": "2026-12-06",
+     "preco": 900.0
     }
    ],
-   "preco_anterior": null,
-   "variacao": null,
-   "variacao_pct": null,
-   "variacao_em": null,
+   "preco_anterior": 800.0,
+   "variacao": 100.0,
+   "variacao_pct": 12.5,
+   "variacao_em": "2026-12-06",
+   "variacao_total_pct": 12.5,
    "baixou_preco": false,
-   "subiu_preco": false
+   "subiu_preco": true
   },
   {
    "fonte": "Bolsa de Leilões",
@@ -74563,7 +74990,7 @@
    "id": "bolsa-110431",
    "titulo": "Freezer - 1 item",
    "categoria": "Eletrônicos e eletrodomésticos",
-   "lance_atual": 600.0,
+   "lance_atual": 700.0,
    "encerramento": "2026-12-10 10:00",
    "cidade": "Betim",
    "uf": "MG",
@@ -74581,14 +75008,19 @@
     {
      "data": "2026-11-30",
      "preco": 600.0
+    },
+    {
+     "data": "2026-12-06",
+     "preco": 700.0
     }
    ],
-   "preco_anterior": null,
-   "variacao": null,
-   "variacao_pct": null,
-   "variacao_em": null,
+   "preco_anterior": 600.0,
+   "variacao": 100.0,
+   "variacao_pct": 16.7,
+   "variacao_em": "2026-12-06",
+   "variacao_total_pct": 16.7,
    "baixou_preco": false,
-   "subiu_preco": false
+   "subiu_preco": true
   },
   {
    "fonte": "Bolsa de Leilões",
@@ -74696,7 +75128,7 @@
    "id": "bolsa-110435",
    "titulo": "Fogão - 2 itens",
    "categoria": "Eletrônicos e eletrodomésticos",
-   "lance_atual": 950.0,
+   "lance_atual": 1050.0,
    "encerramento": "2026-12-10 10:00",
    "cidade": "Betim",
    "uf": "MG",
@@ -74714,14 +75146,19 @@
     {
      "data": "2026-11-30",
      "preco": 950.0
+    },
+    {
+     "data": "2026-12-06",
+     "preco": 1050.0
     }
    ],
-   "preco_anterior": null,
-   "variacao": null,
-   "variacao_pct": null,
-   "variacao_em": null,
+   "preco_anterior": 950.0,
+   "variacao": 100.0,
+   "variacao_pct": 10.5,
+   "variacao_em": "2026-12-06",
+   "variacao_total_pct": 10.5,
    "baixou_preco": false,
-   "subiu_preco": false
+   "subiu_preco": true
   },
   {
    "fonte": "Bolsa de Leilões",
@@ -74824,7 +75261,7 @@
    "id": "bolsa-110439",
    "titulo": "Purificador, Microondas e Fogão - 5 itens",
    "categoria": "Eletrônicos e eletrodomésticos",
-   "lance_atual": 750.0,
+   "lance_atual": 850.0,
    "encerramento": "2026-12-10 10:00",
    "cidade": "Betim",
    "uf": "MG",
@@ -74842,14 +75279,19 @@
     {
      "data": "2026-11-30",
      "preco": 750.0
+    },
+    {
+     "data": "2026-12-06",
+     "preco": 850.0
     }
    ],
-   "preco_anterior": null,
-   "variacao": null,
-   "variacao_pct": null,
-   "variacao_em": null,
+   "preco_anterior": 750.0,
+   "variacao": 100.0,
+   "variacao_pct": 13.3,
+   "variacao_em": "2026-12-06",
+   "variacao_total_pct": 13.3,
    "baixou_preco": false,
-   "subiu_preco": false
+   "subiu_preco": true
   },
   {
    "fonte": "Bolsa de Leilões",
@@ -75731,7 +76173,7 @@
    "id": "bolsa-111278",
    "titulo": "Fogões - 1 item",
    "categoria": "Eletrônicos e eletrodomésticos",
-   "lance_atual": 250.0,
+   "lance_atual": 300.0,
    "encerramento": "2026-12-11 10:00",
    "cidade": "Cabo de Santo Agostinho",
    "uf": "PE",
@@ -75749,14 +76191,19 @@
     {
      "data": "2026-12-03",
      "preco": 250.0
+    },
+    {
+     "data": "2026-12-06",
+     "preco": 300.0
     }
    ],
-   "preco_anterior": null,
-   "variacao": null,
-   "variacao_pct": null,
-   "variacao_em": null,
+   "preco_anterior": 250.0,
+   "variacao": 50.0,
+   "variacao_pct": 20.0,
+   "variacao_em": "2026-12-06",
+   "variacao_total_pct": 20.0,
    "baixou_preco": false,
-   "subiu_preco": false
+   "subiu_preco": true
   },
   {
    "fonte": "Bolsa de Leilões",
@@ -76681,7 +77128,7 @@
    "id": "superbid-5122843",
    "titulo": "48 FONES DE OUVIDO SEM FIO COM POWER BANK CV-10",
    "categoria": "Eletrônicos",
-   "lance_atual": 200,
+   "lance_atual": 300,
    "encerramento": "2026-12-11 14:31",
    "cidade": "Goiânia",
    "uf": "GO",
@@ -76693,7 +77140,7 @@
     "Confirme nas condições do leilão se aceita pessoa física"
    ],
    "detalhes": {
-    "lances": 1,
+    "lances": 2,
     "leiloeiro": "SOLD",
     "leilao": "Comex"
    },
@@ -76705,14 +77152,19 @@
     {
      "data": "2026-11-30",
      "preco": 200
+    },
+    {
+     "data": "2026-12-06",
+     "preco": 300
     }
    ],
-   "preco_anterior": null,
-   "variacao": null,
-   "variacao_pct": null,
-   "variacao_em": null,
+   "preco_anterior": 200,
+   "variacao": 100,
+   "variacao_pct": 50.0,
+   "variacao_em": "2026-12-06",
+   "variacao_total_pct": 50.0,
    "baixou_preco": false,
-   "subiu_preco": false
+   "subiu_preco": true
   },
   {
    "fonte": "Superbid",
@@ -79305,7 +79757,7 @@
    "id": "bolsa-111769",
    "titulo": "Refrigerador - 1 item",
    "categoria": "Eletrônicos e eletrodomésticos",
-   "lance_atual": 1300.0,
+   "lance_atual": 1400.0,
    "encerramento": "2026-12-14 11:00",
    "cidade": "Maracanau",
    "uf": "CE",
@@ -79323,14 +79775,19 @@
     {
      "data": "2026-12-03",
      "preco": 1300.0
+    },
+    {
+     "data": "2026-12-06",
+     "preco": 1400.0
     }
    ],
-   "preco_anterior": null,
-   "variacao": null,
-   "variacao_pct": null,
-   "variacao_em": null,
+   "preco_anterior": 1300.0,
+   "variacao": 100.0,
+   "variacao_pct": 7.7,
+   "variacao_em": "2026-12-06",
+   "variacao_total_pct": 7.7,
    "baixou_preco": false,
-   "subiu_preco": false
+   "subiu_preco": true
   },
   {
    "fonte": "Bolsa de Leilões",
@@ -97430,7 +97887,7 @@
     "Confirme nas condições do leilão se aceita pessoa física"
    ],
    "detalhes": {
-    "lances": 0,
+    "lances": 1,
     "leiloeiro": "KRON LEILÕES",
     "leilao": "02ª VARA CRIMINAL DE PARANAGUA/PARANÁ"
    },
@@ -97468,7 +97925,7 @@
     "Confirme nas condições do leilão se aceita pessoa física"
    ],
    "detalhes": {
-    "lances": 0,
+    "lances": 1,
     "leiloeiro": "KRON LEILÕES",
     "leilao": "02ª VARA CRIMINAL DE PARANAGUA/PARANÁ"
    },
