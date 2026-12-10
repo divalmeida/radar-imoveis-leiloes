@@ -46,9 +46,14 @@
   "João Emílio / Leilão Prime / Tudo Leilão": {
    "ok": true,
    "lotes": 254,
-   "dados_de": "2026-12-09 19:11",
+   "dados_de": "2026-12-10 08:12",
    "local": true,
-   "segundos": 82
+   "novos_pendentes": [],
+   "precos_pendentes": {
+    "tudoleilao-20215": 313.68,
+    "tudoleilao-20219": 3371.04,
+    "tudoleilao-20249": 700.0
+   }
   },
   "Bolsa de Leilões / Hisa": {
    "ok": true,
@@ -125640,7 +125645,7 @@
    "id": "tudoleilao-20215",
    "titulo": "LOTE 04. 1 - Monitor Gamer Aoc Agon G42 24 200hz 0,3ms Ips Hdr10 Nvidia G-sync 24g42he Preto 127/220v Itens provenientes de logística reversa. Não fazemos entregas. Ler o edital para mais informações.",
    "categoria": "Eletrônicos e eletrodomésticos",
-   "lance_atual": 313.68,
+   "lance_atual": 363.68,
    "encerramento": "2026-12-10 11:00",
    "cidade": "Cotia",
    "uf": "SP",
@@ -125660,14 +125665,19 @@
     {
      "data": "2026-12-03",
      "preco": 313.68
+    },
+    {
+     "data": "2026-12-10",
+     "preco": 363.68
     }
    ],
-   "preco_anterior": null,
-   "variacao": null,
-   "variacao_pct": null,
-   "variacao_em": null,
+   "preco_anterior": 313.68,
+   "variacao": 50.0,
+   "variacao_pct": 15.9,
+   "variacao_em": "2026-12-10",
+   "variacao_total_pct": 15.9,
    "baixou_preco": false,
-   "subiu_preco": false
+   "subiu_preco": true
   },
   {
    "fonte": "Tudo Leilão",
@@ -125799,7 +125809,7 @@
    "id": "tudoleilao-20219",
    "titulo": "LOTE 08. 1 - Notebook Dell Dc15-i71355u-a100 15.6 Fhd I7 16gb 1tb Win 11 Preto Itens provenientes de logística reversa. Não fazemos entregas. Ler o edital para mais informações.",
    "categoria": "Eletrônicos e eletrodomésticos",
-   "lance_atual": 3371.04,
+   "lance_atual": 3471.04,
    "encerramento": "2026-12-10 11:00",
    "cidade": "Cotia",
    "uf": "SP",
@@ -125831,13 +125841,17 @@
     {
      "data": "2026-12-09",
      "preco": 3371.04
+    },
+    {
+     "data": "2026-12-10",
+     "preco": 3471.04
     }
    ],
-   "preco_anterior": 3271.04,
+   "preco_anterior": 3371.04,
    "variacao": 100.0,
-   "variacao_pct": 3.1,
-   "variacao_em": "2026-12-09",
-   "variacao_total_pct": 17.4,
+   "variacao_pct": 3.0,
+   "variacao_em": "2026-12-10",
+   "variacao_total_pct": 20.9,
    "baixou_preco": false,
    "subiu_preco": true
   },
@@ -126816,7 +126830,7 @@
    "id": "tudoleilao-20249",
    "titulo": "LOTE 34. 1 - Headset Sem Fio Pulse Elite Sony Ps5 Midnight Black Preto 1 - Havit Gamer H2002d H2002db Preto 1 - Headset Logitech H390 Usb-a Com Microfone E Controle De Volume Preto 1 - Controlador Com Fio Advantage - Interruptor De Controle Com Fio 2",
    "categoria": "Eletrônicos e eletrodomésticos",
-   "lance_atual": 700.0,
+   "lance_atual": 750.0,
    "encerramento": "2026-12-10 11:00",
    "cidade": "Cotia",
    "uf": "SP",
@@ -126836,14 +126850,19 @@
     {
      "data": "2026-12-05",
      "preco": 700.0
+    },
+    {
+     "data": "2026-12-10",
+     "preco": 750.0
     }
    ],
-   "preco_anterior": null,
-   "variacao": null,
-   "variacao_pct": null,
-   "variacao_em": null,
+   "preco_anterior": 700.0,
+   "variacao": 50.0,
+   "variacao_pct": 7.1,
+   "variacao_em": "2026-12-10",
+   "variacao_total_pct": 7.1,
    "baixou_preco": false,
-   "subiu_preco": false
+   "subiu_preco": true
   },
   {
    "fonte": "Tudo Leilão",
@@ -128621,7 +128640,7 @@
   {
    "fonte": "Tudo Leilão",
    "id": "tudoleilao-20534",
-   "titulo": "Lote 6845 GELADEIRA 590L ELECTROLUX IM8S 127V INOX. Local de Exposição: Jundiaí - SP Aberto para Lances Lance Inicial R$1.471,72 Detalhes do Lote",
+   "titulo": "Lote 6845 GELADEIRA 590L ELECTROLUX IM8S 127V INOX. Local de Exposição: Jundiaí - SP Aberto para Lances Maior Lance R$1.471,72 c******d Detalhes do Lote",
    "categoria": "Eletrônicos e eletrodomésticos",
    "lance_atual": 1471.72,
    "encerramento": "2026-12-21 11:00",
