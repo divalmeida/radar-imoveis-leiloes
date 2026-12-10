@@ -45,14 +45,20 @@
   },
   "João Emílio / Leilão Prime / Tudo Leilão": {
    "ok": true,
-   "lotes": 254,
-   "dados_de": "2026-12-10 08:12",
+   "lotes": 203,
+   "dados_de": "2026-12-10 19:10",
    "local": true,
-   "novos_pendentes": [],
+   "novos_pendentes": [
+    "leilaoprime-4735",
+    "leilaoprime-4759",
+    "leilaoprime-4779",
+    "tudoleilao-20814"
+   ],
    "precos_pendentes": {
     "tudoleilao-20215": 313.68,
     "tudoleilao-20219": 3371.04,
-    "tudoleilao-20249": 700.0
+    "tudoleilao-20249": 700.0,
+    "tudoleilao-20513": 3140.52
    }
   },
   "Bolsa de Leilões / Hisa": {
@@ -120293,210 +120299,6 @@
   },
   {
    "fonte": "João Emílio",
-   "id": "joaoemilio-213183",
-   "titulo": "Peças de Analítica, composto de: refrigerador, reguladores, rotâmetro, sensores, sonda, div. tipos, no estado, conforme Relação Anexa.",
-   "categoria": "Eletrônicos e eletrodomésticos",
-   "lance_atual": 11400.0,
-   "encerramento": "2026-12-10 10:00",
-   "cidade": "",
-   "uf": "",
-   "publico": "PF e PJ",
-   "link": "https://www.joaoemilio.com.br/item/213183/detalhes",
-   "valor_avaliacao": null,
-   "imagem": "https://d8ed0d6197eff01b.cdn.gocache.net/bens/0000350891/img-350891-6b181991b102f.jpg",
-   "observacoes": [
-    "Comissão do leiloeiro: 5%"
-   ],
-   "detalhes": {},
-   "prioridade": false,
-   "destaque": false,
-   "coletor": "João Emílio / Leilão Prime / Tudo Leilão",
-   "primeiro_visto": "2026-12-08",
-   "historico_precos": [
-    {
-     "data": "2026-12-08",
-     "preco": 11400.0
-    }
-   ],
-   "preco_anterior": null,
-   "variacao": null,
-   "variacao_pct": null,
-   "variacao_em": null,
-   "baixou_preco": false,
-   "subiu_preco": false
-  },
-  {
-   "fonte": "João Emílio",
-   "id": "joaoemilio-213206",
-   "titulo": "Peças de Elétrica, composto de: AMPLIFICADOR, diversos tipos, no estado, conforme Relação Anexa.",
-   "categoria": "Eletrônicos e eletrodomésticos",
-   "lance_atual": 115300.0,
-   "encerramento": "2026-12-10 10:00",
-   "cidade": "",
-   "uf": "",
-   "publico": "PF e PJ",
-   "link": "https://www.joaoemilio.com.br/item/213206/detalhes",
-   "valor_avaliacao": null,
-   "imagem": "https://d8ed0d6197eff01b.cdn.gocache.net/bens/0000350914/img-350914-6b12c14249f3a.jpg",
-   "observacoes": [
-    "Comissão do leiloeiro: 5%"
-   ],
-   "detalhes": {},
-   "prioridade": false,
-   "destaque": false,
-   "coletor": "João Emílio / Leilão Prime / Tudo Leilão",
-   "primeiro_visto": "2026-12-08",
-   "historico_precos": [
-    {
-     "data": "2026-12-08",
-     "preco": 115300.0
-    }
-   ],
-   "preco_anterior": null,
-   "variacao": null,
-   "variacao_pct": null,
-   "variacao_em": null,
-   "baixou_preco": false,
-   "subiu_preco": false
-  },
-  {
-   "fonte": "João Emílio",
-   "id": "joaoemilio-213216",
-   "titulo": "Peças de Elétrica, composto de: kit junta, lâmpadas, cabo fb, luminárias, luvas, medidor, membranas, micro ventilador, modem, modulo, molas, molde, moldura, monitor, mostrador, diversos tipos, no estado, conforme Relação Anexa.",
-   "categoria": "Eletrônicos e eletrodomésticos",
-   "lance_atual": 16700.0,
-   "encerramento": "2026-12-10 10:00",
-   "cidade": "",
-   "uf": "",
-   "publico": "PF e PJ",
-   "link": "https://www.joaoemilio.com.br/item/213216/detalhes",
-   "valor_avaliacao": null,
-   "imagem": "https://d8ed0d6197eff01b.cdn.gocache.net/bens/0000350924/img-350924-6b1819f41f5e6.jpg",
-   "observacoes": [
-    "Comissão do leiloeiro: 5%"
-   ],
-   "detalhes": {},
-   "prioridade": false,
-   "destaque": false,
-   "coletor": "João Emílio / Leilão Prime / Tudo Leilão",
-   "primeiro_visto": "2026-12-08",
-   "historico_precos": [
-    {
-     "data": "2026-12-08",
-     "preco": 16700.0
-    }
-   ],
-   "preco_anterior": null,
-   "variacao": null,
-   "variacao_pct": null,
-   "variacao_em": null,
-   "baixou_preco": false,
-   "subiu_preco": false
-  },
-  {
-   "fonte": "João Emílio",
-   "id": "joaoemilio-213231",
-   "titulo": "Peças de Instrumentação, composto de: PURIFICADOR GAS GPU, diversos tipos, no estado, conforme Relação Anexa.",
-   "categoria": "Eletrônicos e eletrodomésticos",
-   "lance_atual": 5400.0,
-   "encerramento": "2026-12-10 10:00",
-   "cidade": "",
-   "uf": "",
-   "publico": "PF e PJ",
-   "link": "https://www.joaoemilio.com.br/item/213231/detalhes",
-   "valor_avaliacao": null,
-   "imagem": "https://d8ed0d6197eff01b.cdn.gocache.net/bens/0000350939/img-350939-6b12c1554ebc4.jpg",
-   "observacoes": [
-    "Comissão do leiloeiro: 5%"
-   ],
-   "detalhes": {},
-   "prioridade": false,
-   "destaque": false,
-   "coletor": "João Emílio / Leilão Prime / Tudo Leilão",
-   "primeiro_visto": "2026-12-08",
-   "historico_precos": [
-    {
-     "data": "2026-12-08",
-     "preco": 5400.0
-    }
-   ],
-   "preco_anterior": null,
-   "variacao": null,
-   "variacao_pct": null,
-   "variacao_em": null,
-   "baixou_preco": false,
-   "subiu_preco": false
-  },
-  {
-   "fonte": "João Emílio",
-   "id": "joaoemilio-213244",
-   "titulo": "Peças de Instrumentação, composto de: lubrificador, mangueira, manômetros, medidores, modulo Dmy, monitores, multimedidor, orifício Jci, diversos tipos, no estado, conforme Relação Anexa.",
-   "categoria": "Eletrônicos e eletrodomésticos",
-   "lance_atual": 4900.0,
-   "encerramento": "2026-12-10 10:00",
-   "cidade": "",
-   "uf": "",
-   "publico": "PF e PJ",
-   "link": "https://www.joaoemilio.com.br/item/213244/detalhes",
-   "valor_avaliacao": null,
-   "imagem": "https://www.joaoemilio.com.br/site/images/sem-imagem-lote.jpg?modified=20240531",
-   "observacoes": [
-    "Comissão do leiloeiro: 5%"
-   ],
-   "detalhes": {},
-   "prioridade": false,
-   "destaque": false,
-   "coletor": "João Emílio / Leilão Prime / Tudo Leilão",
-   "primeiro_visto": "2026-12-08",
-   "historico_precos": [
-    {
-     "data": "2026-12-08",
-     "preco": 4900.0
-    }
-   ],
-   "preco_anterior": null,
-   "variacao": null,
-   "variacao_pct": null,
-   "variacao_em": null,
-   "baixou_preco": false,
-   "subiu_preco": false
-  },
-  {
-   "fonte": "João Emílio",
-   "id": "joaoemilio-213457",
-   "titulo": "Peças de Mecânica, composto de: VEDAÇÕES, VEDADOR, VENTILADORES, VIDRO VISOR, VIRABREQUIM, VISCOSIMETRO, VISORES, VOLUTAS, diversos tipos, no estado, conforme Relação Anexa.",
-   "categoria": "Eletrônicos e eletrodomésticos",
-   "lance_atual": 14800.0,
-   "encerramento": "2026-12-10 10:00",
-   "cidade": "",
-   "uf": "",
-   "publico": "PF e PJ",
-   "link": "https://www.joaoemilio.com.br/item/213457/detalhes",
-   "valor_avaliacao": null,
-   "imagem": "https://www.joaoemilio.com.br/site/images/sem-imagem-lote.jpg?modified=20240531",
-   "observacoes": [
-    "Comissão do leiloeiro: 5%"
-   ],
-   "detalhes": {},
-   "prioridade": false,
-   "destaque": false,
-   "coletor": "João Emílio / Leilão Prime / Tudo Leilão",
-   "primeiro_visto": "2026-12-08",
-   "historico_precos": [
-    {
-     "data": "2026-12-08",
-     "preco": 14800.0
-    }
-   ],
-   "preco_anterior": null,
-   "variacao": null,
-   "variacao_pct": null,
-   "variacao_em": null,
-   "baixou_preco": false,
-   "subiu_preco": false
-  },
-  {
-   "fonte": "João Emílio",
    "id": "joaoemilio-213717",
    "titulo": "01 MACBOOK AIR APPLE I5-3317U, MOD.: MD223, 2-CORE, 4GB, ANO 2012, N/S C02JP4S9DRV6 (OBS: BATERIA ESTUFADA), NO ESTADO.",
    "categoria": "Eletrônicos e eletrodomésticos",
@@ -125086,988 +124888,64 @@
    "subiu_preco": false
   },
   {
-   "fonte": "Tudo Leilão",
-   "id": "tudoleilao-20251",
-   "titulo": "LOTE 36. 1 - Notebook Gamer Asus Tuf Gaming A16, Amd Ryzen 7, Rtx 4050, 16gb Ram, 512gb Ssd, Linux Keepos, Tela 16 Ips 144hz, Mecha Gray - Fa607nuq-rl167 Itens provenientes de logística reversa. Não fazemos entregas. Ler o edital para mais informaçõe",
+   "fonte": "Leilão Prime",
+   "id": "leilaoprime-4735",
+   "titulo": "VIDEO GAME XBOX ONE 1TB SSD, 2 CONTROLES, 10 JOGOS E ACESSÓRIOS (Funcionando) - CÓDIGO: 13935",
    "categoria": "Eletrônicos e eletrodomésticos",
-   "lance_atual": 3760.38,
-   "encerramento": "2026-12-10 11:00",
-   "cidade": "Cotia",
-   "uf": "SP",
+   "lance_atual": 960.0,
+   "encerramento": "2026-12-22 14:00",
+   "cidade": "",
+   "uf": "",
    "publico": "PF e PJ",
-   "link": "https://www.tudoleilao.com.br/item/20251/detalhes",
+   "link": "https://www.leilaoprime.com.br/item/4735/detalhes",
    "valor_avaliacao": null,
-   "imagem": "https://d2hmn75ryniytp.cloudfront.net/bens/0000017506/img-17506-6b16a9b285380.jpeg",
+   "imagem": "https://d14pr348cflhr7.cloudfront.net/bens/0000005093/img-5093-6b1b082cd1fc3.jpg",
    "observacoes": [
     "Comissão do leiloeiro: 5%"
    ],
    "detalhes": {},
    "prioridade": false,
-   "destaque": true,
+   "destaque": false,
    "coletor": "João Emílio / Leilão Prime / Tudo Leilão",
-   "primeiro_visto": "2026-12-07",
+   "primeiro_visto": "2026-12-10",
    "historico_precos": [
-    {
-     "data": "2026-12-07",
-     "preco": 3060.38
-    },
-    {
-     "data": "2026-12-08",
-     "preco": 3260.38
-    },
-    {
-     "data": "2026-12-09",
-     "preco": 3360.38
-    },
-    {
-     "data": "2026-12-09",
-     "preco": 3760.38
-    }
-   ],
-   "preco_anterior": 3360.38,
-   "variacao": 400.0,
-   "variacao_pct": 11.9,
-   "variacao_em": "2026-12-09",
-   "variacao_total_pct": 22.9,
-   "baixou_preco": false,
-   "subiu_preco": true
-  },
-  {
-   "fonte": "Tudo Leilão",
-   "id": "tudoleilao-20263",
-   "titulo": "LOTE 38. 1 - Notebook Asus Vivobook Go 15 E1504 Amd Ryzen 5 7520u 8gb Ram 256gb Ssd Linux Keepos 15,6 Fhd Black E1504fa-nj731 Preto Itens provenientes de logística reversa. Não fazemos entregas. Ler o edital para mais informações.",
-   "categoria": "Eletrônicos e eletrodomésticos",
-   "lance_atual": 1650.0,
-   "encerramento": "2026-12-10 11:00",
-   "cidade": "Cotia",
-   "uf": "SP",
-   "publico": "PF e PJ",
-   "link": "https://www.tudoleilao.com.br/item/20263/detalhes",
-   "valor_avaliacao": null,
-   "imagem": "https://d2hmn75ryniytp.cloudfront.net/bens/0000017591/img-17591-6b16c9e6b7dae.jpeg",
-   "observacoes": [
-    "Comissão do leiloeiro: 5%"
-   ],
-   "detalhes": {},
-   "prioridade": false,
-   "destaque": true,
-   "coletor": "João Emílio / Leilão Prime / Tudo Leilão",
-   "primeiro_visto": "2026-12-07",
-   "historico_precos": [
-    {
-     "data": "2026-12-07",
-     "preco": 1250.0
-    },
-    {
-     "data": "2026-12-08",
-     "preco": 1550.0
-    },
-    {
-     "data": "2026-12-09",
-     "preco": 1650.0
-    }
-   ],
-   "preco_anterior": 1550.0,
-   "variacao": 100.0,
-   "variacao_pct": 6.5,
-   "variacao_em": "2026-12-09",
-   "variacao_total_pct": 32.0,
-   "baixou_preco": false,
-   "subiu_preco": true
-  },
-  {
-   "fonte": "Tudo Leilão",
-   "id": "tudoleilao-20262",
-   "titulo": "LOTE 39. 1 - Notebook Lenovo Slim3 I3 100u 8gb 512gb Ssd 15,3 Fhd Linux Cinza Itens provenientes de logística reversa. Não fazemos entregas. Ler o edital para mais informações.",
-   "categoria": "Eletrônicos e eletrodomésticos",
-   "lance_atual": 1800.0,
-   "encerramento": "2026-12-10 11:00",
-   "cidade": "Cotia",
-   "uf": "SP",
-   "publico": "PF e PJ",
-   "link": "https://www.tudoleilao.com.br/item/20262/detalhes",
-   "valor_avaliacao": null,
-   "imagem": "https://d2hmn75ryniytp.cloudfront.net/bens/0000017590/img-17590-6b16c8516a2d4.jpeg",
-   "observacoes": [
-    "Comissão do leiloeiro: 5%"
-   ],
-   "detalhes": {},
-   "prioridade": false,
-   "destaque": true,
-   "coletor": "João Emílio / Leilão Prime / Tudo Leilão",
-   "primeiro_visto": "2026-12-07",
-   "historico_precos": [
-    {
-     "data": "2026-12-07",
-     "preco": 1700.0
-    },
-    {
-     "data": "2026-12-08",
-     "preco": 1800.0
-    }
-   ],
-   "preco_anterior": 1700.0,
-   "variacao": 100.0,
-   "variacao_pct": 5.9,
-   "variacao_em": "2026-12-08",
-   "variacao_total_pct": 5.9,
-   "baixou_preco": false,
-   "subiu_preco": true
-  },
-  {
-   "fonte": "Tudo Leilão",
-   "id": "tudoleilao-20264",
-   "titulo": "LOTE 40. 1 - Notebook Asus Vivobook Go 15 E1504 Amd Ryzen 5 7520u 8gb Ram 256gb Ssd Linux Keepos 15,6 Fhd Black E1504fa-nj731 Preto Itens provenientes de logística reversa. Não fazemos entregas. Ler o edital para mais informações.",
-   "categoria": "Eletrônicos e eletrodomésticos",
-   "lance_atual": 1750.0,
-   "encerramento": "2026-12-10 11:00",
-   "cidade": "Cotia",
-   "uf": "SP",
-   "publico": "PF e PJ",
-   "link": "https://www.tudoleilao.com.br/item/20264/detalhes",
-   "valor_avaliacao": null,
-   "imagem": "https://d2hmn75ryniytp.cloudfront.net/bens/0000017592/img-17592-6b16cc4565d51.jpeg",
-   "observacoes": [
-    "Comissão do leiloeiro: 5%"
-   ],
-   "detalhes": {},
-   "prioridade": false,
-   "destaque": true,
-   "coletor": "João Emílio / Leilão Prime / Tudo Leilão",
-   "primeiro_visto": "2026-12-07",
-   "historico_precos": [
-    {
-     "data": "2026-12-07",
-     "preco": 1250.0
-    },
-    {
-     "data": "2026-12-08",
-     "preco": 1550.0
-    },
-    {
-     "data": "2026-12-09",
-     "preco": 1650.0
-    },
-    {
-     "data": "2026-12-09",
-     "preco": 1750.0
-    }
-   ],
-   "preco_anterior": 1650.0,
-   "variacao": 100.0,
-   "variacao_pct": 6.1,
-   "variacao_em": "2026-12-09",
-   "variacao_total_pct": 40.0,
-   "baixou_preco": false,
-   "subiu_preco": true
-  },
-  {
-   "fonte": "Tudo Leilão",
-   "id": "tudoleilao-20265",
-   "titulo": "LOTE 41. 1 - Notebook Asus Vivobook Go 15 E1504 Amd Ryzen 5 7520u 8gb Ram 256gb Ssd Linux Keepos 15,6 Fhd Black E1504fa-nj731 Preto Itens provenientes de logística reversa. Não fazemos entregas. Ler o edital para mais informações.",
-   "categoria": "Eletrônicos e eletrodomésticos",
-   "lance_atual": 1650.0,
-   "encerramento": "2026-12-10 11:00",
-   "cidade": "Cotia",
-   "uf": "SP",
-   "publico": "PF e PJ",
-   "link": "https://www.tudoleilao.com.br/item/20265/detalhes",
-   "valor_avaliacao": null,
-   "imagem": "https://d2hmn75ryniytp.cloudfront.net/bens/0000017593/img-17593-6b16cdc504204.jpeg",
-   "observacoes": [
-    "Comissão do leiloeiro: 5%"
-   ],
-   "detalhes": {},
-   "prioridade": false,
-   "destaque": true,
-   "coletor": "João Emílio / Leilão Prime / Tudo Leilão",
-   "primeiro_visto": "2026-12-07",
-   "historico_precos": [
-    {
-     "data": "2026-12-07",
-     "preco": 1250.0
-    },
-    {
-     "data": "2026-12-08",
-     "preco": 1450.0
-    },
-    {
-     "data": "2026-12-09",
-     "preco": 1550.0
-    },
-    {
-     "data": "2026-12-09",
-     "preco": 1650.0
-    }
-   ],
-   "preco_anterior": 1550.0,
-   "variacao": 100.0,
-   "variacao_pct": 6.5,
-   "variacao_em": "2026-12-09",
-   "variacao_total_pct": 32.0,
-   "baixou_preco": false,
-   "subiu_preco": true
-  },
-  {
-   "fonte": "Tudo Leilão",
-   "id": "tudoleilao-20266",
-   "titulo": "LOTE 42. 1 - Monitor BenQ PD2506Q QHD com 25\", Painel IPS, 100% sRGB e Rec. 709, 95% P3, Modo DualView e CAD/CAM, tela Anti-Reflexo, Ajuste de Altura e Brightness Intelligence Itens provenientes de logística reversa. Não fazemos entregas. Ler o edita",
-   "categoria": "Eletrônicos e eletrodomésticos",
-   "lance_atual": 2500.0,
-   "encerramento": "2026-12-10 11:00",
-   "cidade": "Cotia",
-   "uf": "SP",
-   "publico": "PF e PJ",
-   "link": "https://www.tudoleilao.com.br/item/20266/detalhes",
-   "valor_avaliacao": null,
-   "imagem": "https://d2hmn75ryniytp.cloudfront.net/bens/0000017594/img-17594-6b16de7b3c9bf.jpeg",
-   "observacoes": [
-    "Comissão do leiloeiro: 5%"
-   ],
-   "detalhes": {},
-   "prioridade": false,
-   "destaque": true,
-   "coletor": "João Emílio / Leilão Prime / Tudo Leilão",
-   "primeiro_visto": "2026-12-07",
-   "historico_precos": [
-    {
-     "data": "2026-12-07",
-     "preco": 2500.0
-    }
-   ],
-   "preco_anterior": null,
-   "variacao": null,
-   "variacao_pct": null,
-   "variacao_em": null,
-   "baixou_preco": false,
-   "subiu_preco": false
-  },
-  {
-   "fonte": "Tudo Leilão",
-   "id": "tudoleilao-20271",
-   "titulo": "LOTE 47. 1 - Monitor Dell Pro 32 Plus P3225QE 4K UHD com 31,5\", Painel IPS, 100 Hz, 99% sRGB, Hub USB-C 90W e RJ45, Tela Antirreflexo, Ajuste de Altura, Inclinação, Giro e Pivô, ComfortView Plus Itens provenientes de logística reversa. Não fazemos en",
-   "categoria": "Eletrônicos e eletrodomésticos",
-   "lance_atual": 2500.0,
-   "encerramento": "2026-12-10 11:00",
-   "cidade": "Cotia",
-   "uf": "SP",
-   "publico": "PF e PJ",
-   "link": "https://www.tudoleilao.com.br/item/20271/detalhes",
-   "valor_avaliacao": null,
-   "imagem": "https://d2hmn75ryniytp.cloudfront.net/bens/0000017599/img-17599-6b16e2c63319f.jpeg",
-   "observacoes": [
-    "Comissão do leiloeiro: 5%"
-   ],
-   "detalhes": {},
-   "prioridade": false,
-   "destaque": true,
-   "coletor": "João Emílio / Leilão Prime / Tudo Leilão",
-   "primeiro_visto": "2026-12-07",
-   "historico_precos": [
-    {
-     "data": "2026-12-07",
-     "preco": 2500.0
-    }
-   ],
-   "preco_anterior": null,
-   "variacao": null,
-   "variacao_pct": null,
-   "variacao_em": null,
-   "baixou_preco": false,
-   "subiu_preco": false
-  },
-  {
-   "fonte": "Tudo Leilão",
-   "id": "tudoleilao-20270",
-   "titulo": "LOTE 46. 1 - Monitor BenQ PD2506Q QHD com 25\", Painel IPS, 100% sRGB e Rec. 709, 95% P3, Modo DualView e CAD/CAM, tela Anti-Reflexo, Ajuste de Altura e Brightness Intelligence Itens provenientes de logística reversa. Não fazemos entregas. Ler o edita",
-   "categoria": "Eletrônicos e eletrodomésticos",
-   "lance_atual": 2500.0,
-   "encerramento": "2026-12-10 11:00",
-   "cidade": "Cotia",
-   "uf": "SP",
-   "publico": "PF e PJ",
-   "link": "https://www.tudoleilao.com.br/item/20270/detalhes",
-   "valor_avaliacao": null,
-   "imagem": "https://d2hmn75ryniytp.cloudfront.net/bens/0000017598/img-17598-6b16e2403dc0e.jpeg",
-   "observacoes": [
-    "Comissão do leiloeiro: 5%"
-   ],
-   "detalhes": {},
-   "prioridade": false,
-   "destaque": true,
-   "coletor": "João Emílio / Leilão Prime / Tudo Leilão",
-   "primeiro_visto": "2026-12-07",
-   "historico_precos": [
-    {
-     "data": "2026-12-07",
-     "preco": 2500.0
-    }
-   ],
-   "preco_anterior": null,
-   "variacao": null,
-   "variacao_pct": null,
-   "variacao_em": null,
-   "baixou_preco": false,
-   "subiu_preco": false
-  },
-  {
-   "fonte": "Tudo Leilão",
-   "id": "tudoleilao-20268",
-   "titulo": "LOTE 44. 1 - Monitor BenQ PD2506Q QHD com 25\", Painel IPS, 100% sRGB e Rec. 709, 95% P3, Modo DualView e CAD/CAM, tela Anti-Reflexo, Ajuste de Altura e Brightness Intelligence Itens provenientes de logística reversa. Não fazemos entregas. Ler o edita",
-   "categoria": "Eletrônicos e eletrodomésticos",
-   "lance_atual": 2500.0,
-   "encerramento": "2026-12-10 11:00",
-   "cidade": "Cotia",
-   "uf": "SP",
-   "publico": "PF e PJ",
-   "link": "https://www.tudoleilao.com.br/item/20268/detalhes",
-   "valor_avaliacao": null,
-   "imagem": "https://d2hmn75ryniytp.cloudfront.net/bens/0000017596/img-17596-6b16e09950742.jpeg",
-   "observacoes": [
-    "Comissão do leiloeiro: 5%"
-   ],
-   "detalhes": {},
-   "prioridade": false,
-   "destaque": true,
-   "coletor": "João Emílio / Leilão Prime / Tudo Leilão",
-   "primeiro_visto": "2026-12-07",
-   "historico_precos": [
-    {
-     "data": "2026-12-07",
-     "preco": 2500.0
-    }
-   ],
-   "preco_anterior": null,
-   "variacao": null,
-   "variacao_pct": null,
-   "variacao_em": null,
-   "baixou_preco": false,
-   "subiu_preco": false
-  },
-  {
-   "fonte": "Tudo Leilão",
-   "id": "tudoleilao-20267",
-   "titulo": "LOTE 43. 1 - Monitor BenQ PD2506Q QHD com 25\", Painel IPS, 100% sRGB e Rec. 709, 95% P3, Modo DualView e CAD/CAM, tela Anti-Reflexo, Ajuste de Altura e Brightness Intelligence Itens provenientes de logística reversa. Não fazemos entregas. Ler o edita",
-   "categoria": "Eletrônicos e eletrodomésticos",
-   "lance_atual": 2500.0,
-   "encerramento": "2026-12-10 11:00",
-   "cidade": "Cotia",
-   "uf": "SP",
-   "publico": "PF e PJ",
-   "link": "https://www.tudoleilao.com.br/item/20267/detalhes",
-   "valor_avaliacao": null,
-   "imagem": "https://d2hmn75ryniytp.cloudfront.net/bens/0000017595/img-17595-6b16df6661316.jpeg",
-   "observacoes": [
-    "Comissão do leiloeiro: 5%"
-   ],
-   "detalhes": {},
-   "prioridade": false,
-   "destaque": true,
-   "coletor": "João Emílio / Leilão Prime / Tudo Leilão",
-   "primeiro_visto": "2026-12-07",
-   "historico_precos": [
-    {
-     "data": "2026-12-07",
-     "preco": 2500.0
-    }
-   ],
-   "preco_anterior": null,
-   "variacao": null,
-   "variacao_pct": null,
-   "variacao_em": null,
-   "baixou_preco": false,
-   "subiu_preco": false
-  },
-  {
-   "fonte": "Tudo Leilão",
-   "id": "tudoleilao-20269",
-   "titulo": "LOTE 45. 1 - Monitor BenQ PD2506Q QHD com 25\", Painel IPS, 100% sRGB e Rec. 709, 95% P3, Modo DualView e CAD/CAM, tela Anti-Reflexo, Ajuste de Altura e Brightness Intelligence Itens provenientes de logística reversa. Não fazemos entregas. Ler o edita",
-   "categoria": "Eletrônicos e eletrodomésticos",
-   "lance_atual": 2500.0,
-   "encerramento": "2026-12-10 11:00",
-   "cidade": "Cotia",
-   "uf": "SP",
-   "publico": "PF e PJ",
-   "link": "https://www.tudoleilao.com.br/item/20269/detalhes",
-   "valor_avaliacao": null,
-   "imagem": "https://d2hmn75ryniytp.cloudfront.net/bens/0000017597/img-17597-6b16e18863acf.jpeg",
-   "observacoes": [
-    "Comissão do leiloeiro: 5%"
-   ],
-   "detalhes": {},
-   "prioridade": false,
-   "destaque": true,
-   "coletor": "João Emílio / Leilão Prime / Tudo Leilão",
-   "primeiro_visto": "2026-12-07",
-   "historico_precos": [
-    {
-     "data": "2026-12-07",
-     "preco": 2500.0
-    }
-   ],
-   "preco_anterior": null,
-   "variacao": null,
-   "variacao_pct": null,
-   "variacao_em": null,
-   "baixou_preco": false,
-   "subiu_preco": false
-  },
-  {
-   "fonte": "Tudo Leilão",
-   "id": "tudoleilao-20212",
-   "titulo": "LOTE 01. 1 - Monitor Gamer Curvo Tcl 34 Polegadas Qd-mini Led Wqhd R83q 180hz 1ms (gtg) Hdr 1400 Nits 34r83q Preto Itens provenientes de logística reversa. Não fazemos entregas. Ler o edital para mais informações.",
-   "categoria": "Eletrônicos e eletrodomésticos",
-   "lance_atual": 1700.0,
-   "encerramento": "2026-12-10 11:00",
-   "cidade": "Cotia",
-   "uf": "SP",
-   "publico": "PF e PJ",
-   "link": "https://www.tudoleilao.com.br/item/20212/detalhes",
-   "valor_avaliacao": null,
-   "imagem": "https://d2hmn75ryniytp.cloudfront.net/bens/0000017441/img-17441-6b10974f4cb6e.jpeg",
-   "observacoes": [
-    "Comissão do leiloeiro: 5%"
-   ],
-   "detalhes": {},
-   "prioridade": false,
-   "destaque": true,
-   "coletor": "João Emílio / Leilão Prime / Tudo Leilão",
-   "primeiro_visto": "2026-12-03",
-   "historico_precos": [
-    {
-     "data": "2026-12-03",
-     "preco": 1700.0
-    }
-   ],
-   "preco_anterior": null,
-   "variacao": null,
-   "variacao_pct": null,
-   "variacao_em": null,
-   "baixou_preco": false,
-   "subiu_preco": false
-  },
-  {
-   "fonte": "Tudo Leilão",
-   "id": "tudoleilao-20213",
-   "titulo": "LOTE 02 1 - Monitor Gamer Curvo Samsung Odyssey 34 G5 165 Hz 1ms Ultrawide Preto 127/220v Itens provenientes de logística reversa. Não fazemos entregas. Ler o edital para mais informações.",
-   "categoria": "Eletrônicos e eletrodomésticos",
-   "lance_atual": 1268.26,
-   "encerramento": "2026-12-10 11:00",
-   "cidade": "Cotia",
-   "uf": "SP",
-   "publico": "PF e PJ",
-   "link": "https://www.tudoleilao.com.br/item/20213/detalhes",
-   "valor_avaliacao": null,
-   "imagem": "https://d2hmn75ryniytp.cloudfront.net/bens/0000017442/img-17442-6b109a6979e21.jpeg",
-   "observacoes": [
-    "Comissão do leiloeiro: 5%"
-   ],
-   "detalhes": {},
-   "prioridade": false,
-   "destaque": true,
-   "coletor": "João Emílio / Leilão Prime / Tudo Leilão",
-   "primeiro_visto": "2026-12-03",
-   "historico_precos": [
-    {
-     "data": "2026-12-03",
-     "preco": 768.26
-    },
-    {
-     "data": "2026-12-05",
-     "preco": 868.26
-    },
-    {
-     "data": "2026-12-07",
-     "preco": 968.26
-    },
-    {
-     "data": "2026-12-07",
-     "preco": 1068.26
-    },
-    {
-     "data": "2026-12-08",
-     "preco": 1168.26
-    },
-    {
-     "data": "2026-12-09",
-     "preco": 1268.26
-    }
-   ],
-   "preco_anterior": 1168.26,
-   "variacao": 100.0,
-   "variacao_pct": 8.6,
-   "variacao_em": "2026-12-09",
-   "variacao_total_pct": 65.1,
-   "baixou_preco": false,
-   "subiu_preco": true
-  },
-  {
-   "fonte": "Tudo Leilão",
-   "id": "tudoleilao-20214",
-   "titulo": "LOTE 03. 1 - Monitor LG Ultragear Gamer 27 Ips 200hz, 1ms (gtg), Full Hd (1920x1080), Hdr10, Nvidia G-sync Amd, Freesync Premium, Srgb 99%, Preto - 27g523b 127/220v Itens provenientes de logística reversa. Não fazemos entregas. Ler o edital para mais",
-   "categoria": "Eletrônicos e eletrodomésticos",
-   "lance_atual": 408.56,
-   "encerramento": "2026-12-10 11:00",
-   "cidade": "Cotia",
-   "uf": "SP",
-   "publico": "PF e PJ",
-   "link": "https://www.tudoleilao.com.br/item/20214/detalhes",
-   "valor_avaliacao": null,
-   "imagem": "https://d2hmn75ryniytp.cloudfront.net/bens/0000017443/img-17443-6b109b177c26a.jpeg",
-   "observacoes": [
-    "Comissão do leiloeiro: 5%"
-   ],
-   "detalhes": {},
-   "prioridade": false,
-   "destaque": true,
-   "coletor": "João Emílio / Leilão Prime / Tudo Leilão",
-   "primeiro_visto": "2026-12-03",
-   "historico_precos": [
-    {
-     "data": "2026-12-03",
-     "preco": 358.56
-    },
-    {
-     "data": "2026-12-05",
-     "preco": 408.56
-    }
-   ],
-   "preco_anterior": 358.56,
-   "variacao": 50.0,
-   "variacao_pct": 13.9,
-   "variacao_em": "2026-12-05",
-   "variacao_total_pct": 13.9,
-   "baixou_preco": false,
-   "subiu_preco": true
-  },
-  {
-   "fonte": "Tudo Leilão",
-   "id": "tudoleilao-20215",
-   "titulo": "LOTE 04. 1 - Monitor Gamer Aoc Agon G42 24 200hz 0,3ms Ips Hdr10 Nvidia G-sync 24g42he Preto 127/220v Itens provenientes de logística reversa. Não fazemos entregas. Ler o edital para mais informações.",
-   "categoria": "Eletrônicos e eletrodomésticos",
-   "lance_atual": 363.68,
-   "encerramento": "2026-12-10 11:00",
-   "cidade": "Cotia",
-   "uf": "SP",
-   "publico": "PF e PJ",
-   "link": "https://www.tudoleilao.com.br/item/20215/detalhes",
-   "valor_avaliacao": null,
-   "imagem": "https://d2hmn75ryniytp.cloudfront.net/bens/0000017444/img-17444-6b109b8d95146.jpeg",
-   "observacoes": [
-    "Comissão do leiloeiro: 5%"
-   ],
-   "detalhes": {},
-   "prioridade": false,
-   "destaque": true,
-   "coletor": "João Emílio / Leilão Prime / Tudo Leilão",
-   "primeiro_visto": "2026-12-03",
-   "historico_precos": [
-    {
-     "data": "2026-12-03",
-     "preco": 313.68
-    },
     {
      "data": "2026-12-10",
-     "preco": 363.68
+     "preco": 960.0
     }
    ],
-   "preco_anterior": 313.68,
-   "variacao": 50.0,
-   "variacao_pct": 15.9,
-   "variacao_em": "2026-12-10",
-   "variacao_total_pct": 15.9,
+   "preco_anterior": null,
+   "variacao": null,
+   "variacao_pct": null,
+   "variacao_em": null,
    "baixou_preco": false,
-   "subiu_preco": true
+   "subiu_preco": false
   },
   {
-   "fonte": "Tudo Leilão",
-   "id": "tudoleilao-20216",
-   "titulo": "LOTE 05. 1 - Monitor Gamer Aoc Agon G50 24 144hz 0,5ms Ips Hdr10 G-sync 24g50f Preto 127/220v Itens provenientes de logística reversa. Não fazemos entregas. Ler o edital para mais informações.",
+   "fonte": "Leilão Prime",
+   "id": "leilaoprime-4759",
+   "titulo": "FRITADEIRA INDUSTRIAL WANHE 220V - CÓDIGO: 13883",
    "categoria": "Eletrônicos e eletrodomésticos",
-   "lance_atual": 291.88,
-   "encerramento": "2026-12-10 11:00",
-   "cidade": "Cotia",
-   "uf": "SP",
+   "lance_atual": 144.0,
+   "encerramento": "2026-12-22 14:00",
+   "cidade": "",
+   "uf": "",
    "publico": "PF e PJ",
-   "link": "https://www.tudoleilao.com.br/item/20216/detalhes",
+   "link": "https://www.leilaoprime.com.br/item/4759/detalhes",
    "valor_avaliacao": null,
-   "imagem": "https://d2hmn75ryniytp.cloudfront.net/bens/0000017445/img-17445-6b109c19c9f04.jpeg",
+   "imagem": "https://d14pr348cflhr7.cloudfront.net/bens/0000005117/img-5117-6b1b0b0870c39.jpg",
    "observacoes": [
     "Comissão do leiloeiro: 5%"
    ],
    "detalhes": {},
    "prioridade": false,
-   "destaque": true,
+   "destaque": false,
    "coletor": "João Emílio / Leilão Prime / Tudo Leilão",
-   "primeiro_visto": "2026-12-03",
+   "primeiro_visto": "2026-12-10",
    "historico_precos": [
-    {
-     "data": "2026-12-03",
-     "preco": 241.88
-    },
-    {
-     "data": "2026-12-09",
-     "preco": 291.88
-    }
-   ],
-   "preco_anterior": 241.88,
-   "variacao": 50.0,
-   "variacao_pct": 20.7,
-   "variacao_em": "2026-12-09",
-   "variacao_total_pct": 20.7,
-   "baixou_preco": false,
-   "subiu_preco": true
-  },
-  {
-   "fonte": "Tudo Leilão",
-   "id": "tudoleilao-20217",
-   "titulo": "LOTE 06. 1 - Monitor Gamer Curvo Samsung Odyssey 34 G5 165 Hz 1ms Ultrawide Preto 127/220v Itens provenientes de logística reversa. Não fazemos entregas. Ler o edital para mais informações.",
-   "categoria": "Eletrônicos e eletrodomésticos",
-   "lance_atual": 918.26,
-   "encerramento": "2026-12-10 11:00",
-   "cidade": "Cotia",
-   "uf": "SP",
-   "publico": "PF e PJ",
-   "link": "https://www.tudoleilao.com.br/item/20217/detalhes",
-   "valor_avaliacao": null,
-   "imagem": "https://d2hmn75ryniytp.cloudfront.net/bens/0000017446/img-17446-6b109cc3234e4.jpeg",
-   "observacoes": [
-    "Comissão do leiloeiro: 5%"
-   ],
-   "detalhes": {},
-   "prioridade": false,
-   "destaque": true,
-   "coletor": "João Emílio / Leilão Prime / Tudo Leilão",
-   "primeiro_visto": "2026-12-03",
-   "historico_precos": [
-    {
-     "data": "2026-12-03",
-     "preco": 768.26
-    },
-    {
-     "data": "2026-12-07",
-     "preco": 818.26
-    },
-    {
-     "data": "2026-12-08",
-     "preco": 868.26
-    },
-    {
-     "data": "2026-12-09",
-     "preco": 918.26
-    }
-   ],
-   "preco_anterior": 868.26,
-   "variacao": 50.0,
-   "variacao_pct": 5.8,
-   "variacao_em": "2026-12-09",
-   "variacao_total_pct": 19.5,
-   "baixou_preco": false,
-   "subiu_preco": true
-  },
-  {
-   "fonte": "Tudo Leilão",
-   "id": "tudoleilao-20218",
-   "titulo": "LOTE 07. 1 - Notebook Samsung Galaxy Book Go Prata Itens provenientes de logística reversa. Não fazemos entregas. Ler o edital para mais informações.",
-   "categoria": "Eletrônicos e eletrodomésticos",
-   "lance_atual": 1459.28,
-   "encerramento": "2026-12-10 11:00",
-   "cidade": "Cotia",
-   "uf": "SP",
-   "publico": "PF e PJ",
-   "link": "https://www.tudoleilao.com.br/item/20218/detalhes",
-   "valor_avaliacao": null,
-   "imagem": "https://d2hmn75ryniytp.cloudfront.net/bens/0000017447/img-17447-6b109e11d6036.jpeg",
-   "observacoes": [
-    "Comissão do leiloeiro: 5%"
-   ],
-   "detalhes": {},
-   "prioridade": false,
-   "destaque": true,
-   "coletor": "João Emílio / Leilão Prime / Tudo Leilão",
-   "primeiro_visto": "2026-12-03",
-   "historico_precos": [
-    {
-     "data": "2026-12-03",
-     "preco": 1359.28
-    },
-    {
-     "data": "2026-12-09",
-     "preco": 1459.28
-    }
-   ],
-   "preco_anterior": 1359.28,
-   "variacao": 100.0,
-   "variacao_pct": 7.4,
-   "variacao_em": "2026-12-09",
-   "variacao_total_pct": 7.4,
-   "baixou_preco": false,
-   "subiu_preco": true
-  },
-  {
-   "fonte": "Tudo Leilão",
-   "id": "tudoleilao-20219",
-   "titulo": "LOTE 08. 1 - Notebook Dell Dc15-i71355u-a100 15.6 Fhd I7 16gb 1tb Win 11 Preto Itens provenientes de logística reversa. Não fazemos entregas. Ler o edital para mais informações.",
-   "categoria": "Eletrônicos e eletrodomésticos",
-   "lance_atual": 3471.04,
-   "encerramento": "2026-12-10 11:00",
-   "cidade": "Cotia",
-   "uf": "SP",
-   "publico": "PF e PJ",
-   "link": "https://www.tudoleilao.com.br/item/20219/detalhes",
-   "valor_avaliacao": null,
-   "imagem": "https://d2hmn75ryniytp.cloudfront.net/bens/0000017448/img-17448-6b109eba5fcde.jpeg",
-   "observacoes": [
-    "Comissão do leiloeiro: 5%"
-   ],
-   "detalhes": {},
-   "prioridade": false,
-   "destaque": true,
-   "coletor": "João Emílio / Leilão Prime / Tudo Leilão",
-   "primeiro_visto": "2026-12-03",
-   "historico_precos": [
-    {
-     "data": "2026-12-03",
-     "preco": 2871.04
-    },
-    {
-     "data": "2026-12-05",
-     "preco": 3171.04
-    },
-    {
-     "data": "2026-12-08",
-     "preco": 3271.04
-    },
-    {
-     "data": "2026-12-09",
-     "preco": 3371.04
-    },
     {
      "data": "2026-12-10",
-     "preco": 3471.04
-    }
-   ],
-   "preco_anterior": 3371.04,
-   "variacao": 100.0,
-   "variacao_pct": 3.0,
-   "variacao_em": "2026-12-10",
-   "variacao_total_pct": 20.9,
-   "baixou_preco": false,
-   "subiu_preco": true
-  },
-  {
-   "fonte": "Tudo Leilão",
-   "id": "tudoleilao-20220",
-   "titulo": "LOTE 09. 1 - Notebook Asus Vivobook Go 15 E1504, Amd Ryzen 5 7520u 2,8 Ghz, 8gb Ram, 256gb Ssd, Windows 11 Home, Tela 15,6 Fhd, Black - E1504fa-nj825w Preto Itens provenientes de logística reversa. Não fazemos entregas. Ler o edital para mais informa",
-   "categoria": "Eletrônicos e eletrodomésticos",
-   "lance_atual": 1829.53,
-   "encerramento": "2026-12-10 11:00",
-   "cidade": "Cotia",
-   "uf": "SP",
-   "publico": "PF e PJ",
-   "link": "https://www.tudoleilao.com.br/item/20220/detalhes",
-   "valor_avaliacao": null,
-   "imagem": "https://d2hmn75ryniytp.cloudfront.net/bens/0000017449/img-17449-6b109f274e99c.jpeg",
-   "observacoes": [
-    "Comissão do leiloeiro: 5%"
-   ],
-   "detalhes": {},
-   "prioridade": false,
-   "destaque": true,
-   "coletor": "João Emílio / Leilão Prime / Tudo Leilão",
-   "primeiro_visto": "2026-12-03",
-   "historico_precos": [
-    {
-     "data": "2026-12-03",
-     "preco": 1429.53
-    },
-    {
-     "data": "2026-12-05",
-     "preco": 1529.53
-    },
-    {
-     "data": "2026-12-05",
-     "preco": 1729.53
-    },
-    {
-     "data": "2026-12-08",
-     "preco": 1829.53
-    }
-   ],
-   "preco_anterior": 1729.53,
-   "variacao": 100.0,
-   "variacao_pct": 5.8,
-   "variacao_em": "2026-12-08",
-   "variacao_total_pct": 28.0,
-   "baixou_preco": false,
-   "subiu_preco": true
-  },
-  {
-   "fonte": "Tudo Leilão",
-   "id": "tudoleilao-20221",
-   "titulo": "LOTE 10. 1 - Notebook Gamer Lenovo Loq 15irx9 Intel Core I5-13450hx Rtx 3050 8gb 512gb Ssd Windows 11 Luna Grey Itens provenientes de logística reversa. Não fazemos entregas. Ler o edital para mais informações.",
-   "categoria": "Eletrônicos e eletrodomésticos",
-   "lance_atual": 2743.33,
-   "encerramento": "2026-12-10 11:00",
-   "cidade": "Cotia",
-   "uf": "SP",
-   "publico": "PF e PJ",
-   "link": "https://www.tudoleilao.com.br/item/20221/detalhes",
-   "valor_avaliacao": null,
-   "imagem": "https://d2hmn75ryniytp.cloudfront.net/bens/0000017450/img-17450-6b109f8de2832.jpeg",
-   "observacoes": [
-    "Comissão do leiloeiro: 5%"
-   ],
-   "detalhes": {},
-   "prioridade": false,
-   "destaque": true,
-   "coletor": "João Emílio / Leilão Prime / Tudo Leilão",
-   "primeiro_visto": "2026-12-03",
-   "historico_precos": [
-    {
-     "data": "2026-12-03",
-     "preco": 2243.33
-    },
-    {
-     "data": "2026-12-05",
-     "preco": 2343.33
-    },
-    {
-     "data": "2026-12-05",
-     "preco": 2543.33
-    },
-    {
-     "data": "2026-12-06",
-     "preco": 2643.33
-    },
-    {
-     "data": "2026-12-08",
-     "preco": 2743.33
-    }
-   ],
-   "preco_anterior": 2643.33,
-   "variacao": 100.0,
-   "variacao_pct": 3.8,
-   "variacao_em": "2026-12-08",
-   "variacao_total_pct": 22.3,
-   "baixou_preco": false,
-   "subiu_preco": true
-  },
-  {
-   "fonte": "Tudo Leilão",
-   "id": "tudoleilao-20222",
-   "titulo": "LOTE 11. 1 - Notebook Samsung Galaxy Book Go, Windows 11 Home, Snapdragon® 7c, 4gb, 128gb Ufs, 14'' Full Hd Led, 1.38kg Com Copilot Integrado Prata Itens provenientes de logística reversa. Não fazemos entregas. Ler o edital para mais informações.",
-   "categoria": "Eletrônicos e eletrodomésticos",
-   "lance_atual": 1213.87,
-   "encerramento": "2026-12-10 11:00",
-   "cidade": "Cotia",
-   "uf": "SP",
-   "publico": "PF e PJ",
-   "link": "https://www.tudoleilao.com.br/item/20222/detalhes",
-   "valor_avaliacao": null,
-   "imagem": "https://d2hmn75ryniytp.cloudfront.net/bens/0000017451/img-17451-6b10a00e7e3d0.jpeg",
-   "observacoes": [
-    "Comissão do leiloeiro: 5%"
-   ],
-   "detalhes": {},
-   "prioridade": false,
-   "destaque": true,
-   "coletor": "João Emílio / Leilão Prime / Tudo Leilão",
-   "primeiro_visto": "2026-12-03",
-   "historico_precos": [
-    {
-     "data": "2026-12-03",
-     "preco": 913.87
-    },
-    {
-     "data": "2026-12-05",
-     "preco": 1113.87
-    },
-    {
-     "data": "2026-12-05",
-     "preco": 1213.87
-    }
-   ],
-   "preco_anterior": 1113.87,
-   "variacao": 100.0,
-   "variacao_pct": 9.0,
-   "variacao_em": "2026-12-05",
-   "variacao_total_pct": 32.8,
-   "baixou_preco": false,
-   "subiu_preco": true
-  },
-  {
-   "fonte": "Tudo Leilão",
-   "id": "tudoleilao-20223",
-   "titulo": "LOTE 12. 1 - Notebook 2 Em 1 Positivo Duo Intel Celeron N4500 4gb Ram 128gb Ssd Windows 11 Home - Tela 11 Hd Ips Touch Com Caneta Capacitiva Cinza Itens provenientes de logística reversa. Não fazemos entregas. Ler o edital para mais informações.",
-   "categoria": "Eletrônicos e eletrodomésticos",
-   "lance_atual": 837.73,
-   "encerramento": "2026-12-10 11:00",
-   "cidade": "Cotia",
-   "uf": "SP",
-   "publico": "PF e PJ",
-   "link": "https://www.tudoleilao.com.br/item/20223/detalhes",
-   "valor_avaliacao": null,
-   "imagem": "https://d2hmn75ryniytp.cloudfront.net/bens/0000017452/img-17452-6b15c922e7712.jpeg",
-   "observacoes": [
-    "Comissão do leiloeiro: 5%"
-   ],
-   "detalhes": {},
-   "prioridade": false,
-   "destaque": true,
-   "coletor": "João Emílio / Leilão Prime / Tudo Leilão",
-   "primeiro_visto": "2026-12-03",
-   "historico_precos": [
-    {
-     "data": "2026-12-03",
-     "preco": 687.73
-    },
-    {
-     "data": "2026-12-07",
-     "preco": 737.73
-    },
-    {
-     "data": "2026-12-09",
-     "preco": 787.73
-    },
-    {
-     "data": "2026-12-09",
-     "preco": 837.73
-    }
-   ],
-   "preco_anterior": 787.73,
-   "variacao": 50.0,
-   "variacao_pct": 6.3,
-   "variacao_em": "2026-12-09",
-   "variacao_total_pct": 21.8,
-   "baixou_preco": false,
-   "subiu_preco": true
-  },
-  {
-   "fonte": "Tudo Leilão",
-   "id": "tudoleilao-20224",
-   "titulo": "LOTE 13. 1 - Notebook Lenovo Ideapad Core 3 304 8gb 128gb Ssd15.3 Fhd W11 Cinza Itens provenientes de logística reversa. Não fazemos entregas. Ler o edital para mais informações.",
-   "categoria": "Eletrônicos e eletrodomésticos",
-   "lance_atual": 1390.7,
-   "encerramento": "2026-12-10 11:00",
-   "cidade": "Cotia",
-   "uf": "SP",
-   "publico": "PF e PJ",
-   "link": "https://www.tudoleilao.com.br/item/20224/detalhes",
-   "valor_avaliacao": null,
-   "imagem": "https://d2hmn75ryniytp.cloudfront.net/bens/0000017453/img-17453-6b10b924739cb.jpeg",
-   "observacoes": [
-    "Comissão do leiloeiro: 5%"
-   ],
-   "detalhes": {},
-   "prioridade": false,
-   "destaque": true,
-   "coletor": "João Emílio / Leilão Prime / Tudo Leilão",
-   "primeiro_visto": "2026-12-03",
-   "historico_precos": [
-    {
-     "data": "2026-12-03",
-     "preco": 1390.7
+     "preco": 144.0
     }
    ],
    "preco_anterior": null,
@@ -126078,890 +124956,30 @@
    "subiu_preco": false
   },
   {
-   "fonte": "Tudo Leilão",
-   "id": "tudoleilao-20225",
-   "titulo": "LOTE 14. 1 - Notebook Positivo Vision C15m Intel Celeron N4500 Windows 11 Home 4gb Ram 128gb Emmc Tela 15 Full Hd Ips Antirreflexo - Minitela E Tecla Copilot - Cinza Itens provenientes de logística reversa. Não fazemos entregas. Ler o edital para mai",
+   "fonte": "Leilão Prime",
+   "id": "leilaoprime-4779",
+   "titulo": "2 VENTILADORES DE TETO DESMONTADOS - CÓDIGO: 13897",
    "categoria": "Eletrônicos e eletrodomésticos",
-   "lance_atual": 864.28,
-   "encerramento": "2026-12-10 11:00",
-   "cidade": "Cotia",
-   "uf": "SP",
+   "lance_atual": 144.0,
+   "encerramento": "2026-12-22 14:00",
+   "cidade": "",
+   "uf": "",
    "publico": "PF e PJ",
-   "link": "https://www.tudoleilao.com.br/item/20225/detalhes",
+   "link": "https://www.leilaoprime.com.br/item/4779/detalhes",
    "valor_avaliacao": null,
-   "imagem": "https://d2hmn75ryniytp.cloudfront.net/bens/0000017454/img-17454-6b10b9b17c1f1.jpeg",
+   "imagem": "https://d14pr348cflhr7.cloudfront.net/bens/0000005137/img-5137-6b1b0e30a487e.jpg",
    "observacoes": [
     "Comissão do leiloeiro: 5%"
    ],
    "detalhes": {},
    "prioridade": false,
-   "destaque": true,
+   "destaque": false,
    "coletor": "João Emílio / Leilão Prime / Tudo Leilão",
-   "primeiro_visto": "2026-12-03",
+   "primeiro_visto": "2026-12-10",
    "historico_precos": [
-    {
-     "data": "2026-12-03",
-     "preco": 864.28
-    }
-   ],
-   "preco_anterior": null,
-   "variacao": null,
-   "variacao_pct": null,
-   "variacao_em": null,
-   "baixou_preco": false,
-   "subiu_preco": false
-  },
-  {
-   "fonte": "Tudo Leilão",
-   "id": "tudoleilao-20226",
-   "titulo": "LOTE 15. 1 - Notebook Positivo Vision C15m Intel Celeron N4500 Windows 11 Home 4gb Ram 128gb Emmc Tela 15 Full Hd Ips Antirreflexo - Minitela E Tecla Copilot - Cinza Itens provenientes de logística reversa. Não fazemos entregas. Ler o edital para mai",
-   "categoria": "Eletrônicos e eletrodomésticos",
-   "lance_atual": 914.28,
-   "encerramento": "2026-12-10 11:00",
-   "cidade": "Cotia",
-   "uf": "SP",
-   "publico": "PF e PJ",
-   "link": "https://www.tudoleilao.com.br/item/20226/detalhes",
-   "valor_avaliacao": null,
-   "imagem": "https://d2hmn75ryniytp.cloudfront.net/bens/0000017455/img-17455-6b10ba42cc81c.jpeg",
-   "observacoes": [
-    "Comissão do leiloeiro: 5%"
-   ],
-   "detalhes": {},
-   "prioridade": false,
-   "destaque": true,
-   "coletor": "João Emílio / Leilão Prime / Tudo Leilão",
-   "primeiro_visto": "2026-12-03",
-   "historico_precos": [
-    {
-     "data": "2026-12-03",
-     "preco": 864.28
-    },
-    {
-     "data": "2026-12-05",
-     "preco": 914.28
-    }
-   ],
-   "preco_anterior": 864.28,
-   "variacao": 50.0,
-   "variacao_pct": 5.8,
-   "variacao_em": "2026-12-05",
-   "variacao_total_pct": 5.8,
-   "baixou_preco": false,
-   "subiu_preco": true
-  },
-  {
-   "fonte": "Tudo Leilão",
-   "id": "tudoleilao-20227",
-   "titulo": "LOTE 16. 1 - Console Playstation®5 Slim Digital - Pacote Astro Bot E Gran Turismo 7 - Branco 1 - Dualsense Wireless Control Limited Edition Lisa Branco 1 - Dualsense Wireless Control Limited Edition Lisa Branco 1 - Volante Gamer Logitech G29 Driving ",
-   "categoria": "Eletrônicos e eletrodomésticos",
-   "lance_atual": 5900.0,
-   "encerramento": "2026-12-10 11:00",
-   "cidade": "Cotia",
-   "uf": "SP",
-   "publico": "PF e PJ",
-   "link": "https://www.tudoleilao.com.br/item/20227/detalhes",
-   "valor_avaliacao": null,
-   "imagem": "https://d2hmn75ryniytp.cloudfront.net/bens/0000017456/img-17456-6b10bc4fc25eb.jpeg",
-   "observacoes": [
-    "Comissão do leiloeiro: 5%"
-   ],
-   "detalhes": {},
-   "prioridade": false,
-   "destaque": true,
-   "coletor": "João Emílio / Leilão Prime / Tudo Leilão",
-   "primeiro_visto": "2026-12-03",
-   "historico_precos": [
-    {
-     "data": "2026-12-03",
-     "preco": 4400.0
-    },
-    {
-     "data": "2026-12-05",
-     "preco": 4900.0
-    },
-    {
-     "data": "2026-12-05",
-     "preco": 5000.0
-    },
-    {
-     "data": "2026-12-07",
-     "preco": 5700.0
-    },
-    {
-     "data": "2026-12-07",
-     "preco": 5800.0
-    },
-    {
-     "data": "2026-12-09",
-     "preco": 5900.0
-    }
-   ],
-   "preco_anterior": 5800.0,
-   "variacao": 100.0,
-   "variacao_pct": 1.7,
-   "variacao_em": "2026-12-09",
-   "variacao_total_pct": 34.1,
-   "baixou_preco": false,
-   "subiu_preco": true
-  },
-  {
-   "fonte": "Tudo Leilão",
-   "id": "tudoleilao-20228",
-   "titulo": "LOTE 17. 1 - Impressora Multifuncional L4360 Wi-fi Ecotank Epson Preto 127/220v Itens provenientes de logística reversa. Não fazemos entregas. Ler o edital para mais informações.",
-   "categoria": "Eletrônicos e eletrodomésticos",
-   "lance_atual": 655.39,
-   "encerramento": "2026-12-10 11:00",
-   "cidade": "Cotia",
-   "uf": "SP",
-   "publico": "PF e PJ",
-   "link": "https://www.tudoleilao.com.br/item/20228/detalhes",
-   "valor_avaliacao": null,
-   "imagem": "https://d2hmn75ryniytp.cloudfront.net/bens/0000017457/img-17457-6b10be160d109.jpeg",
-   "observacoes": [
-    "Comissão do leiloeiro: 5%"
-   ],
-   "detalhes": {},
-   "prioridade": false,
-   "destaque": true,
-   "coletor": "João Emílio / Leilão Prime / Tudo Leilão",
-   "primeiro_visto": "2026-12-03",
-   "historico_precos": [
-    {
-     "data": "2026-12-03",
-     "preco": 655.39
-    }
-   ],
-   "preco_anterior": null,
-   "variacao": null,
-   "variacao_pct": null,
-   "variacao_em": null,
-   "baixou_preco": false,
-   "subiu_preco": false
-  },
-  {
-   "fonte": "Tudo Leilão",
-   "id": "tudoleilao-20229",
-   "titulo": "LOTE 18. 1 - Impressora Multifuncional L4360 Wi-fi Ecotank Epson Preto 127/220v Itens provenientes de logística reversa. Não fazemos entregas. Ler o edital para mais informações.",
-   "categoria": "Eletrônicos e eletrodomésticos",
-   "lance_atual": 705.39,
-   "encerramento": "2026-12-10 11:00",
-   "cidade": "Cotia",
-   "uf": "SP",
-   "publico": "PF e PJ",
-   "link": "https://www.tudoleilao.com.br/item/20229/detalhes",
-   "valor_avaliacao": null,
-   "imagem": "https://d2hmn75ryniytp.cloudfront.net/bens/0000017458/img-17458-6b10bec472155.jpeg",
-   "observacoes": [
-    "Comissão do leiloeiro: 5%"
-   ],
-   "detalhes": {},
-   "prioridade": false,
-   "destaque": true,
-   "coletor": "João Emílio / Leilão Prime / Tudo Leilão",
-   "primeiro_visto": "2026-12-03",
-   "historico_precos": [
-    {
-     "data": "2026-12-03",
-     "preco": 655.39
-    },
-    {
-     "data": "2026-12-09",
-     "preco": 705.39
-    }
-   ],
-   "preco_anterior": 655.39,
-   "variacao": 50.0,
-   "variacao_pct": 7.6,
-   "variacao_em": "2026-12-09",
-   "variacao_total_pct": 7.6,
-   "baixou_preco": false,
-   "subiu_preco": true
-  },
-  {
-   "fonte": "Tudo Leilão",
-   "id": "tudoleilao-20230",
-   "titulo": "LOTE 19. 1 - Impressora Multifuncional Epson Ecotank L14150 Preto 127/220v Itens provenientes de logística reversa. Não fazemos entregas. Ler o edital para mais informações.",
-   "categoria": "Eletrônicos e eletrodomésticos",
-   "lance_atual": 1794.58,
-   "encerramento": "2026-12-10 11:00",
-   "cidade": "Cotia",
-   "uf": "SP",
-   "publico": "PF e PJ",
-   "link": "https://www.tudoleilao.com.br/item/20230/detalhes",
-   "valor_avaliacao": null,
-   "imagem": "https://d2hmn75ryniytp.cloudfront.net/bens/0000017459/img-17459-6b10bf530dfe3.jpeg",
-   "observacoes": [
-    "Comissão do leiloeiro: 5%"
-   ],
-   "detalhes": {},
-   "prioridade": false,
-   "destaque": true,
-   "coletor": "João Emílio / Leilão Prime / Tudo Leilão",
-   "primeiro_visto": "2026-12-03",
-   "historico_precos": [
-    {
-     "data": "2026-12-03",
-     "preco": 1794.58
-    }
-   ],
-   "preco_anterior": null,
-   "variacao": null,
-   "variacao_pct": null,
-   "variacao_em": null,
-   "baixou_preco": false,
-   "subiu_preco": false
-  },
-  {
-   "fonte": "Tudo Leilão",
-   "id": "tudoleilao-20231",
-   "titulo": "LOTE 20. 1 - Notebook 2 Em 1 Positivo Duo Intel Celeron N4500 4gb Ram 128gb Ssd Windows 11 Home - Tela 11 Hd Ips Touch Com Caneta Capacitiva Cinza Itens provenientes de logística reversa. Não fazemos entregas. Ler o edital para mais informações.",
-   "categoria": "Eletrônicos e eletrodomésticos",
-   "lance_atual": 737.73,
-   "encerramento": "2026-12-10 11:00",
-   "cidade": "Cotia",
-   "uf": "SP",
-   "publico": "PF e PJ",
-   "link": "https://www.tudoleilao.com.br/item/20231/detalhes",
-   "valor_avaliacao": null,
-   "imagem": "https://d2hmn75ryniytp.cloudfront.net/bens/0000017460/img-17460-6b10c03e0abbf.jpeg",
-   "observacoes": [
-    "Comissão do leiloeiro: 5%"
-   ],
-   "detalhes": {},
-   "prioridade": false,
-   "destaque": true,
-   "coletor": "João Emílio / Leilão Prime / Tudo Leilão",
-   "primeiro_visto": "2026-12-03",
-   "historico_precos": [
-    {
-     "data": "2026-12-03",
-     "preco": 687.73
-    },
-    {
-     "data": "2026-12-07",
-     "preco": 737.73
-    }
-   ],
-   "preco_anterior": 687.73,
-   "variacao": 50.0,
-   "variacao_pct": 7.3,
-   "variacao_em": "2026-12-07",
-   "variacao_total_pct": 7.3,
-   "baixou_preco": false,
-   "subiu_preco": true
-  },
-  {
-   "fonte": "Tudo Leilão",
-   "id": "tudoleilao-20232",
-   "titulo": "LOTE 21. 1 - Tablet Vaio Tl10 8gb 128gb Octa-core, Tela 10.4 2k, 4g Wifi, Câmera 8mp + Selfie 5mp, 7000mah, Android 13, Com Teclado De Conexão Inteligente Preto Itens provenientes de logística reversa. Não fazemos entregas. Ler o edital para mais inf",
-   "categoria": "Eletrônicos e eletrodomésticos",
-   "lance_atual": 797.57,
-   "encerramento": "2026-12-10 11:00",
-   "cidade": "Cotia",
-   "uf": "SP",
-   "publico": "PF e PJ",
-   "link": "https://www.tudoleilao.com.br/item/20232/detalhes",
-   "valor_avaliacao": null,
-   "imagem": "https://d2hmn75ryniytp.cloudfront.net/bens/0000017461/img-17461-6b10c13cf0671.jpeg",
-   "observacoes": [
-    "Comissão do leiloeiro: 5%"
-   ],
-   "detalhes": {},
-   "prioridade": false,
-   "destaque": true,
-   "coletor": "João Emílio / Leilão Prime / Tudo Leilão",
-   "primeiro_visto": "2026-12-03",
-   "historico_precos": [
-    {
-     "data": "2026-12-03",
-     "preco": 647.57
-    },
-    {
-     "data": "2026-12-05",
-     "preco": 697.57
-    },
-    {
-     "data": "2026-12-06",
-     "preco": 747.57
-    },
-    {
-     "data": "2026-12-08",
-     "preco": 797.57
-    }
-   ],
-   "preco_anterior": 747.57,
-   "variacao": 50.0,
-   "variacao_pct": 6.7,
-   "variacao_em": "2026-12-08",
-   "variacao_total_pct": 23.2,
-   "baixou_preco": false,
-   "subiu_preco": true
-  },
-  {
-   "fonte": "Tudo Leilão",
-   "id": "tudoleilao-20233",
-   "titulo": "LOTE 22. 1 - Tablet Positivo Vision Tab 7 Moana - Processador Octa-core 3gb Ram 64gb Armazenamento, Tela 7 Ips, Bateria 3100mah, Android 14 Go, Wi-fi - Preto - Inclui 2 Itens De Proteção (capa E Transporte) Itens provenientes de logística reversa. Nã",
-   "categoria": "Eletrônicos e eletrodomésticos",
-   "lance_atual": 293.1,
-   "encerramento": "2026-12-10 11:00",
-   "cidade": "Cotia",
-   "uf": "SP",
-   "publico": "PF e PJ",
-   "link": "https://www.tudoleilao.com.br/item/20233/detalhes",
-   "valor_avaliacao": null,
-   "imagem": "https://d2hmn75ryniytp.cloudfront.net/bens/0000017462/img-17462-6b10c1c70fd76.jpeg",
-   "observacoes": [
-    "Comissão do leiloeiro: 5%"
-   ],
-   "detalhes": {},
-   "prioridade": false,
-   "destaque": true,
-   "coletor": "João Emílio / Leilão Prime / Tudo Leilão",
-   "primeiro_visto": "2026-12-03",
-   "historico_precos": [
-    {
-     "data": "2026-12-03",
-     "preco": 243.1
-    },
-    {
-     "data": "2026-12-08",
-     "preco": 293.1
-    }
-   ],
-   "preco_anterior": 243.1,
-   "variacao": 50.0,
-   "variacao_pct": 20.6,
-   "variacao_em": "2026-12-08",
-   "variacao_total_pct": 20.6,
-   "baixou_preco": false,
-   "subiu_preco": true
-  },
-  {
-   "fonte": "Tudo Leilão",
-   "id": "tudoleilao-20234",
-   "titulo": "LOTE 23. 1 - Tp-link Deco X50(3-pack) Roteador Mesh Wifi6 Ax3000 Cobre Até 600m² 1 - Tp-link Deco X50(1-pack) Roteador Mesh Wifi6 Ax3000 Cobre Até 230m² 1 - Repetidor De Sinal Wi-fi Tp-link Re450 Dual Band Ac1750 Onemesh Com Modo Access Point 1 - Rot",
-   "categoria": "Eletrônicos e eletrodomésticos",
-   "lance_atual": 2700.0,
-   "encerramento": "2026-12-10 11:00",
-   "cidade": "Cotia",
-   "uf": "SP",
-   "publico": "PF e PJ",
-   "link": "https://www.tudoleilao.com.br/item/20234/detalhes",
-   "valor_avaliacao": null,
-   "imagem": "https://d2hmn75ryniytp.cloudfront.net/bens/0000017463/img-17463-6b10c3b6cb1c0.jpeg",
-   "observacoes": [
-    "Comissão do leiloeiro: 5%"
-   ],
-   "detalhes": {},
-   "prioridade": false,
-   "destaque": true,
-   "coletor": "João Emílio / Leilão Prime / Tudo Leilão",
-   "primeiro_visto": "2026-12-03",
-   "historico_precos": [
-    {
-     "data": "2026-12-03",
-     "preco": 2700.0
-    }
-   ],
-   "preco_anterior": null,
-   "variacao": null,
-   "variacao_pct": null,
-   "variacao_em": null,
-   "baixou_preco": false,
-   "subiu_preco": false
-  },
-  {
-   "fonte": "Tudo Leilão",
-   "id": "tudoleilao-20235",
-   "titulo": "LOTE 24. 1 - Samsung Galaxy Tab S10 Lite 10.9 128 Gb 6 Gb Ram Wi-fi Com S Pen Cinza Itens provenientes de logística reversa. Não fazemos entregas. Ler o edital para mais informações.",
-   "categoria": "Eletrônicos e eletrodomésticos",
-   "lance_atual": 1207.86,
-   "encerramento": "2026-12-10 11:00",
-   "cidade": "Cotia",
-   "uf": "SP",
-   "publico": "PF e PJ",
-   "link": "https://www.tudoleilao.com.br/item/20235/detalhes",
-   "valor_avaliacao": null,
-   "imagem": "https://d2hmn75ryniytp.cloudfront.net/bens/0000017464/img-17464-6b10c5f933c5c.jpeg",
-   "observacoes": [
-    "Comissão do leiloeiro: 5%"
-   ],
-   "detalhes": {},
-   "prioridade": false,
-   "destaque": true,
-   "coletor": "João Emílio / Leilão Prime / Tudo Leilão",
-   "primeiro_visto": "2026-12-03",
-   "historico_precos": [
-    {
-     "data": "2026-12-03",
-     "preco": 1007.86
-    },
-    {
-     "data": "2026-12-06",
-     "preco": 1107.86
-    },
-    {
-     "data": "2026-12-09",
-     "preco": 1207.86
-    }
-   ],
-   "preco_anterior": 1107.86,
-   "variacao": 100.0,
-   "variacao_pct": 9.0,
-   "variacao_em": "2026-12-09",
-   "variacao_total_pct": 19.8,
-   "baixou_preco": false,
-   "subiu_preco": true
-  },
-  {
-   "fonte": "Tudo Leilão",
-   "id": "tudoleilao-20236",
-   "titulo": "LOTE 25. 1 - Suporte Articulado Mesa Monitor 17 A 35 Polegadas 9kg ELG Pistão A Gás Giro 360° Altura 14 A 42cm Avanço 54cm Vesa 100x100 Preto F80n 1 - Mouse Gamer Wireless Lamzu Maya X Pixart 3950 30000 Dpi 8k Polling Preto 1 - Kit Teclado E Mouse Mk",
-   "categoria": "Eletrônicos e eletrodomésticos",
-   "lance_atual": 2200.0,
-   "encerramento": "2026-12-10 11:00",
-   "cidade": "Cotia",
-   "uf": "SP",
-   "publico": "PF e PJ",
-   "link": "https://www.tudoleilao.com.br/item/20236/detalhes",
-   "valor_avaliacao": null,
-   "imagem": "https://d2hmn75ryniytp.cloudfront.net/bens/0000017491/img-17491-6b1165d2259b4.jpeg",
-   "observacoes": [
-    "Comissão do leiloeiro: 5%"
-   ],
-   "detalhes": {},
-   "prioridade": false,
-   "destaque": true,
-   "coletor": "João Emílio / Leilão Prime / Tudo Leilão",
-   "primeiro_visto": "2026-12-03",
-   "historico_precos": [
-    {
-     "data": "2026-12-03",
-     "preco": 2200.0
-    }
-   ],
-   "preco_anterior": null,
-   "variacao": null,
-   "variacao_pct": null,
-   "variacao_em": null,
-   "baixou_preco": false,
-   "subiu_preco": false
-  },
-  {
-   "fonte": "Tudo Leilão",
-   "id": "tudoleilao-20237",
-   "titulo": "LOTE 26. 1 - Suporte Articulado Mesa Monitor 17 A 35 Polegadas 9kg ELG Pistão A Gás Giro 360° Altura 14 A 42cm Avanço 54cm Vesa 100x100 Preto F80n 1 - Suporte Articulado Mesa Monitor 17 A 35 Polegadas 9kg ELG Pistão A Gás Giro 360° Altura 14 A 42cm A",
-   "categoria": "Eletrônicos e eletrodomésticos",
-   "lance_atual": 2400.0,
-   "encerramento": "2026-12-10 11:00",
-   "cidade": "Cotia",
-   "uf": "SP",
-   "publico": "PF e PJ",
-   "link": "https://www.tudoleilao.com.br/item/20237/detalhes",
-   "valor_avaliacao": null,
-   "imagem": "https://d2hmn75ryniytp.cloudfront.net/bens/0000017492/img-17492-6b116c8f674b2.jpeg",
-   "observacoes": [
-    "Comissão do leiloeiro: 5%"
-   ],
-   "detalhes": {},
-   "prioridade": false,
-   "destaque": true,
-   "coletor": "João Emílio / Leilão Prime / Tudo Leilão",
-   "primeiro_visto": "2026-12-03",
-   "historico_precos": [
-    {
-     "data": "2026-12-03",
-     "preco": 2400.0
-    }
-   ],
-   "preco_anterior": null,
-   "variacao": null,
-   "variacao_pct": null,
-   "variacao_em": null,
-   "baixou_preco": false,
-   "subiu_preco": false
-  },
-  {
-   "fonte": "Tudo Leilão",
-   "id": "tudoleilao-20242",
-   "titulo": "LOTE 27. 1 - Impressora Multifuncional Hp Smart Tank 724 Tanque De Tinta Colorida Wi-fi Scanner Duplex. Funcoes: Imprimir, Copiar, Digitalizar. Cor: Branco (2g9q2a) Branco/cinza 127/220v 1 - Impressora Multifuncional Hp Smart Tank 724 Tanque De Tinta",
-   "categoria": "Eletrônicos e eletrodomésticos",
-   "lance_atual": 850.0,
-   "encerramento": "2026-12-10 11:00",
-   "cidade": "Cotia",
-   "uf": "SP",
-   "publico": "PF e PJ",
-   "link": "https://www.tudoleilao.com.br/item/20242/detalhes",
-   "valor_avaliacao": null,
-   "imagem": "https://d2hmn75ryniytp.cloudfront.net/bens/0000017497/img-17497-6b11cd472374e.jpeg",
-   "observacoes": [
-    "Comissão do leiloeiro: 5%"
-   ],
-   "detalhes": {},
-   "prioridade": false,
-   "destaque": true,
-   "coletor": "João Emílio / Leilão Prime / Tudo Leilão",
-   "primeiro_visto": "2026-12-05",
-   "historico_precos": [
-    {
-     "data": "2026-12-05",
-     "preco": 850.0
-    }
-   ],
-   "preco_anterior": null,
-   "variacao": null,
-   "variacao_pct": null,
-   "variacao_em": null,
-   "baixou_preco": false,
-   "subiu_preco": false
-  },
-  {
-   "fonte": "Tudo Leilão",
-   "id": "tudoleilao-20243",
-   "titulo": "LOTE 28. 1 - Impressora Multifuncional Hp Smart Tank 724 Tanque De Tinta Colorida Wi-fi Scanner Duplex. Funcoes: Imprimir, Copiar, Digitalizar. Cor: Branco (2g9q2a) Branco/cinza 127/220v 1 - Impressora Multifuncional Hp Smart Tank 724 Tanque De Tinta",
-   "categoria": "Eletrônicos e eletrodomésticos",
-   "lance_atual": 850.0,
-   "encerramento": "2026-12-10 11:00",
-   "cidade": "Cotia",
-   "uf": "SP",
-   "publico": "PF e PJ",
-   "link": "https://www.tudoleilao.com.br/item/20243/detalhes",
-   "valor_avaliacao": null,
-   "imagem": "https://d2hmn75ryniytp.cloudfront.net/bens/0000017498/img-17498-6b11ce5ceb859.jpeg",
-   "observacoes": [
-    "Comissão do leiloeiro: 5%"
-   ],
-   "detalhes": {},
-   "prioridade": false,
-   "destaque": true,
-   "coletor": "João Emílio / Leilão Prime / Tudo Leilão",
-   "primeiro_visto": "2026-12-05",
-   "historico_precos": [
-    {
-     "data": "2026-12-05",
-     "preco": 850.0
-    }
-   ],
-   "preco_anterior": null,
-   "variacao": null,
-   "variacao_pct": null,
-   "variacao_em": null,
-   "baixou_preco": false,
-   "subiu_preco": false
-  },
-  {
-   "fonte": "Tudo Leilão",
-   "id": "tudoleilao-20244",
-   "titulo": "LOTE 29. 1 - Impressora Multifuncional Brother Dcp-t436w Tanque De Tinta, Colorida, Wi-fi, Usb, Bivolt Branco 127/220v 1 - Impressora Multifuncional Brother Dcp-t436w Tanque De Tinta, Colorida, Wi-fi, Usb, Bivolt Branco 127/220v Itens provenientes de",
-   "categoria": "Eletrônicos e eletrodomésticos",
-   "lance_atual": 570.0,
-   "encerramento": "2026-12-10 11:00",
-   "cidade": "Cotia",
-   "uf": "SP",
-   "publico": "PF e PJ",
-   "link": "https://www.tudoleilao.com.br/item/20244/detalhes",
-   "valor_avaliacao": null,
-   "imagem": "https://d2hmn75ryniytp.cloudfront.net/bens/0000017499/img-17499-6b11cfc039ee2.jpeg",
-   "observacoes": [
-    "Comissão do leiloeiro: 5%"
-   ],
-   "detalhes": {},
-   "prioridade": false,
-   "destaque": true,
-   "coletor": "João Emílio / Leilão Prime / Tudo Leilão",
-   "primeiro_visto": "2026-12-05",
-   "historico_precos": [
-    {
-     "data": "2026-12-05",
-     "preco": 570.0
-    }
-   ],
-   "preco_anterior": null,
-   "variacao": null,
-   "variacao_pct": null,
-   "variacao_em": null,
-   "baixou_preco": false,
-   "subiu_preco": false
-  },
-  {
-   "fonte": "Tudo Leilão",
-   "id": "tudoleilao-20245",
-   "titulo": "LOTE 30. 1 - Impressora Multifuncional Hp Smart Tank 589 Tanque De Tinta Colorida Wi-fi, Usb - Alta Economia -copiadora E Scanner (5d1a8a) Cinza-escuro 127/220v 1 - Impressora Multifuncional Hp Smart Tank 754 Tanque De Tinta Colorida Wi-fi Scanner Du",
-   "categoria": "Eletrônicos e eletrodomésticos",
-   "lance_atual": 950.0,
-   "encerramento": "2026-12-10 11:00",
-   "cidade": "Cotia",
-   "uf": "SP",
-   "publico": "PF e PJ",
-   "link": "https://www.tudoleilao.com.br/item/20245/detalhes",
-   "valor_avaliacao": null,
-   "imagem": "https://d2hmn75ryniytp.cloudfront.net/bens/0000017500/img-17500-6b11d07f20398.jpeg",
-   "observacoes": [
-    "Comissão do leiloeiro: 5%"
-   ],
-   "detalhes": {},
-   "prioridade": false,
-   "destaque": true,
-   "coletor": "João Emílio / Leilão Prime / Tudo Leilão",
-   "primeiro_visto": "2026-12-05",
-   "historico_precos": [
-    {
-     "data": "2026-12-05",
-     "preco": 950.0
-    }
-   ],
-   "preco_anterior": null,
-   "variacao": null,
-   "variacao_pct": null,
-   "variacao_em": null,
-   "baixou_preco": false,
-   "subiu_preco": false
-  },
-  {
-   "fonte": "Tudo Leilão",
-   "id": "tudoleilao-20246",
-   "titulo": "LOTE 31. 1 - Impressora Fotográfica Epson L8050 Ecotank Wifi Direct Clie, Cor Preta Preto Itens provenientes de logística reversa. Não fazemos entregas. Ler o edital para mais informações.",
-   "categoria": "Eletrônicos e eletrodomésticos",
-   "lance_atual": 1100.0,
-   "encerramento": "2026-12-10 11:00",
-   "cidade": "Cotia",
-   "uf": "SP",
-   "publico": "PF e PJ",
-   "link": "https://www.tudoleilao.com.br/item/20246/detalhes",
-   "valor_avaliacao": null,
-   "imagem": "https://d2hmn75ryniytp.cloudfront.net/bens/0000017501/img-17501-6b11d151ded90.jpeg",
-   "observacoes": [
-    "Comissão do leiloeiro: 5%"
-   ],
-   "detalhes": {},
-   "prioridade": false,
-   "destaque": true,
-   "coletor": "João Emílio / Leilão Prime / Tudo Leilão",
-   "primeiro_visto": "2026-12-05",
-   "historico_precos": [
-    {
-     "data": "2026-12-05",
-     "preco": 1100.0
-    }
-   ],
-   "preco_anterior": null,
-   "variacao": null,
-   "variacao_pct": null,
-   "variacao_em": null,
-   "baixou_preco": false,
-   "subiu_preco": false
-  },
-  {
-   "fonte": "Tudo Leilão",
-   "id": "tudoleilao-20247",
-   "titulo": "LOTE 21. 1 - Nobreak Intelbras Interativo Bivolt Attiv 600 Va Preto 1 - Nobreak Apc 600va Entrada Bivolt E Saída 115v Bvx600bi-br Preto 1 - Nobreak Apc 600va Entrada Bivolt E Saída 115v Bvx600bi-br Preto 1 - Nobreak Apc 600va Entrada Bivolt E Saída 1",
-   "categoria": "Eletrônicos e eletrodomésticos",
-   "lance_atual": 830.0,
-   "encerramento": "2026-12-10 11:00",
-   "cidade": "Cotia",
-   "uf": "SP",
-   "publico": "PF e PJ",
-   "link": "https://www.tudoleilao.com.br/item/20247/detalhes",
-   "valor_avaliacao": null,
-   "imagem": "https://d2hmn75ryniytp.cloudfront.net/bens/0000017502/img-17502-6b11e08a98202.jpeg",
-   "observacoes": [
-    "Comissão do leiloeiro: 5%"
-   ],
-   "detalhes": {},
-   "prioridade": false,
-   "destaque": true,
-   "coletor": "João Emílio / Leilão Prime / Tudo Leilão",
-   "primeiro_visto": "2026-12-05",
-   "historico_precos": [
-    {
-     "data": "2026-12-05",
-     "preco": 780.0
-    },
-    {
-     "data": "2026-12-09",
-     "preco": 830.0
-    }
-   ],
-   "preco_anterior": 780.0,
-   "variacao": 50.0,
-   "variacao_pct": 6.4,
-   "variacao_em": "2026-12-09",
-   "variacao_total_pct": 6.4,
-   "baixou_preco": false,
-   "subiu_preco": true
-  },
-  {
-   "fonte": "Tudo Leilão",
-   "id": "tudoleilao-20248",
-   "titulo": "LOTE 33. 1 - Tablet Samsung Galaxy Tab A11+, 128gb, 6gb Ram, Tela De 11 , Câmera Traseira 8mp, Wifi, Android 16 Prateado 1 - Tablet Vaio Tl12 8gb Ram 256gb Octa-core Tela Amoled 12.6 2.5k Com Teclado De Conexão Inteligente E Caneta Ativa 5g Wifi Câme",
-   "categoria": "Eletrônicos e eletrodomésticos",
-   "lance_atual": 3400.0,
-   "encerramento": "2026-12-10 11:00",
-   "cidade": "Cotia",
-   "uf": "SP",
-   "publico": "PF e PJ",
-   "link": "https://www.tudoleilao.com.br/item/20248/detalhes",
-   "valor_avaliacao": null,
-   "imagem": "https://d2hmn75ryniytp.cloudfront.net/bens/0000017503/img-17503-6b11f64baf597.jpeg",
-   "observacoes": [
-    "Comissão do leiloeiro: 5%"
-   ],
-   "detalhes": {},
-   "prioridade": false,
-   "destaque": true,
-   "coletor": "João Emílio / Leilão Prime / Tudo Leilão",
-   "primeiro_visto": "2026-12-05",
-   "historico_precos": [
-    {
-     "data": "2026-12-05",
-     "preco": 3400.0
-    }
-   ],
-   "preco_anterior": null,
-   "variacao": null,
-   "variacao_pct": null,
-   "variacao_em": null,
-   "baixou_preco": false,
-   "subiu_preco": false
-  },
-  {
-   "fonte": "Tudo Leilão",
-   "id": "tudoleilao-20249",
-   "titulo": "LOTE 34. 1 - Headset Sem Fio Pulse Elite Sony Ps5 Midnight Black Preto 1 - Havit Gamer H2002d H2002db Preto 1 - Headset Logitech H390 Usb-a Com Microfone E Controle De Volume Preto 1 - Controlador Com Fio Advantage - Interruptor De Controle Com Fio 2",
-   "categoria": "Eletrônicos e eletrodomésticos",
-   "lance_atual": 750.0,
-   "encerramento": "2026-12-10 11:00",
-   "cidade": "Cotia",
-   "uf": "SP",
-   "publico": "PF e PJ",
-   "link": "https://www.tudoleilao.com.br/item/20249/detalhes",
-   "valor_avaliacao": null,
-   "imagem": "https://d2hmn75ryniytp.cloudfront.net/bens/0000017504/img-17504-6b11f8e273f7c.jpeg",
-   "observacoes": [
-    "Comissão do leiloeiro: 5%"
-   ],
-   "detalhes": {},
-   "prioridade": false,
-   "destaque": true,
-   "coletor": "João Emílio / Leilão Prime / Tudo Leilão",
-   "primeiro_visto": "2026-12-05",
-   "historico_precos": [
-    {
-     "data": "2026-12-05",
-     "preco": 700.0
-    },
     {
      "data": "2026-12-10",
-     "preco": 750.0
-    }
-   ],
-   "preco_anterior": 700.0,
-   "variacao": 50.0,
-   "variacao_pct": 7.1,
-   "variacao_em": "2026-12-10",
-   "variacao_total_pct": 7.1,
-   "baixou_preco": false,
-   "subiu_preco": true
-  },
-  {
-   "fonte": "Tudo Leilão",
-   "id": "tudoleilao-20250",
-   "titulo": "LOTE 35. 1 - Tp-link Deco X10(3-pack) Roteador Mesh Wifi6 Ax1500 Cobre Até 520m² 1 - Conjunto Roteador Mesh Wifi 6 Intelbras Twibi Force Ax 2 Uni Branco 1 - Roteador Wi-fi 7 Mesh Tp-link Deco Be22 Dual Band Be3600 Backhaul Gigabit (pack Com 2) 1 - Ro",
-   "categoria": "Eletrônicos e eletrodomésticos",
-   "lance_atual": 1200.0,
-   "encerramento": "2026-12-10 11:00",
-   "cidade": "Cotia",
-   "uf": "SP",
-   "publico": "PF e PJ",
-   "link": "https://www.tudoleilao.com.br/item/20250/detalhes",
-   "valor_avaliacao": null,
-   "imagem": "https://d2hmn75ryniytp.cloudfront.net/bens/0000017505/img-17505-6b11fa4800da3.jpeg",
-   "observacoes": [
-    "Comissão do leiloeiro: 5%"
-   ],
-   "detalhes": {},
-   "prioridade": false,
-   "destaque": true,
-   "coletor": "João Emílio / Leilão Prime / Tudo Leilão",
-   "primeiro_visto": "2026-12-05",
-   "historico_precos": [
-    {
-     "data": "2026-12-05",
-     "preco": 1200.0
-    }
-   ],
-   "preco_anterior": null,
-   "variacao": null,
-   "variacao_pct": null,
-   "variacao_em": null,
-   "baixou_preco": false,
-   "subiu_preco": false
-  },
-  {
-   "fonte": "Tudo Leilão",
-   "id": "tudoleilao-20252",
-   "titulo": "LOTE 37. 1 - Monitor Gamer Samsung Odyssey G5, 32 ,qhd, 165hz,1ms,hdmi,dp Preto 1 - Monitor Gamer Samsung Essential S3, 24 Fhd, 120 Hz, Hdmi, Preto 1 - Monitor Gamer Samsung Essential S3, 24 Fhd, 120 Hz, Hdmi, Preto 1 - Monitor Gamer Aoc Agon G50 24 ",
-   "categoria": "Eletrônicos e eletrodomésticos",
-   "lance_atual": 1450.0,
-   "encerramento": "2026-12-10 11:00",
-   "cidade": "Cotia",
-   "uf": "SP",
-   "publico": "PF e PJ",
-   "link": "https://www.tudoleilao.com.br/item/20252/detalhes",
-   "valor_avaliacao": null,
-   "imagem": "https://d2hmn75ryniytp.cloudfront.net/bens/0000017507/img-17507-6b11fca483c5a.jpeg",
-   "observacoes": [
-    "Comissão do leiloeiro: 5%"
-   ],
-   "detalhes": {},
-   "prioridade": false,
-   "destaque": true,
-   "coletor": "João Emílio / Leilão Prime / Tudo Leilão",
-   "primeiro_visto": "2026-12-05",
-   "historico_precos": [
-    {
-     "data": "2026-12-05",
-     "preco": 1350.0
-    },
-    {
-     "data": "2026-12-07",
-     "preco": 1450.0
-    }
-   ],
-   "preco_anterior": 1350.0,
-   "variacao": 100.0,
-   "variacao_pct": 7.4,
-   "variacao_em": "2026-12-07",
-   "variacao_total_pct": 7.4,
-   "baixou_preco": false,
-   "subiu_preco": true
-  },
-  {
-   "fonte": "Tudo Leilão",
-   "id": "tudoleilao-20371",
-   "titulo": "LOTE 48. 1 - Notebook Lenovo Slim3 R7 8gb 256gb Ssd 15.3 Fhd Linux Cinza (Não esta carregando) 1 - Notebook Dell Dc15-c3100-a20 15.6 Fhd Core3 8gb 512gb W11 Preto (Não esta carregando) 1 - Notebook Samsung Galaxy Book4 Intel® Core I5-1335u (1.3 Ghz, ",
-   "categoria": "Eletrônicos e eletrodomésticos",
-   "lance_atual": 4150.0,
-   "encerramento": "2026-12-10 11:00",
-   "cidade": "Cotia",
-   "uf": "SP",
-   "publico": "PF e PJ",
-   "link": "https://www.tudoleilao.com.br/item/20371/detalhes",
-   "valor_avaliacao": null,
-   "imagem": "https://d2hmn75ryniytp.cloudfront.net/bens/0000017637/img-17637-6b18400c87369.jpeg",
-   "observacoes": [
-    "Comissão do leiloeiro: 5%"
-   ],
-   "detalhes": {},
-   "prioridade": false,
-   "destaque": true,
-   "coletor": "João Emílio / Leilão Prime / Tudo Leilão",
-   "primeiro_visto": "2026-12-08",
-   "historico_precos": [
-    {
-     "data": "2026-12-08",
-     "preco": 4150.0
+     "preco": 144.0
     }
    ],
    "preco_anterior": null,
@@ -127561,7 +125579,7 @@
    "publico": "PF e PJ",
    "link": "https://www.tudoleilao.com.br/item/20363/detalhes",
    "valor_avaliacao": null,
-   "imagem": "https://www.tudoleilao.com.br/site/images/sem-imagem-lote.jpg?modified=20240531",
+   "imagem": "https://d2hmn75ryniytp.cloudfront.net/bens/0000017629/img-17629-6b1aff6e1d9d7.jpeg",
    "observacoes": [
     "Comissão do leiloeiro: 5%"
    ],
@@ -127687,40 +125705,6 @@
   },
   {
    "fonte": "Tudo Leilão",
-   "id": "tudoleilao-20367",
-   "titulo": "LOTE. 80 1 PALETE LACRADO — Eletrônicos, Eletros e Diversos de Plataforma Digital Líder de Mercado ( Premium ). Itens provenientes de logística reversa. Produtos não testados. Leia o edital para mais informações.",
-   "categoria": "Eletrônicos e eletrodomésticos",
-   "lance_atual": 4800.0,
-   "encerramento": "2026-12-12 11:00",
-   "cidade": "Cotia",
-   "uf": "SP",
-   "publico": "PF e PJ",
-   "link": "https://www.tudoleilao.com.br/item/20367/detalhes",
-   "valor_avaliacao": null,
-   "imagem": "https://d2hmn75ryniytp.cloudfront.net/bens/0000017633/img-17633-6b1825a9ea49e.jpeg",
-   "observacoes": [
-    "Comissão do leiloeiro: 5%"
-   ],
-   "detalhes": {},
-   "prioridade": false,
-   "destaque": true,
-   "coletor": "João Emílio / Leilão Prime / Tudo Leilão",
-   "primeiro_visto": "2026-12-08",
-   "historico_precos": [
-    {
-     "data": "2026-12-08",
-     "preco": 4800.0
-    }
-   ],
-   "preco_anterior": null,
-   "variacao": null,
-   "variacao_pct": null,
-   "variacao_em": null,
-   "baixou_preco": false,
-   "subiu_preco": false
-  },
-  {
-   "fonte": "Tudo Leilão",
    "id": "tudoleilao-20368",
    "titulo": "LOTE. 81 1 PALETE LACRADO — Eletrônicos, Eletros e Diversos de Plataforma Digital Líder de Mercado ( Premium ). Itens provenientes de logística reversa. Produtos não testados. Leia o edital para mais informações.",
    "categoria": "Eletrônicos e eletrodomésticos",
@@ -127811,6 +125795,40 @@
    "historico_precos": [
     {
      "data": "2026-12-08",
+     "preco": 4800.0
+    }
+   ],
+   "preco_anterior": null,
+   "variacao": null,
+   "variacao_pct": null,
+   "variacao_em": null,
+   "baixou_preco": false,
+   "subiu_preco": false
+  },
+  {
+   "fonte": "Tudo Leilão",
+   "id": "tudoleilao-20814",
+   "titulo": "LOTE. 84 1 PALETE LACRADO — Eletrônicos, Eletros e Diversos de Plataforma Digital Líder de Mercado ( Premium ). Itens provenientes de logística reversa. Produtos não testados. Leia o edital para mais informações.",
+   "categoria": "Eletrônicos e eletrodomésticos",
+   "lance_atual": 4800.0,
+   "encerramento": "2026-12-12 11:00",
+   "cidade": "Jundiaí",
+   "uf": "SP",
+   "publico": "PF e PJ",
+   "link": "https://www.tudoleilao.com.br/item/20814/detalhes",
+   "valor_avaliacao": null,
+   "imagem": "https://d2hmn75ryniytp.cloudfront.net/bens/0000017822/img-17822-6b1b08a16f275.jpeg",
+   "observacoes": [
+    "Comissão do leiloeiro: 5%"
+   ],
+   "detalhes": {},
+   "prioridade": false,
+   "destaque": true,
+   "coletor": "João Emílio / Leilão Prime / Tudo Leilão",
+   "primeiro_visto": "2026-12-10",
+   "historico_precos": [
+    {
+     "data": "2026-12-10",
      "preco": 4800.0
     }
    ],
@@ -128198,7 +126216,7 @@
   {
    "fonte": "Tudo Leilão",
    "id": "tudoleilao-20535",
-   "titulo": "Lote 6832 GELADEIRA 480L ELECTROLUX IM7S 127V INOX Local de Exposição: Jundiaí - SP Aberto para Lances Lance Inicial R$1.285,28 Detalhes do Lote",
+   "titulo": "Lote 6832 GELADEIRA 480L ELECTROLUX IM7S 127V INOX Local de Exposição: Jundiaí - SP Aberto para Lances Maior Lance R$1.285,28 v*******m Detalhes do Lote",
    "categoria": "Eletrônicos e eletrodomésticos",
    "lance_atual": 1285.28,
    "encerramento": "2026-12-21 11:00",
@@ -128404,7 +126422,7 @@
    "id": "tudoleilao-20513",
    "titulo": "LOTE 6838. 1 GELADEIRA HISENSE FRENCH DOOR 536L RF-79W2AIQS 220V INOX Itens provenientes de logística reversa. PRODUTOS NÃO TESTADOS, podendo apresentar avarias, falta de peças, acessórios e/ou componentes,NÃO ENTREGAMOS.",
    "categoria": "Eletrônicos e eletrodomésticos",
-   "lance_atual": 3140.52,
+   "lance_atual": 3240.52,
    "encerramento": "2026-12-21 11:00",
    "cidade": "Jundiaí",
    "uf": "SP",
@@ -128424,14 +126442,19 @@
     {
      "data": "2026-12-09",
      "preco": 3140.52
+    },
+    {
+     "data": "2026-12-10",
+     "preco": 3240.52
     }
    ],
-   "preco_anterior": null,
-   "variacao": null,
-   "variacao_pct": null,
-   "variacao_em": null,
+   "preco_anterior": 3140.52,
+   "variacao": 100.0,
+   "variacao_pct": 3.2,
+   "variacao_em": "2026-12-10",
+   "variacao_total_pct": 3.2,
    "baixou_preco": false,
-   "subiu_preco": false
+   "subiu_preco": true
   },
   {
    "fonte": "Tudo Leilão",
@@ -128708,7 +126731,7 @@
   {
    "fonte": "Tudo Leilão",
    "id": "tudoleilao-20520",
-   "titulo": "Lote 6847 GELADEIRA FF 455L CONSUL CRM53MB BRANCA 220V. Local de Exposição: Jundiaí - SP Aberto para Lances Lance Inicial R$763,89 Detalhes do Lote",
+   "titulo": "Lote 6847 GELADEIRA FF 455L CONSUL CRM53MB BRANCA 220V. Local de Exposição: Jundiaí - SP Aberto para Lances Maior Lance R$763,89 v*******m Detalhes do Lote",
    "categoria": "Eletrônicos e eletrodomésticos",
    "lance_atual": 763.89,
    "encerramento": "2026-12-21 11:00",
@@ -128810,7 +126833,7 @@
   {
    "fonte": "Tudo Leilão",
    "id": "tudoleilao-20526",
-   "titulo": "Lote 6850 GELADEIRA FF 380L ELECTROLUX INVERTER IF41S 110V INOX Local de Exposição: Jundiaí - SP Aberto para Lances Lance Inicial R$642,68 Detalhes do Lote",
+   "titulo": "Lote 6850 GELADEIRA FF 380L ELECTROLUX INVERTER IF41S 110V INOX Local de Exposição: Jundiaí - SP Aberto para Lances Maior Lance R$642,68 v*******m Detalhes do Lote",
    "categoria": "Eletrônicos e eletrodomésticos",
    "lance_atual": 642.68,
    "encerramento": "2026-12-21 11:00",
@@ -129159,7 +127182,7 @@
    "publico": "PF e PJ",
    "link": "https://www.tudoleilao.com.br/item/20762/detalhes",
    "valor_avaliacao": null,
-   "imagem": "https://www.tudoleilao.com.br/site/images/sem-imagem-lote.jpg?modified=20240531",
+   "imagem": "https://d2hmn75ryniytp.cloudfront.net/bens/0000017761/img-17761-6b1aad68ee44e.jpeg",
    "observacoes": [
     "Comissão do leiloeiro: 5%"
    ],
