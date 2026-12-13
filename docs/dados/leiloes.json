@@ -1,64 +1,64 @@
 {
- "atualizado_em": "2026-12-11 23:33",
+ "atualizado_em": "2026-12-12 22:15",
  "fontes": {
   "Receita Federal": {
    "ok": true,
    "lotes": 56,
-   "segundos": 60
+   "segundos": 70
   },
   "Superbid": {
    "ok": true,
-   "lotes": 1309,
-   "segundos": 60
+   "lotes": 1306,
+   "segundos": 70
   },
   "Caixa": {
    "ok": true,
    "lotes": 699,
    "dados_de": "2026-12-11 19:42",
    "local": true,
-   "segundos": 60
+   "segundos": 70
   },
   "Kwara": {
    "ok": true,
    "lotes": 144,
-   "segundos": 60
+   "segundos": 70
   },
   "Mega Leilões": {
    "ok": true,
    "lotes": 30,
-   "segundos": 60
+   "segundos": 70
   },
   "Freitas": {
    "ok": true,
    "lotes": 66,
-   "segundos": 60
+   "segundos": 70
   },
   "Palácio dos Leilões": {
    "ok": true,
    "lotes": 124,
-   "segundos": 60
+   "segundos": 70
   },
   "Parque dos Leilões": {
    "ok": true,
-   "lotes": 1,
-   "segundos": 60
+   "lotes": 12,
+   "segundos": 70
   },
   "João Emílio / Leilão Prime / Tudo Leilão": {
    "ok": true,
    "lotes": 231,
    "dados_de": "2026-12-11 19:42",
    "local": true,
-   "segundos": 60
+   "segundos": 70
   },
   "Bolsa de Leilões / Hisa": {
    "ok": true,
-   "lotes": 226,
-   "segundos": 60
+   "lotes": 199,
+   "segundos": 70
   },
   "Zuk / Frazão (imóveis BA)": {
    "ok": true,
    "lotes": 43,
-   "segundos": 60
+   "segundos": 70
   }
  },
  "lotes": [
@@ -309,41 +309,6 @@
   },
   {
    "fonte": "Frazão",
-   "id": "frazao-44564",
-   "titulo": "Apartamento em Cajazeiras X, Salvador BA",
-   "categoria": "Imóvel (Apartamento)",
-   "lance_atual": 39120.0,
-   "encerramento": "2026-12-14 11:00",
-   "cidade": "Salvador",
-   "uf": "BA",
-   "publico": "PF e PJ",
-   "link": "https://www.frazaoleiloes.com.br/lote/44564-apartamento-em-cajazeiras-x-salvador-ba",
-   "valor_avaliacao": null,
-   "imagem": "https://cdn.frazaoleiloes.com.br/images/lot/21/42/350/214295.jpg",
-   "observacoes": [],
-   "detalhes": {
-    "area": 36.53,
-    "modalidade": "Leilão"
-   },
-   "prioridade": true,
-   "destaque": true,
-   "coletor": "Zuk / Frazão (imóveis BA)",
-   "primeiro_visto": "2026-12-03",
-   "historico_precos": [
-    {
-     "data": "2026-12-03",
-     "preco": 39120.0
-    }
-   ],
-   "preco_anterior": null,
-   "variacao": null,
-   "variacao_pct": null,
-   "variacao_em": null,
-   "baixou_preco": false,
-   "subiu_preco": false
-  },
-  {
-   "fonte": "Frazão",
    "id": "frazao-44560",
    "titulo": "Apartamento no Centro, Lauro de Freitas BA",
    "categoria": "Imóvel (Apartamento)",
@@ -368,6 +333,41 @@
     {
      "data": "2026-12-03",
      "preco": 79680.0
+    }
+   ],
+   "preco_anterior": null,
+   "variacao": null,
+   "variacao_pct": null,
+   "variacao_em": null,
+   "baixou_preco": false,
+   "subiu_preco": false
+  },
+  {
+   "fonte": "Frazão",
+   "id": "frazao-44564",
+   "titulo": "Apartamento em Cajazeiras X, Salvador BA",
+   "categoria": "Imóvel (Apartamento)",
+   "lance_atual": 39120.0,
+   "encerramento": "2026-12-14 11:00",
+   "cidade": "Salvador",
+   "uf": "BA",
+   "publico": "PF e PJ",
+   "link": "https://www.frazaoleiloes.com.br/lote/44564-apartamento-em-cajazeiras-x-salvador-ba",
+   "valor_avaliacao": null,
+   "imagem": "https://cdn.frazaoleiloes.com.br/images/lot/21/42/350/214295.jpg",
+   "observacoes": [],
+   "detalhes": {
+    "area": 36.53,
+    "modalidade": "Leilão"
+   },
+   "prioridade": true,
+   "destaque": true,
+   "coletor": "Zuk / Frazão (imóveis BA)",
+   "primeiro_visto": "2026-12-03",
+   "historico_precos": [
+    {
+     "data": "2026-12-03",
+     "preco": 39120.0
     }
    ],
    "preco_anterior": null,
@@ -1080,588 +1080,11 @@
    "subiu_preco": true
   },
   {
-   "fonte": "Hisa Leilões",
-   "id": "hisa-65341",
-   "titulo": "APROXIMADAMENTE 5 ITENS DIVERSOS: EVAPORADORA DE AR, TV SAMSUNG 55\", TV SAMSUNG 43\", ...",
-   "categoria": "Eletrônicos e eletrodomésticos",
-   "lance_atual": 2032.9,
-   "encerramento": "2026-12-11 11:00",
-   "cidade": "Sao Caetano do Sul",
-   "uf": "SP",
-   "publico": "PF e PJ",
-   "link": "https://www.hisaleiloes.com.br/lote/65341",
-   "valor_avaliacao": null,
-   "imagem": "https://assets.mercadoleiloar.com.br/70/arquivos/bem_foto/36100219f3c830fe2a8ae1b289edd2244be65ffadee406b7b628bff131d27d5e.jpg",
-   "observacoes": [],
-   "detalhes": {},
-   "prioridade": false,
-   "destaque": true,
-   "coletor": "Bolsa de Leilões / Hisa",
-   "primeiro_visto": "2026-12-04",
-   "historico_precos": [
-    {
-     "data": "2026-12-04",
-     "preco": 2902.9
-    },
-    {
-     "data": "2026-12-11",
-     "preco": 2032.9
-    }
-   ],
-   "preco_anterior": 2902.9,
-   "variacao": -870.0,
-   "variacao_pct": -30.0,
-   "variacao_em": "2026-12-11",
-   "variacao_total_pct": -30.0,
-   "baixou_preco": true,
-   "subiu_preco": false
-  },
-  {
-   "fonte": "Hisa Leilões",
-   "id": "hisa-65344",
-   "titulo": "CONDENSADORA LG 9.000 BTUS E SPLIT LG INVERTER - JMF 130",
-   "categoria": "Eletrônicos e eletrodomésticos",
-   "lance_atual": 1042.9,
-   "encerramento": "2026-12-11 11:00",
-   "cidade": "Sao Caetano do Sul",
-   "uf": "SP",
-   "publico": "PF e PJ",
-   "link": "https://www.hisaleiloes.com.br/lote/65344",
-   "valor_avaliacao": null,
-   "imagem": "https://assets.mercadoleiloar.com.br/70/arquivos/bem_foto/9983ead21c36740275be9708dd3591758aca77f6c6c7827ffc72f29f1e0f3878.jpg",
-   "observacoes": [],
-   "detalhes": {},
-   "prioridade": false,
-   "destaque": true,
-   "coletor": "Bolsa de Leilões / Hisa",
-   "primeiro_visto": "2026-12-04",
-   "historico_precos": [
-    {
-     "data": "2026-12-04",
-     "preco": 1203.9
-    },
-    {
-     "data": "2026-12-11",
-     "preco": 1042.9
-    }
-   ],
-   "preco_anterior": 1203.9,
-   "variacao": -161.0,
-   "variacao_pct": -13.4,
-   "variacao_em": "2026-12-11",
-   "variacao_total_pct": -13.4,
-   "baixou_preco": true,
-   "subiu_preco": false
-  },
-  {
-   "fonte": "Hisa Leilões",
-   "id": "hisa-65345",
-   "titulo": "APROXIMADAMENTE 4 ITENS DIVERSOS: AR CONDICIONADO HQ, PAINEL TCL 32\", TV HQ 32\", MONI...",
-   "categoria": "Eletrônicos e eletrodomésticos",
-   "lance_atual": 1665.9,
-   "encerramento": "2026-12-11 11:00",
-   "cidade": "Sao Caetano do Sul",
-   "uf": "SP",
-   "publico": "PF e PJ",
-   "link": "https://www.hisaleiloes.com.br/lote/65345",
-   "valor_avaliacao": null,
-   "imagem": "https://assets.mercadoleiloar.com.br/70/arquivos/bem_foto/4eb02d1a46dcf511be694e4c2ffad2eec72d3815688cf4d41288ebaca5ef1ccd.jpg",
-   "observacoes": [],
-   "detalhes": {},
-   "prioridade": false,
-   "destaque": true,
-   "coletor": "Bolsa de Leilões / Hisa",
-   "primeiro_visto": "2026-12-04",
-   "historico_precos": [
-    {
-     "data": "2026-12-04",
-     "preco": 1665.9
-    }
-   ],
-   "preco_anterior": null,
-   "variacao": null,
-   "variacao_pct": null,
-   "variacao_em": null,
-   "baixou_preco": false,
-   "subiu_preco": false
-  },
-  {
-   "fonte": "Hisa Leilões",
-   "id": "hisa-65346",
-   "titulo": "APROXIMADAMENTE 3 ELETRODOMÉSTICOS: EVAPORADORA LG 9.000 BTUS, SPLIT LG, SAMSUNG SMAR...",
-   "categoria": "Eletrônicos e eletrodomésticos",
-   "lance_atual": 2474.9,
-   "encerramento": "2026-12-11 11:00",
-   "cidade": "Sao Caetano do Sul",
-   "uf": "SP",
-   "publico": "PF e PJ",
-   "link": "https://www.hisaleiloes.com.br/lote/65346",
-   "valor_avaliacao": null,
-   "imagem": "https://assets.mercadoleiloar.com.br/70/arquivos/bem_foto/728c4760c3aa199cb5d6520550adab9a7a860d7cd950e2845d13d2fe25c1e1ac.jpg",
-   "observacoes": [],
-   "detalhes": {},
-   "prioridade": false,
-   "destaque": true,
-   "coletor": "Bolsa de Leilões / Hisa",
-   "primeiro_visto": "2026-12-04",
-   "historico_precos": [
-    {
-     "data": "2026-12-04",
-     "preco": 3535.9
-    },
-    {
-     "data": "2026-12-11",
-     "preco": 2474.9
-    }
-   ],
-   "preco_anterior": 3535.9,
-   "variacao": -1061.0,
-   "variacao_pct": -30.0,
-   "variacao_em": "2026-12-11",
-   "variacao_total_pct": -30.0,
-   "baixou_preco": true,
-   "subiu_preco": false
-  },
-  {
-   "fonte": "Hisa Leilões",
-   "id": "hisa-65347",
-   "titulo": "APROXIMADAMENTE 5 ELETRODOMÉSTICOS: CONDENSADORA MIDEA 12.000 BTUS, EVAPORADORA SPRIN...",
-   "categoria": "Eletrônicos e eletrodomésticos",
-   "lance_atual": 1673.9,
-   "encerramento": "2026-12-11 11:00",
-   "cidade": "Sao Caetano do Sul",
-   "uf": "SP",
-   "publico": "PF e PJ",
-   "link": "https://www.hisaleiloes.com.br/lote/65347",
-   "valor_avaliacao": null,
-   "imagem": "https://assets.mercadoleiloar.com.br/70/arquivos/bem_foto/e3186dd8ad4d7464441d353194f7d1069b9945d9df8260981d209c997b30fe1f.jpg",
-   "observacoes": [],
-   "detalhes": {},
-   "prioridade": false,
-   "destaque": true,
-   "coletor": "Bolsa de Leilões / Hisa",
-   "primeiro_visto": "2026-12-04",
-   "historico_precos": [
-    {
-     "data": "2026-12-04",
-     "preco": 2391.9
-    },
-    {
-     "data": "2026-12-11",
-     "preco": 1673.9
-    }
-   ],
-   "preco_anterior": 2391.9,
-   "variacao": -718.0,
-   "variacao_pct": -30.0,
-   "variacao_em": "2026-12-11",
-   "variacao_total_pct": -30.0,
-   "baixou_preco": true,
-   "subiu_preco": false
-  },
-  {
-   "fonte": "Hisa Leilões",
-   "id": "hisa-65349",
-   "titulo": "APROXIMADAMENTE 4 ELETRODOMÉSTICOS: EVAPORADORA ELECTROLUX 12.000 BTUS, CONDICIONADOR...",
-   "categoria": "Eletrônicos e eletrodomésticos",
-   "lance_atual": 1383.9,
-   "encerramento": "2026-12-11 11:00",
-   "cidade": "Sao Caetano do Sul",
-   "uf": "SP",
-   "publico": "PF e PJ",
-   "link": "https://www.hisaleiloes.com.br/lote/65349",
-   "valor_avaliacao": null,
-   "imagem": "https://assets.mercadoleiloar.com.br/70/arquivos/bem_foto/71ec2ff16cde364d1a9a10bd4f8cd03e866c204427cd79b60ed942eb019e7599.jpg",
-   "observacoes": [],
-   "detalhes": {},
-   "prioridade": false,
-   "destaque": true,
-   "coletor": "Bolsa de Leilões / Hisa",
-   "primeiro_visto": "2026-12-04",
-   "historico_precos": [
-    {
-     "data": "2026-12-04",
-     "preco": 1977.9
-    },
-    {
-     "data": "2026-12-11",
-     "preco": 1383.9
-    }
-   ],
-   "preco_anterior": 1977.9,
-   "variacao": -594.0,
-   "variacao_pct": -30.0,
-   "variacao_em": "2026-12-11",
-   "variacao_total_pct": -30.0,
-   "baixou_preco": true,
-   "subiu_preco": false
-  },
-  {
-   "fonte": "Hisa Leilões",
-   "id": "hisa-65350",
-   "titulo": "APROXIMADAMENTE 6 ELETRODOMÉSTICOS: EVAPORADORAS LG 9.000 BTUS, CONDENSADORAS LG 9.00...",
-   "categoria": "Eletrônicos e eletrodomésticos",
-   "lance_atual": 2202.9,
-   "encerramento": "2026-12-11 11:00",
-   "cidade": "Sao Caetano do Sul",
-   "uf": "SP",
-   "publico": "PF e PJ",
-   "link": "https://www.hisaleiloes.com.br/lote/65350",
-   "valor_avaliacao": null,
-   "imagem": "https://assets.mercadoleiloar.com.br/70/arquivos/bem_foto/9899bb2cfac9cc5925087287317ebdd26ff16bf0d9d18bba5be356f8485e4193.jpg",
-   "observacoes": [],
-   "detalhes": {},
-   "prioridade": false,
-   "destaque": true,
-   "coletor": "Bolsa de Leilões / Hisa",
-   "primeiro_visto": "2026-12-04",
-   "historico_precos": [
-    {
-     "data": "2026-12-04",
-     "preco": 3146.9
-    },
-    {
-     "data": "2026-12-11",
-     "preco": 2202.9
-    }
-   ],
-   "preco_anterior": 3146.9,
-   "variacao": -944.0,
-   "variacao_pct": -30.0,
-   "variacao_em": "2026-12-11",
-   "variacao_total_pct": -30.0,
-   "baixou_preco": true,
-   "subiu_preco": false
-  },
-  {
-   "fonte": "Hisa Leilões",
-   "id": "hisa-65351",
-   "titulo": "APROXIMADAMENTE 5 ELETRODOMÉSTICOS: UNIDADE EXTERNA SPLIT HW, CONDENSADORA SAMSUNG 9....",
-   "categoria": "Eletrônicos e eletrodomésticos",
-   "lance_atual": 1107.9,
-   "encerramento": "2026-12-11 11:00",
-   "cidade": "Sao Caetano do Sul",
-   "uf": "SP",
-   "publico": "PF e PJ",
-   "link": "https://www.hisaleiloes.com.br/lote/65351",
-   "valor_avaliacao": null,
-   "imagem": "https://assets.mercadoleiloar.com.br/70/arquivos/bem_foto/94442a85f98cbf9cf0e7d4d9a7c6c1257ddf9538bd43a5fb8d6608daad88a769.jpg",
-   "observacoes": [],
-   "detalhes": {},
-   "prioridade": false,
-   "destaque": true,
-   "coletor": "Bolsa de Leilões / Hisa",
-   "primeiro_visto": "2026-12-04",
-   "historico_precos": [
-    {
-     "data": "2026-12-04",
-     "preco": 1582.9
-    },
-    {
-     "data": "2026-12-11",
-     "preco": 1107.9
-    }
-   ],
-   "preco_anterior": 1582.9,
-   "variacao": -475.0,
-   "variacao_pct": -30.0,
-   "variacao_em": "2026-12-11",
-   "variacao_total_pct": -30.0,
-   "baixou_preco": true,
-   "subiu_preco": false
-  },
-  {
-   "fonte": "Hisa Leilões",
-   "id": "hisa-65353",
-   "titulo": "APROXIMADAMENTE 5 ELETRODOMÉSTICOS: CONDENSADORA CARRIER 38.000 BTUS, SPLIT CASSETTE,...",
-   "categoria": "Eletrônicos e eletrodomésticos",
-   "lance_atual": 1790.9,
-   "encerramento": "2026-12-11 11:00",
-   "cidade": "Sao Caetano do Sul",
-   "uf": "SP",
-   "publico": "PF e PJ",
-   "link": "https://www.hisaleiloes.com.br/lote/65353",
-   "valor_avaliacao": null,
-   "imagem": "https://assets.mercadoleiloar.com.br/70/arquivos/bem_foto/245e43f7753a4f08ca89d2b8e4b11af87f2f9773ffe995e59629966f421540e4.jpg",
-   "observacoes": [],
-   "detalhes": {},
-   "prioridade": false,
-   "destaque": true,
-   "coletor": "Bolsa de Leilões / Hisa",
-   "primeiro_visto": "2026-12-04",
-   "historico_precos": [
-    {
-     "data": "2026-12-04",
-     "preco": 2558.9
-    },
-    {
-     "data": "2026-12-11",
-     "preco": 1790.9
-    }
-   ],
-   "preco_anterior": 2558.9,
-   "variacao": -768.0,
-   "variacao_pct": -30.0,
-   "variacao_em": "2026-12-11",
-   "variacao_total_pct": -30.0,
-   "baixou_preco": true,
-   "subiu_preco": false
-  },
-  {
-   "fonte": "Hisa Leilões",
-   "id": "hisa-65354",
-   "titulo": "EVAPORADORA 9.000 BTUS LG, CONDENSADORA LG 9.000 BTUS, TV SAMSUNG 55\" - JMF 148",
-   "categoria": "Eletrônicos e eletrodomésticos",
-   "lance_atual": 1303.9,
-   "encerramento": "2026-12-11 11:00",
-   "cidade": "Sao Caetano do Sul",
-   "uf": "SP",
-   "publico": "PF e PJ",
-   "link": "https://www.hisaleiloes.com.br/lote/65354",
-   "valor_avaliacao": null,
-   "imagem": "https://assets.mercadoleiloar.com.br/70/arquivos/bem_foto/c3b81815c06bcf0b20ca9d98f7eb302df6b190f8579c6e2e96431959a8cc9f0c.jpg",
-   "observacoes": [],
-   "detalhes": {},
-   "prioridade": false,
-   "destaque": true,
-   "coletor": "Bolsa de Leilões / Hisa",
-   "primeiro_visto": "2026-12-04",
-   "historico_precos": [
-    {
-     "data": "2026-12-04",
-     "preco": 1303.9
-    }
-   ],
-   "preco_anterior": null,
-   "variacao": null,
-   "variacao_pct": null,
-   "variacao_em": null,
-   "baixou_preco": false,
-   "subiu_preco": false
-  },
-  {
-   "fonte": "Hisa Leilões",
-   "id": "hisa-65355",
-   "titulo": "CONDENSADORA ELECTROLUX E TV SAMSUNG 65\" - JMF 149",
-   "categoria": "Eletrônicos e eletrodomésticos",
-   "lance_atual": 1432.9,
-   "encerramento": "2026-12-11 11:00",
-   "cidade": "Sao Caetano do Sul",
-   "uf": "SP",
-   "publico": "PF e PJ",
-   "link": "https://www.hisaleiloes.com.br/lote/65355",
-   "valor_avaliacao": null,
-   "imagem": "https://assets.mercadoleiloar.com.br/70/arquivos/bem_foto/630e78d50b8f910796b603afc65449ac1d50acfc8b17f8ca478818e2cc43031c.jpg",
-   "observacoes": [],
-   "detalhes": {},
-   "prioridade": false,
-   "destaque": true,
-   "coletor": "Bolsa de Leilões / Hisa",
-   "primeiro_visto": "2026-12-04",
-   "historico_precos": [
-    {
-     "data": "2026-12-04",
-     "preco": 2046.9
-    },
-    {
-     "data": "2026-12-11",
-     "preco": 1432.9
-    }
-   ],
-   "preco_anterior": 2046.9,
-   "variacao": -614.0,
-   "variacao_pct": -30.0,
-   "variacao_em": "2026-12-11",
-   "variacao_total_pct": -30.0,
-   "baixou_preco": true,
-   "subiu_preco": false
-  },
-  {
-   "fonte": "Hisa Leilões",
-   "id": "hisa-65358",
-   "titulo": "AR CONDICIONADO E PAINEL TCL 65\" - JMF 154",
-   "categoria": "Eletrônicos e eletrodomésticos",
-   "lance_atual": 1204.9,
-   "encerramento": "2026-12-11 11:00",
-   "cidade": "Sao Caetano do Sul",
-   "uf": "SP",
-   "publico": "PF e PJ",
-   "link": "https://www.hisaleiloes.com.br/lote/65358",
-   "valor_avaliacao": null,
-   "imagem": "https://assets.mercadoleiloar.com.br/70/arquivos/bem_foto/8886659135324610279b6a4883c3628702e43a6c45aa8b9364d90c3ca567a8fe.jpg",
-   "observacoes": [],
-   "detalhes": {},
-   "prioridade": false,
-   "destaque": true,
-   "coletor": "Bolsa de Leilões / Hisa",
-   "primeiro_visto": "2026-12-04",
-   "historico_precos": [
-    {
-     "data": "2026-12-04",
-     "preco": 1204.9
-    }
-   ],
-   "preco_anterior": null,
-   "variacao": null,
-   "variacao_pct": null,
-   "variacao_em": null,
-   "baixou_preco": false,
-   "subiu_preco": false
-  },
-  {
-   "fonte": "Hisa Leilões",
-   "id": "hisa-65359",
-   "titulo": "SPLIT HQ 12.000, EVAPORADORA HQ 12.000, PAINEL 65\" - JMF 155",
-   "categoria": "Eletrônicos e eletrodomésticos",
-   "lance_atual": 1177.9,
-   "encerramento": "2026-12-11 11:00",
-   "cidade": "Sao Caetano do Sul",
-   "uf": "SP",
-   "publico": "PF e PJ",
-   "link": "https://www.hisaleiloes.com.br/lote/65359",
-   "valor_avaliacao": null,
-   "imagem": "https://assets.mercadoleiloar.com.br/70/arquivos/bem_foto/627faf4479a0ff44943f1f9ab1cac7948bb54091ccf332917c93aa9029f6a842.jpg",
-   "observacoes": [],
-   "detalhes": {},
-   "prioridade": false,
-   "destaque": true,
-   "coletor": "Bolsa de Leilões / Hisa",
-   "primeiro_visto": "2026-12-04",
-   "historico_precos": [
-    {
-     "data": "2026-12-04",
-     "preco": 1682.9
-    },
-    {
-     "data": "2026-12-11",
-     "preco": 1177.9
-    }
-   ],
-   "preco_anterior": 1682.9,
-   "variacao": -505.0,
-   "variacao_pct": -30.0,
-   "variacao_em": "2026-12-11",
-   "variacao_total_pct": -30.0,
-   "baixou_preco": true,
-   "subiu_preco": false
-  },
-  {
-   "fonte": "Hisa Leilões",
-   "id": "hisa-65361",
-   "titulo": "EVAPORADORA LG 18.000 BTUS, CONTROLES AR CONDICIONADO, CONDENSADORA AGRATTO 12.000 BT...",
-   "categoria": "Eletrônicos e eletrodomésticos",
-   "lance_atual": 925.9,
-   "encerramento": "2026-12-11 11:00",
-   "cidade": "Sao Caetano do Sul",
-   "uf": "SP",
-   "publico": "PF e PJ",
-   "link": "https://www.hisaleiloes.com.br/lote/65361",
-   "valor_avaliacao": null,
-   "imagem": "https://assets.mercadoleiloar.com.br/70/arquivos/bem_foto/c663831eb1fe3db58fe7f91dc291ea9b8276b79d82bf4ba6b3ee3389fcd1b242.jpg",
-   "observacoes": [],
-   "detalhes": {},
-   "prioridade": false,
-   "destaque": true,
-   "coletor": "Bolsa de Leilões / Hisa",
-   "primeiro_visto": "2026-12-04",
-   "historico_precos": [
-    {
-     "data": "2026-12-04",
-     "preco": 1322.9
-    },
-    {
-     "data": "2026-12-11",
-     "preco": 925.9
-    }
-   ],
-   "preco_anterior": 1322.9,
-   "variacao": -397.0,
-   "variacao_pct": -30.0,
-   "variacao_em": "2026-12-11",
-   "variacao_total_pct": -30.0,
-   "baixou_preco": true,
-   "subiu_preco": false
-  },
-  {
-   "fonte": "Hisa Leilões",
-   "id": "hisa-65363",
-   "titulo": "IMPRESSORA BROTHER DCP-L2540 DW",
-   "categoria": "Eletrônicos e eletrodomésticos",
-   "lance_atual": 648.9,
-   "encerramento": "2026-12-11 14:00",
-   "cidade": "Sao Caetano do Sul",
-   "uf": "SP",
-   "publico": "PF e PJ",
-   "link": "https://www.hisaleiloes.com.br/lote/65363",
-   "valor_avaliacao": null,
-   "imagem": "https://assets.mercadoleiloar.com.br/70/arquivos/bem_foto/05439e3b77cddb396cce3b999ecedfc5e3cfd180ddd12423b34d9cbe377cf946.jpg",
-   "observacoes": [],
-   "detalhes": {},
-   "prioridade": false,
-   "destaque": true,
-   "coletor": "Bolsa de Leilões / Hisa",
-   "primeiro_visto": "2026-12-04",
-   "historico_precos": [
-    {
-     "data": "2026-12-04",
-     "preco": 927.9
-    },
-    {
-     "data": "2026-12-11",
-     "preco": 648.9
-    }
-   ],
-   "preco_anterior": 927.9,
-   "variacao": -279.0,
-   "variacao_pct": -30.1,
-   "variacao_em": "2026-12-11",
-   "variacao_total_pct": -30.1,
-   "baixou_preco": true,
-   "subiu_preco": false
-  },
-  {
-   "fonte": "Hisa Leilões",
-   "id": "hisa-65366",
-   "titulo": "APROXIMADAMENTE 3 ITENS DE INFORMÁTICA: TECLADO GAMER RED DRAGON, ELETRONIC SHELF LAB...",
-   "categoria": "Eletrônicos e eletrodomésticos",
-   "lance_atual": 3878.9,
-   "encerramento": "2026-12-11 14:00",
-   "cidade": "Sao Caetano do Sul",
-   "uf": "SP",
-   "publico": "PF e PJ",
-   "link": "https://www.hisaleiloes.com.br/lote/65366",
-   "valor_avaliacao": null,
-   "imagem": "https://assets.mercadoleiloar.com.br/70/arquivos/bem_foto/5199d3d1dee0fe5c7626ad18ff9c6dac6530ddd93ea80fb5a6c2bca0bac736d3.jpg",
-   "observacoes": [],
-   "detalhes": {},
-   "prioridade": false,
-   "destaque": true,
-   "coletor": "Bolsa de Leilões / Hisa",
-   "primeiro_visto": "2026-12-04",
-   "historico_precos": [
-    {
-     "data": "2026-12-04",
-     "preco": 5540.9
-    },
-    {
-     "data": "2026-12-11",
-     "preco": 3878.9
-    }
-   ],
-   "preco_anterior": 5540.9,
-   "variacao": -1662.0,
-   "variacao_pct": -30.0,
-   "variacao_em": "2026-12-11",
-   "variacao_total_pct": -30.0,
-   "baixou_preco": true,
-   "subiu_preco": false
-  },
-  {
    "fonte": "Kwara",
    "id": "kwara-1759567883286873468",
    "titulo": "Caixa de som Bose",
    "categoria": "Eletrônicos e eletrodomésticos",
-   "lance_atual": 360.0,
+   "lance_atual": 380.0,
    "encerramento": "2026-12-14 09:30",
    "cidade": "",
    "uf": "SP",
@@ -1671,7 +1094,7 @@
    "imagem": "https://cdn.kwara.com.br/lot-images/f9e5b316-5e41-4304-970f-b1ed5fcf9e0b.thumbnail.jpg",
    "observacoes": [],
    "detalhes": {
-    "lances": 17,
+    "lances": 18,
     "vendedor": "Raimundo José Onetto González"
    },
    "prioridade": false,
@@ -1682,21 +1105,26 @@
     {
      "data": "2026-12-10",
      "preco": 360.0
+    },
+    {
+     "data": "2026-12-12",
+     "preco": 380.0
     }
    ],
-   "preco_anterior": null,
-   "variacao": null,
-   "variacao_pct": null,
-   "variacao_em": null,
+   "preco_anterior": 360.0,
+   "variacao": 20.0,
+   "variacao_pct": 5.6,
+   "variacao_em": "2026-12-12",
+   "variacao_total_pct": 5.6,
    "baixou_preco": false,
-   "subiu_preco": false
+   "subiu_preco": true
   },
   {
    "fonte": "Kwara",
    "id": "kwara-1759567883286873466",
    "titulo": "Notebook Apple - MacBook Air",
    "categoria": "Eletrônicos e eletrodomésticos",
-   "lance_atual": 1300.0,
+   "lance_atual": 1350.0,
    "encerramento": "2026-12-14 09:30",
    "cidade": "",
    "uf": "SP",
@@ -1706,7 +1134,7 @@
    "imagem": "https://cdn.kwara.com.br/lot-images/1bea4a5a-6205-47fa-9891-4d266bd5b9bf.thumbnail.jpg",
    "observacoes": [],
    "detalhes": {
-    "lances": 14,
+    "lances": 15,
     "vendedor": "Raimundo José Onetto González"
    },
    "prioridade": false,
@@ -1761,13 +1189,17 @@
     {
      "data": "2026-12-11",
      "preco": 1300.0
+    },
+    {
+     "data": "2026-12-12",
+     "preco": 1350.0
     }
    ],
-   "preco_anterior": 1000.0,
-   "variacao": 300.0,
-   "variacao_pct": 30.0,
-   "variacao_em": "2026-12-11",
-   "variacao_total_pct": 160.0,
+   "preco_anterior": 1300.0,
+   "variacao": 50.0,
+   "variacao_pct": 3.8,
+   "variacao_em": "2026-12-12",
+   "variacao_total_pct": 170.0,
    "baixou_preco": false,
    "subiu_preco": true
   },
@@ -1776,7 +1208,7 @@
    "id": "kwara-1759567883286873465",
    "titulo": "Apple iPhone 7",
    "categoria": "Eletrônicos e eletrodomésticos",
-   "lance_atual": 310.0,
+   "lance_atual": 350.0,
    "encerramento": "2026-12-14 09:30",
    "cidade": "",
    "uf": "SP",
@@ -1786,7 +1218,7 @@
    "imagem": "https://cdn.kwara.com.br/lot-images/81dca1a4-4450-4328-8140-c631a4a7973e.thumbnail.jpg",
    "observacoes": [],
    "detalhes": {
-    "lances": 13,
+    "lances": 14,
     "vendedor": "Raimundo José Onetto González"
    },
    "prioridade": false,
@@ -1821,13 +1253,17 @@
     {
      "data": "2026-12-03",
      "preco": 310.0
+    },
+    {
+     "data": "2026-12-12",
+     "preco": 350.0
     }
    ],
-   "preco_anterior": 270.0,
+   "preco_anterior": 310.0,
    "variacao": 40.0,
-   "variacao_pct": 14.8,
-   "variacao_em": "2026-12-03",
-   "variacao_total_pct": 520.0,
+   "variacao_pct": 12.9,
+   "variacao_em": "2026-12-12",
+   "variacao_total_pct": 600.0,
    "baixou_preco": false,
    "subiu_preco": true
   },
@@ -1836,7 +1272,7 @@
    "id": "kwara-1759567883278484855",
    "titulo": "Câmera GoPro HERO 3",
    "categoria": "Eletrônicos e eletrodomésticos",
-   "lance_atual": 340.0,
+   "lance_atual": 380.0,
    "encerramento": "2026-12-14 09:31",
    "cidade": "",
    "uf": "SP",
@@ -1846,7 +1282,7 @@
    "imagem": "https://cdn.kwara.com.br/lot-images/b385d2f5-8d26-4608-80b1-1237fc93582f.thumbnail.jpg",
    "observacoes": [],
    "detalhes": {
-    "lances": 17,
+    "lances": 19,
     "vendedor": "Raimundo José Onetto González"
    },
    "prioridade": false,
@@ -1897,13 +1333,17 @@
     {
      "data": "2026-12-08",
      "preco": 340.0
+    },
+    {
+     "data": "2026-12-12",
+     "preco": 380.0
     }
    ],
-   "preco_anterior": 300.0,
+   "preco_anterior": 340.0,
    "variacao": 40.0,
-   "variacao_pct": 13.3,
-   "variacao_em": "2026-12-08",
-   "variacao_total_pct": 1600.0,
+   "variacao_pct": 11.8,
+   "variacao_em": "2026-12-12",
+   "variacao_total_pct": 1800.0,
    "baixou_preco": false,
    "subiu_preco": true
   },
@@ -2071,7 +1511,7 @@
    "id": "kwara-1759567883270096243",
    "titulo": "Balança digital MI Body",
    "categoria": "Eletrônicos e eletrodomésticos",
-   "lance_atual": 60.0,
+   "lance_atual": 80.0,
    "encerramento": "2026-12-14 09:32",
    "cidade": "",
    "uf": "SP",
@@ -2081,7 +1521,7 @@
    "imagem": "https://cdn.kwara.com.br/lot-images/e9e5c0ce-5972-4f79-8b9a-f553cdac4a19.thumbnail.jpg",
    "observacoes": [],
    "detalhes": {
-    "lances": 3,
+    "lances": 4,
     "vendedor": "Raimundo José Onetto González"
    },
    "prioridade": false,
@@ -2092,21 +1532,26 @@
     {
      "data": "2026-12-10",
      "preco": 60.0
+    },
+    {
+     "data": "2026-12-12",
+     "preco": 80.0
     }
    ],
-   "preco_anterior": null,
-   "variacao": null,
-   "variacao_pct": null,
-   "variacao_em": null,
+   "preco_anterior": 60.0,
+   "variacao": 20.0,
+   "variacao_pct": 33.3,
+   "variacao_em": "2026-12-12",
+   "variacao_total_pct": 33.3,
    "baixou_preco": false,
-   "subiu_preco": false
+   "subiu_preco": true
   },
   {
    "fonte": "Kwara",
    "id": "kwara-1759567883270096242",
    "titulo": "Cafeteira Nespresso com avaria",
    "categoria": "Eletrônicos e eletrodomésticos",
-   "lance_atual": 120.0,
+   "lance_atual": 140.0,
    "encerramento": "2026-12-14 09:32",
    "cidade": "",
    "uf": "SP",
@@ -2116,7 +1561,7 @@
    "imagem": "https://cdn.kwara.com.br/lot-images/6ec6d722-8e5b-4e23-a231-ee242fa5e0cb.thumbnail.jpg",
    "observacoes": [],
    "detalhes": {
-    "lances": 6,
+    "lances": 7,
     "vendedor": "Raimundo José Onetto González"
    },
    "prioridade": false,
@@ -2135,13 +1580,17 @@
     {
      "data": "2026-12-04",
      "preco": 120.0
+    },
+    {
+     "data": "2026-12-12",
+     "preco": 140.0
     }
    ],
-   "preco_anterior": 100.0,
+   "preco_anterior": 120.0,
    "variacao": 20.0,
-   "variacao_pct": 20.0,
-   "variacao_em": "2026-12-04",
-   "variacao_total_pct": 50.0,
+   "variacao_pct": 16.7,
+   "variacao_em": "2026-12-12",
+   "variacao_total_pct": 75.0,
    "baixou_preco": false,
    "subiu_preco": true
   },
@@ -2185,7 +1634,7 @@
    "id": "kwara-1759567883270096244",
    "titulo": "3 Apple AirPods",
    "categoria": "Eletrônicos e eletrodomésticos",
-   "lance_atual": 520.0,
+   "lance_atual": 540.0,
    "encerramento": "2026-12-14 09:32",
    "cidade": "",
    "uf": "SP",
@@ -2195,7 +1644,7 @@
    "imagem": "https://cdn.kwara.com.br/lot-images/9ce8aec4-d719-4ec3-8e0e-facbe2677332.thumbnail.jpg",
    "observacoes": [],
    "detalhes": {
-    "lances": 25,
+    "lances": 26,
     "vendedor": "Raimundo José Onetto González"
    },
    "prioridade": false,
@@ -2258,13 +1707,17 @@
     {
      "data": "2026-12-11",
      "preco": 520.0
+    },
+    {
+     "data": "2026-12-12",
+     "preco": 540.0
     }
    ],
-   "preco_anterior": 500.0,
+   "preco_anterior": 520.0,
    "variacao": 20.0,
-   "variacao_pct": 4.0,
-   "variacao_em": "2026-12-11",
-   "variacao_total_pct": 2500.0,
+   "variacao_pct": 3.8,
+   "variacao_em": "2026-12-12",
+   "variacao_total_pct": 2600.0,
    "baixou_preco": false,
    "subiu_preco": true
   },
@@ -2308,7 +1761,7 @@
    "id": "kwara-1759567883253319022",
    "titulo": "Câmera GoPro Hero 4",
    "categoria": "Eletrônicos e eletrodomésticos",
-   "lance_atual": 460.0,
+   "lance_atual": 480.0,
    "encerramento": "2026-12-14 09:33",
    "cidade": "",
    "uf": "SP",
@@ -2318,7 +1771,7 @@
    "imagem": "https://cdn.kwara.com.br/lot-images/b11ccfd9-b08c-47fb-a1af-7889c286a6e9.thumbnail.jpg",
    "observacoes": [],
    "detalhes": {
-    "lances": 23,
+    "lances": 24,
     "vendedor": "Raimundo José Onetto González"
    },
    "prioridade": false,
@@ -2373,13 +1826,17 @@
     {
      "data": "2026-12-09",
      "preco": 460.0
+    },
+    {
+     "data": "2026-12-12",
+     "preco": 480.0
     }
    ],
-   "preco_anterior": 440.0,
+   "preco_anterior": 460.0,
    "variacao": 20.0,
-   "variacao_pct": 4.5,
-   "variacao_em": "2026-12-09",
-   "variacao_total_pct": 2200.0,
+   "variacao_pct": 4.3,
+   "variacao_em": "2026-12-12",
+   "variacao_total_pct": 2300.0,
    "baixou_preco": false,
    "subiu_preco": true
   },
@@ -2649,7 +2106,7 @@
    "id": "kwara-1759567883219764578",
    "titulo": "Apple MacBook Pro A1398",
    "categoria": "Eletrônicos e eletrodomésticos",
-   "lance_atual": 1050.0,
+   "lance_atual": 1100.0,
    "encerramento": "2026-12-14 09:36",
    "cidade": "",
    "uf": "SP",
@@ -2659,7 +2116,7 @@
    "imagem": "https://cdn.kwara.com.br/lot-images/5ee4fdcb-0084-42f7-aeb0-a6dce604f582.thumbnail.jpg",
    "observacoes": [],
    "detalhes": {
-    "lances": 13,
+    "lances": 14,
     "vendedor": "Raimundo José Onetto González"
    },
    "prioridade": false,
@@ -2706,13 +2163,17 @@
     {
      "data": "2026-12-11",
      "preco": 1050.0
+    },
+    {
+     "data": "2026-12-12",
+     "preco": 1100.0
     }
    ],
-   "preco_anterior": 1000.0,
+   "preco_anterior": 1050.0,
    "variacao": 50.0,
-   "variacao_pct": 5.0,
-   "variacao_em": "2026-12-11",
-   "variacao_total_pct": 110.0,
+   "variacao_pct": 4.8,
+   "variacao_em": "2026-12-12",
+   "variacao_total_pct": 120.0,
    "baixou_preco": false,
    "subiu_preco": true
   },
@@ -2721,7 +2182,7 @@
    "id": "kwara-1764554486262531657",
    "titulo": "Climatizador de ar 4 em 1 Britânia BCL05A 220V, climatizador portátil Ventisol Clin 16L, desumidificador purificador elétrico UVC Wi-Fi 20L 220V",
    "categoria": "Eletrônicos e eletrodomésticos",
-   "lance_atual": 214.0,
+   "lance_atual": 234.0,
    "encerramento": "2026-12-14 09:37",
    "cidade": "",
    "uf": "SP",
@@ -2731,7 +2192,7 @@
    "imagem": "https://cdn.kwara.com.br/lot-images/e9908490-e9c3-4c93-abbc-8658028dede1.thumbnail.jpg",
    "observacoes": [],
    "detalhes": {
-    "lances": 1,
+    "lances": 2,
     "vendedor": "Assurant"
    },
    "prioridade": false,
@@ -2742,14 +2203,19 @@
     {
      "data": "2026-12-02",
      "preco": 214.0
+    },
+    {
+     "data": "2026-12-12",
+     "preco": 234.0
     }
    ],
-   "preco_anterior": null,
-   "variacao": null,
-   "variacao_pct": null,
-   "variacao_em": null,
+   "preco_anterior": 214.0,
+   "variacao": 20.0,
+   "variacao_pct": 9.3,
+   "variacao_em": "2026-12-12",
+   "variacao_total_pct": 9.3,
    "baixou_preco": false,
-   "subiu_preco": false
+   "subiu_preco": true
   },
   {
    "fonte": "Kwara",
@@ -2836,7 +2302,7 @@
    "imagem": "https://cdn.kwara.com.br/lot-images/8fbbd5e0-d33b-4cc8-af02-11a13d2ecd4a.thumbnail.jpg",
    "observacoes": [],
    "detalhes": {
-    "lances": 0,
+    "lances": 1,
     "vendedor": "Assurant"
    },
    "prioridade": false,
@@ -2861,7 +2327,7 @@
    "id": "kwara-1764554486203811388",
    "titulo": "Secadores de cabelo Lizze Extreme e Philco PSC3500, chapinha MQ Pro 480, pistola Phoenix A2, máquina tattoo DKLab e carregador carro elétrico 7kW",
    "categoria": "Eletrônicos e eletrodomésticos",
-   "lance_atual": 422.0,
+   "lance_atual": 442.0,
    "encerramento": "2026-12-14 09:40",
    "cidade": "",
    "uf": "SP",
@@ -2871,7 +2337,7 @@
    "imagem": "https://cdn.kwara.com.br/lot-images/75e96253-1142-4dd0-8578-fa8204884f90.thumbnail.jpg",
    "observacoes": [],
    "detalhes": {
-    "lances": 2,
+    "lances": 3,
     "vendedor": "Assurant"
    },
    "prioridade": false,
@@ -2882,14 +2348,19 @@
     {
      "data": "2026-12-11",
      "preco": 422.0
+    },
+    {
+     "data": "2026-12-12",
+     "preco": 442.0
     }
    ],
-   "preco_anterior": null,
-   "variacao": null,
-   "variacao_pct": null,
-   "variacao_em": null,
+   "preco_anterior": 422.0,
+   "variacao": 20.0,
+   "variacao_pct": 4.7,
+   "variacao_em": "2026-12-12",
+   "variacao_total_pct": 4.7,
    "baixou_preco": false,
-   "subiu_preco": false
+   "subiu_preco": true
   },
   {
    "fonte": "Kwara",
@@ -3561,7 +3032,7 @@
    "id": "kwara-1764554485960541694",
    "titulo": "Televisor LG 50\" 50UK6510PSF.AWZ, televisor LG 60\" 60UN7310PSA.AWZ e televisor LG 75\" 75UN8000PSB.AWZ",
    "categoria": "Eletrônicos e eletrodomésticos",
-   "lance_atual": 320.0,
+   "lance_atual": 340.0,
    "encerramento": "2026-12-14 09:56",
    "cidade": "",
    "uf": "SP",
@@ -3571,7 +3042,7 @@
    "imagem": "https://cdn.kwara.com.br/lot-images/119ab57e-b388-4d56-8b6a-dd87d4201ebe.thumbnail.jpg",
    "observacoes": [],
    "detalhes": {
-    "lances": 1,
+    "lances": 2,
     "vendedor": "SALDÃO DA INFORMÁTICA"
    },
    "prioridade": false,
@@ -3582,14 +3053,19 @@
     {
      "data": "2026-12-11",
      "preco": 320.0
+    },
+    {
+     "data": "2026-12-12",
+     "preco": 340.0
     }
    ],
-   "preco_anterior": null,
-   "variacao": null,
-   "variacao_pct": null,
-   "variacao_em": null,
+   "preco_anterior": 320.0,
+   "variacao": 20.0,
+   "variacao_pct": 6.2,
+   "variacao_em": "2026-12-12",
+   "variacao_total_pct": 6.2,
    "baixou_preco": false,
-   "subiu_preco": false
+   "subiu_preco": true
   },
   {
    "fonte": "Kwara",
@@ -4150,7 +3626,7 @@
    "id": "superbid-5127528",
    "titulo": "09 LAVADORAS (Ref.: SB0030218)",
    "categoria": "Limpeza",
-   "lance_atual": 1700,
+   "lance_atual": 1900,
    "encerramento": "2026-12-14 11:33",
    "cidade": "Duque de Caxias",
    "uf": "RJ",
@@ -4162,7 +3638,7 @@
     "Confirme nas condições do leilão se aceita pessoa física"
    ],
    "detalhes": {
-    "lances": 7,
+    "lances": 9,
     "leiloeiro": "SOLD",
     "leilao": "Casas Bahia"
    },
@@ -4182,13 +3658,17 @@
     {
      "data": "2026-12-09",
      "preco": 1700
+    },
+    {
+     "data": "2026-12-12",
+     "preco": 1900
     }
    ],
-   "preco_anterior": 1200,
-   "variacao": 500,
-   "variacao_pct": 41.7,
-   "variacao_em": "2026-12-09",
-   "variacao_total_pct": 54.5,
+   "preco_anterior": 1700,
+   "variacao": 200,
+   "variacao_pct": 11.8,
+   "variacao_em": "2026-12-12",
+   "variacao_total_pct": 72.7,
    "baixou_preco": false,
    "subiu_preco": true
   },
@@ -4197,7 +3677,7 @@
    "id": "superbid-5127527",
    "titulo": "05 FOGÕES (Ref.: SB0030220)",
    "categoria": "Fornos e Fogões",
-   "lance_atual": 1700,
+   "lance_atual": 1800,
    "encerramento": "2026-12-14 11:34",
    "cidade": "Duque de Caxias",
    "uf": "RJ",
@@ -4209,7 +3689,7 @@
     "Confirme nas condições do leilão se aceita pessoa física"
    ],
    "detalhes": {
-    "lances": 7,
+    "lances": 8,
     "leiloeiro": "SOLD",
     "leilao": "Casas Bahia"
    },
@@ -4229,13 +3709,17 @@
     {
      "data": "2026-12-09",
      "preco": 1700
+    },
+    {
+     "data": "2026-12-12",
+     "preco": 1800
     }
    ],
-   "preco_anterior": 1400,
-   "variacao": 300,
-   "variacao_pct": 21.4,
-   "variacao_em": "2026-12-09",
-   "variacao_total_pct": 41.7,
+   "preco_anterior": 1700,
+   "variacao": 100,
+   "variacao_pct": 5.9,
+   "variacao_em": "2026-12-12",
+   "variacao_total_pct": 50.0,
    "baixou_preco": false,
    "subiu_preco": true
   },
@@ -4410,7 +3894,7 @@
    "id": "superbid-5127522",
    "titulo": "03 REFRIGERADORES (Ref.: SB0030231)",
    "categoria": "Refrigeradores",
-   "lance_atual": 3400,
+   "lance_atual": 3600,
    "encerramento": "2026-12-14 11:36",
    "cidade": "Duque de Caxias",
    "uf": "RJ",
@@ -4422,7 +3906,7 @@
     "Confirme nas condições do leilão se aceita pessoa física"
    ],
    "detalhes": {
-    "lances": 5,
+    "lances": 6,
     "leiloeiro": "SOLD",
     "leilao": "Casas Bahia"
    },
@@ -4442,13 +3926,17 @@
     {
      "data": "2026-12-10",
      "preco": 3400
+    },
+    {
+     "data": "2026-12-12",
+     "preco": 3600
     }
    ],
-   "preco_anterior": 3200,
+   "preco_anterior": 3400,
    "variacao": 200,
-   "variacao_pct": 6.2,
-   "variacao_em": "2026-12-10",
-   "variacao_total_pct": 30.8,
+   "variacao_pct": 5.9,
+   "variacao_em": "2026-12-12",
+   "variacao_total_pct": 38.5,
    "baixou_preco": false,
    "subiu_preco": true
   },
@@ -4670,7 +4158,7 @@
    "id": "superbid-5127506",
    "titulo": "05 MICROONDAS (Ref.: SB0034271)",
    "categoria": "Fornos e Fogões",
-   "lance_atual": 1100,
+   "lance_atual": 1200,
    "encerramento": "2026-12-14 11:46",
    "cidade": "Duque de Caxias",
    "uf": "RJ",
@@ -4682,7 +4170,7 @@
     "Confirme nas condições do leilão se aceita pessoa física"
    ],
    "detalhes": {
-    "lances": 1,
+    "lances": 2,
     "leiloeiro": "SOLD",
     "leilao": "Casas Bahia"
    },
@@ -4694,21 +4182,26 @@
     {
      "data": "2026-12-07",
      "preco": 1100
+    },
+    {
+     "data": "2026-12-12",
+     "preco": 1200
     }
    ],
-   "preco_anterior": null,
-   "variacao": null,
-   "variacao_pct": null,
-   "variacao_em": null,
+   "preco_anterior": 1100,
+   "variacao": 100,
+   "variacao_pct": 9.1,
+   "variacao_em": "2026-12-12",
+   "variacao_total_pct": 9.1,
    "baixou_preco": false,
-   "subiu_preco": false
+   "subiu_preco": true
   },
   {
    "fonte": "Kwara",
    "id": "kwara-1771826069620393664",
    "titulo": "Robô aspirador e passa-pano KABUM! smart 900 - 5 modos de limpeza, base 2 em 1, mapeamento 3D - 220V - preto - KBSF010",
    "categoria": "Eletrônicos e eletrodomésticos",
-   "lance_atual": 370.0,
+   "lance_atual": 470.0,
    "encerramento": "2026-12-14 11:49",
    "cidade": "Taboão da Serra",
    "uf": "SP",
@@ -4716,41 +4209,6 @@
    "link": "https://www.kwara.com.br/bens/robo-aspirador-e-passa-pano-kabum-smart-900-5-modos-de-limpeza-base-2-em-1-1771826069620393664",
    "valor_avaliacao": 2280.0,
    "imagem": "https://cdn.kwara.com.br/lot-images/41823592-6c95-414e-83bf-f9fb3b8ece5d.thumbnail.jpg",
-   "observacoes": [],
-   "detalhes": {
-    "lances": 3,
-    "vendedor": "KABUM S.A."
-   },
-   "prioridade": false,
-   "destaque": true,
-   "coletor": "Kwara",
-   "primeiro_visto": "2026-12-11",
-   "historico_precos": [
-    {
-     "data": "2026-12-11",
-     "preco": 370.0
-    }
-   ],
-   "preco_anterior": null,
-   "variacao": null,
-   "variacao_pct": null,
-   "variacao_em": null,
-   "baixou_preco": false,
-   "subiu_preco": false
-  },
-  {
-   "fonte": "Kwara",
-   "id": "kwara-1771826069620393663",
-   "titulo": "Robô aspirador e passa-pano KABUM! smart 900 - 5 modos de limpeza, base 2 em 1, mapeamento 3D - 127V - preto - KBSF009",
-   "categoria": "Eletrônicos e eletrodomésticos",
-   "lance_atual": 469.0,
-   "encerramento": "2026-12-14 11:49",
-   "cidade": "Taboão da Serra",
-   "uf": "SP",
-   "publico": "PF e PJ",
-   "link": "https://www.kwara.com.br/bens/robo-aspirador-e-passa-pano-kabum-smart-900-5-modos-de-limpeza-base-2-em-1-1771826069620393663",
-   "valor_avaliacao": 2270.0,
-   "imagem": "https://cdn.kwara.com.br/lot-images/adea9abd-8ce7-42f7-b9ba-daae9eaf9713.thumbnail.jpg",
    "observacoes": [],
    "detalhes": {
     "lances": 4,
@@ -4763,22 +4221,67 @@
    "historico_precos": [
     {
      "data": "2026-12-11",
-     "preco": 469.0
+     "preco": 370.0
+    },
+    {
+     "data": "2026-12-12",
+     "preco": 470.0
     }
    ],
-   "preco_anterior": null,
-   "variacao": null,
-   "variacao_pct": null,
-   "variacao_em": null,
+   "preco_anterior": 370.0,
+   "variacao": 100.0,
+   "variacao_pct": 27.0,
+   "variacao_em": "2026-12-12",
+   "variacao_total_pct": 27.0,
    "baixou_preco": false,
-   "subiu_preco": false
+   "subiu_preco": true
+  },
+  {
+   "fonte": "Kwara",
+   "id": "kwara-1771826069620393663",
+   "titulo": "Robô aspirador e passa-pano KABUM! smart 900 - 5 modos de limpeza, base 2 em 1, mapeamento 3D - 127V - preto - KBSF009",
+   "categoria": "Eletrônicos e eletrodomésticos",
+   "lance_atual": 569.0,
+   "encerramento": "2026-12-14 11:49",
+   "cidade": "Taboão da Serra",
+   "uf": "SP",
+   "publico": "PF e PJ",
+   "link": "https://www.kwara.com.br/bens/robo-aspirador-e-passa-pano-kabum-smart-900-5-modos-de-limpeza-base-2-em-1-1771826069620393663",
+   "valor_avaliacao": 2270.0,
+   "imagem": "https://cdn.kwara.com.br/lot-images/adea9abd-8ce7-42f7-b9ba-daae9eaf9713.thumbnail.jpg",
+   "observacoes": [],
+   "detalhes": {
+    "lances": 5,
+    "vendedor": "KABUM S.A."
+   },
+   "prioridade": false,
+   "destaque": true,
+   "coletor": "Kwara",
+   "primeiro_visto": "2026-12-11",
+   "historico_precos": [
+    {
+     "data": "2026-12-11",
+     "preco": 469.0
+    },
+    {
+     "data": "2026-12-12",
+     "preco": 569.0
+    }
+   ],
+   "preco_anterior": 469.0,
+   "variacao": 100.0,
+   "variacao_pct": 21.3,
+   "variacao_em": "2026-12-12",
+   "variacao_total_pct": 21.3,
+   "baixou_preco": false,
+   "subiu_preco": true
   },
   {
    "fonte": "Kwara",
    "id": "kwara-1771826069620393662",
    "titulo": "Robô aspirador e passa-pano KABUM! smart 900 - 5 modos de limpeza, base 2 em 1, mapeamento 3D - 127V - branco - KBSF011",
    "categoria": "Eletrônicos e eletrodomésticos",
-   "lance_atual": 367.0,
+   "lance_atual": 467.0,
    "encerramento": "2026-12-14 11:49",
    "cidade": "Taboão da Serra",
    "uf": "SP",
@@ -4788,7 +4291,7 @@
    "imagem": "https://cdn.kwara.com.br/lot-images/dfbdf813-e373-44b6-a255-93686c0a4375.thumbnail.jpg",
    "observacoes": [],
    "detalhes": {
-    "lances": 3,
+    "lances": 4,
     "vendedor": "KABUM S.A."
    },
    "prioridade": false,
@@ -4799,14 +4302,19 @@
     {
      "data": "2026-12-11",
      "preco": 367.0
+    },
+    {
+     "data": "2026-12-12",
+     "preco": 467.0
     }
    ],
-   "preco_anterior": null,
-   "variacao": null,
-   "variacao_pct": null,
-   "variacao_em": null,
+   "preco_anterior": 367.0,
+   "variacao": 100.0,
+   "variacao_pct": 27.2,
+   "variacao_em": "2026-12-12",
+   "variacao_total_pct": 27.2,
    "baixou_preco": false,
-   "subiu_preco": false
+   "subiu_preco": true
   },
   {
    "fonte": "Kwara",
@@ -5234,6 +4742,38 @@
     {
      "data": "2026-12-07",
      "preco": 2600.9
+    }
+   ],
+   "preco_anterior": null,
+   "variacao": null,
+   "variacao_pct": null,
+   "variacao_em": null,
+   "baixou_preco": false,
+   "subiu_preco": false
+  },
+  {
+   "fonte": "Hisa Leilões",
+   "id": "hisa-65466",
+   "titulo": "APROXIMADAMENTE 40 ITENS DIVERSOS: PATINETE ELETRICO PULSE, COIFA DE EMBUTIR FISCHER,...",
+   "categoria": "Eletrônicos e eletrodomésticos",
+   "lance_atual": 3200.9,
+   "encerramento": "2026-12-14 14:00",
+   "cidade": "Sao Caetano do Sul",
+   "uf": "SP",
+   "publico": "PF e PJ",
+   "link": "https://www.hisaleiloes.com.br/lote/65466",
+   "valor_avaliacao": null,
+   "imagem": "https://assets.mercadoleiloar.com.br/70/arquivos/bem_foto/0fc44cea1b6cc13c296cd1f3b94a1481393d870fb8fcc32194dada3bba81d241.jpg",
+   "observacoes": [],
+   "detalhes": {},
+   "prioridade": false,
+   "destaque": true,
+   "coletor": "Bolsa de Leilões / Hisa",
+   "primeiro_visto": "2026-12-12",
+   "historico_precos": [
+    {
+     "data": "2026-12-12",
+     "preco": 3200.9
     }
    ],
    "preco_anterior": null,
@@ -7717,7 +7257,7 @@
    "id": "superbid-5133325",
    "titulo": "STARLINK KIT ANTENA INTERNET VIA SATÉLITE (04 UN) (REF.: SB0034438)",
    "categoria": "Telefonia",
-   "lance_atual": 480,
+   "lance_atual": 580,
    "encerramento": "2026-12-14 16:21",
    "cidade": "Embu das Artes",
    "uf": "SP",
@@ -7729,7 +7269,7 @@
     "Confirme nas condições do leilão se aceita pessoa física"
    ],
    "detalhes": {
-    "lances": 0,
+    "lances": 2,
     "leiloeiro": "SOLD",
     "leilao": "Logística Reversa"
    },
@@ -7741,14 +7281,19 @@
     {
      "data": "2026-12-09",
      "preco": 480
+    },
+    {
+     "data": "2026-12-12",
+     "preco": 580
     }
    ],
-   "preco_anterior": null,
-   "variacao": null,
-   "variacao_pct": null,
-   "variacao_em": null,
+   "preco_anterior": 480,
+   "variacao": 100,
+   "variacao_pct": 20.8,
+   "variacao_em": "2026-12-12",
+   "variacao_total_pct": 20.8,
    "baixou_preco": false,
-   "subiu_preco": false
+   "subiu_preco": true
   },
   {
    "fonte": "Superbid",
@@ -8026,7 +7571,7 @@
    "id": "superbid-5123177",
    "titulo": "01 BEBEDOURO PURIFICADOR DE ÁGUA LIBELL (Ref.: 89)",
    "categoria": "Eletroportáteis",
-   "lance_atual": 250,
+   "lance_atual": 300,
    "encerramento": "2026-12-14 16:34",
    "cidade": "São Caetano do Sul",
    "uf": "SP",
@@ -8034,6 +7579,49 @@
    "link": "https://www.superbid.net/oferta/01-bebedouro-purificador-de-agua-libell-ref-89-5123177",
    "valor_avaliacao": null,
    "imagem": "https://ms.sbwebservices.net/photos/709e411d-eaae-4e22-b467-344a6b7ee878.jpg",
+   "observacoes": [
+    "Confirme nas condições do leilão se aceita pessoa física"
+   ],
+   "detalhes": {
+    "lances": 2,
+    "leiloeiro": "SOLD",
+    "leilao": "Ceretti"
+   },
+   "prioridade": false,
+   "destaque": true,
+   "coletor": "Superbid",
+   "primeiro_visto": "2026-12-02",
+   "historico_precos": [
+    {
+     "data": "2026-12-02",
+     "preco": 250
+    },
+    {
+     "data": "2026-12-12",
+     "preco": 300
+    }
+   ],
+   "preco_anterior": 250,
+   "variacao": 50,
+   "variacao_pct": 20.0,
+   "variacao_em": "2026-12-12",
+   "variacao_total_pct": 20.0,
+   "baixou_preco": false,
+   "subiu_preco": true
+  },
+  {
+   "fonte": "Superbid",
+   "id": "superbid-5123176",
+   "titulo": "01 BEBEDOURO PURIFICADOR DE COLUNA CONJUGADO LIBELL (Ref.: 91)",
+   "categoria": "Eletroportáteis",
+   "lance_atual": 250,
+   "encerramento": "2026-12-14 16:34",
+   "cidade": "São Caetano do Sul",
+   "uf": "SP",
+   "publico": "PF e PJ",
+   "link": "https://www.superbid.net/oferta/01-bebedouro-purificador-de-coluna-conjugado-libell-ref-91-5123176",
+   "valor_avaliacao": null,
+   "imagem": "https://ms.sbwebservices.net/photos/6fe5c8bd-0153-4521-b319-c459da684874.jpg",
    "observacoes": [
     "Confirme nas condições do leilão se aceita pessoa física"
    ],
@@ -8060,49 +7648,11 @@
    "subiu_preco": false
   },
   {
-   "fonte": "Superbid",
-   "id": "superbid-5123176",
-   "titulo": "01 BEBEDOURO PURIFICADOR DE COLUNA CONJUGADO LIBELL (Ref.: 91)",
-   "categoria": "Eletroportáteis",
-   "lance_atual": 250,
-   "encerramento": "2026-12-14 16:34",
-   "cidade": "São Caetano do Sul",
-   "uf": "SP",
-   "publico": "PF e PJ",
-   "link": "https://www.superbid.net/oferta/01-bebedouro-purificador-de-coluna-conjugado-libell-ref-91-5123176",
-   "valor_avaliacao": null,
-   "imagem": "https://ms.sbwebservices.net/photos/6fe5c8bd-0153-4521-b319-c459da684874.jpg",
-   "observacoes": [
-    "Confirme nas condições do leilão se aceita pessoa física"
-   ],
-   "detalhes": {
-    "lances": 0,
-    "leiloeiro": "SOLD",
-    "leilao": "Ceretti"
-   },
-   "prioridade": false,
-   "destaque": true,
-   "coletor": "Superbid",
-   "primeiro_visto": "2026-12-02",
-   "historico_precos": [
-    {
-     "data": "2026-12-02",
-     "preco": 250
-    }
-   ],
-   "preco_anterior": null,
-   "variacao": null,
-   "variacao_pct": null,
-   "variacao_em": null,
-   "baixou_preco": false,
-   "subiu_preco": false
-  },
-  {
    "fonte": "Kwara",
    "id": "kwara-1764546231897425216",
    "titulo": "Condensadora Samsung",
    "categoria": "Eletrônicos e eletrodomésticos",
-   "lance_atual": 360.0,
+   "lance_atual": 440.0,
    "encerramento": "2026-12-14 16:44",
    "cidade": "São Paulo",
    "uf": "SP",
@@ -8112,7 +7662,7 @@
    "imagem": "https://cdn.kwara.com.br/lot-images/c527cb69-e4c8-440b-9e0b-649961f68cd6.thumbnail.jpg",
    "observacoes": [],
    "detalhes": {
-    "lances": 15,
+    "lances": 19,
     "vendedor": "Samar Engenharia - Arvóz (Vila Mariana)"
    },
    "prioridade": false,
@@ -8143,13 +7693,17 @@
     {
      "data": "2026-12-11",
      "preco": 360.0
+    },
+    {
+     "data": "2026-12-12",
+     "preco": 440.0
     }
    ],
-   "preco_anterior": 300.0,
-   "variacao": 60.0,
-   "variacao_pct": 20.0,
-   "variacao_em": "2026-12-11",
-   "variacao_total_pct": 350.0,
+   "preco_anterior": 360.0,
+   "variacao": 80.0,
+   "variacao_pct": 22.2,
+   "variacao_em": "2026-12-12",
+   "variacao_total_pct": 450.0,
    "baixou_preco": false,
    "subiu_preco": true
   },
@@ -8214,7 +7768,7 @@
    "id": "kwara-1764546231889036605",
    "titulo": "Evaporadora (não inclui condensadora)",
    "categoria": "Eletrônicos e eletrodomésticos",
-   "lance_atual": 160.0,
+   "lance_atual": 180.0,
    "encerramento": "2026-12-14 16:44",
    "cidade": "São Paulo",
    "uf": "SP",
@@ -8224,7 +7778,7 @@
    "imagem": "https://cdn.kwara.com.br/lot-images/248bbb47-e01f-4065-abe9-8d1e62e4c9ea.thumbnail.jpg",
    "observacoes": [],
    "detalhes": {
-    "lances": 5,
+    "lances": 6,
     "vendedor": "Samar Engenharia - Arvóz (Vila Mariana)"
    },
    "prioridade": false,
@@ -8239,13 +7793,17 @@
     {
      "data": "2026-12-03",
      "preco": 160.0
+    },
+    {
+     "data": "2026-12-12",
+     "preco": 180.0
     }
    ],
-   "preco_anterior": 120.0,
-   "variacao": 40.0,
-   "variacao_pct": 33.3,
-   "variacao_em": "2026-12-03",
-   "variacao_total_pct": 33.3,
+   "preco_anterior": 160.0,
+   "variacao": 20.0,
+   "variacao_pct": 12.5,
+   "variacao_em": "2026-12-12",
+   "variacao_total_pct": 50.0,
    "baixou_preco": false,
    "subiu_preco": true
   },
@@ -8254,7 +7812,7 @@
    "id": "kwara-1764546231872259385",
    "titulo": "Evaporadora (não inclui condensadora)",
    "categoria": "Eletrônicos e eletrodomésticos",
-   "lance_atual": 160.0,
+   "lance_atual": 180.0,
    "encerramento": "2026-12-14 16:45",
    "cidade": "São Paulo",
    "uf": "SP",
@@ -8262,50 +7820,6 @@
    "link": "https://www.kwara.com.br/bens/evaporadora-nao-inclui-condensadora-1764546231872259385",
    "valor_avaliacao": null,
    "imagem": "https://cdn.kwara.com.br/lot-images/5a50e6d9-22c6-4f62-9a7c-b1003001bf69.thumbnail.jpg",
-   "observacoes": [],
-   "detalhes": {
-    "lances": 5,
-    "vendedor": "Samar Engenharia - Arvóz (Vila Mariana)"
-   },
-   "prioridade": false,
-   "destaque": true,
-   "coletor": "Kwara",
-   "primeiro_visto": "2026-12-02",
-   "historico_precos": [
-    {
-     "data": "2026-12-02",
-     "preco": 100.0
-    },
-    {
-     "data": "2026-12-03",
-     "preco": 140.0
-    },
-    {
-     "data": "2026-12-07",
-     "preco": 160.0
-    }
-   ],
-   "preco_anterior": 140.0,
-   "variacao": 20.0,
-   "variacao_pct": 14.3,
-   "variacao_em": "2026-12-07",
-   "variacao_total_pct": 60.0,
-   "baixou_preco": false,
-   "subiu_preco": true
-  },
-  {
-   "fonte": "Kwara",
-   "id": "kwara-1764546231863870775",
-   "titulo": "Evaporadora (não inclui condensadora)",
-   "categoria": "Eletrônicos e eletrodomésticos",
-   "lance_atual": 180.0,
-   "encerramento": "2026-12-14 16:46",
-   "cidade": "São Paulo",
-   "uf": "SP",
-   "publico": "PF e PJ",
-   "link": "https://www.kwara.com.br/bens/evaporadora-nao-inclui-condensadora-1764546231863870775",
-   "valor_avaliacao": null,
-   "imagem": "https://cdn.kwara.com.br/lot-images/f0d7e801-541a-48ed-b95c-594fe2d1d6b9.thumbnail.jpg",
    "observacoes": [],
    "detalhes": {
     "lances": 6,
@@ -8329,15 +7843,67 @@
      "preco": 160.0
     },
     {
-     "data": "2026-12-11",
+     "data": "2026-12-12",
      "preco": 180.0
     }
    ],
    "preco_anterior": 160.0,
    "variacao": 20.0,
    "variacao_pct": 12.5,
-   "variacao_em": "2026-12-11",
+   "variacao_em": "2026-12-12",
    "variacao_total_pct": 80.0,
+   "baixou_preco": false,
+   "subiu_preco": true
+  },
+  {
+   "fonte": "Kwara",
+   "id": "kwara-1764546231863870775",
+   "titulo": "Evaporadora (não inclui condensadora)",
+   "categoria": "Eletrônicos e eletrodomésticos",
+   "lance_atual": 200.0,
+   "encerramento": "2026-12-14 16:46",
+   "cidade": "São Paulo",
+   "uf": "SP",
+   "publico": "PF e PJ",
+   "link": "https://www.kwara.com.br/bens/evaporadora-nao-inclui-condensadora-1764546231863870775",
+   "valor_avaliacao": null,
+   "imagem": "https://cdn.kwara.com.br/lot-images/f0d7e801-541a-48ed-b95c-594fe2d1d6b9.thumbnail.jpg",
+   "observacoes": [],
+   "detalhes": {
+    "lances": 7,
+    "vendedor": "Samar Engenharia - Arvóz (Vila Mariana)"
+   },
+   "prioridade": false,
+   "destaque": true,
+   "coletor": "Kwara",
+   "primeiro_visto": "2026-12-02",
+   "historico_precos": [
+    {
+     "data": "2026-12-02",
+     "preco": 100.0
+    },
+    {
+     "data": "2026-12-03",
+     "preco": 140.0
+    },
+    {
+     "data": "2026-12-07",
+     "preco": 160.0
+    },
+    {
+     "data": "2026-12-11",
+     "preco": 180.0
+    },
+    {
+     "data": "2026-12-12",
+     "preco": 200.0
+    }
+   ],
+   "preco_anterior": 180.0,
+   "variacao": 20.0,
+   "variacao_pct": 11.1,
+   "variacao_em": "2026-12-12",
+   "variacao_total_pct": 100.0,
    "baixou_preco": false,
    "subiu_preco": true
   },
@@ -9570,7 +9136,7 @@
    "id": "kwara-1770447977052112239",
    "titulo": "2 Fritadeiras air fryer AFON-12L-AB (127V e 220V)",
    "categoria": "Eletrônicos e eletrodomésticos",
-   "lance_atual": 390.0,
+   "lance_atual": 410.0,
    "encerramento": "2026-12-15 10:03",
    "cidade": "Taboão da Serra",
    "uf": "SP",
@@ -9580,7 +9146,7 @@
    "imagem": "https://cdn.kwara.com.br/lot-images/472f8f53-b8c5-49cd-98b6-ecbf7469fe4f.thumbnail.jpg",
    "observacoes": [],
    "detalhes": {
-    "lances": 7,
+    "lances": 8,
     "vendedor": "Shopee"
    },
    "prioridade": false,
@@ -9591,14 +9157,19 @@
     {
      "data": "2026-12-09",
      "preco": 390.0
+    },
+    {
+     "data": "2026-12-12",
+     "preco": 410.0
     }
    ],
-   "preco_anterior": null,
-   "variacao": null,
-   "variacao_pct": null,
-   "variacao_em": null,
+   "preco_anterior": 390.0,
+   "variacao": 20.0,
+   "variacao_pct": 5.1,
+   "variacao_em": "2026-12-12",
+   "variacao_total_pct": 5.1,
    "baixou_preco": false,
-   "subiu_preco": false
+   "subiu_preco": true
   },
   {
    "fonte": "Kwara",
@@ -10018,7 +9589,7 @@
    "id": "kwara-1770447976070644863",
    "titulo": "Frigobar PFG95B 127V",
    "categoria": "Eletrônicos e eletrodomésticos",
-   "lance_atual": 497.0,
+   "lance_atual": 517.0,
    "encerramento": "2026-12-15 10:43",
    "cidade": "Taboão da Serra",
    "uf": "SP",
@@ -10028,7 +9599,7 @@
    "imagem": "https://cdn.kwara.com.br/lot-images/50948c1e-1106-4e85-8678-a346c04583ec.thumbnail.jpg",
    "observacoes": [],
    "detalhes": {
-    "lances": 10,
+    "lances": 11,
     "vendedor": "Shopee"
    },
    "prioridade": false,
@@ -10047,13 +9618,17 @@
     {
      "data": "2026-12-11",
      "preco": 497.0
+    },
+    {
+     "data": "2026-12-12",
+     "preco": 517.0
     }
    ],
-   "preco_anterior": 437.0,
-   "variacao": 60.0,
-   "variacao_pct": 13.7,
-   "variacao_em": "2026-12-11",
-   "variacao_total_pct": 25.2,
+   "preco_anterior": 497.0,
+   "variacao": 20.0,
+   "variacao_pct": 4.0,
+   "variacao_em": "2026-12-12",
+   "variacao_total_pct": 30.2,
    "baixou_preco": false,
    "subiu_preco": true
   },
@@ -10483,7 +10058,7 @@
    "id": "kwara-1770447975525385224",
    "titulo": "Cafeteira expresso automática Dolce Latte CCL-01",
    "categoria": "Eletrônicos e eletrodomésticos",
-   "lance_atual": 385.0,
+   "lance_atual": 405.0,
    "encerramento": "2026-12-15 11:02",
    "cidade": "Taboão da Serra",
    "uf": "SP",
@@ -10493,7 +10068,7 @@
    "imagem": "https://cdn.kwara.com.br/lot-images/a7f4f2b8-fa16-4818-aa06-11abe26c8183.thumbnail.jpg",
    "observacoes": [],
    "detalhes": {
-    "lances": 3,
+    "lances": 4,
     "vendedor": "Shopee"
    },
    "prioridade": false,
@@ -10508,13 +10083,17 @@
     {
      "data": "2026-12-11",
      "preco": 385.0
+    },
+    {
+     "data": "2026-12-12",
+     "preco": 405.0
     }
    ],
-   "preco_anterior": 345.0,
-   "variacao": 40.0,
-   "variacao_pct": 11.6,
-   "variacao_em": "2026-12-11",
-   "variacao_total_pct": 11.6,
+   "preco_anterior": 385.0,
+   "variacao": 20.0,
+   "variacao_pct": 5.2,
+   "variacao_em": "2026-12-12",
+   "variacao_total_pct": 17.4,
    "baixou_preco": false,
    "subiu_preco": true
   },
@@ -10523,7 +10102,7 @@
    "id": "kwara-1770482402909488187",
    "titulo": "3 Fritadeiras air fryer forno AFFD01I-01",
    "categoria": "Eletrônicos e eletrodomésticos",
-   "lance_atual": 204.0,
+   "lance_atual": 244.0,
    "encerramento": "2026-12-15 11:24",
    "cidade": "Taboão da Serra",
    "uf": "SP",
@@ -10533,7 +10112,7 @@
    "imagem": "https://cdn.kwara.com.br/lot-images/efad6ca2-a31e-46ea-b4e9-774c8866582a.thumbnail.jpg",
    "observacoes": [],
    "detalhes": {
-    "lances": 4,
+    "lances": 6,
     "vendedor": "Shopee"
    },
    "prioridade": false,
@@ -10548,13 +10127,17 @@
     {
      "data": "2026-12-10",
      "preco": 204.0
+    },
+    {
+     "data": "2026-12-12",
+     "preco": 244.0
     }
    ],
-   "preco_anterior": 164.0,
+   "preco_anterior": 204.0,
    "variacao": 40.0,
-   "variacao_pct": 24.4,
-   "variacao_em": "2026-12-10",
-   "variacao_total_pct": 24.4,
+   "variacao_pct": 19.6,
+   "variacao_em": "2026-12-12",
+   "variacao_total_pct": 48.8,
    "baixou_preco": false,
    "subiu_preco": true
   },
@@ -10973,7 +10556,7 @@
    "id": "kwara-1770482402682995714",
    "titulo": "Ar-condicionado portátil EOS 10.000 BTU/h",
    "categoria": "Eletrônicos e eletrodomésticos",
-   "lance_atual": 699.0,
+   "lance_atual": 749.0,
    "encerramento": "2026-12-15 11:34",
    "cidade": "Taboão da Serra",
    "uf": "SP",
@@ -10983,7 +10566,7 @@
    "imagem": "https://cdn.kwara.com.br/lot-images/d4f9028c-0719-42e6-864c-dc360ae5734e.thumbnail.jpg",
    "observacoes": [],
    "detalhes": {
-    "lances": 2,
+    "lances": 3,
     "vendedor": "Shopee"
    },
    "prioridade": false,
@@ -10998,13 +10581,17 @@
     {
      "data": "2026-12-11",
      "preco": 699.0
+    },
+    {
+     "data": "2026-12-12",
+     "preco": 749.0
     }
    ],
-   "preco_anterior": 649.0,
+   "preco_anterior": 699.0,
    "variacao": 50.0,
-   "variacao_pct": 7.7,
-   "variacao_em": "2026-12-11",
-   "variacao_total_pct": 7.7,
+   "variacao_pct": 7.2,
+   "variacao_em": "2026-12-12",
+   "variacao_total_pct": 15.4,
    "baixou_preco": false,
    "subiu_preco": true
   },
@@ -11860,7 +11447,7 @@
    "id": "superbid-5125044",
    "titulo": "FOGÕES MARCAS DIVERSAS (APROX. 6 UN) (Ref.: SB0027811)",
    "categoria": "Fornos e Fogões",
-   "lance_atual": 1350,
+   "lance_atual": 1450,
    "encerramento": "2026-12-15 13:05",
    "cidade": "Jundiaí",
    "uf": "SP",
@@ -11872,7 +11459,7 @@
     "Confirme nas condições do leilão se aceita pessoa física"
    ],
    "detalhes": {
-    "lances": 2,
+    "lances": 3,
     "leiloeiro": "SOLD",
     "leilao": "Casas Bahia"
    },
@@ -11888,13 +11475,17 @@
     {
      "data": "2026-12-09",
      "preco": 1350
+    },
+    {
+     "data": "2026-12-12",
+     "preco": 1450
     }
    ],
-   "preco_anterior": 1250,
+   "preco_anterior": 1350,
    "variacao": 100,
-   "variacao_pct": 8.0,
-   "variacao_em": "2026-12-09",
-   "variacao_total_pct": 8.0,
+   "variacao_pct": 7.4,
+   "variacao_em": "2026-12-12",
+   "variacao_total_pct": 16.0,
    "baixou_preco": false,
    "subiu_preco": true
   },
@@ -12055,7 +11646,7 @@
    "id": "superbid-5127022",
    "titulo": "FOGOES PISO ATLAS DIVERSOS (5 UN) (REF.:SB0000097)",
    "categoria": "Fornos e Fogões",
-   "lance_atual": 716,
+   "lance_atual": 816,
    "encerramento": "2026-12-15 13:07",
    "cidade": "Jundiaí",
    "uf": "SP",
@@ -12067,7 +11658,7 @@
     "Confirme nas condições do leilão se aceita pessoa física"
    ],
    "detalhes": {
-    "lances": 5,
+    "lances": 6,
     "leiloeiro": "SOLD",
     "leilao": "Casas Bahia"
    },
@@ -12087,13 +11678,17 @@
     {
      "data": "2026-12-11",
      "preco": 716
+    },
+    {
+     "data": "2026-12-12",
+     "preco": 816
     }
    ],
-   "preco_anterior": 516,
-   "variacao": 200,
-   "variacao_pct": 38.8,
-   "variacao_em": "2026-12-11",
-   "variacao_total_pct": 126.6,
+   "preco_anterior": 716,
+   "variacao": 100,
+   "variacao_pct": 14.0,
+   "variacao_em": "2026-12-12",
+   "variacao_total_pct": 158.2,
    "baixou_preco": false,
    "subiu_preco": true
   },
@@ -12187,7 +11782,7 @@
    "id": "superbid-5130976",
    "titulo": "REF FF 455L CONSUL CRM53MB BRANCA 110V | REF FF 455L CONSUL CRM53MB BRANCA 110V | REF FF 455L CONSUL CRM53MB BRANCA 110V (03 UN) (REF.:SB0000144)",
    "categoria": "Refrigeradores",
-   "lance_atual": 834,
+   "lance_atual": 1034,
    "encerramento": "2026-12-15 13:09",
    "cidade": "Jundiaí",
    "uf": "SP",
@@ -12199,7 +11794,7 @@
     "Confirme nas condições do leilão se aceita pessoa física"
    ],
    "detalhes": {
-    "lances": 2,
+    "lances": 4,
     "leiloeiro": "SOLD",
     "leilao": "Casas Bahia"
    },
@@ -12215,13 +11810,17 @@
     {
      "data": "2026-12-09",
      "preco": 834
+    },
+    {
+     "data": "2026-12-12",
+     "preco": 1034
     }
    ],
-   "preco_anterior": 734,
-   "variacao": 100,
-   "variacao_pct": 13.6,
-   "variacao_em": "2026-12-09",
-   "variacao_total_pct": 13.6,
+   "preco_anterior": 834,
+   "variacao": 200,
+   "variacao_pct": 24.0,
+   "variacao_em": "2026-12-12",
+   "variacao_total_pct": 40.9,
    "baixou_preco": false,
    "subiu_preco": true
   },
@@ -12387,7 +11986,7 @@
    "id": "superbid-5127018",
    "titulo": "REF FF 475L PANASONIC BB64PV BOTTOM BIV ACO | REF FF INVERSE 401L MIDEA MDRB548FGD463 BIV INOX | REF FF DUPLEX 425L MIDEA MD-RT572EVD463 BIV INOX (03 UN )(REF.:SB0000146)",
    "categoria": "Refrigeradores",
-   "lance_atual": 1096,
+   "lance_atual": 1196,
    "encerramento": "2026-12-15 13:10",
    "cidade": "Jundiaí",
    "uf": "SP",
@@ -12399,7 +11998,7 @@
     "Confirme nas condições do leilão se aceita pessoa física"
    ],
    "detalhes": {
-    "lances": 3,
+    "lances": 4,
     "leiloeiro": "SOLD",
     "leilao": "Casas Bahia"
    },
@@ -12419,13 +12018,17 @@
     {
      "data": "2026-12-10",
      "preco": 1096
+    },
+    {
+     "data": "2026-12-12",
+     "preco": 1196
     }
    ],
-   "preco_anterior": 996,
+   "preco_anterior": 1096,
    "variacao": 100,
-   "variacao_pct": 10.0,
-   "variacao_em": "2026-12-10",
-   "variacao_total_pct": 22.3,
+   "variacao_pct": 9.1,
+   "variacao_em": "2026-12-12",
+   "variacao_total_pct": 33.5,
    "baixou_preco": false,
    "subiu_preco": true
   },
@@ -12755,7 +12358,7 @@
    "id": "superbid-5130974",
    "titulo": "REF FF 463L BRASTEMP BRM55FK 110V INOX | REF FF 512L BRASTEMP BRM62AE BLACK INOX BIV(REF.:SB0000147)",
    "categoria": "Refrigeradores",
-   "lance_atual": 942,
+   "lance_atual": 1142,
    "encerramento": "2026-12-15 13:15",
    "cidade": "Jundiaí",
    "uf": "SP",
@@ -12767,7 +12370,7 @@
     "Confirme nas condições do leilão se aceita pessoa física"
    ],
    "detalhes": {
-    "lances": 4,
+    "lances": 6,
     "leiloeiro": "SOLD",
     "leilao": "Casas Bahia"
    },
@@ -12787,13 +12390,17 @@
     {
      "data": "2026-12-10",
      "preco": 942
+    },
+    {
+     "data": "2026-12-12",
+     "preco": 1142
     }
    ],
-   "preco_anterior": 742,
+   "preco_anterior": 942,
    "variacao": 200,
-   "variacao_pct": 27.0,
-   "variacao_em": "2026-12-10",
-   "variacao_total_pct": 46.7,
+   "variacao_pct": 21.2,
+   "variacao_em": "2026-12-12",
+   "variacao_total_pct": 77.9,
    "baixou_preco": false,
    "subiu_preco": true
   },
@@ -12840,7 +12447,7 @@
    "id": "superbid-5127019",
    "titulo": "REF FF 333L CONSUL CRM40MB 110V BCO | REF DUP 332L CONSUL CRD37MB 110V BC | REF DUP 332L CONSUL CRD37MB 110V BC (03 UN) (REF.:SB0000145)",
    "categoria": "Refrigeradores",
-   "lance_atual": 1119,
+   "lance_atual": 1519,
    "encerramento": "2026-12-15 13:15",
    "cidade": "Jundiaí",
    "uf": "SP",
@@ -12852,7 +12459,7 @@
     "Confirme nas condições do leilão se aceita pessoa física"
    ],
    "detalhes": {
-    "lances": 7,
+    "lances": 11,
     "leiloeiro": "SOLD",
     "leilao": "Casas Bahia"
    },
@@ -12868,13 +12475,17 @@
     {
      "data": "2026-12-09",
      "preco": 1119
+    },
+    {
+     "data": "2026-12-12",
+     "preco": 1519
     }
    ],
-   "preco_anterior": 519,
-   "variacao": 600,
-   "variacao_pct": 115.6,
-   "variacao_em": "2026-12-09",
-   "variacao_total_pct": 115.6,
+   "preco_anterior": 1119,
+   "variacao": 400,
+   "variacao_pct": 35.7,
+   "variacao_em": "2026-12-12",
+   "variacao_total_pct": 192.7,
    "baixou_preco": false,
    "subiu_preco": true
   },
@@ -12921,7 +12532,7 @@
    "id": "superbid-5130977",
    "titulo": "REF FF DUPLEX 491L MIDEA MD-RT650EVK013 BC BIV | REF FF DUPLEX 394L MIDEA MD RT533EVD461 127V INOX | REF FF DUPLEX 394L MIDEA MD-RT533EVD012 220V BC (03 UN) (REF.:SB0000143)",
    "categoria": "Refrigeradores",
-   "lance_atual": 1244,
+   "lance_atual": 1344,
    "encerramento": "2026-12-15 13:16",
    "cidade": "Jundiaí",
    "uf": "SP",
@@ -12933,7 +12544,7 @@
     "Confirme nas condições do leilão se aceita pessoa física"
    ],
    "detalhes": {
-    "lances": 8,
+    "lances": 9,
     "leiloeiro": "SOLD",
     "leilao": "Casas Bahia"
    },
@@ -12961,13 +12572,17 @@
     {
      "data": "2026-12-10",
      "preco": 1244
+    },
+    {
+     "data": "2026-12-12",
+     "preco": 1344
     }
    ],
-   "preco_anterior": 1044,
-   "variacao": 200,
-   "variacao_pct": 19.2,
-   "variacao_em": "2026-12-10",
-   "variacao_total_pct": 128.7,
+   "preco_anterior": 1244,
+   "variacao": 100,
+   "variacao_pct": 8.0,
+   "variacao_em": "2026-12-12",
+   "variacao_total_pct": 147.1,
    "baixou_preco": false,
    "subiu_preco": true
   },
@@ -13146,7 +12761,7 @@
    "id": "superbid-5127025",
    "titulo": "LAV 13KG CONSUL CWH13AB 220V BRANCO | LAV 14KG CONSUL CWN14AB 110V BRANCO | LAV 10KG CONSUL CWB10BB 110V BC (03 UN) (REF.:SB0000092)",
    "categoria": "Limpeza",
-   "lance_atual": 1081.28,
+   "lance_atual": 1281.28,
    "encerramento": "2026-12-15 13:17",
    "cidade": "Jundiaí",
    "uf": "SP",
@@ -13158,7 +12773,7 @@
     "Confirme nas condições do leilão se aceita pessoa física"
    ],
    "detalhes": {
-    "lances": 7,
+    "lances": 9,
     "leiloeiro": "SOLD",
     "leilao": "Casas Bahia"
    },
@@ -13186,13 +12801,17 @@
     {
      "data": "2026-12-11",
      "preco": 1081.28
+    },
+    {
+     "data": "2026-12-12",
+     "preco": 1281.28
     }
    ],
-   "preco_anterior": 981.28,
-   "variacao": 100.0,
-   "variacao_pct": 10.2,
-   "variacao_em": "2026-12-11",
-   "variacao_total_pct": 124.7,
+   "preco_anterior": 1081.28,
+   "variacao": 200.0,
+   "variacao_pct": 18.5,
+   "variacao_em": "2026-12-12",
+   "variacao_total_pct": 166.2,
    "baixou_preco": false,
    "subiu_preco": true
   },
@@ -14735,11 +14354,43 @@
    "subiu_preco": false
   },
   {
+   "fonte": "Hisa Leilões",
+   "id": "hisa-65586",
+   "titulo": "PALLET FECHADO - ELETRÔNICOS, ELETROS E DIVERSOS - H101",
+   "categoria": "Eletrônicos e eletrodomésticos",
+   "lance_atual": 4780.0,
+   "encerramento": "2026-12-15 14:00",
+   "cidade": "Atibaia",
+   "uf": "SP",
+   "publico": "PF e PJ",
+   "link": "https://www.hisaleiloes.com.br/lote/65586",
+   "valor_avaliacao": null,
+   "imagem": "https://assets.mercadoleiloar.com.br/70/arquivos/bem_foto/086e51a80dc3497532da341309f3e4d97dd3d9f9c8fcda01ff05454a19adfbef.jpeg",
+   "observacoes": [],
+   "detalhes": {},
+   "prioridade": false,
+   "destaque": true,
+   "coletor": "Bolsa de Leilões / Hisa",
+   "primeiro_visto": "2026-12-12",
+   "historico_precos": [
+    {
+     "data": "2026-12-12",
+     "preco": 4780.0
+    }
+   ],
+   "preco_anterior": null,
+   "variacao": null,
+   "variacao_pct": null,
+   "variacao_em": null,
+   "baixou_preco": false,
+   "subiu_preco": false
+  },
+  {
    "fonte": "Superbid",
    "id": "superbid-5132067",
    "titulo": "NOTEBOOK DELL LATITUDE 5410 - SEM FONTE (05 ) (REF.:SB0000253)",
    "categoria": "Informática",
-   "lance_atual": 1400,
+   "lance_atual": 1500,
    "encerramento": "2026-12-15 14:10",
    "cidade": "Embu das Artes",
    "uf": "SP",
@@ -14751,7 +14402,7 @@
     "Confirme nas condições do leilão se aceita pessoa física"
    ],
    "detalhes": {
-    "lances": 12,
+    "lances": 13,
     "leiloeiro": "SOLD",
     "leilao": "Anbima"
    },
@@ -14775,13 +14426,17 @@
     {
      "data": "2026-12-11",
      "preco": 1400
+    },
+    {
+     "data": "2026-12-12",
+     "preco": 1500
     }
    ],
-   "preco_anterior": 1200,
-   "variacao": 200,
-   "variacao_pct": 16.7,
-   "variacao_em": "2026-12-11",
-   "variacao_total_pct": 600.0,
+   "preco_anterior": 1400,
+   "variacao": 100,
+   "variacao_pct": 7.1,
+   "variacao_em": "2026-12-12",
+   "variacao_total_pct": 650.0,
    "baixou_preco": false,
    "subiu_preco": true
   },
@@ -14790,7 +14445,7 @@
    "id": "superbid-5128246",
    "titulo": "BE6000M CISCO | CISCO NEXUS N9K-93108TC-EX | CISCO NEXUS N9K-93108TC-EX E OUTROS                 (07 UN) (REF.:SB0000251)",
    "categoria": "Informática",
-   "lance_atual": 2600,
+   "lance_atual": 3500,
    "encerramento": "2026-12-15 14:10",
    "cidade": "Embu das Artes",
    "uf": "SP",
@@ -14802,7 +14457,7 @@
     "Confirme nas condições do leilão se aceita pessoa física"
    ],
    "detalhes": {
-    "lances": 15,
+    "lances": 22,
     "leiloeiro": "SOLD",
     "leilao": "Anbima"
    },
@@ -14822,13 +14477,17 @@
     {
      "data": "2026-12-11",
      "preco": 2600
+    },
+    {
+     "data": "2026-12-12",
+     "preco": 3500
     }
    ],
-   "preco_anterior": 1300,
-   "variacao": 1300,
-   "variacao_pct": 100.0,
-   "variacao_em": "2026-12-11",
-   "variacao_total_pct": 116.7,
+   "preco_anterior": 2600,
+   "variacao": 900,
+   "variacao_pct": 34.6,
+   "variacao_em": "2026-12-12",
+   "variacao_total_pct": 191.7,
    "baixou_preco": false,
    "subiu_preco": true
   },
@@ -14837,7 +14496,7 @@
    "id": "superbid-5128247",
    "titulo": "NOTEBOOK DELL LATITUDE 5410 - SEM FONTE (06) (REF.:SB0000249)",
    "categoria": "Informática",
-   "lance_atual": 1040,
+   "lance_atual": 1140,
    "encerramento": "2026-12-15 14:11",
    "cidade": "Embu das Artes",
    "uf": "SP",
@@ -14849,7 +14508,7 @@
     "Confirme nas condições do leilão se aceita pessoa física"
    ],
    "detalhes": {
-    "lances": 6,
+    "lances": 7,
     "leiloeiro": "SOLD",
     "leilao": "Anbima"
    },
@@ -14869,13 +14528,17 @@
     {
      "data": "2026-12-10",
      "preco": 1040
+    },
+    {
+     "data": "2026-12-12",
+     "preco": 1140
     }
    ],
-   "preco_anterior": 440,
-   "variacao": 600,
-   "variacao_pct": 136.4,
-   "variacao_em": "2026-12-10",
-   "variacao_total_pct": 333.3,
+   "preco_anterior": 1040,
+   "variacao": 100,
+   "variacao_pct": 9.6,
+   "variacao_em": "2026-12-12",
+   "variacao_total_pct": 375.0,
    "baixou_preco": false,
    "subiu_preco": true
   },
@@ -14927,7 +14590,7 @@
    "id": "superbid-5132069",
    "titulo": "NOTEBOOK DELL LATITUDE 5410 - SEM FONTE ( 05) (REF.:SB0000247)",
    "categoria": "Informática",
-   "lance_atual": 900,
+   "lance_atual": 1400,
    "encerramento": "2026-12-15 14:12",
    "cidade": "Embu das Artes",
    "uf": "SP",
@@ -14939,7 +14602,7 @@
     "Confirme nas condições do leilão se aceita pessoa física"
    ],
    "detalhes": {
-    "lances": 8,
+    "lances": 13,
     "leiloeiro": "SOLD",
     "leilao": "Anbima"
    },
@@ -14963,13 +14626,17 @@
     {
      "data": "2026-12-11",
      "preco": 900
+    },
+    {
+     "data": "2026-12-12",
+     "preco": 1400
     }
    ],
-   "preco_anterior": 800,
-   "variacao": 100,
-   "variacao_pct": 12.5,
-   "variacao_em": "2026-12-11",
-   "variacao_total_pct": 350.0,
+   "preco_anterior": 900,
+   "variacao": 500,
+   "variacao_pct": 55.6,
+   "variacao_em": "2026-12-12",
+   "variacao_total_pct": 600.0,
    "baixou_preco": false,
    "subiu_preco": true
   },
@@ -15307,7 +14974,7 @@
    "id": "superbid-5132077",
    "titulo": "NOTEBOOK DELL LATITUDE 5410 - SEM FONTE (05 UN) (REF.:SB0000240)",
    "categoria": "Informática",
-   "lance_atual": 700,
+   "lance_atual": 800,
    "encerramento": "2026-12-15 14:16",
    "cidade": "Embu das Artes",
    "uf": "SP",
@@ -15319,7 +14986,7 @@
     "Confirme nas condições do leilão se aceita pessoa física"
    ],
    "detalhes": {
-    "lances": 6,
+    "lances": 7,
     "leiloeiro": "SOLD",
     "leilao": "Anbima"
    },
@@ -15335,13 +15002,17 @@
     {
      "data": "2026-12-10",
      "preco": 700
+    },
+    {
+     "data": "2026-12-12",
+     "preco": 800
     }
    ],
-   "preco_anterior": 200,
-   "variacao": 500,
-   "variacao_pct": 250.0,
-   "variacao_em": "2026-12-10",
-   "variacao_total_pct": 250.0,
+   "preco_anterior": 700,
+   "variacao": 100,
+   "variacao_pct": 14.3,
+   "variacao_em": "2026-12-12",
+   "variacao_total_pct": 300.0,
    "baixou_preco": false,
    "subiu_preco": true
   },
@@ -15393,7 +15064,7 @@
    "id": "superbid-5132079",
    "titulo": "NOTEBOOK DELL LATITUDE 5410 - SEM FONTE (05 UN) (REF.:SB0000238)",
    "categoria": "Informática",
-   "lance_atual": 700,
+   "lance_atual": 800,
    "encerramento": "2026-12-15 14:17",
    "cidade": "Embu das Artes",
    "uf": "SP",
@@ -15405,7 +15076,7 @@
     "Confirme nas condições do leilão se aceita pessoa física"
    ],
    "detalhes": {
-    "lances": 6,
+    "lances": 7,
     "leiloeiro": "SOLD",
     "leilao": "Anbima"
    },
@@ -15421,13 +15092,17 @@
     {
      "data": "2026-12-10",
      "preco": 700
+    },
+    {
+     "data": "2026-12-12",
+     "preco": 800
     }
    ],
-   "preco_anterior": 200,
-   "variacao": 500,
-   "variacao_pct": 250.0,
-   "variacao_em": "2026-12-10",
-   "variacao_total_pct": 250.0,
+   "preco_anterior": 700,
+   "variacao": 100,
+   "variacao_pct": 14.3,
+   "variacao_em": "2026-12-12",
+   "variacao_total_pct": 300.0,
    "baixou_preco": false,
    "subiu_preco": true
   },
@@ -15483,7 +15158,7 @@
    "id": "superbid-5132081",
    "titulo": "NOTEBOOK DELL LATITUDE 5410 - SEM FONTE (05 UN) (REF.:SB0000236)",
    "categoria": "Informática",
-   "lance_atual": 600,
+   "lance_atual": 1300,
    "encerramento": "2026-12-15 14:18",
    "cidade": "Embu das Artes",
    "uf": "SP",
@@ -15495,7 +15170,7 @@
     "Confirme nas condições do leilão se aceita pessoa física"
    ],
    "detalhes": {
-    "lances": 5,
+    "lances": 12,
     "leiloeiro": "SOLD",
     "leilao": "Anbima"
    },
@@ -15515,13 +15190,17 @@
     {
      "data": "2026-12-10",
      "preco": 600
+    },
+    {
+     "data": "2026-12-12",
+     "preco": 1300
     }
    ],
-   "preco_anterior": 300,
-   "variacao": 300,
-   "variacao_pct": 100.0,
-   "variacao_em": "2026-12-10",
-   "variacao_total_pct": 200.0,
+   "preco_anterior": 600,
+   "variacao": 700,
+   "variacao_pct": 116.7,
+   "variacao_em": "2026-12-12",
+   "variacao_total_pct": 550.0,
    "baixou_preco": false,
    "subiu_preco": true
   },
@@ -15577,7 +15256,7 @@
    "id": "superbid-5132083",
    "titulo": "NOTEBOOK DELL LATITUDE 5400 - SEM FONTE (06 UN) (REF.:SB0000233)",
    "categoria": "Informática",
-   "lance_atual": 992,
+   "lance_atual": 1092,
    "encerramento": "2026-12-15 14:19",
    "cidade": "Embu das Artes",
    "uf": "SP",
@@ -15589,7 +15268,7 @@
     "Confirme nas condições do leilão se aceita pessoa física"
    ],
    "detalhes": {
-    "lances": 3,
+    "lances": 4,
     "leiloeiro": "SOLD",
     "leilao": "Anbima"
    },
@@ -15609,13 +15288,17 @@
     {
      "data": "2026-12-10",
      "preco": 992
+    },
+    {
+     "data": "2026-12-12",
+     "preco": 1092
     }
    ],
-   "preco_anterior": 892,
+   "preco_anterior": 992,
    "variacao": 100,
-   "variacao_pct": 11.2,
-   "variacao_em": "2026-12-10",
-   "variacao_total_pct": 416.7,
+   "variacao_pct": 10.1,
+   "variacao_em": "2026-12-12",
+   "variacao_total_pct": 468.8,
    "baixou_preco": false,
    "subiu_preco": true
   },
@@ -15906,7 +15589,7 @@
    "id": "superbid-5132090",
    "titulo": "NOTEBOOK DELL LATITUDE 5400 - SEM FONTE (05 UN)(REF.:SB0000187)",
    "categoria": "Informática",
-   "lance_atual": 960,
+   "lance_atual": 1060,
    "encerramento": "2026-12-15 14:22",
    "cidade": "Embu das Artes",
    "uf": "SP",
@@ -15918,7 +15601,7 @@
     "Confirme nas condições do leilão se aceita pessoa física"
    ],
    "detalhes": {
-    "lances": 6,
+    "lances": 7,
     "leiloeiro": "SOLD",
     "leilao": "Anbima"
    },
@@ -15938,13 +15621,17 @@
     {
      "data": "2026-12-10",
      "preco": 960
+    },
+    {
+     "data": "2026-12-12",
+     "preco": 1060
     }
    ],
-   "preco_anterior": 360,
-   "variacao": 600,
-   "variacao_pct": 166.7,
-   "variacao_em": "2026-12-10",
-   "variacao_total_pct": 500.0,
+   "preco_anterior": 960,
+   "variacao": 100,
+   "variacao_pct": 10.4,
+   "variacao_em": "2026-12-12",
+   "variacao_total_pct": 562.5,
    "baixou_preco": false,
    "subiu_preco": true
   },
@@ -24107,7 +23794,7 @@
    "id": "kwara-1770494304238700004",
    "titulo": "Cafeteira expresso 3 Corações vermelha Lov 127V 20039020",
    "categoria": "Eletrônicos e eletrodomésticos",
-   "lance_atual": 108.0,
+   "lance_atual": 128.0,
    "encerramento": "2026-12-16 16:21",
    "cidade": "Embu das Artes",
    "uf": "SP",
@@ -24117,7 +23804,7 @@
    "imagem": "https://cdn.kwara.com.br/lot-images/ec4a395b-68cf-40e3-93ac-f45e232faac4.thumbnail.jpg",
    "observacoes": [],
    "detalhes": {
-    "lances": 1,
+    "lances": 2,
     "vendedor": "Shopee"
    },
    "prioridade": false,
@@ -24128,14 +23815,19 @@
     {
      "data": "2026-12-09",
      "preco": 108.0
+    },
+    {
+     "data": "2026-12-12",
+     "preco": 128.0
     }
    ],
-   "preco_anterior": null,
-   "variacao": null,
-   "variacao_pct": null,
-   "variacao_em": null,
+   "preco_anterior": 108.0,
+   "variacao": 20.0,
+   "variacao_pct": 18.5,
+   "variacao_em": "2026-12-12",
+   "variacao_total_pct": 18.5,
    "baixou_preco": false,
-   "subiu_preco": false
+   "subiu_preco": true
   },
   {
    "fonte": "Kwara",
@@ -24177,7 +23869,7 @@
    "id": "kwara-1770494305782204368",
    "titulo": "Frigobar 46L porta reversível FGB-01-B50",
    "categoria": "Eletrônicos e eletrodomésticos",
-   "lance_atual": 289.0,
+   "lance_atual": 309.0,
    "encerramento": "2026-12-16 16:34",
    "cidade": "Embu das Artes",
    "uf": "SP",
@@ -24187,7 +23879,7 @@
    "imagem": "https://cdn.kwara.com.br/lot-images/4c27d03d-0d9f-414e-b2b7-78a9720a7f9c.thumbnail.jpg",
    "observacoes": [],
    "detalhes": {
-    "lances": 4,
+    "lances": 5,
     "vendedor": "Shopee"
    },
    "prioridade": false,
@@ -24206,13 +23898,17 @@
     {
      "data": "2026-12-11",
      "preco": 289.0
+    },
+    {
+     "data": "2026-12-12",
+     "preco": 309.0
     }
    ],
-   "preco_anterior": 269.0,
+   "preco_anterior": 289.0,
    "variacao": 20.0,
-   "variacao_pct": 7.4,
-   "variacao_em": "2026-12-11",
-   "variacao_total_pct": 26.2,
+   "variacao_pct": 6.9,
+   "variacao_em": "2026-12-12",
+   "variacao_total_pct": 34.9,
    "baixou_preco": false,
    "subiu_preco": true
   },
@@ -24221,7 +23917,7 @@
    "id": "kwara-1770494305320830784",
    "titulo": "Frigobar 46L porta reversível FGB-01-B50",
    "categoria": "Eletrônicos e eletrodomésticos",
-   "lance_atual": 289.0,
+   "lance_atual": 309.0,
    "encerramento": "2026-12-16 16:34",
    "cidade": "Embu das Artes",
    "uf": "SP",
@@ -24231,7 +23927,7 @@
    "imagem": "https://cdn.kwara.com.br/lot-images/8a853ea7-4f70-4fd4-94fa-6b7263248403.thumbnail.jpg",
    "observacoes": [],
    "detalhes": {
-    "lances": 4,
+    "lances": 5,
     "vendedor": "Shopee"
    },
    "prioridade": false,
@@ -24246,13 +23942,17 @@
     {
      "data": "2026-12-11",
      "preco": 289.0
+    },
+    {
+     "data": "2026-12-12",
+     "preco": 309.0
     }
    ],
-   "preco_anterior": 229.0,
-   "variacao": 60.0,
-   "variacao_pct": 26.2,
-   "variacao_em": "2026-12-11",
-   "variacao_total_pct": 26.2,
+   "preco_anterior": 289.0,
+   "variacao": 20.0,
+   "variacao_pct": 6.9,
+   "variacao_em": "2026-12-12",
+   "variacao_total_pct": 34.9,
    "baixou_preco": false,
    "subiu_preco": true
   },
@@ -24590,7 +24290,7 @@
    "id": "kwara-1770494305773815757",
    "titulo": "Frigobar 46L porta reversível FGB-01-B50",
    "categoria": "Eletrônicos e eletrodomésticos",
-   "lance_atual": 269.0,
+   "lance_atual": 289.0,
    "encerramento": "2026-12-16 17:22",
    "cidade": "Embu das Artes",
    "uf": "SP",
@@ -24600,7 +24300,7 @@
    "imagem": "https://cdn.kwara.com.br/lot-images/cf4c96dc-17dd-47ef-8915-90e327783aac.thumbnail.jpg",
    "observacoes": [],
    "detalhes": {
-    "lances": 3,
+    "lances": 4,
     "vendedor": "Shopee"
    },
    "prioridade": false,
@@ -24615,13 +24315,17 @@
     {
      "data": "2026-12-11",
      "preco": 269.0
+    },
+    {
+     "data": "2026-12-12",
+     "preco": 289.0
     }
    ],
-   "preco_anterior": 229.0,
-   "variacao": 40.0,
-   "variacao_pct": 17.5,
-   "variacao_em": "2026-12-11",
-   "variacao_total_pct": 17.5,
+   "preco_anterior": 269.0,
+   "variacao": 20.0,
+   "variacao_pct": 7.4,
+   "variacao_em": "2026-12-12",
+   "variacao_total_pct": 26.2,
    "baixou_preco": false,
    "subiu_preco": true
   },
@@ -25223,7 +24927,7 @@
    "id": "kwara-1770494304356140549",
    "titulo": "Air fryer AFON-12L-AB 127V/60Hz",
    "categoria": "Eletrônicos e eletrodomésticos",
-   "lance_atual": 139.0,
+   "lance_atual": 159.0,
    "encerramento": "2026-12-16 18:35",
    "cidade": "Embu das Artes",
    "uf": "SP",
@@ -25233,7 +24937,7 @@
    "imagem": "https://cdn.kwara.com.br/lot-images/ffc458eb-94e5-44bd-aae5-a835f7882505.thumbnail.jpg",
    "observacoes": [],
    "detalhes": {
-    "lances": 2,
+    "lances": 3,
     "vendedor": "Shopee"
    },
    "prioridade": false,
@@ -25248,13 +24952,17 @@
     {
      "data": "2026-12-11",
      "preco": 139.0
+    },
+    {
+     "data": "2026-12-12",
+     "preco": 159.0
     }
    ],
-   "preco_anterior": 119.0,
+   "preco_anterior": 139.0,
    "variacao": 20.0,
-   "variacao_pct": 16.8,
-   "variacao_em": "2026-12-11",
-   "variacao_total_pct": 16.8,
+   "variacao_pct": 14.4,
+   "variacao_em": "2026-12-12",
+   "variacao_total_pct": 33.6,
    "baixou_preco": false,
    "subiu_preco": true
   },
@@ -25314,7 +25022,7 @@
     "Confirme nas condições do leilão se aceita pessoa física"
    ],
    "detalhes": {
-    "lances": 0,
+    "lances": 1,
     "leiloeiro": "ECKERT ASSESSORIA",
     "leilao": "MUNICÍPIO DE VARGEM/SC"
    },
@@ -26308,7 +26016,7 @@
    "id": "kwara-1767339100936865746",
    "titulo": "3 Dockstation Lenovo ThinkPad",
    "categoria": "Eletrônicos e eletrodomésticos",
-   "lance_atual": 200.0,
+   "lance_atual": 220.0,
    "encerramento": "2026-12-17 14:02",
    "cidade": "São Paulo",
    "uf": "SP",
@@ -26318,7 +26026,7 @@
    "imagem": "https://cdn.kwara.com.br/lot-images/c6daf85a-251b-4a89-8df1-f8fa2217b4be.thumbnail.jpg",
    "observacoes": [],
    "detalhes": {
-    "lances": 1,
+    "lances": 2,
     "vendedor": "PRATA"
    },
    "prioridade": false,
@@ -26329,14 +26037,19 @@
     {
      "data": "2026-12-04",
      "preco": 200.0
+    },
+    {
+     "data": "2026-12-12",
+     "preco": 220.0
     }
    ],
-   "preco_anterior": null,
-   "variacao": null,
-   "variacao_pct": null,
-   "variacao_em": null,
+   "preco_anterior": 200.0,
+   "variacao": 20.0,
+   "variacao_pct": 10.0,
+   "variacao_em": "2026-12-12",
+   "variacao_total_pct": 10.0,
    "baixou_preco": false,
-   "subiu_preco": false
+   "subiu_preco": true
   },
   {
    "fonte": "Kwara",
@@ -26913,7 +26626,7 @@
    "id": "superbid-5125585",
    "titulo": "MICRO-ONDAS COMERCIAL MENUMASTER - MOD. MCS10TSB - 1500W - 220V - CÓDIGO: 15255 - LOCAL.:",
    "categoria": "Fornos e Fogões",
-   "lance_atual": 980,
+   "lance_atual": 1060,
    "encerramento": "2026-12-17 14:35",
    "cidade": "Itapecerica da Serra",
    "uf": "SP",
@@ -26925,7 +26638,7 @@
     "Confirme nas condições do leilão se aceita pessoa física"
    ],
    "detalhes": {
-    "lances": 1,
+    "lances": 2,
     "leiloeiro": "ECONEXSI",
     "leilao": "Casa dos Chefs - Equip. de Cozinha Industrial"
    },
@@ -26937,14 +26650,19 @@
     {
      "data": "2026-12-03",
      "preco": 980
+    },
+    {
+     "data": "2026-12-12",
+     "preco": 1060
     }
    ],
-   "preco_anterior": null,
-   "variacao": null,
-   "variacao_pct": null,
-   "variacao_em": null,
+   "preco_anterior": 980,
+   "variacao": 80,
+   "variacao_pct": 8.2,
+   "variacao_em": "2026-12-12",
+   "variacao_total_pct": 8.2,
    "baixou_preco": false,
-   "subiu_preco": false
+   "subiu_preco": true
   },
   {
    "fonte": "Superbid",
@@ -27064,92 +26782,6 @@
    ],
    "preco_anterior": 90,
    "variacao": -18,
-   "variacao_pct": -20.0,
-   "variacao_em": "2026-12-11",
-   "variacao_total_pct": -20.0,
-   "baixou_preco": true,
-   "subiu_preco": false
-  },
-  {
-   "fonte": "Superbid",
-   "id": "superbid-5129413",
-   "titulo": "MICRO-ONDAS COMERCIAL MENUMASTER - MOD. MCS10TSB - 1500W - 220V - CÓDIGO: 15256 - LOCAL.:",
-   "categoria": "Fornos e Fogões",
-   "lance_atual": 784,
-   "encerramento": "2026-12-17 14:37",
-   "cidade": "Itapecerica da Serra",
-   "uf": "SP",
-   "publico": "PF e PJ",
-   "link": "https://www.superbid.net/oferta/micro-ondas-comercial-menumaster-mod-mcs10tsb-1500w-220v-codigo-15256-local-5129413",
-   "valor_avaliacao": null,
-   "imagem": "https://ms.sbwebservices.net/photos/06155c6f-c237-4303-a003-93327641d888.jpg",
-   "observacoes": [
-    "Confirme nas condições do leilão se aceita pessoa física"
-   ],
-   "detalhes": {
-    "lances": 0,
-    "leiloeiro": "ECONEXSI",
-    "leilao": "Casa dos Chefs - Equip. de Cozinha Industrial"
-   },
-   "prioridade": false,
-   "destaque": true,
-   "coletor": "Superbid",
-   "primeiro_visto": "2026-12-03",
-   "historico_precos": [
-    {
-     "data": "2026-12-03",
-     "preco": 980
-    },
-    {
-     "data": "2026-12-11",
-     "preco": 784
-    }
-   ],
-   "preco_anterior": 980,
-   "variacao": -196,
-   "variacao_pct": -20.0,
-   "variacao_em": "2026-12-11",
-   "variacao_total_pct": -20.0,
-   "baixou_preco": true,
-   "subiu_preco": false
-  },
-  {
-   "fonte": "Superbid",
-   "id": "superbid-5125584",
-   "titulo": "MICRO-ONDAS COMERCIAL MENUMASTER - MOD. MCS10TSB - 1500W - 220V - CÓDIGO: 15257 - LOCAL.:",
-   "categoria": "Fornos e Fogões",
-   "lance_atual": 784,
-   "encerramento": "2026-12-17 14:39",
-   "cidade": "Itapecerica da Serra",
-   "uf": "SP",
-   "publico": "PF e PJ",
-   "link": "https://www.superbid.net/oferta/micro-ondas-comercial-menumaster-mod-mcs10tsb-1500w-220v-codigo-15257-local-5125584",
-   "valor_avaliacao": null,
-   "imagem": "https://ms.sbwebservices.net/photos/95d3fb68-0965-47af-b41e-04a8401d0b06.jpg",
-   "observacoes": [
-    "Confirme nas condições do leilão se aceita pessoa física"
-   ],
-   "detalhes": {
-    "lances": 0,
-    "leiloeiro": "ECONEXSI",
-    "leilao": "Casa dos Chefs - Equip. de Cozinha Industrial"
-   },
-   "prioridade": false,
-   "destaque": true,
-   "coletor": "Superbid",
-   "primeiro_visto": "2026-12-03",
-   "historico_precos": [
-    {
-     "data": "2026-12-03",
-     "preco": 980
-    },
-    {
-     "data": "2026-12-11",
-     "preco": 784
-    }
-   ],
-   "preco_anterior": 980,
-   "variacao": -196,
    "variacao_pct": -20.0,
    "variacao_em": "2026-12-11",
    "variacao_total_pct": -20.0,
@@ -27603,49 +27235,6 @@
    "variacao_total_pct": 720.0,
    "baixou_preco": false,
    "subiu_preco": true
-  },
-  {
-   "fonte": "Superbid",
-   "id": "superbid-5130454",
-   "titulo": "REFRIGERADOR 1 PORTA FROST FREE - CONSUL FACILITE - CÓDIGO: 15266 - LOCAL.:",
-   "categoria": "Refrigeradores",
-   "lance_atual": 448,
-   "encerramento": "2026-12-17 15:00",
-   "cidade": "Itapecerica da Serra",
-   "uf": "SP",
-   "publico": "PF e PJ",
-   "link": "https://www.superbid.net/oferta/refrigerador-1-porta-frost-free-consul-facilite-codigo-15266-local-5130454",
-   "valor_avaliacao": null,
-   "imagem": "https://ms.sbwebservices.net/photos/a70a2c72-1352-4363-b828-53861b95b2b0.jpg",
-   "observacoes": [
-    "Confirme nas condições do leilão se aceita pessoa física"
-   ],
-   "detalhes": {
-    "lances": 0,
-    "leiloeiro": "ECONEXSI",
-    "leilao": "Casa dos Chefs - Equip. de Cozinha Industrial"
-   },
-   "prioridade": false,
-   "destaque": true,
-   "coletor": "Superbid",
-   "primeiro_visto": "2026-12-04",
-   "historico_precos": [
-    {
-     "data": "2026-12-04",
-     "preco": 560
-    },
-    {
-     "data": "2026-12-11",
-     "preco": 448
-    }
-   ],
-   "preco_anterior": 560,
-   "variacao": -112,
-   "variacao_pct": -20.0,
-   "variacao_em": "2026-12-11",
-   "variacao_total_pct": -20.0,
-   "baixou_preco": true,
-   "subiu_preco": false
   },
   {
    "fonte": "Superbid",
@@ -31003,7 +30592,7 @@
     "Confirme nas condições do leilão se aceita pessoa física"
    ],
    "detalhes": {
-    "lances": 0,
+    "lances": 1,
     "leiloeiro": "ECONEXSI",
     "leilao": "Casa dos Chefs - Equip. de Cozinha Industrial"
    },
@@ -36601,6 +36190,358 @@
    "subiu_preco": true
   },
   {
+   "fonte": "Parque dos Leilões",
+   "id": "parque-85648",
+   "titulo": "01 CELULAR DA MARCA APPLE, MODELO IPHONE 11, NA COR BRANCA. PAT (NO ESTADO).",
+   "categoria": "Informática",
+   "lance_atual": 500.0,
+   "encerramento": "2026-12-18 10:00",
+   "cidade": "Brasília",
+   "uf": "DF",
+   "publico": "PF e PJ",
+   "link": "https://www.parquedosleiloes.com.br/leilao/1531/lote/85648",
+   "valor_avaliacao": null,
+   "imagem": "https://www.parquedosleiloes.com.br/storage/goods/43940/images/thumb-21fa7ceb7b67b396104ece1822676192.webp",
+   "observacoes": [],
+   "detalhes": {},
+   "prioridade": false,
+   "destaque": true,
+   "coletor": "Parque dos Leilões",
+   "primeiro_visto": "2026-12-12",
+   "historico_precos": [
+    {
+     "data": "2026-12-12",
+     "preco": 500.0
+    }
+   ],
+   "preco_anterior": null,
+   "variacao": null,
+   "variacao_pct": null,
+   "variacao_em": null,
+   "baixou_preco": false,
+   "subiu_preco": false
+  },
+  {
+   "fonte": "Parque dos Leilões",
+   "id": "parque-85649",
+   "titulo": "05 IMPRESSORAS, SENDO: 01 DA MARCA RICOH, MODELO SF5210SF; 02 DA MARCA RICOH, MODELO SP5210SP; 01 DA MARCA RICOH, MODELO SP5200S; 01 DA MARCA RICOH, MODELO SP5210S. TAG (S9148600154; S9138800178; S958500057; S9039601121; S9149500179) PAT (NO ESTADO).",
+   "categoria": "Informática",
+   "lance_atual": 300.0,
+   "encerramento": "2026-12-18 10:00",
+   "cidade": "Brasília",
+   "uf": "DF",
+   "publico": "PF e PJ",
+   "link": "https://www.parquedosleiloes.com.br/leilao/1531/lote/85649",
+   "valor_avaliacao": null,
+   "imagem": "https://www.parquedosleiloes.com.br/storage/goods/44225/images/thumb-9a7ab96686e587f4aaf4d6f100b599fc.webp",
+   "observacoes": [],
+   "detalhes": {},
+   "prioridade": false,
+   "destaque": true,
+   "coletor": "Parque dos Leilões",
+   "primeiro_visto": "2026-12-12",
+   "historico_precos": [
+    {
+     "data": "2026-12-12",
+     "preco": 300.0
+    }
+   ],
+   "preco_anterior": null,
+   "variacao": null,
+   "variacao_pct": null,
+   "variacao_em": null,
+   "baixou_preco": false,
+   "subiu_preco": false
+  },
+  {
+   "fonte": "Parque dos Leilões",
+   "id": "parque-85650",
+   "titulo": "01 GELADEIRA DUPLEX MARCA ELECTROLUX. PAT 64391 (NO ESTADO).",
+   "categoria": "Eletrodoméstico",
+   "lance_atual": 260.0,
+   "encerramento": "2026-12-18 10:00",
+   "cidade": "Brasília",
+   "uf": "DF",
+   "publico": "PF e PJ",
+   "link": "https://www.parquedosleiloes.com.br/leilao/1531/lote/85650",
+   "valor_avaliacao": null,
+   "imagem": "https://www.parquedosleiloes.com.br/storage/goods/43941/images/thumb-051a7479dc3043f9fc7c2247e2f8a5b3.webp",
+   "observacoes": [],
+   "detalhes": {},
+   "prioridade": false,
+   "destaque": true,
+   "coletor": "Parque dos Leilões",
+   "primeiro_visto": "2026-12-12",
+   "historico_precos": [
+    {
+     "data": "2026-12-12",
+     "preco": 260.0
+    }
+   ],
+   "preco_anterior": null,
+   "variacao": null,
+   "variacao_pct": null,
+   "variacao_em": null,
+   "baixou_preco": false,
+   "subiu_preco": false
+  },
+  {
+   "fonte": "Parque dos Leilões",
+   "id": "parque-85653",
+   "titulo": "01 CELULAR, MODELO Z FLIP 5. PAT (NO ESTADO).",
+   "categoria": "Eletrônico",
+   "lance_atual": 1600.0,
+   "encerramento": "2026-12-18 10:00",
+   "cidade": "Brasília",
+   "uf": "DF",
+   "publico": "PF e PJ",
+   "link": "https://www.parquedosleiloes.com.br/leilao/1531/lote/85653",
+   "valor_avaliacao": null,
+   "imagem": "https://www.parquedosleiloes.com.br/storage/goods/43942/images/thumb-023b51fc12c16dd81d74f30d25d027bf.webp",
+   "observacoes": [],
+   "detalhes": {},
+   "prioridade": false,
+   "destaque": true,
+   "coletor": "Parque dos Leilões",
+   "primeiro_visto": "2026-12-12",
+   "historico_precos": [
+    {
+     "data": "2026-12-12",
+     "preco": 1600.0
+    }
+   ],
+   "preco_anterior": null,
+   "variacao": null,
+   "variacao_pct": null,
+   "variacao_em": null,
+   "baixou_preco": false,
+   "subiu_preco": false
+  },
+  {
+   "fonte": "Parque dos Leilões",
+   "id": "parque-85654",
+   "titulo": "02 NOTEBOOKS, MARCA HP. PAT (NO ESTADO).",
+   "categoria": "Informática",
+   "lance_atual": 150.0,
+   "encerramento": "2026-12-18 10:00",
+   "cidade": "Brasília",
+   "uf": "DF",
+   "publico": "PF e PJ",
+   "link": "https://www.parquedosleiloes.com.br/leilao/1531/lote/85654",
+   "valor_avaliacao": null,
+   "imagem": "https://www.parquedosleiloes.com.br/storage/goods/43943/images/thumb-0f55fe379379686d54924492455929ce.webp",
+   "observacoes": [],
+   "detalhes": {},
+   "prioridade": false,
+   "destaque": true,
+   "coletor": "Parque dos Leilões",
+   "primeiro_visto": "2026-12-12",
+   "historico_precos": [
+    {
+     "data": "2026-12-12",
+     "preco": 150.0
+    }
+   ],
+   "preco_anterior": null,
+   "variacao": null,
+   "variacao_pct": null,
+   "variacao_em": null,
+   "baixou_preco": false,
+   "subiu_preco": false
+  },
+  {
+   "fonte": "Parque dos Leilões",
+   "id": "parque-85659",
+   "titulo": "01 FOGÃO A GÁS DE 5 BOCAS, MARCA RANGEMASTER, MODELO PROFESSIONAL+, EM INOX. PAT 64392 (NO ESTADO).",
+   "categoria": "Eletrodoméstico",
+   "lance_atual": 2500.0,
+   "encerramento": "2026-12-18 10:00",
+   "cidade": "Brasília",
+   "uf": "DF",
+   "publico": "PF e PJ",
+   "link": "https://www.parquedosleiloes.com.br/leilao/1531/lote/85659",
+   "valor_avaliacao": null,
+   "imagem": "https://www.parquedosleiloes.com.br/storage/goods/43947/images/thumb-382efa8ba771ce531d530407a56ae903.webp",
+   "observacoes": [],
+   "detalhes": {},
+   "prioridade": false,
+   "destaque": true,
+   "coletor": "Parque dos Leilões",
+   "primeiro_visto": "2026-12-12",
+   "historico_precos": [
+    {
+     "data": "2026-12-12",
+     "preco": 2500.0
+    }
+   ],
+   "preco_anterior": null,
+   "variacao": null,
+   "variacao_pct": null,
+   "variacao_em": null,
+   "baixou_preco": false,
+   "subiu_preco": false
+  },
+  {
+   "fonte": "Parque dos Leilões",
+   "id": "parque-85660",
+   "titulo": "01 ASPIRADOR ROBÔ. PAT (NO ESTADO).",
+   "categoria": "Eletrodoméstico",
+   "lance_atual": 450.0,
+   "encerramento": "2026-12-18 10:00",
+   "cidade": "Brasília",
+   "uf": "DF",
+   "publico": "PF e PJ",
+   "link": "https://www.parquedosleiloes.com.br/leilao/1531/lote/85660",
+   "valor_avaliacao": null,
+   "imagem": "https://www.parquedosleiloes.com.br/storage/goods/43948/images/thumb-1d90ddb113c2a706b2785dbcc70879b1.webp",
+   "observacoes": [],
+   "detalhes": {},
+   "prioridade": false,
+   "destaque": true,
+   "coletor": "Parque dos Leilões",
+   "primeiro_visto": "2026-12-12",
+   "historico_precos": [
+    {
+     "data": "2026-12-12",
+     "preco": 450.0
+    }
+   ],
+   "preco_anterior": null,
+   "variacao": null,
+   "variacao_pct": null,
+   "variacao_em": null,
+   "baixou_preco": false,
+   "subiu_preco": false
+  },
+  {
+   "fonte": "Parque dos Leilões",
+   "id": "parque-85664",
+   "titulo": "06 IMPRESSORAS, SENDO: 05 DA MARCA BROTHER, MODELO DCP8157; 01 DA MARCA BROTHER, MODELO HL5452. TAG (7M4N933036; 4K5N315196; 4M4N946994; 4J5N276565; L4N922761; 7L4N861233) PAT (NO ESTADO).",
+   "categoria": "Informática",
+   "lance_atual": 600.0,
+   "encerramento": "2026-12-18 10:00",
+   "cidade": "Brasília",
+   "uf": "DF",
+   "publico": "PF e PJ",
+   "link": "https://www.parquedosleiloes.com.br/leilao/1531/lote/85664",
+   "valor_avaliacao": null,
+   "imagem": "https://www.parquedosleiloes.com.br/storage/goods/44231/images/thumb-8bc16b5b7871c4e3b0ddf1de2cf8178a.webp",
+   "observacoes": [],
+   "detalhes": {},
+   "prioridade": false,
+   "destaque": true,
+   "coletor": "Parque dos Leilões",
+   "primeiro_visto": "2026-12-12",
+   "historico_precos": [
+    {
+     "data": "2026-12-12",
+     "preco": 600.0
+    }
+   ],
+   "preco_anterior": null,
+   "variacao": null,
+   "variacao_pct": null,
+   "variacao_em": null,
+   "baixou_preco": false,
+   "subiu_preco": false
+  },
+  {
+   "fonte": "Parque dos Leilões",
+   "id": "parque-85668",
+   "titulo": "02 IPADS DA MARCA APPLE, COM 32 GB E 16 GB. PAT (NO ESTADO).",
+   "categoria": "Eletrônico",
+   "lance_atual": 150.0,
+   "encerramento": "2026-12-18 10:00",
+   "cidade": "Brasília",
+   "uf": "DF",
+   "publico": "PF e PJ",
+   "link": "https://www.parquedosleiloes.com.br/leilao/1531/lote/85668",
+   "valor_avaliacao": null,
+   "imagem": "https://www.parquedosleiloes.com.br/storage/goods/43952/images/thumb-5f579fde85e2a7038a31083c8edde169.webp",
+   "observacoes": [],
+   "detalhes": {},
+   "prioridade": false,
+   "destaque": true,
+   "coletor": "Parque dos Leilões",
+   "primeiro_visto": "2026-12-12",
+   "historico_precos": [
+    {
+     "data": "2026-12-12",
+     "preco": 150.0
+    }
+   ],
+   "preco_anterior": null,
+   "variacao": null,
+   "variacao_pct": null,
+   "variacao_em": null,
+   "baixou_preco": false,
+   "subiu_preco": false
+  },
+  {
+   "fonte": "Parque dos Leilões",
+   "id": "parque-85670",
+   "titulo": "02 TRIPÉS PARA CÂMERAS DIVERSAS. PAT (NO ESTADO).",
+   "categoria": "Equipamentos",
+   "lance_atual": 70.0,
+   "encerramento": "2026-12-18 10:00",
+   "cidade": "Brasília",
+   "uf": "DF",
+   "publico": "PF e PJ",
+   "link": "https://www.parquedosleiloes.com.br/leilao/1531/lote/85670",
+   "valor_avaliacao": null,
+   "imagem": "https://www.parquedosleiloes.com.br/storage/goods/43954/images/thumb-4bdb5695b1c4059dce102c902a4bf2bf.webp",
+   "observacoes": [],
+   "detalhes": {},
+   "prioridade": false,
+   "destaque": true,
+   "coletor": "Parque dos Leilões",
+   "primeiro_visto": "2026-12-12",
+   "historico_precos": [
+    {
+     "data": "2026-12-12",
+     "preco": 70.0
+    }
+   ],
+   "preco_anterior": null,
+   "variacao": null,
+   "variacao_pct": null,
+   "variacao_em": null,
+   "baixou_preco": false,
+   "subiu_preco": false
+  },
+  {
+   "fonte": "Parque dos Leilões",
+   "id": "parque-85671",
+   "titulo": "27 CANECAS DE CHOPE; 02 CAIXAS PARA CANECAS DE CHOPE, COPOS E TAÇAS, PARA MÁQUINA DE LAVAR LOUÇAS E ARMAZENAGEM; E 04 ORGANIZADORES DE TALHERES PARA MÁQUINA DE LAVAR LOUÇAS PROFISSIONAL. TAG (04) PAT (NO ESTADO).",
+   "categoria": "Louças",
+   "lance_atual": 860.0,
+   "encerramento": "2026-12-18 10:00",
+   "cidade": "Brasília",
+   "uf": "DF",
+   "publico": "PF e PJ",
+   "link": "https://www.parquedosleiloes.com.br/leilao/1531/lote/85671",
+   "valor_avaliacao": null,
+   "imagem": "https://www.parquedosleiloes.com.br/storage/goods/44233/images/thumb-484178ab94938497283eb30c8689305d.webp",
+   "observacoes": [],
+   "detalhes": {},
+   "prioridade": false,
+   "destaque": true,
+   "coletor": "Parque dos Leilões",
+   "primeiro_visto": "2026-12-12",
+   "historico_precos": [
+    {
+     "data": "2026-12-12",
+     "preco": 860.0
+    }
+   ],
+   "preco_anterior": null,
+   "variacao": null,
+   "variacao_pct": null,
+   "variacao_em": null,
+   "baixou_preco": false,
+   "subiu_preco": false
+  },
+  {
    "fonte": "Bolsa de Leilões",
    "id": "bolsa-112640",
    "titulo": "Lavadoras - 2 itens",
@@ -36674,7 +36615,7 @@
    "id": "bolsa-112642",
    "titulo": "Refrigerador - 1 item",
    "categoria": "Eletrônicos e eletrodomésticos",
-   "lance_atual": 2300.0,
+   "lance_atual": 2400.0,
    "encerramento": "2026-12-18 10:00",
    "cidade": "Duque de Caxias",
    "uf": "RJ",
@@ -36700,13 +36641,17 @@
     {
      "data": "2026-12-11",
      "preco": 2300.0
+    },
+    {
+     "data": "2026-12-12",
+     "preco": 2400.0
     }
    ],
-   "preco_anterior": 2000.0,
-   "variacao": 300.0,
-   "variacao_pct": 15.0,
-   "variacao_em": "2026-12-11",
-   "variacao_total_pct": 35.3,
+   "preco_anterior": 2300.0,
+   "variacao": 100.0,
+   "variacao_pct": 4.3,
+   "variacao_em": "2026-12-12",
+   "variacao_total_pct": 41.2,
    "baixou_preco": false,
    "subiu_preco": true
   },
@@ -38041,7 +37986,7 @@
    "id": "bolsa-113015",
    "titulo": "Refrigerador - 1 item",
    "categoria": "Eletrônicos e eletrodomésticos",
-   "lance_atual": 750.0,
+   "lance_atual": 850.0,
    "encerramento": "2026-12-18 11:00",
    "cidade": "Jundiai",
    "uf": "SP",
@@ -38059,21 +38004,26 @@
     {
      "data": "2026-12-11",
      "preco": 750.0
+    },
+    {
+     "data": "2026-12-12",
+     "preco": 850.0
     }
    ],
-   "preco_anterior": null,
-   "variacao": null,
-   "variacao_pct": null,
-   "variacao_em": null,
+   "preco_anterior": 750.0,
+   "variacao": 100.0,
+   "variacao_pct": 13.3,
+   "variacao_em": "2026-12-12",
+   "variacao_total_pct": 13.3,
    "baixou_preco": false,
-   "subiu_preco": false
+   "subiu_preco": true
   },
   {
    "fonte": "Bolsa de Leilões",
    "id": "bolsa-113016",
    "titulo": "Refrigerador - 1 item",
    "categoria": "Eletrônicos e eletrodomésticos",
-   "lance_atual": 770.0,
+   "lance_atual": 870.0,
    "encerramento": "2026-12-18 11:00",
    "cidade": "Jundiai",
    "uf": "SP",
@@ -38091,14 +38041,19 @@
     {
      "data": "2026-12-11",
      "preco": 770.0
+    },
+    {
+     "data": "2026-12-12",
+     "preco": 870.0
     }
    ],
-   "preco_anterior": null,
-   "variacao": null,
-   "variacao_pct": null,
-   "variacao_em": null,
+   "preco_anterior": 770.0,
+   "variacao": 100.0,
+   "variacao_pct": 13.0,
+   "variacao_em": "2026-12-12",
+   "variacao_total_pct": 13.0,
    "baixou_preco": false,
-   "subiu_preco": false
+   "subiu_preco": true
   },
   {
    "fonte": "Bolsa de Leilões",
@@ -41651,7 +41606,7 @@
     "Confirme nas condições do leilão se aceita pessoa física"
    ],
    "detalhes": {
-    "lances": 0,
+    "lances": 1,
     "leiloeiro": "ECONEXSI",
     "leilao": "Itens de Logística Reversa"
    },
@@ -41940,7 +41895,7 @@
     "Confirme nas condições do leilão se aceita pessoa física"
    ],
    "detalhes": {
-    "lances": 0,
+    "lances": 1,
     "leiloeiro": "SOLD",
     "leilao": "Armazém 7"
    },
@@ -42016,7 +41971,7 @@
     "Confirme nas condições do leilão se aceita pessoa física"
    ],
    "detalhes": {
-    "lances": 0,
+    "lances": 1,
     "leiloeiro": "SOLD",
     "leilao": "Armazém 7"
    },
@@ -44747,7 +44702,7 @@
    "id": "superbid-5131868",
    "titulo": "MICROONDAS ELECTROLUX - 23L - CÓDIGO:15210",
    "categoria": "Fornos e Fogões",
-   "lance_atual": 90,
+   "lance_atual": 115,
    "encerramento": "2027-01-07 14:01",
    "cidade": "São Paulo",
    "uf": "SP",
@@ -44759,7 +44714,7 @@
     "Confirme nas condições do leilão se aceita pessoa física"
    ],
    "detalhes": {
-    "lances": 1,
+    "lances": 2,
     "leiloeiro": "ECONEXSI",
     "leilao": "Casa Show - Logística Reversa"
    },
@@ -44771,14 +44726,19 @@
     {
      "data": "2026-12-08",
      "preco": 90
+    },
+    {
+     "data": "2026-12-12",
+     "preco": 115
     }
    ],
-   "preco_anterior": null,
-   "variacao": null,
-   "variacao_pct": null,
-   "variacao_em": null,
+   "preco_anterior": 90,
+   "variacao": 25,
+   "variacao_pct": 27.8,
+   "variacao_em": "2026-12-12",
+   "variacao_total_pct": 27.8,
    "baixou_preco": false,
-   "subiu_preco": false
+   "subiu_preco": true
   },
   {
    "fonte": "Superbid",
@@ -44797,7 +44757,7 @@
     "Confirme nas condições do leilão se aceita pessoa física"
    ],
    "detalhes": {
-    "lances": 0,
+    "lances": 1,
     "leiloeiro": "ECONEXSI",
     "leilao": "Casa Show - Logística Reversa"
    },
@@ -47713,7 +47673,7 @@
    "id": "superbid-5131854",
    "titulo": "EXTRATORA PORTÁTIL WAP - SPOT CLEANER - CÓDIGO:15202",
    "categoria": "Eletroportáteis",
-   "lance_atual": 115,
+   "lance_atual": 165,
    "encerramento": "2027-01-07 14:26",
    "cidade": "São Paulo",
    "uf": "SP",
@@ -47725,7 +47685,7 @@
     "Confirme nas condições do leilão se aceita pessoa física"
    ],
    "detalhes": {
-    "lances": 2,
+    "lances": 4,
     "leiloeiro": "ECONEXSI",
     "leilao": "Casa Show - Logística Reversa"
    },
@@ -47741,13 +47701,17 @@
     {
      "data": "2026-12-09",
      "preco": 115
+    },
+    {
+     "data": "2026-12-12",
+     "preco": 165
     }
    ],
-   "preco_anterior": 90,
-   "variacao": 25,
-   "variacao_pct": 27.8,
-   "variacao_em": "2026-12-09",
-   "variacao_total_pct": 27.8,
+   "preco_anterior": 115,
+   "variacao": 50,
+   "variacao_pct": 43.5,
+   "variacao_em": "2026-12-12",
+   "variacao_total_pct": 83.3,
    "baixou_preco": false,
    "subiu_preco": true
   },
@@ -52775,7 +52739,7 @@
     "Confirme nas condições do leilão se aceita pessoa física"
    ],
    "detalhes": {
-    "lances": 0,
+    "lances": 1,
     "leiloeiro": "NEXT LEILÕES",
     "leilao": "Leilão de Informatica e diversos itens"
    },
@@ -56294,472 +56258,6 @@
    "subiu_preco": false
   },
   {
-   "fonte": "Bolsa de Leilões",
-   "id": "bolsa-111279",
-   "titulo": "Lavadora - 2 itens",
-   "categoria": "Eletrônicos e eletrodomésticos",
-   "lance_atual": 600.0,
-   "encerramento": "2026-12-11 10:00",
-   "cidade": "Cabo de Santo Agostinho",
-   "uf": "PE",
-   "publico": "PF e PJ",
-   "link": "https://www.bolsadeleiloes.com.br/lote/111279",
-   "valor_avaliacao": null,
-   "imagem": "https://assets.mercadoleiloar.com.br/125/arquivos/bem_foto/942628_890_02_12_2026_41.jpg",
-   "observacoes": [],
-   "detalhes": {},
-   "prioridade": false,
-   "destaque": false,
-   "coletor": "Bolsa de Leilões / Hisa",
-   "primeiro_visto": "2026-12-03",
-   "historico_precos": [
-    {
-     "data": "2026-12-03",
-     "preco": 650.0
-    },
-    {
-     "data": "2026-12-09",
-     "preco": 600.0
-    }
-   ],
-   "preco_anterior": 650.0,
-   "variacao": -50.0,
-   "variacao_pct": -7.7,
-   "variacao_em": "2026-12-09",
-   "variacao_total_pct": -7.7,
-   "baixou_preco": true,
-   "subiu_preco": false
-  },
-  {
-   "fonte": "Bolsa de Leilões",
-   "id": "bolsa-111285",
-   "titulo": "Lavadora - 2 itens",
-   "categoria": "Eletrônicos e eletrodomésticos",
-   "lance_atual": 350.0,
-   "encerramento": "2026-12-11 10:00",
-   "cidade": "Cabo de Santo Agostinho",
-   "uf": "PE",
-   "publico": "PF e PJ",
-   "link": "https://www.bolsadeleiloes.com.br/lote/111285",
-   "valor_avaliacao": null,
-   "imagem": "https://assets.mercadoleiloar.com.br/125/arquivos/bem_foto/606358_5992_02_12_2026_47.jpg",
-   "observacoes": [],
-   "detalhes": {},
-   "prioridade": false,
-   "destaque": false,
-   "coletor": "Bolsa de Leilões / Hisa",
-   "primeiro_visto": "2026-12-03",
-   "historico_precos": [
-    {
-     "data": "2026-12-03",
-     "preco": 350.0
-    }
-   ],
-   "preco_anterior": null,
-   "variacao": null,
-   "variacao_pct": null,
-   "variacao_em": null,
-   "baixou_preco": false,
-   "subiu_preco": false
-  },
-  {
-   "fonte": "Bolsa de Leilões",
-   "id": "bolsa-111288",
-   "titulo": "Microondas- 2 itens",
-   "categoria": "Eletrônicos e eletrodomésticos",
-   "lance_atual": 450.0,
-   "encerramento": "2026-12-11 10:00",
-   "cidade": "Cabo de Santo Agostinho",
-   "uf": "PE",
-   "publico": "PF e PJ",
-   "link": "https://www.bolsadeleiloes.com.br/lote/111288",
-   "valor_avaliacao": null,
-   "imagem": "https://assets.mercadoleiloar.com.br/125/arquivos/bem_foto/072897_6072_02_12_2026_50.jpg",
-   "observacoes": [],
-   "detalhes": {},
-   "prioridade": false,
-   "destaque": false,
-   "coletor": "Bolsa de Leilões / Hisa",
-   "primeiro_visto": "2026-12-03",
-   "historico_precos": [
-    {
-     "data": "2026-12-03",
-     "preco": 500.0
-    },
-    {
-     "data": "2026-12-09",
-     "preco": 450.0
-    }
-   ],
-   "preco_anterior": 500.0,
-   "variacao": -50.0,
-   "variacao_pct": -10.0,
-   "variacao_em": "2026-12-09",
-   "variacao_total_pct": -10.0,
-   "baixou_preco": true,
-   "subiu_preco": false
-  },
-  {
-   "fonte": "Hisa Leilões",
-   "id": "hisa-65375",
-   "titulo": "APROXIMADAMENTE 3 SUCATAS DE TV",
-   "categoria": "Eletrônicos e eletrodomésticos",
-   "lance_atual": 258.9,
-   "encerramento": "2026-12-11 14:00",
-   "cidade": "",
-   "uf": "",
-   "publico": "PF e PJ",
-   "link": "https://www.hisaleiloes.com.br/lote/65375",
-   "valor_avaliacao": null,
-   "imagem": "https://assets.mercadoleiloar.com.br/70/arquivos/bem_foto/9782563729323d38c88ae36460bcbfaa6c340ecc96e7c8c5b73e16acb34cce16.jpg",
-   "observacoes": [],
-   "detalhes": {},
-   "prioridade": false,
-   "destaque": false,
-   "coletor": "Bolsa de Leilões / Hisa",
-   "primeiro_visto": "2026-12-04",
-   "historico_precos": [
-    {
-     "data": "2026-12-04",
-     "preco": 369.9
-    },
-    {
-     "data": "2026-12-11",
-     "preco": 258.9
-    }
-   ],
-   "preco_anterior": 369.9,
-   "variacao": -111.0,
-   "variacao_pct": -30.0,
-   "variacao_em": "2026-12-11",
-   "variacao_total_pct": -30.0,
-   "baixou_preco": true,
-   "subiu_preco": false
-  },
-  {
-   "fonte": "Hisa Leilões",
-   "id": "hisa-65378",
-   "titulo": "APROXIMADAMENTE 3 SUCATAS DE TV",
-   "categoria": "Eletrônicos e eletrodomésticos",
-   "lance_atual": 279.9,
-   "encerramento": "2026-12-11 14:00",
-   "cidade": "",
-   "uf": "",
-   "publico": "PF e PJ",
-   "link": "https://www.hisaleiloes.com.br/lote/65378",
-   "valor_avaliacao": null,
-   "imagem": "https://assets.mercadoleiloar.com.br/70/arquivos/bem_foto/23243c7154ac8776f463dc25db525fcbc0d8f4578d71d7ccc690a6a9bf6a4ecd.jpg",
-   "observacoes": [],
-   "detalhes": {},
-   "prioridade": false,
-   "destaque": false,
-   "coletor": "Bolsa de Leilões / Hisa",
-   "primeiro_visto": "2026-12-04",
-   "historico_precos": [
-    {
-     "data": "2026-12-04",
-     "preco": 399.9
-    },
-    {
-     "data": "2026-12-11",
-     "preco": 279.9
-    }
-   ],
-   "preco_anterior": 399.9,
-   "variacao": -120.0,
-   "variacao_pct": -30.0,
-   "variacao_em": "2026-12-11",
-   "variacao_total_pct": -30.0,
-   "baixou_preco": true,
-   "subiu_preco": false
-  },
-  {
-   "fonte": "Hisa Leilões",
-   "id": "hisa-65408",
-   "titulo": "TV SAMSUNG 85\" AVARIADA",
-   "categoria": "Eletrônicos e eletrodomésticos",
-   "lance_atual": 1999.9,
-   "encerramento": "2026-12-11 14:00",
-   "cidade": "",
-   "uf": "",
-   "publico": "PF e PJ",
-   "link": "https://www.hisaleiloes.com.br/lote/65408",
-   "valor_avaliacao": null,
-   "imagem": "https://assets.mercadoleiloar.com.br/70/arquivos/bem_foto/772bea6bdfc64e854a376cc32ae75809975115c917876a1d8da9453a24979fef.jpg",
-   "observacoes": [],
-   "detalhes": {},
-   "prioridade": false,
-   "destaque": false,
-   "coletor": "Bolsa de Leilões / Hisa",
-   "primeiro_visto": "2026-12-04",
-   "historico_precos": [
-    {
-     "data": "2026-12-04",
-     "preco": 3464.9
-    },
-    {
-     "data": "2026-12-11",
-     "preco": 1999.9
-    }
-   ],
-   "preco_anterior": 3464.9,
-   "variacao": -1465.0,
-   "variacao_pct": -42.3,
-   "variacao_em": "2026-12-11",
-   "variacao_total_pct": -42.3,
-   "baixou_preco": true,
-   "subiu_preco": false
-  },
-  {
-   "fonte": "Hisa Leilões",
-   "id": "hisa-65387",
-   "titulo": "IMPRESSORA CANON G4111",
-   "categoria": "Eletrônicos e eletrodomésticos",
-   "lance_atual": 475.9,
-   "encerramento": "2026-12-11 14:00",
-   "cidade": "",
-   "uf": "",
-   "publico": "PF e PJ",
-   "link": "https://www.hisaleiloes.com.br/lote/65387",
-   "valor_avaliacao": null,
-   "imagem": "https://assets.mercadoleiloar.com.br/70/arquivos/bem_foto/9285d542501ace2fc4217485133ec85966acd9060bfa1893a8ae38fbb2fa270c.jpg",
-   "observacoes": [],
-   "detalhes": {},
-   "prioridade": false,
-   "destaque": false,
-   "coletor": "Bolsa de Leilões / Hisa",
-   "primeiro_visto": "2026-12-04",
-   "historico_precos": [
-    {
-     "data": "2026-12-04",
-     "preco": 475.9
-    }
-   ],
-   "preco_anterior": null,
-   "variacao": null,
-   "variacao_pct": null,
-   "variacao_em": null,
-   "baixou_preco": false,
-   "subiu_preco": false
-  },
-  {
-   "fonte": "Hisa Leilões",
-   "id": "hisa-65392",
-   "titulo": "APROXIMADAMENTE 4 ITENS DIVERSOS: FRUTEIRA, ROLO DE CONDUÍTE, LIQUIDIFICADOR ARNO AVA...",
-   "categoria": "Eletrônicos e eletrodomésticos",
-   "lance_atual": 158.9,
-   "encerramento": "2026-12-11 14:00",
-   "cidade": "",
-   "uf": "",
-   "publico": "PF e PJ",
-   "link": "https://www.hisaleiloes.com.br/lote/65392",
-   "valor_avaliacao": null,
-   "imagem": "https://assets.mercadoleiloar.com.br/70/arquivos/bem_foto/23930d0fde9a427e4508f487ea5360b1120b1cc8db781c78b7849625169cb63e.jpg",
-   "observacoes": [],
-   "detalhes": {},
-   "prioridade": false,
-   "destaque": false,
-   "coletor": "Bolsa de Leilões / Hisa",
-   "primeiro_visto": "2026-12-04",
-   "historico_precos": [
-    {
-     "data": "2026-12-04",
-     "preco": 158.9
-    }
-   ],
-   "preco_anterior": null,
-   "variacao": null,
-   "variacao_pct": null,
-   "variacao_em": null,
-   "baixou_preco": false,
-   "subiu_preco": false
-  },
-  {
-   "fonte": "Hisa Leilões",
-   "id": "hisa-65388",
-   "titulo": "APROXIMADAMENTE 4 ITENS DIVERSOS: AR CONDICIONADO E 2 TVS AVARIADAS",
-   "categoria": "Eletrônicos e eletrodomésticos",
-   "lance_atual": 1599.9,
-   "encerramento": "2026-12-11 14:00",
-   "cidade": "",
-   "uf": "",
-   "publico": "PF e PJ",
-   "link": "https://www.hisaleiloes.com.br/lote/65388",
-   "valor_avaliacao": null,
-   "imagem": "https://assets.mercadoleiloar.com.br/70/arquivos/bem_foto/e52bb109af054e85febb05ae1d55457726c2b2621277b2ac7ebaf5d353c6397d.jpg",
-   "observacoes": [],
-   "detalhes": {},
-   "prioridade": false,
-   "destaque": false,
-   "coletor": "Bolsa de Leilões / Hisa",
-   "primeiro_visto": "2026-12-04",
-   "historico_precos": [
-    {
-     "data": "2026-12-04",
-     "preco": 3216.9
-    },
-    {
-     "data": "2026-12-11",
-     "preco": 1599.9
-    }
-   ],
-   "preco_anterior": 3216.9,
-   "variacao": -1617.0,
-   "variacao_pct": -50.3,
-   "variacao_em": "2026-12-11",
-   "variacao_total_pct": -50.3,
-   "baixou_preco": true,
-   "subiu_preco": false
-  },
-  {
-   "fonte": "Hisa Leilões",
-   "id": "hisa-65389",
-   "titulo": "AR CONDICIONADO + TV",
-   "categoria": "Eletrônicos e eletrodomésticos",
-   "lance_atual": 1312.9,
-   "encerramento": "2026-12-11 14:00",
-   "cidade": "",
-   "uf": "",
-   "publico": "PF e PJ",
-   "link": "https://www.hisaleiloes.com.br/lote/65389",
-   "valor_avaliacao": null,
-   "imagem": "https://assets.mercadoleiloar.com.br/70/arquivos/bem_foto/eda44165cdd953f422711b8388042bb42863e53f21b0f442445ec23f51787be4.jpg",
-   "observacoes": [],
-   "detalhes": {},
-   "prioridade": false,
-   "destaque": false,
-   "coletor": "Bolsa de Leilões / Hisa",
-   "primeiro_visto": "2026-12-04",
-   "historico_precos": [
-    {
-     "data": "2026-12-04",
-     "preco": 1875.9
-    },
-    {
-     "data": "2026-12-11",
-     "preco": 1312.9
-    }
-   ],
-   "preco_anterior": 1875.9,
-   "variacao": -563.0,
-   "variacao_pct": -30.0,
-   "variacao_em": "2026-12-11",
-   "variacao_total_pct": -30.0,
-   "baixou_preco": true,
-   "subiu_preco": false
-  },
-  {
-   "fonte": "Hisa Leilões",
-   "id": "hisa-65390",
-   "titulo": "EVAPORADORA, MICRO-ONDAS CONSUL,TV",
-   "categoria": "Eletrônicos e eletrodomésticos",
-   "lance_atual": 1245.9,
-   "encerramento": "2026-12-11 14:00",
-   "cidade": "",
-   "uf": "",
-   "publico": "PF e PJ",
-   "link": "https://www.hisaleiloes.com.br/lote/65390",
-   "valor_avaliacao": null,
-   "imagem": "https://assets.mercadoleiloar.com.br/70/arquivos/bem_foto/940af0a0e60317a22227911c9bea0074d937e65504b2e65dc45c558e58d71bd5.jpg",
-   "observacoes": [],
-   "detalhes": {},
-   "prioridade": false,
-   "destaque": false,
-   "coletor": "Bolsa de Leilões / Hisa",
-   "primeiro_visto": "2026-12-04",
-   "historico_precos": [
-    {
-     "data": "2026-12-04",
-     "preco": 1779.9
-    },
-    {
-     "data": "2026-12-11",
-     "preco": 1245.9
-    }
-   ],
-   "preco_anterior": 1779.9,
-   "variacao": -534.0,
-   "variacao_pct": -30.0,
-   "variacao_em": "2026-12-11",
-   "variacao_total_pct": -30.0,
-   "baixou_preco": true,
-   "subiu_preco": false
-  },
-  {
-   "fonte": "Hisa Leilões",
-   "id": "hisa-65391",
-   "titulo": "2 EVAPORADORAS + TV",
-   "categoria": "Eletrônicos e eletrodomésticos",
-   "lance_atual": 1999.9,
-   "encerramento": "2026-12-11 14:00",
-   "cidade": "",
-   "uf": "",
-   "publico": "PF e PJ",
-   "link": "https://www.hisaleiloes.com.br/lote/65391",
-   "valor_avaliacao": null,
-   "imagem": "https://assets.mercadoleiloar.com.br/70/arquivos/bem_foto/015064f3594fb9d32be67cc4cc7a7feaf3813d184696e829bfd8b6c4d0db3cf9.jpg",
-   "observacoes": [],
-   "detalhes": {},
-   "prioridade": false,
-   "destaque": false,
-   "coletor": "Bolsa de Leilões / Hisa",
-   "primeiro_visto": "2026-12-04",
-   "historico_precos": [
-    {
-     "data": "2026-12-04",
-     "preco": 4006.9
-    },
-    {
-     "data": "2026-12-11",
-     "preco": 1999.9
-    }
-   ],
-   "preco_anterior": 4006.9,
-   "variacao": -2007.0,
-   "variacao_pct": -50.1,
-   "variacao_em": "2026-12-11",
-   "variacao_total_pct": -50.1,
-   "baixou_preco": true,
-   "subiu_preco": false
-  },
-  {
-   "fonte": "Hisa Leilões",
-   "id": "hisa-65393",
-   "titulo": "APROXIMADAMENTE 7 ITENS DIVERSOS: PAINEL DE LED MODULAR AVANT, TV TCL 65\", SMART TV L...",
-   "categoria": "Eletrônicos e eletrodomésticos",
-   "lance_atual": 863.9,
-   "encerramento": "2026-12-11 14:00",
-   "cidade": "",
-   "uf": "",
-   "publico": "PF e PJ",
-   "link": "https://www.hisaleiloes.com.br/lote/65393",
-   "valor_avaliacao": null,
-   "imagem": "https://assets.mercadoleiloar.com.br/70/arquivos/bem_foto/64105ef0073b9631e57f4c9e89471ec415c35e7a531353472d1cfdc0f82cde86.jpg",
-   "observacoes": [],
-   "detalhes": {},
-   "prioridade": false,
-   "destaque": false,
-   "coletor": "Bolsa de Leilões / Hisa",
-   "primeiro_visto": "2026-12-04",
-   "historico_precos": [
-    {
-     "data": "2026-12-04",
-     "preco": 1234.9
-    },
-    {
-     "data": "2026-12-11",
-     "preco": 863.9
-    }
-   ],
-   "preco_anterior": 1234.9,
-   "variacao": -371.0,
-   "variacao_pct": -30.0,
-   "variacao_em": "2026-12-11",
-   "variacao_total_pct": -30.0,
-   "baixou_preco": true,
-   "subiu_preco": false
-  },
-  {
    "fonte": "Palácio dos Leilões",
    "id": "palacio-1609677",
    "titulo": "1 - PURIFICADOR DE AR INTELIGENTE XIAOMI 4 LI...",
@@ -56856,7 +56354,7 @@
    "id": "palacio-1610107",
    "titulo": "LAVADORA DE ALTA PRESSÃO WAP 4100, 220 V, ...",
    "categoria": "Eletrônicos e eletrodomésticos",
-   "lance_atual": 400.0,
+   "lance_atual": 450.0,
    "encerramento": "2026-12-14 10:00",
    "cidade": "Juatuba",
    "uf": "MG",
@@ -56883,13 +56381,17 @@
     {
      "data": "2026-12-11",
      "preco": 400.0
+    },
+    {
+     "data": "2026-12-12",
+     "preco": 450.0
     }
    ],
-   "preco_anterior": 300.0,
-   "variacao": 100.0,
-   "variacao_pct": 33.3,
-   "variacao_em": "2026-12-11",
-   "variacao_total_pct": 33.3,
+   "preco_anterior": 400.0,
+   "variacao": 50.0,
+   "variacao_pct": 12.5,
+   "variacao_em": "2026-12-12",
+   "variacao_total_pct": 50.0,
    "baixou_preco": false,
    "subiu_preco": true
   },
@@ -56898,7 +56400,7 @@
    "id": "palacio-1610069",
    "titulo": "SWITCH ROTEADOR MIKROTIK CLOUD ROUTER SWIT...",
    "categoria": "Eletrônicos e eletrodomésticos",
-   "lance_atual": 300.0,
+   "lance_atual": 400.0,
    "encerramento": "2026-12-14 10:00",
    "cidade": "Juatuba",
    "uf": "MG",
@@ -56921,14 +56423,19 @@
     {
      "data": "2026-12-11",
      "preco": 300.0
+    },
+    {
+     "data": "2026-12-12",
+     "preco": 400.0
     }
    ],
-   "preco_anterior": null,
-   "variacao": null,
-   "variacao_pct": null,
-   "variacao_em": null,
+   "preco_anterior": 300.0,
+   "variacao": 100.0,
+   "variacao_pct": 33.3,
+   "variacao_em": "2026-12-12",
+   "variacao_total_pct": 33.3,
    "baixou_preco": false,
-   "subiu_preco": false
+   "subiu_preco": true
   },
   {
    "fonte": "Palácio dos Leilões",
@@ -57056,7 +56563,7 @@
    "id": "palacio-1610071",
    "titulo": "CAIXA ACÚSTICA PRETA; 1- CAIXA ACÚSTICA CO...",
    "categoria": "Eletrônicos e eletrodomésticos",
-   "lance_atual": 400.0,
+   "lance_atual": 500.0,
    "encerramento": "2026-12-14 10:00",
    "cidade": "Juatuba",
    "uf": "MG",
@@ -57083,13 +56590,17 @@
     {
      "data": "2026-12-11",
      "preco": 400.0
+    },
+    {
+     "data": "2026-12-12",
+     "preco": 500.0
     }
    ],
-   "preco_anterior": 350.0,
-   "variacao": 50.0,
-   "variacao_pct": 14.3,
-   "variacao_em": "2026-12-11",
-   "variacao_total_pct": 14.3,
+   "preco_anterior": 400.0,
+   "variacao": 100.0,
+   "variacao_pct": 25.0,
+   "variacao_em": "2026-12-12",
+   "variacao_total_pct": 42.9,
    "baixou_preco": false,
    "subiu_preco": true
   },
@@ -57098,7 +56609,7 @@
    "id": "palacio-1610081",
    "titulo": "- APROXIMADAMENTE 60 ITENS DE ELETRÔNICOS; - ...",
    "categoria": "Eletrônicos e eletrodomésticos",
-   "lance_atual": 1100.0,
+   "lance_atual": 1350.0,
    "encerramento": "2026-12-14 10:00",
    "cidade": "Juatuba",
    "uf": "MG",
@@ -57125,13 +56636,17 @@
     {
      "data": "2026-12-11",
      "preco": 1100.0
+    },
+    {
+     "data": "2026-12-12",
+     "preco": 1350.0
     }
    ],
-   "preco_anterior": 350.0,
-   "variacao": 750.0,
-   "variacao_pct": 214.3,
-   "variacao_em": "2026-12-11",
-   "variacao_total_pct": 214.3,
+   "preco_anterior": 1100.0,
+   "variacao": 250.0,
+   "variacao_pct": 22.7,
+   "variacao_em": "2026-12-12",
+   "variacao_total_pct": 285.7,
    "baixou_preco": false,
    "subiu_preco": true
   },
@@ -57172,7 +56687,7 @@
    "id": "palacio-1610488",
    "titulo": "FORNO ELÉTRICO ATLAS SUPREME 52 L, 127 V, ...",
    "categoria": "Eletrônicos e eletrodomésticos",
-   "lance_atual": 100.0,
+   "lance_atual": 400.0,
    "encerramento": "2026-12-14 10:00",
    "cidade": "Juatuba",
    "uf": "MG",
@@ -57195,21 +56710,26 @@
     {
      "data": "2026-12-11",
      "preco": 100.0
+    },
+    {
+     "data": "2026-12-12",
+     "preco": 400.0
     }
    ],
-   "preco_anterior": null,
-   "variacao": null,
-   "variacao_pct": null,
-   "variacao_em": null,
+   "preco_anterior": 100.0,
+   "variacao": 300.0,
+   "variacao_pct": 300.0,
+   "variacao_em": "2026-12-12",
+   "variacao_total_pct": 300.0,
    "baixou_preco": false,
-   "subiu_preco": false
+   "subiu_preco": true
   },
   {
    "fonte": "Palácio dos Leilões",
    "id": "palacio-1610910",
    "titulo": "IMPRESSORA LASER MONOCROMÁTICA PANTUM P251...",
    "categoria": "Eletrônicos e eletrodomésticos",
-   "lance_atual": 200.0,
+   "lance_atual": 250.0,
    "encerramento": "2026-12-14 10:00",
    "cidade": "Juatuba",
    "uf": "MG",
@@ -57232,21 +56752,26 @@
     {
      "data": "2026-12-11",
      "preco": 200.0
+    },
+    {
+     "data": "2026-12-12",
+     "preco": 250.0
     }
    ],
-   "preco_anterior": null,
-   "variacao": null,
-   "variacao_pct": null,
-   "variacao_em": null,
+   "preco_anterior": 200.0,
+   "variacao": 50.0,
+   "variacao_pct": 25.0,
+   "variacao_em": "2026-12-12",
+   "variacao_total_pct": 25.0,
    "baixou_preco": false,
-   "subiu_preco": false
+   "subiu_preco": true
   },
   {
    "fonte": "Palácio dos Leilões",
    "id": "palacio-1611340",
    "titulo": "- REFRIGERADOR ELECTROLUX FROST FREE TF70S, 2...",
    "categoria": "Eletrônicos e eletrodomésticos",
-   "lance_atual": 700.0,
+   "lance_atual": 1100.0,
    "encerramento": "2026-12-14 10:00",
    "cidade": "Juatuba",
    "uf": "MG",
@@ -57269,21 +56794,26 @@
     {
      "data": "2026-12-11",
      "preco": 700.0
+    },
+    {
+     "data": "2026-12-12",
+     "preco": 1100.0
     }
    ],
-   "preco_anterior": null,
-   "variacao": null,
-   "variacao_pct": null,
-   "variacao_em": null,
+   "preco_anterior": 700.0,
+   "variacao": 400.0,
+   "variacao_pct": 57.1,
+   "variacao_em": "2026-12-12",
+   "variacao_total_pct": 57.1,
    "baixou_preco": false,
-   "subiu_preco": false
+   "subiu_preco": true
   },
   {
    "fonte": "Palácio dos Leilões",
    "id": "palacio-1611341",
    "titulo": "- FOGÃO A GÁS ELECTROLUX FE5IW, 5 BOCAS, MESA...",
    "categoria": "Eletrônicos e eletrodomésticos",
-   "lance_atual": 400.0,
+   "lance_atual": 500.0,
    "encerramento": "2026-12-14 10:00",
    "cidade": "Juatuba",
    "uf": "MG",
@@ -57306,14 +56836,19 @@
     {
      "data": "2026-12-11",
      "preco": 400.0
+    },
+    {
+     "data": "2026-12-12",
+     "preco": 500.0
     }
    ],
-   "preco_anterior": null,
-   "variacao": null,
-   "variacao_pct": null,
-   "variacao_em": null,
+   "preco_anterior": 400.0,
+   "variacao": 100.0,
+   "variacao_pct": 25.0,
+   "variacao_em": "2026-12-12",
+   "variacao_total_pct": 25.0,
    "baixou_preco": false,
-   "subiu_preco": false
+   "subiu_preco": true
   },
   {
    "fonte": "Palácio dos Leilões",
@@ -57357,7 +56892,7 @@
    "id": "palacio-1611338",
    "titulo": "- LAVADORA DE ROUPAS CONSUL, MODELO CWN14ABAN...",
    "categoria": "Eletrônicos e eletrodomésticos",
-   "lance_atual": 400.0,
+   "lance_atual": 650.0,
    "encerramento": "2026-12-14 10:00",
    "cidade": "Juatuba",
    "uf": "MG",
@@ -57380,21 +56915,26 @@
     {
      "data": "2026-12-11",
      "preco": 400.0
+    },
+    {
+     "data": "2026-12-12",
+     "preco": 650.0
     }
    ],
-   "preco_anterior": null,
-   "variacao": null,
-   "variacao_pct": null,
-   "variacao_em": null,
+   "preco_anterior": 400.0,
+   "variacao": 250.0,
+   "variacao_pct": 62.5,
+   "variacao_em": "2026-12-12",
+   "variacao_total_pct": 62.5,
    "baixou_preco": false,
-   "subiu_preco": false
+   "subiu_preco": true
   },
   {
    "fonte": "Palácio dos Leilões",
    "id": "palacio-1611395",
    "titulo": "1 - SMART TV 50 LED VIZZION LE50UHD20 4K PRTO...",
    "categoria": "Eletrônicos e eletrodomésticos",
-   "lance_atual": 50.0,
+   "lance_atual": 100.0,
    "encerramento": "2026-12-14 10:00",
    "cidade": "Juatuba",
    "uf": "MG",
@@ -57417,21 +56957,26 @@
     {
      "data": "2026-12-11",
      "preco": 50.0
+    },
+    {
+     "data": "2026-12-12",
+     "preco": 100.0
     }
    ],
-   "preco_anterior": null,
-   "variacao": null,
-   "variacao_pct": null,
-   "variacao_em": null,
+   "preco_anterior": 50.0,
+   "variacao": 50.0,
+   "variacao_pct": 100.0,
+   "variacao_em": "2026-12-12",
+   "variacao_total_pct": 100.0,
    "baixou_preco": false,
-   "subiu_preco": false
+   "subiu_preco": true
   },
   {
    "fonte": "Palácio dos Leilões",
    "id": "palacio-1611387",
    "titulo": "- 1 UNIDADE CONDENSADORA DE AR-CONDICIONADO M...",
    "categoria": "Eletrônicos e eletrodomésticos",
-   "lance_atual": null,
+   "lance_atual": 100.0,
    "encerramento": "2026-12-14 10:00",
    "cidade": "Juatuba",
    "uf": "MG",
@@ -57450,7 +56995,12 @@
    "destaque": false,
    "coletor": "Palácio dos Leilões",
    "primeiro_visto": "2026-12-11",
-   "historico_precos": [],
+   "historico_precos": [
+    {
+     "data": "2026-12-12",
+     "preco": 100.0
+    }
+   ],
    "preco_anterior": null,
    "variacao": null,
    "variacao_pct": null,
@@ -57463,7 +57013,7 @@
    "id": "palacio-1611375",
    "titulo": "SMART TV HISENSE 50 POLEGADAS MODELO: 50Q6...",
    "categoria": "Eletrônicos e eletrodomésticos",
-   "lance_atual": null,
+   "lance_atual": 50.0,
    "encerramento": "2026-12-14 10:00",
    "cidade": "Juatuba",
    "uf": "MG",
@@ -57482,7 +57032,12 @@
    "destaque": false,
    "coletor": "Palácio dos Leilões",
    "primeiro_visto": "2026-12-11",
-   "historico_precos": [],
+   "historico_precos": [
+    {
+     "data": "2026-12-12",
+     "preco": 50.0
+    }
+   ],
    "preco_anterior": null,
    "variacao": null,
    "variacao_pct": null,
@@ -57495,7 +57050,7 @@
    "id": "palacio-1611372",
    "titulo": "1 - FRITADEIRA AIR FRYER MONDIAL DIGITAL 12L ...",
    "categoria": "Eletrônicos e eletrodomésticos",
-   "lance_atual": 250.0,
+   "lance_atual": 350.0,
    "encerramento": "2026-12-14 10:00",
    "cidade": "Juatuba",
    "uf": "MG",
@@ -57518,21 +57073,26 @@
     {
      "data": "2026-12-11",
      "preco": 250.0
+    },
+    {
+     "data": "2026-12-12",
+     "preco": 350.0
     }
    ],
-   "preco_anterior": null,
-   "variacao": null,
-   "variacao_pct": null,
-   "variacao_em": null,
+   "preco_anterior": 250.0,
+   "variacao": 100.0,
+   "variacao_pct": 40.0,
+   "variacao_em": "2026-12-12",
+   "variacao_total_pct": 40.0,
    "baixou_preco": false,
-   "subiu_preco": false
+   "subiu_preco": true
   },
   {
    "fonte": "Palácio dos Leilões",
    "id": "palacio-1611370",
    "titulo": "MONITOR GAMER ALIENWARE 25, MODELO AW2525H...",
    "categoria": "Eletrônicos e eletrodomésticos",
-   "lance_atual": 250.0,
+   "lance_atual": 600.0,
    "encerramento": "2026-12-14 10:00",
    "cidade": "Juatuba",
    "uf": "MG",
@@ -57555,21 +57115,26 @@
     {
      "data": "2026-12-11",
      "preco": 250.0
+    },
+    {
+     "data": "2026-12-12",
+     "preco": 600.0
     }
    ],
-   "preco_anterior": null,
-   "variacao": null,
-   "variacao_pct": null,
-   "variacao_em": null,
+   "preco_anterior": 250.0,
+   "variacao": 350.0,
+   "variacao_pct": 140.0,
+   "variacao_em": "2026-12-12",
+   "variacao_total_pct": 140.0,
    "baixou_preco": false,
-   "subiu_preco": false
+   "subiu_preco": true
   },
   {
    "fonte": "Palácio dos Leilões",
    "id": "palacio-1611367",
    "titulo": "KIT DE SISTEMA 4 CÂMERA, 5AK-8HW4-1TB. 1- ...",
    "categoria": "Eletrônicos e eletrodomésticos",
-   "lance_atual": 100.0,
+   "lance_atual": 250.0,
    "encerramento": "2026-12-14 10:00",
    "cidade": "Juatuba",
    "uf": "MG",
@@ -57592,21 +57157,26 @@
     {
      "data": "2026-12-11",
      "preco": 100.0
+    },
+    {
+     "data": "2026-12-12",
+     "preco": 250.0
     }
    ],
-   "preco_anterior": null,
-   "variacao": null,
-   "variacao_pct": null,
-   "variacao_em": null,
+   "preco_anterior": 100.0,
+   "variacao": 150.0,
+   "variacao_pct": 150.0,
+   "variacao_em": "2026-12-12",
+   "variacao_total_pct": 150.0,
    "baixou_preco": false,
-   "subiu_preco": false
+   "subiu_preco": true
   },
   {
    "fonte": "Palácio dos Leilões",
    "id": "palacio-1611363",
    "titulo": "- 01 LAVADORA DE ROUPAS AUTOMÁTICA COLORMAQ L...",
    "categoria": "Eletrônicos e eletrodomésticos",
-   "lance_atual": 250.0,
+   "lance_atual": 350.0,
    "encerramento": "2026-12-14 10:00",
    "cidade": "Juatuba",
    "uf": "MG",
@@ -57629,21 +57199,26 @@
     {
      "data": "2026-12-11",
      "preco": 250.0
+    },
+    {
+     "data": "2026-12-12",
+     "preco": 350.0
     }
    ],
-   "preco_anterior": null,
-   "variacao": null,
-   "variacao_pct": null,
-   "variacao_em": null,
+   "preco_anterior": 250.0,
+   "variacao": 100.0,
+   "variacao_pct": 40.0,
+   "variacao_em": "2026-12-12",
+   "variacao_total_pct": 40.0,
    "baixou_preco": false,
-   "subiu_preco": false
+   "subiu_preco": true
   },
   {
    "fonte": "Palácio dos Leilões",
    "id": "palacio-1608940",
    "titulo": "1 - MAQUINA DE LAVAR CONSUL CWN15AB 15 KG BR ...",
    "categoria": "Eletrônicos e eletrodomésticos",
-   "lance_atual": 150.0,
+   "lance_atual": 250.0,
    "encerramento": "2026-12-14 10:00",
    "cidade": "Juatuba",
    "uf": "MG",
@@ -57670,13 +57245,17 @@
     {
      "data": "2026-12-10",
      "preco": 150.0
+    },
+    {
+     "data": "2026-12-12",
+     "preco": 250.0
     }
    ],
-   "preco_anterior": 50.0,
+   "preco_anterior": 150.0,
    "variacao": 100.0,
-   "variacao_pct": 200.0,
-   "variacao_em": "2026-12-10",
-   "variacao_total_pct": 200.0,
+   "variacao_pct": 66.7,
+   "variacao_em": "2026-12-12",
+   "variacao_total_pct": 400.0,
    "baixou_preco": false,
    "subiu_preco": true
   },
@@ -57685,7 +57264,7 @@
    "id": "palacio-1608941",
    "titulo": "1 - LAVADORA ELECTROLUX LDA13 13KG BR 110V (...",
    "categoria": "Eletrônicos e eletrodomésticos",
-   "lance_atual": 50.0,
+   "lance_atual": 200.0,
    "encerramento": "2026-12-14 10:00",
    "cidade": "Juatuba",
    "uf": "MG",
@@ -57712,13 +57291,17 @@
     {
      "data": "2026-12-10",
      "preco": 50.0
+    },
+    {
+     "data": "2026-12-12",
+     "preco": 200.0
     }
    ],
-   "preco_anterior": 18.0,
-   "variacao": 32.0,
-   "variacao_pct": 177.8,
-   "variacao_em": "2026-12-10",
-   "variacao_total_pct": 177.8,
+   "preco_anterior": 50.0,
+   "variacao": 150.0,
+   "variacao_pct": 300.0,
+   "variacao_em": "2026-12-12",
+   "variacao_total_pct": 1011.1,
    "baixou_preco": false,
    "subiu_preco": true
   },
@@ -57727,7 +57310,7 @@
    "id": "palacio-1608942",
    "titulo": "1 - LAVADORA DE ROUPAS BRASTEMP BWJ14A 14KG B...",
    "categoria": "Eletrônicos e eletrodomésticos",
-   "lance_atual": 20.0,
+   "lance_atual": 150.0,
    "encerramento": "2026-12-14 10:00",
    "cidade": "Juatuba",
    "uf": "MG",
@@ -57740,7 +57323,7 @@
    ],
    "detalhes": {
     "comitente": "Aznatac",
-    "tipo_lance": "lance inicial"
+    "tipo_lance": "último lance"
    },
    "prioridade": false,
    "destaque": false,
@@ -57750,21 +57333,26 @@
     {
      "data": "2026-12-09",
      "preco": 20.0
+    },
+    {
+     "data": "2026-12-12",
+     "preco": 150.0
     }
    ],
-   "preco_anterior": null,
-   "variacao": null,
-   "variacao_pct": null,
-   "variacao_em": null,
+   "preco_anterior": 20.0,
+   "variacao": 130.0,
+   "variacao_pct": 650.0,
+   "variacao_em": "2026-12-12",
+   "variacao_total_pct": 650.0,
    "baixou_preco": false,
-   "subiu_preco": false
+   "subiu_preco": true
   },
   {
    "fonte": "Palácio dos Leilões",
    "id": "palacio-1608943",
    "titulo": "1 - LAVADORA ELECTROLUX LDA13 13KG BR 110V (...",
    "categoria": "Eletrônicos e eletrodomésticos",
-   "lance_atual": 100.0,
+   "lance_atual": 150.0,
    "encerramento": "2026-12-14 10:00",
    "cidade": "Juatuba",
    "uf": "MG",
@@ -57791,13 +57379,17 @@
     {
      "data": "2026-12-10",
      "preco": 100.0
+    },
+    {
+     "data": "2026-12-12",
+     "preco": 150.0
     }
    ],
-   "preco_anterior": 18.0,
-   "variacao": 82.0,
-   "variacao_pct": 455.6,
-   "variacao_em": "2026-12-10",
-   "variacao_total_pct": 455.6,
+   "preco_anterior": 100.0,
+   "variacao": 50.0,
+   "variacao_pct": 50.0,
+   "variacao_em": "2026-12-12",
+   "variacao_total_pct": 733.3,
    "baixou_preco": false,
    "subiu_preco": true
   },
@@ -57806,7 +57398,7 @@
    "id": "palacio-1608944",
    "titulo": "1 - LAVADORA ELECTROLUX LEE15 14,5K BR 110V ...",
    "categoria": "Eletrônicos e eletrodomésticos",
-   "lance_atual": 50.0,
+   "lance_atual": 100.0,
    "encerramento": "2026-12-14 10:00",
    "cidade": "Juatuba",
    "uf": "MG",
@@ -57833,13 +57425,17 @@
     {
      "data": "2026-12-11",
      "preco": 50.0
+    },
+    {
+     "data": "2026-12-12",
+     "preco": 100.0
     }
    ],
-   "preco_anterior": 20.0,
-   "variacao": 30.0,
-   "variacao_pct": 150.0,
-   "variacao_em": "2026-12-11",
-   "variacao_total_pct": 150.0,
+   "preco_anterior": 50.0,
+   "variacao": 50.0,
+   "variacao_pct": 100.0,
+   "variacao_em": "2026-12-12",
+   "variacao_total_pct": 400.0,
    "baixou_preco": false,
    "subiu_preco": true
   },
@@ -58070,7 +57666,7 @@
    "id": "palacio-1608951",
    "titulo": "1 - LAVADORA DE ROUPAS ELECTROLUX LEC15 15KG ...",
    "categoria": "Eletrônicos e eletrodomésticos",
-   "lance_atual": 22.0,
+   "lance_atual": 50.0,
    "encerramento": "2026-12-14 10:00",
    "cidade": "Juatuba",
    "uf": "MG",
@@ -58083,7 +57679,7 @@
    ],
    "detalhes": {
     "comitente": "Aznatac",
-    "tipo_lance": "lance inicial"
+    "tipo_lance": "último lance"
    },
    "prioridade": false,
    "destaque": false,
@@ -58093,21 +57689,26 @@
     {
      "data": "2026-12-09",
      "preco": 22.0
+    },
+    {
+     "data": "2026-12-12",
+     "preco": 50.0
     }
    ],
-   "preco_anterior": null,
-   "variacao": null,
-   "variacao_pct": null,
-   "variacao_em": null,
+   "preco_anterior": 22.0,
+   "variacao": 28.0,
+   "variacao_pct": 127.3,
+   "variacao_em": "2026-12-12",
+   "variacao_total_pct": 127.3,
    "baixou_preco": false,
-   "subiu_preco": false
+   "subiu_preco": true
   },
   {
    "fonte": "Palácio dos Leilões",
    "id": "palacio-1608952",
    "titulo": "1 - LAVADORA DE ROUPAS CWN14AB BR 110V (PODE...",
    "categoria": "Eletrônicos e eletrodomésticos",
-   "lance_atual": 250.0,
+   "lance_atual": 300.0,
    "encerramento": "2026-12-14 10:00",
    "cidade": "Juatuba",
    "uf": "MG",
@@ -58138,13 +57739,17 @@
     {
      "data": "2026-12-11",
      "preco": 250.0
+    },
+    {
+     "data": "2026-12-12",
+     "preco": 300.0
     }
    ],
-   "preco_anterior": 150.0,
-   "variacao": 100.0,
-   "variacao_pct": 66.7,
-   "variacao_em": "2026-12-11",
-   "variacao_total_pct": 1215.8,
+   "preco_anterior": 250.0,
+   "variacao": 50.0,
+   "variacao_pct": 20.0,
+   "variacao_em": "2026-12-12",
+   "variacao_total_pct": 1478.9,
    "baixou_preco": false,
    "subiu_preco": true
   },
@@ -58153,7 +57758,7 @@
    "id": "palacio-1608953",
    "titulo": "1 - LAVADORA ELECTROLUX 14,5KG LEP15 PRTO 110...",
    "categoria": "Eletrônicos e eletrodomésticos",
-   "lance_atual": 100.0,
+   "lance_atual": 200.0,
    "encerramento": "2026-12-14 10:00",
    "cidade": "Juatuba",
    "uf": "MG",
@@ -58180,13 +57785,17 @@
     {
      "data": "2026-12-11",
      "preco": 100.0
+    },
+    {
+     "data": "2026-12-12",
+     "preco": 200.0
     }
    ],
-   "preco_anterior": 20.0,
-   "variacao": 80.0,
-   "variacao_pct": 400.0,
-   "variacao_em": "2026-12-11",
-   "variacao_total_pct": 400.0,
+   "preco_anterior": 100.0,
+   "variacao": 100.0,
+   "variacao_pct": 100.0,
+   "variacao_em": "2026-12-12",
+   "variacao_total_pct": 900.0,
    "baixou_preco": false,
    "subiu_preco": true
   },
@@ -58195,7 +57804,7 @@
    "id": "palacio-1608954",
    "titulo": "1 - LAVADORA DE ROUPAS BRASTEMP BWJ14A 14KG I...",
    "categoria": "Eletrônicos e eletrodomésticos",
-   "lance_atual": 300.0,
+   "lance_atual": 350.0,
    "encerramento": "2026-12-14 10:00",
    "cidade": "Juatuba",
    "uf": "MG",
@@ -58226,13 +57835,17 @@
     {
      "data": "2026-12-11",
      "preco": 300.0
+    },
+    {
+     "data": "2026-12-12",
+     "preco": 350.0
     }
    ],
-   "preco_anterior": 50.0,
-   "variacao": 250.0,
-   "variacao_pct": 500.0,
-   "variacao_em": "2026-12-11",
-   "variacao_total_pct": 1328.6,
+   "preco_anterior": 300.0,
+   "variacao": 50.0,
+   "variacao_pct": 16.7,
+   "variacao_em": "2026-12-12",
+   "variacao_total_pct": 1566.7,
    "baixou_preco": false,
    "subiu_preco": true
   },
@@ -58241,7 +57854,7 @@
    "id": "palacio-1608955",
    "titulo": "1 - LAVADORA DE ROUPAS ELECTROLUX LEC15 15KG ...",
    "categoria": "Eletrônicos e eletrodomésticos",
-   "lance_atual": 22.0,
+   "lance_atual": 50.0,
    "encerramento": "2026-12-14 10:00",
    "cidade": "Juatuba",
    "uf": "MG",
@@ -58254,7 +57867,7 @@
    ],
    "detalhes": {
     "comitente": "Aznatac",
-    "tipo_lance": "lance inicial"
+    "tipo_lance": "último lance"
    },
    "prioridade": false,
    "destaque": false,
@@ -58264,21 +57877,26 @@
     {
      "data": "2026-12-09",
      "preco": 22.0
+    },
+    {
+     "data": "2026-12-12",
+     "preco": 50.0
     }
    ],
-   "preco_anterior": null,
-   "variacao": null,
-   "variacao_pct": null,
-   "variacao_em": null,
+   "preco_anterior": 22.0,
+   "variacao": 28.0,
+   "variacao_pct": 127.3,
+   "variacao_em": "2026-12-12",
+   "variacao_total_pct": 127.3,
    "baixou_preco": false,
-   "subiu_preco": false
+   "subiu_preco": true
   },
   {
    "fonte": "Palácio dos Leilões",
    "id": "palacio-1608956",
    "titulo": "1 - LAVADORA DE ROUPAS CWN14AB BR 110V (PODE...",
    "categoria": "Eletrônicos e eletrodomésticos",
-   "lance_atual": 250.0,
+   "lance_atual": 300.0,
    "encerramento": "2026-12-14 10:00",
    "cidade": "Juatuba",
    "uf": "MG",
@@ -58309,13 +57927,17 @@
     {
      "data": "2026-12-11",
      "preco": 250.0
+    },
+    {
+     "data": "2026-12-12",
+     "preco": 300.0
     }
    ],
-   "preco_anterior": 200.0,
+   "preco_anterior": 250.0,
    "variacao": 50.0,
-   "variacao_pct": 25.0,
-   "variacao_em": "2026-12-11",
-   "variacao_total_pct": 400.0,
+   "variacao_pct": 20.0,
+   "variacao_em": "2026-12-12",
+   "variacao_total_pct": 500.0,
    "baixou_preco": false,
    "subiu_preco": true
   },
@@ -58324,7 +57946,7 @@
    "id": "palacio-1609371",
    "titulo": "MAQUINA DE LAVAR 12KG WAVE IMPELLER BR 11...",
    "categoria": "Eletrônicos e eletrodomésticos",
-   "lance_atual": 15.0,
+   "lance_atual": 100.0,
    "encerramento": "2026-12-14 10:00",
    "cidade": "Juatuba",
    "uf": "MG",
@@ -58337,7 +57959,7 @@
    ],
    "detalhes": {
     "comitente": "Aznatac",
-    "tipo_lance": "lance inicial"
+    "tipo_lance": "último lance"
    },
    "prioridade": false,
    "destaque": false,
@@ -58347,21 +57969,26 @@
     {
      "data": "2026-12-09",
      "preco": 15.0
+    },
+    {
+     "data": "2026-12-12",
+     "preco": 100.0
     }
    ],
-   "preco_anterior": null,
-   "variacao": null,
-   "variacao_pct": null,
-   "variacao_em": null,
+   "preco_anterior": 15.0,
+   "variacao": 85.0,
+   "variacao_pct": 566.7,
+   "variacao_em": "2026-12-12",
+   "variacao_total_pct": 566.7,
    "baixou_preco": false,
-   "subiu_preco": false
+   "subiu_preco": true
   },
   {
    "fonte": "Palácio dos Leilões",
    "id": "palacio-1609372",
    "titulo": "LAVADORA ELECTROLUX LEE15 14,5K BR 110V (...",
    "categoria": "Eletrônicos e eletrodomésticos",
-   "lance_atual": 19.0,
+   "lance_atual": 150.0,
    "encerramento": "2026-12-14 10:00",
    "cidade": "Juatuba",
    "uf": "MG",
@@ -58374,7 +58001,7 @@
    ],
    "detalhes": {
     "comitente": "Aznatac",
-    "tipo_lance": "lance inicial"
+    "tipo_lance": "último lance"
    },
    "prioridade": false,
    "destaque": false,
@@ -58384,21 +58011,26 @@
     {
      "data": "2026-12-09",
      "preco": 19.0
+    },
+    {
+     "data": "2026-12-12",
+     "preco": 150.0
     }
    ],
-   "preco_anterior": null,
-   "variacao": null,
-   "variacao_pct": null,
-   "variacao_em": null,
+   "preco_anterior": 19.0,
+   "variacao": 131.0,
+   "variacao_pct": 689.5,
+   "variacao_em": "2026-12-12",
+   "variacao_total_pct": 689.5,
    "baixou_preco": false,
-   "subiu_preco": false
+   "subiu_preco": true
   },
   {
    "fonte": "Palácio dos Leilões",
    "id": "palacio-1609373",
    "titulo": "LAVADORA DE ROUPAS BWF16AB BR 110V (PODEN...",
    "categoria": "Eletrônicos e eletrodomésticos",
-   "lance_atual": 21.0,
+   "lance_atual": 100.0,
    "encerramento": "2026-12-14 10:00",
    "cidade": "Juatuba",
    "uf": "MG",
@@ -58411,7 +58043,7 @@
    ],
    "detalhes": {
     "comitente": "Aznatac",
-    "tipo_lance": "lance inicial"
+    "tipo_lance": "último lance"
    },
    "prioridade": false,
    "destaque": false,
@@ -58421,21 +58053,26 @@
     {
      "data": "2026-12-09",
      "preco": 21.0
+    },
+    {
+     "data": "2026-12-12",
+     "preco": 100.0
     }
    ],
-   "preco_anterior": null,
-   "variacao": null,
-   "variacao_pct": null,
-   "variacao_em": null,
+   "preco_anterior": 21.0,
+   "variacao": 79.0,
+   "variacao_pct": 376.2,
+   "variacao_em": "2026-12-12",
+   "variacao_total_pct": 376.2,
    "baixou_preco": false,
-   "subiu_preco": false
+   "subiu_preco": true
   },
   {
    "fonte": "Palácio dos Leilões",
    "id": "palacio-1609374",
    "titulo": "LAVADORA DE ROUPAS CWN16AB BR 110V (PODEN...",
    "categoria": "Eletrônicos e eletrodomésticos",
-   "lance_atual": 19.0,
+   "lance_atual": 50.0,
    "encerramento": "2026-12-14 10:00",
    "cidade": "Juatuba",
    "uf": "MG",
@@ -58448,7 +58085,7 @@
    ],
    "detalhes": {
     "comitente": "Aznatac",
-    "tipo_lance": "lance inicial"
+    "tipo_lance": "último lance"
    },
    "prioridade": false,
    "destaque": false,
@@ -58458,21 +58095,26 @@
     {
      "data": "2026-12-09",
      "preco": 19.0
+    },
+    {
+     "data": "2026-12-12",
+     "preco": 50.0
     }
    ],
-   "preco_anterior": null,
-   "variacao": null,
-   "variacao_pct": null,
-   "variacao_em": null,
+   "preco_anterior": 19.0,
+   "variacao": 31.0,
+   "variacao_pct": 163.2,
+   "variacao_em": "2026-12-12",
+   "variacao_total_pct": 163.2,
    "baixou_preco": false,
-   "subiu_preco": false
+   "subiu_preco": true
   },
   {
    "fonte": "Palácio dos Leilões",
    "id": "palacio-1609376",
    "titulo": "LAVADORA ELECTROLUX LED17 17KG (PODENDO E...",
    "categoria": "Eletrônicos e eletrodomésticos",
-   "lance_atual": 50.0,
+   "lance_atual": 100.0,
    "encerramento": "2026-12-14 10:00",
    "cidade": "Juatuba",
    "uf": "MG",
@@ -58499,13 +58141,17 @@
     {
      "data": "2026-12-11",
      "preco": 50.0
+    },
+    {
+     "data": "2026-12-12",
+     "preco": 100.0
     }
    ],
-   "preco_anterior": 21.0,
-   "variacao": 29.0,
-   "variacao_pct": 138.1,
-   "variacao_em": "2026-12-11",
-   "variacao_total_pct": 138.1,
+   "preco_anterior": 50.0,
+   "variacao": 50.0,
+   "variacao_pct": 100.0,
+   "variacao_em": "2026-12-12",
+   "variacao_total_pct": 376.2,
    "baixou_preco": false,
    "subiu_preco": true
   },
@@ -58514,7 +58160,7 @@
    "id": "palacio-1609377",
    "titulo": "LAVADORA ELECTROLUX LEE15 14,5K BR 110V (...",
    "categoria": "Eletrônicos e eletrodomésticos",
-   "lance_atual": 100.0,
+   "lance_atual": 150.0,
    "encerramento": "2026-12-14 10:00",
    "cidade": "Juatuba",
    "uf": "MG",
@@ -58541,13 +58187,17 @@
     {
      "data": "2026-12-11",
      "preco": 100.0
+    },
+    {
+     "data": "2026-12-12",
+     "preco": 150.0
     }
    ],
-   "preco_anterior": 20.0,
-   "variacao": 80.0,
-   "variacao_pct": 400.0,
-   "variacao_em": "2026-12-11",
-   "variacao_total_pct": 400.0,
+   "preco_anterior": 100.0,
+   "variacao": 50.0,
+   "variacao_pct": 50.0,
+   "variacao_em": "2026-12-12",
+   "variacao_total_pct": 650.0,
    "baixou_preco": false,
    "subiu_preco": true
   },
@@ -58556,7 +58206,7 @@
    "id": "palacio-1609378",
    "titulo": "LAVADORA ELECTROLUX LDA13 13KG BR 110V (P...",
    "categoria": "Eletrônicos e eletrodomésticos",
-   "lance_atual": 50.0,
+   "lance_atual": 150.0,
    "encerramento": "2026-12-14 10:00",
    "cidade": "Juatuba",
    "uf": "MG",
@@ -58583,13 +58233,17 @@
     {
      "data": "2026-12-11",
      "preco": 50.0
+    },
+    {
+     "data": "2026-12-12",
+     "preco": 150.0
     }
    ],
-   "preco_anterior": 18.0,
-   "variacao": 32.0,
-   "variacao_pct": 177.8,
-   "variacao_em": "2026-12-11",
-   "variacao_total_pct": 177.8,
+   "preco_anterior": 50.0,
+   "variacao": 100.0,
+   "variacao_pct": 200.0,
+   "variacao_em": "2026-12-12",
+   "variacao_total_pct": 733.3,
    "baixou_preco": false,
    "subiu_preco": true
   },
@@ -58598,7 +58252,7 @@
    "id": "palacio-1609379",
    "titulo": "LAVADORA DE ROUPAS BRASTEMP BWJ14A 14KG BR...",
    "categoria": "Eletrônicos e eletrodomésticos",
-   "lance_atual": 20.0,
+   "lance_atual": 50.0,
    "encerramento": "2026-12-14 10:00",
    "cidade": "Juatuba",
    "uf": "MG",
@@ -58611,7 +58265,7 @@
    ],
    "detalhes": {
     "comitente": "Aznatac",
-    "tipo_lance": "lance inicial"
+    "tipo_lance": "último lance"
    },
    "prioridade": false,
    "destaque": false,
@@ -58621,21 +58275,26 @@
     {
      "data": "2026-12-09",
      "preco": 20.0
+    },
+    {
+     "data": "2026-12-12",
+     "preco": 50.0
     }
    ],
-   "preco_anterior": null,
-   "variacao": null,
-   "variacao_pct": null,
-   "variacao_em": null,
+   "preco_anterior": 20.0,
+   "variacao": 30.0,
+   "variacao_pct": 150.0,
+   "variacao_em": "2026-12-12",
+   "variacao_total_pct": 150.0,
    "baixou_preco": false,
-   "subiu_preco": false
+   "subiu_preco": true
   },
   {
    "fonte": "Palácio dos Leilões",
    "id": "palacio-1609380",
    "titulo": "LAVADORA ELECTROLUX LEE18 18K BR 110V (PO...",
    "categoria": "Eletrônicos e eletrodomésticos",
-   "lance_atual": 23.0,
+   "lance_atual": 50.0,
    "encerramento": "2026-12-14 10:00",
    "cidade": "Juatuba",
    "uf": "MG",
@@ -58648,7 +58307,7 @@
    ],
    "detalhes": {
     "comitente": "Aznatac",
-    "tipo_lance": "lance inicial"
+    "tipo_lance": "último lance"
    },
    "prioridade": false,
    "destaque": false,
@@ -58658,21 +58317,26 @@
     {
      "data": "2026-12-09",
      "preco": 23.0
+    },
+    {
+     "data": "2026-12-12",
+     "preco": 50.0
     }
    ],
-   "preco_anterior": null,
-   "variacao": null,
-   "variacao_pct": null,
-   "variacao_em": null,
+   "preco_anterior": 23.0,
+   "variacao": 27.0,
+   "variacao_pct": 117.4,
+   "variacao_em": "2026-12-12",
+   "variacao_total_pct": 117.4,
    "baixou_preco": false,
-   "subiu_preco": false
+   "subiu_preco": true
   },
   {
    "fonte": "Palácio dos Leilões",
    "id": "palacio-1609381",
    "titulo": "LAVADORA ROUPAS MIDEA MA512W150A 15KG BR 1...",
    "categoria": "Eletrônicos e eletrodomésticos",
-   "lance_atual": 50.0,
+   "lance_atual": 100.0,
    "encerramento": "2026-12-14 10:00",
    "cidade": "Juatuba",
    "uf": "MG",
@@ -58699,13 +58363,17 @@
     {
      "data": "2026-12-10",
      "preco": 50.0
+    },
+    {
+     "data": "2026-12-12",
+     "preco": 100.0
     }
    ],
-   "preco_anterior": 18.0,
-   "variacao": 32.0,
-   "variacao_pct": 177.8,
-   "variacao_em": "2026-12-10",
-   "variacao_total_pct": 177.8,
+   "preco_anterior": 50.0,
+   "variacao": 50.0,
+   "variacao_pct": 100.0,
+   "variacao_em": "2026-12-12",
+   "variacao_total_pct": 455.6,
    "baixou_preco": false,
    "subiu_preco": true
   },
@@ -58714,7 +58382,7 @@
    "id": "palacio-1609382",
    "titulo": "LAVADORA ELECTROLUX LEE15 14,5K BR 110V (...",
    "categoria": "Eletrônicos e eletrodomésticos",
-   "lance_atual": 150.0,
+   "lance_atual": 200.0,
    "encerramento": "2026-12-14 10:00",
    "cidade": "Juatuba",
    "uf": "MG",
@@ -58745,13 +58413,17 @@
     {
      "data": "2026-12-11",
      "preco": 150.0
+    },
+    {
+     "data": "2026-12-12",
+     "preco": 200.0
     }
    ],
-   "preco_anterior": 100.0,
+   "preco_anterior": 150.0,
    "variacao": 50.0,
-   "variacao_pct": 50.0,
-   "variacao_em": "2026-12-11",
-   "variacao_total_pct": 650.0,
+   "variacao_pct": 33.3,
+   "variacao_em": "2026-12-12",
+   "variacao_total_pct": 900.0,
    "baixou_preco": false,
    "subiu_preco": true
   },
@@ -58760,7 +58432,7 @@
    "id": "palacio-1609383",
    "titulo": "LAVADORA DE ROUPAS BRASTEMP BWJ14A 14KG BR...",
    "categoria": "Eletrônicos e eletrodomésticos",
-   "lance_atual": 20.0,
+   "lance_atual": 150.0,
    "encerramento": "2026-12-14 10:00",
    "cidade": "Juatuba",
    "uf": "MG",
@@ -58773,7 +58445,7 @@
    ],
    "detalhes": {
     "comitente": "Aznatac",
-    "tipo_lance": "lance inicial"
+    "tipo_lance": "último lance"
    },
    "prioridade": false,
    "destaque": false,
@@ -58783,21 +58455,26 @@
     {
      "data": "2026-12-09",
      "preco": 20.0
+    },
+    {
+     "data": "2026-12-12",
+     "preco": 150.0
     }
    ],
-   "preco_anterior": null,
-   "variacao": null,
-   "variacao_pct": null,
-   "variacao_em": null,
+   "preco_anterior": 20.0,
+   "variacao": 130.0,
+   "variacao_pct": 650.0,
+   "variacao_em": "2026-12-12",
+   "variacao_total_pct": 650.0,
    "baixou_preco": false,
-   "subiu_preco": false
+   "subiu_preco": true
   },
   {
    "fonte": "Palácio dos Leilões",
    "id": "palacio-1609384",
    "titulo": "LAVADORA ELECTROLUX LEE15 14,5K BR 110V (...",
    "categoria": "Eletrônicos e eletrodomésticos",
-   "lance_atual": 50.0,
+   "lance_atual": 200.0,
    "encerramento": "2026-12-14 10:00",
    "cidade": "Juatuba",
    "uf": "MG",
@@ -58824,13 +58501,17 @@
     {
      "data": "2026-12-10",
      "preco": 50.0
+    },
+    {
+     "data": "2026-12-12",
+     "preco": 200.0
     }
    ],
-   "preco_anterior": 20.0,
-   "variacao": 30.0,
-   "variacao_pct": 150.0,
-   "variacao_em": "2026-12-10",
-   "variacao_total_pct": 150.0,
+   "preco_anterior": 50.0,
+   "variacao": 150.0,
+   "variacao_pct": 300.0,
+   "variacao_em": "2026-12-12",
+   "variacao_total_pct": 900.0,
    "baixou_preco": false,
    "subiu_preco": true
   },
@@ -58839,7 +58520,7 @@
    "id": "palacio-1609385",
    "titulo": "FREEZER HORIZONTAL CHA22FB L BR 110V (PO...",
    "categoria": "Eletrônicos e eletrodomésticos",
-   "lance_atual": 500.0,
+   "lance_atual": 550.0,
    "encerramento": "2026-12-14 10:00",
    "cidade": "Juatuba",
    "uf": "MG",
@@ -58870,13 +58551,17 @@
     {
      "data": "2026-12-11",
      "preco": 500.0
+    },
+    {
+     "data": "2026-12-12",
+     "preco": 550.0
     }
    ],
-   "preco_anterior": 200.0,
-   "variacao": 300.0,
-   "variacao_pct": 150.0,
-   "variacao_em": "2026-12-11",
-   "variacao_total_pct": 2073.9,
+   "preco_anterior": 500.0,
+   "variacao": 50.0,
+   "variacao_pct": 10.0,
+   "variacao_em": "2026-12-12",
+   "variacao_total_pct": 2291.3,
    "baixou_preco": false,
    "subiu_preco": true
   },
@@ -58885,7 +58570,7 @@
    "id": "palacio-1609386",
    "titulo": "LAVA E SECA SAMSUNG 18KG WD6500 BL/I 220V ...",
    "categoria": "Eletrônicos e eletrodomésticos",
-   "lance_atual": 650.0,
+   "lance_atual": 1200.0,
    "encerramento": "2026-12-14 10:00",
    "cidade": "Juatuba",
    "uf": "MG",
@@ -58916,13 +58601,17 @@
     {
      "data": "2026-12-11",
      "preco": 650.0
+    },
+    {
+     "data": "2026-12-12",
+     "preco": 1200.0
     }
    ],
-   "preco_anterior": 200.0,
-   "variacao": 450.0,
-   "variacao_pct": 225.0,
-   "variacao_em": "2026-12-11",
-   "variacao_total_pct": 842.0,
+   "preco_anterior": 650.0,
+   "variacao": 550.0,
+   "variacao_pct": 84.6,
+   "variacao_em": "2026-12-12",
+   "variacao_total_pct": 1639.1,
    "baixou_preco": false,
    "subiu_preco": true
   },
@@ -58931,7 +58620,7 @@
    "id": "palacio-1609387",
    "titulo": "LAVA E SECA 12KG LG SMART VC4 CV5012PC4 IN...",
    "categoria": "Eletrônicos e eletrodomésticos",
-   "lance_atual": 500.0,
+   "lance_atual": 1000.0,
    "encerramento": "2026-12-14 10:00",
    "cidade": "Juatuba",
    "uf": "MG",
@@ -58962,13 +58651,17 @@
     {
      "data": "2026-12-11",
      "preco": 500.0
+    },
+    {
+     "data": "2026-12-12",
+     "preco": 1000.0
     }
    ],
-   "preco_anterior": 300.0,
-   "variacao": 200.0,
-   "variacao_pct": 66.7,
-   "variacao_em": "2026-12-11",
-   "variacao_total_pct": 1150.0,
+   "preco_anterior": 500.0,
+   "variacao": 500.0,
+   "variacao_pct": 100.0,
+   "variacao_em": "2026-12-12",
+   "variacao_total_pct": 2400.0,
    "baixou_preco": false,
    "subiu_preco": true
   },
@@ -59019,7 +58712,7 @@
    "id": "palacio-1609392",
    "titulo": "LAVA E SECA WD13FG6B34BXAZ INOX INOX 220V ...",
    "categoria": "Eletrônicos e eletrodomésticos",
-   "lance_atual": 450.0,
+   "lance_atual": 800.0,
    "encerramento": "2026-12-14 10:00",
    "cidade": "Juatuba",
    "uf": "MG",
@@ -59050,13 +58743,17 @@
     {
      "data": "2026-12-11",
      "preco": 450.0
+    },
+    {
+     "data": "2026-12-12",
+     "preco": 800.0
     }
    ],
-   "preco_anterior": 200.0,
-   "variacao": 250.0,
-   "variacao_pct": 125.0,
-   "variacao_em": "2026-12-11",
-   "variacao_total_pct": 997.6,
+   "preco_anterior": 450.0,
+   "variacao": 350.0,
+   "variacao_pct": 77.8,
+   "variacao_em": "2026-12-12",
+   "variacao_total_pct": 1851.2,
    "baixou_preco": false,
    "subiu_preco": true
   },
@@ -59065,7 +58762,7 @@
    "id": "palacio-1611436",
    "titulo": "TANQUINHO LAVADORA SEMIAUTOMÁTICA MUELLER ...",
    "categoria": "Eletrônicos e eletrodomésticos",
-   "lance_atual": 100.0,
+   "lance_atual": 150.0,
    "encerramento": "2026-12-14 10:00",
    "cidade": "Juatuba",
    "uf": "MG",
@@ -59088,21 +58785,26 @@
     {
      "data": "2026-12-11",
      "preco": 100.0
+    },
+    {
+     "data": "2026-12-12",
+     "preco": 150.0
     }
    ],
-   "preco_anterior": null,
-   "variacao": null,
-   "variacao_pct": null,
-   "variacao_em": null,
+   "preco_anterior": 100.0,
+   "variacao": 50.0,
+   "variacao_pct": 50.0,
+   "variacao_em": "2026-12-12",
+   "variacao_total_pct": 50.0,
    "baixou_preco": false,
-   "subiu_preco": false
+   "subiu_preco": true
   },
   {
    "fonte": "Palácio dos Leilões",
    "id": "palacio-1611441",
    "titulo": "BALCÃO DE COZINHA PARA COOKTOP 4 E 5 BOCAS...",
    "categoria": "Eletrônicos e eletrodomésticos",
-   "lance_atual": 250.0,
+   "lance_atual": 450.0,
    "encerramento": "2026-12-14 10:00",
    "cidade": "Juatuba",
    "uf": "MG",
@@ -59125,21 +58827,26 @@
     {
      "data": "2026-12-11",
      "preco": 250.0
+    },
+    {
+     "data": "2026-12-12",
+     "preco": 450.0
     }
    ],
-   "preco_anterior": null,
-   "variacao": null,
-   "variacao_pct": null,
-   "variacao_em": null,
+   "preco_anterior": 250.0,
+   "variacao": 200.0,
+   "variacao_pct": 80.0,
+   "variacao_em": "2026-12-12",
+   "variacao_total_pct": 80.0,
    "baixou_preco": false,
-   "subiu_preco": false
+   "subiu_preco": true
   },
   {
    "fonte": "Palácio dos Leilões",
    "id": "palacio-1611442",
    "titulo": "BALCÃO DE COZINHA PARA COOKTOP 5 BOCAS TUR...",
    "categoria": "Eletrônicos e eletrodomésticos",
-   "lance_atual": null,
+   "lance_atual": 50.0,
    "encerramento": "2026-12-14 10:00",
    "cidade": "Juatuba",
    "uf": "MG",
@@ -59152,13 +58859,18 @@
    ],
    "detalhes": {
     "comitente": "Mega Atacado",
-    "tipo_lance": "lance inicial"
+    "tipo_lance": "último lance"
    },
    "prioridade": false,
    "destaque": false,
    "coletor": "Palácio dos Leilões",
    "primeiro_visto": "2026-12-11",
-   "historico_precos": [],
+   "historico_precos": [
+    {
+     "data": "2026-12-12",
+     "preco": 50.0
+    }
+   ],
    "preco_anterior": null,
    "variacao": null,
    "variacao_pct": null,
@@ -59171,7 +58883,7 @@
    "id": "palacio-1611449",
    "titulo": "BALCAO PARA COOKTOP VIOLETA 5 BOCAS BRANCO...",
    "categoria": "Eletrônicos e eletrodomésticos",
-   "lance_atual": null,
+   "lance_atual": 200.0,
    "encerramento": "2026-12-14 10:00",
    "cidade": "Juatuba",
    "uf": "MG",
@@ -59184,13 +58896,18 @@
    ],
    "detalhes": {
     "comitente": "Mega Atacado",
-    "tipo_lance": "lance inicial"
+    "tipo_lance": "último lance"
    },
    "prioridade": false,
    "destaque": false,
    "coletor": "Palácio dos Leilões",
    "primeiro_visto": "2026-12-11",
-   "historico_precos": [],
+   "historico_precos": [
+    {
+     "data": "2026-12-12",
+     "preco": 200.0
+    }
+   ],
    "preco_anterior": null,
    "variacao": null,
    "variacao_pct": null,
@@ -59203,7 +58920,7 @@
    "id": "palacio-1611452",
    "titulo": "FORNO ELÉTRICO 66 LITROS PRETO BRANCO 127V...",
    "categoria": "Eletrônicos e eletrodomésticos",
-   "lance_atual": 100.0,
+   "lance_atual": 200.0,
    "encerramento": "2026-12-14 10:00",
    "cidade": "Juatuba",
    "uf": "MG",
@@ -59226,21 +58943,26 @@
     {
      "data": "2026-12-11",
      "preco": 100.0
+    },
+    {
+     "data": "2026-12-12",
+     "preco": 200.0
     }
    ],
-   "preco_anterior": null,
-   "variacao": null,
-   "variacao_pct": null,
-   "variacao_em": null,
+   "preco_anterior": 100.0,
+   "variacao": 100.0,
+   "variacao_pct": 100.0,
+   "variacao_em": "2026-12-12",
+   "variacao_total_pct": 100.0,
    "baixou_preco": false,
-   "subiu_preco": false
+   "subiu_preco": true
   },
   {
    "fonte": "Palácio dos Leilões",
    "id": "palacio-1611466",
    "titulo": "BALCÃO DE COZINHA PARA COOKTOP 4 BOCAS TUR...",
    "categoria": "Eletrônicos e eletrodomésticos",
-   "lance_atual": 200.0,
+   "lance_atual": 250.0,
    "encerramento": "2026-12-14 10:00",
    "cidade": "Juatuba",
    "uf": "MG",
@@ -59263,21 +58985,26 @@
     {
      "data": "2026-12-11",
      "preco": 200.0
+    },
+    {
+     "data": "2026-12-12",
+     "preco": 250.0
     }
    ],
-   "preco_anterior": null,
-   "variacao": null,
-   "variacao_pct": null,
-   "variacao_em": null,
+   "preco_anterior": 200.0,
+   "variacao": 50.0,
+   "variacao_pct": 25.0,
+   "variacao_em": "2026-12-12",
+   "variacao_total_pct": 25.0,
    "baixou_preco": false,
-   "subiu_preco": false
+   "subiu_preco": true
   },
   {
    "fonte": "Palácio dos Leilões",
    "id": "palacio-1611349",
    "titulo": "SMART TV TCL QLED 4K DE 65 POLEGADAS COM ...",
    "categoria": "Eletrônicos e eletrodomésticos",
-   "lance_atual": 1200.0,
+   "lance_atual": 1550.0,
    "encerramento": "2026-12-14 10:00",
    "cidade": "Juatuba",
    "uf": "MG",
@@ -59300,21 +59027,26 @@
     {
      "data": "2026-12-11",
      "preco": 1200.0
+    },
+    {
+     "data": "2026-12-12",
+     "preco": 1550.0
     }
    ],
-   "preco_anterior": null,
-   "variacao": null,
-   "variacao_pct": null,
-   "variacao_em": null,
+   "preco_anterior": 1200.0,
+   "variacao": 350.0,
+   "variacao_pct": 29.2,
+   "variacao_em": "2026-12-12",
+   "variacao_total_pct": 29.2,
    "baixou_preco": false,
-   "subiu_preco": false
+   "subiu_preco": true
   },
   {
    "fonte": "Palácio dos Leilões",
    "id": "palacio-1611460",
    "titulo": "- 1 SMART TV TCL 43 POLEGADAS FHD SMART TV; -...",
    "categoria": "Eletrônicos e eletrodomésticos",
-   "lance_atual": null,
+   "lance_atual": 100.0,
    "encerramento": "2026-12-14 10:00",
    "cidade": "Juatuba",
    "uf": "MG",
@@ -59333,7 +59065,12 @@
    "destaque": false,
    "coletor": "Palácio dos Leilões",
    "primeiro_visto": "2026-12-11",
-   "historico_precos": [],
+   "historico_precos": [
+    {
+     "data": "2026-12-12",
+     "preco": 100.0
+    }
+   ],
    "preco_anterior": null,
    "variacao": null,
    "variacao_pct": null,
@@ -59346,7 +59083,7 @@
    "id": "bolsa-112562",
    "titulo": "01 Lavadora de alta vazão",
    "categoria": "Eletrônicos e eletrodomésticos",
-   "lance_atual": 900.0,
+   "lance_atual": 1000.0,
    "encerramento": "2026-12-14 10:00",
    "cidade": "Betim",
    "uf": "MG",
@@ -59368,15 +59105,19 @@
     {
      "data": "2026-12-11",
      "preco": 900.0
+    },
+    {
+     "data": "2026-12-12",
+     "preco": 1000.0
     }
    ],
-   "preco_anterior": 1270.0,
-   "variacao": -370.0,
-   "variacao_pct": -29.1,
-   "variacao_em": "2026-12-11",
-   "variacao_total_pct": -29.1,
-   "baixou_preco": true,
-   "subiu_preco": false
+   "preco_anterior": 900.0,
+   "variacao": 100.0,
+   "variacao_pct": 11.1,
+   "variacao_em": "2026-12-12",
+   "variacao_total_pct": -21.3,
+   "baixou_preco": false,
+   "subiu_preco": true
   },
   {
    "fonte": "Bolsa de Leilões",
@@ -59799,7 +59540,7 @@
    "id": "bolsa-111750",
    "titulo": "Fogões e Lavadora - 2 itens",
    "categoria": "Eletrônicos e eletrodomésticos",
-   "lance_atual": 400.0,
+   "lance_atual": 500.0,
    "encerramento": "2026-12-14 11:00",
    "cidade": "Maracanau",
    "uf": "CE",
@@ -59817,14 +59558,19 @@
     {
      "data": "2026-12-03",
      "preco": 400.0
+    },
+    {
+     "data": "2026-12-12",
+     "preco": 500.0
     }
    ],
-   "preco_anterior": null,
-   "variacao": null,
-   "variacao_pct": null,
-   "variacao_em": null,
+   "preco_anterior": 400.0,
+   "variacao": 100.0,
+   "variacao_pct": 25.0,
+   "variacao_em": "2026-12-12",
+   "variacao_total_pct": 25.0,
    "baixou_preco": false,
-   "subiu_preco": false
+   "subiu_preco": true
   },
   {
    "fonte": "Bolsa de Leilões",
@@ -60973,7 +60719,7 @@
    "id": "bolsa-111787",
    "titulo": "Lava e Seca - 1 item",
    "categoria": "Eletrônicos e eletrodomésticos",
-   "lance_atual": 1250.0,
+   "lance_atual": 1350.0,
    "encerramento": "2026-12-14 11:00",
    "cidade": "Maracanau",
    "uf": "CE",
@@ -60999,13 +60745,17 @@
     {
      "data": "2026-12-11",
      "preco": 1250.0
+    },
+    {
+     "data": "2026-12-12",
+     "preco": 1350.0
     }
    ],
-   "preco_anterior": 1150.0,
+   "preco_anterior": 1250.0,
    "variacao": 100.0,
-   "variacao_pct": 8.7,
-   "variacao_em": "2026-12-11",
-   "variacao_total_pct": 31.6,
+   "variacao_pct": 8.0,
+   "variacao_em": "2026-12-12",
+   "variacao_total_pct": 42.1,
    "baixou_preco": false,
    "subiu_preco": true
   },
@@ -61014,7 +60764,7 @@
    "id": "bolsa-111788",
    "titulo": "Split e Condensadora - 2 itens",
    "categoria": "Eletrônicos e eletrodomésticos",
-   "lance_atual": 900.0,
+   "lance_atual": 1000.0,
    "encerramento": "2026-12-14 11:00",
    "cidade": "Maracanau",
    "uf": "CE",
@@ -61040,13 +60790,17 @@
     {
      "data": "2026-12-10",
      "preco": 900.0
+    },
+    {
+     "data": "2026-12-12",
+     "preco": 1000.0
     }
    ],
-   "preco_anterior": 800.0,
+   "preco_anterior": 900.0,
    "variacao": 100.0,
-   "variacao_pct": 12.5,
-   "variacao_em": "2026-12-10",
-   "variacao_total_pct": 28.6,
+   "variacao_pct": 11.1,
+   "variacao_em": "2026-12-12",
+   "variacao_total_pct": 42.9,
    "baixou_preco": false,
    "subiu_preco": true
   },
@@ -61207,7 +60961,7 @@
    "id": "palacio-1609337",
    "titulo": "- FOGÃO ATLAS A GÁS, MODELO MONACO TOP GLASS ...",
    "categoria": "Eletrônicos e eletrodomésticos",
-   "lance_atual": 50.0,
+   "lance_atual": 100.0,
    "encerramento": "2026-12-15 10:00",
    "cidade": "Juatuba",
    "uf": "MG",
@@ -61228,14 +60982,19 @@
     {
      "data": "2026-12-11",
      "preco": 50.0
+    },
+    {
+     "data": "2026-12-12",
+     "preco": 100.0
     }
    ],
-   "preco_anterior": null,
-   "variacao": null,
-   "variacao_pct": null,
-   "variacao_em": null,
+   "preco_anterior": 50.0,
+   "variacao": 50.0,
+   "variacao_pct": 100.0,
+   "variacao_em": "2026-12-12",
+   "variacao_total_pct": 100.0,
    "baixou_preco": false,
-   "subiu_preco": false
+   "subiu_preco": true
   },
   {
    "fonte": "Palácio dos Leilões",
@@ -61290,7 +61049,7 @@
    "id": "palacio-1608364",
    "titulo": "- FOGÃO A GÁS ATLAS MÔNACO TOP GLASS PTO 25, ...",
    "categoria": "Eletrônicos e eletrodomésticos",
-   "lance_atual": 50.0,
+   "lance_atual": 100.0,
    "encerramento": "2026-12-15 10:00",
    "cidade": "Juatuba",
    "uf": "MG",
@@ -61311,21 +61070,26 @@
     {
      "data": "2026-12-09",
      "preco": 50.0
+    },
+    {
+     "data": "2026-12-12",
+     "preco": 100.0
     }
    ],
-   "preco_anterior": null,
-   "variacao": null,
-   "variacao_pct": null,
-   "variacao_em": null,
+   "preco_anterior": 50.0,
+   "variacao": 50.0,
+   "variacao_pct": 100.0,
+   "variacao_em": "2026-12-12",
+   "variacao_total_pct": 100.0,
    "baixou_preco": false,
-   "subiu_preco": false
+   "subiu_preco": true
   },
   {
    "fonte": "Palácio dos Leilões",
    "id": "palacio-1607864",
    "titulo": "- CAIXA DE SOM BLUETOOTH PLUSE X BOOMBOX 220W...",
    "categoria": "Eletrônicos e eletrodomésticos",
-   "lance_atual": 250.0,
+   "lance_atual": 350.0,
    "encerramento": "2026-12-15 10:00",
    "cidade": "Juatuba",
    "uf": "MG",
@@ -61354,13 +61118,17 @@
     {
      "data": "2026-12-10",
      "preco": 250.0
+    },
+    {
+     "data": "2026-12-12",
+     "preco": 350.0
     }
    ],
-   "preco_anterior": 150.0,
+   "preco_anterior": 250.0,
    "variacao": 100.0,
-   "variacao_pct": 66.7,
-   "variacao_em": "2026-12-10",
-   "variacao_total_pct": 400.0,
+   "variacao_pct": 40.0,
+   "variacao_em": "2026-12-12",
+   "variacao_total_pct": 600.0,
    "baixou_preco": false,
    "subiu_preco": true
   },
@@ -61452,7 +61220,7 @@
    "id": "palacio-1608258",
    "titulo": "- BEBEDOURO AMVOX ABB 240 BLACK, BIVOLT AUTOM...",
    "categoria": "Eletrônicos e eletrodomésticos",
-   "lance_atual": 250.0,
+   "lance_atual": 300.0,
    "encerramento": "2026-12-15 10:00",
    "cidade": "Juatuba",
    "uf": "MG",
@@ -61481,13 +61249,17 @@
     {
      "data": "2026-12-11",
      "preco": 250.0
+    },
+    {
+     "data": "2026-12-12",
+     "preco": 300.0
     }
    ],
-   "preco_anterior": 200.0,
+   "preco_anterior": 250.0,
    "variacao": 50.0,
-   "variacao_pct": 25.0,
-   "variacao_em": "2026-12-11",
-   "variacao_total_pct": 150.0,
+   "variacao_pct": 20.0,
+   "variacao_em": "2026-12-12",
+   "variacao_total_pct": 200.0,
    "baixou_preco": false,
    "subiu_preco": true
   },
@@ -61566,7 +61338,7 @@
    "id": "palacio-1608847",
    "titulo": "- LAVADORA DE ALTA PRESSÃO WAP 5100 TURBO, 12...",
    "categoria": "Eletrônicos e eletrodomésticos",
-   "lance_atual": 800.0,
+   "lance_atual": 850.0,
    "encerramento": "2026-12-15 10:00",
    "cidade": "Juatuba",
    "uf": "MG",
@@ -61599,13 +61371,17 @@
     {
      "data": "2026-12-11",
      "preco": 800.0
+    },
+    {
+     "data": "2026-12-12",
+     "preco": 850.0
     }
    ],
-   "preco_anterior": 650.0,
-   "variacao": 150.0,
-   "variacao_pct": 23.1,
-   "variacao_em": "2026-12-11",
-   "variacao_total_pct": 700.0,
+   "preco_anterior": 800.0,
+   "variacao": 50.0,
+   "variacao_pct": 6.2,
+   "variacao_em": "2026-12-12",
+   "variacao_total_pct": 750.0,
    "baixou_preco": false,
    "subiu_preco": true
   },
@@ -61688,7 +61464,7 @@
    "id": "palacio-1608897",
    "titulo": "LOTE COM VENTILADORES: - VENTILADOR DE COLUNA...",
    "categoria": "Eletrônicos e eletrodomésticos",
-   "lance_atual": 100.0,
+   "lance_atual": 150.0,
    "encerramento": "2026-12-15 10:00",
    "cidade": "Juatuba",
    "uf": "MG",
@@ -61713,13 +61489,17 @@
     {
      "data": "2026-12-10",
      "preco": 100.0
+    },
+    {
+     "data": "2026-12-12",
+     "preco": 150.0
     }
    ],
-   "preco_anterior": 50.0,
+   "preco_anterior": 100.0,
    "variacao": 50.0,
-   "variacao_pct": 100.0,
-   "variacao_em": "2026-12-10",
-   "variacao_total_pct": 100.0,
+   "variacao_pct": 50.0,
+   "variacao_em": "2026-12-12",
+   "variacao_total_pct": 200.0,
    "baixou_preco": false,
    "subiu_preco": true
   },
@@ -62031,7 +61811,7 @@
    "id": "palacio-1609401",
    "titulo": "- 2 LAVADORAS DE ALTA PRESSÃO WAP WL 1800, 22...",
    "categoria": "Eletrônicos e eletrodomésticos",
-   "lance_atual": 250.0,
+   "lance_atual": 400.0,
    "encerramento": "2026-12-15 10:00",
    "cidade": "Juatuba",
    "uf": "MG",
@@ -62056,13 +61836,17 @@
     {
      "data": "2026-12-10",
      "preco": 250.0
+    },
+    {
+     "data": "2026-12-12",
+     "preco": 400.0
     }
    ],
-   "preco_anterior": 50.0,
-   "variacao": 200.0,
-   "variacao_pct": 400.0,
-   "variacao_em": "2026-12-10",
-   "variacao_total_pct": 400.0,
+   "preco_anterior": 250.0,
+   "variacao": 150.0,
+   "variacao_pct": 60.0,
+   "variacao_em": "2026-12-12",
+   "variacao_total_pct": 700.0,
    "baixou_preco": false,
    "subiu_preco": true
   },
@@ -62071,7 +61855,7 @@
    "id": "palacio-1609479",
    "titulo": "- PURIFICADOR DE ÁGUA REFRIGERADA IBBL SPECIA...",
    "categoria": "Eletrônicos e eletrodomésticos",
-   "lance_atual": 450.0,
+   "lance_atual": 500.0,
    "encerramento": "2026-12-15 10:00",
    "cidade": "Juatuba",
    "uf": "MG",
@@ -62100,13 +61884,17 @@
     {
      "data": "2026-12-11",
      "preco": 450.0
+    },
+    {
+     "data": "2026-12-12",
+     "preco": 500.0
     }
    ],
-   "preco_anterior": 300.0,
-   "variacao": 150.0,
-   "variacao_pct": 50.0,
-   "variacao_em": "2026-12-11",
-   "variacao_total_pct": 80.0,
+   "preco_anterior": 450.0,
+   "variacao": 50.0,
+   "variacao_pct": 11.1,
+   "variacao_em": "2026-12-12",
+   "variacao_total_pct": 100.0,
    "baixou_preco": false,
    "subiu_preco": true
   },
@@ -62115,7 +61903,7 @@
    "id": "palacio-1609497",
    "titulo": "- LAVADORA DE ALTA PRESSÃO KÄRCHER K5, 127 V ...",
    "categoria": "Eletrônicos e eletrodomésticos",
-   "lance_atual": 350.0,
+   "lance_atual": 450.0,
    "encerramento": "2026-12-15 10:00",
    "cidade": "Juatuba",
    "uf": "MG",
@@ -62144,13 +61932,17 @@
     {
      "data": "2026-12-11",
      "preco": 350.0
+    },
+    {
+     "data": "2026-12-12",
+     "preco": 450.0
     }
    ],
-   "preco_anterior": 300.0,
-   "variacao": 50.0,
-   "variacao_pct": 16.7,
-   "variacao_em": "2026-12-11",
-   "variacao_total_pct": 250.0,
+   "preco_anterior": 350.0,
+   "variacao": 100.0,
+   "variacao_pct": 28.6,
+   "variacao_em": "2026-12-12",
+   "variacao_total_pct": 350.0,
    "baixou_preco": false,
    "subiu_preco": true
   },
@@ -62189,7 +61981,7 @@
    "id": "palacio-1609470",
    "titulo": "APROXIMADAMENTE 8 ITENS DE SOM DE CARRO: - AM...",
    "categoria": "Eletrônicos e eletrodomésticos",
-   "lance_atual": 100.0,
+   "lance_atual": 150.0,
    "encerramento": "2026-12-15 10:00",
    "cidade": "Juatuba",
    "uf": "MG",
@@ -62210,14 +62002,19 @@
     {
      "data": "2026-12-10",
      "preco": 100.0
+    },
+    {
+     "data": "2026-12-12",
+     "preco": 150.0
     }
    ],
-   "preco_anterior": null,
-   "variacao": null,
-   "variacao_pct": null,
-   "variacao_em": null,
+   "preco_anterior": 100.0,
+   "variacao": 50.0,
+   "variacao_pct": 50.0,
+   "variacao_em": "2026-12-12",
+   "variacao_total_pct": 50.0,
    "baixou_preco": false,
-   "subiu_preco": false
+   "subiu_preco": true
   },
   {
    "fonte": "Palácio dos Leilões",
@@ -62398,7 +62195,7 @@
    "id": "palacio-1609486",
    "titulo": "APROXIMADAMENTE 7 ITENS DE SOM: - ALTO-FALANT...",
    "categoria": "Eletrônicos e eletrodomésticos",
-   "lance_atual": 150.0,
+   "lance_atual": 200.0,
    "encerramento": "2026-12-15 10:00",
    "cidade": "Juatuba",
    "uf": "MG",
@@ -62419,14 +62216,19 @@
     {
      "data": "2026-12-10",
      "preco": 150.0
+    },
+    {
+     "data": "2026-12-12",
+     "preco": 200.0
     }
    ],
-   "preco_anterior": null,
-   "variacao": null,
-   "variacao_pct": null,
-   "variacao_em": null,
+   "preco_anterior": 150.0,
+   "variacao": 50.0,
+   "variacao_pct": 33.3,
+   "variacao_em": "2026-12-12",
+   "variacao_total_pct": 33.3,
    "baixou_preco": false,
-   "subiu_preco": false
+   "subiu_preco": true
   },
   {
    "fonte": "Palácio dos Leilões",
@@ -62578,7 +62380,7 @@
    "id": "palacio-1609495",
    "titulo": "- FRITADEIRA A AR MONDIAL FAMILY, MODELO AFN-...",
    "categoria": "Eletrônicos e eletrodomésticos",
-   "lance_atual": 200.0,
+   "lance_atual": 250.0,
    "encerramento": "2026-12-15 10:00",
    "cidade": "Juatuba",
    "uf": "MG",
@@ -62603,13 +62405,17 @@
     {
      "data": "2026-12-11",
      "preco": 200.0
+    },
+    {
+     "data": "2026-12-12",
+     "preco": 250.0
     }
    ],
-   "preco_anterior": 50.0,
-   "variacao": 150.0,
-   "variacao_pct": 300.0,
-   "variacao_em": "2026-12-11",
-   "variacao_total_pct": 300.0,
+   "preco_anterior": 200.0,
+   "variacao": 50.0,
+   "variacao_pct": 25.0,
+   "variacao_em": "2026-12-12",
+   "variacao_total_pct": 400.0,
    "baixou_preco": false,
    "subiu_preco": true
   },
@@ -62723,7 +62529,7 @@
    "id": "palacio-1609583",
    "titulo": "- FRITADEIRA ELÉTRICA SEM ÓLEO MONDIAL FAMILY...",
    "categoria": "Eletrônicos e eletrodomésticos",
-   "lance_atual": null,
+   "lance_atual": 50.0,
    "encerramento": "2026-12-15 10:00",
    "cidade": "Juatuba",
    "uf": "MG",
@@ -62740,7 +62546,12 @@
    "destaque": false,
    "coletor": "Palácio dos Leilões",
    "primeiro_visto": "2026-12-09",
-   "historico_precos": [],
+   "historico_precos": [
+    {
+     "data": "2026-12-12",
+     "preco": 50.0
+    }
+   ],
    "preco_anterior": null,
    "variacao": null,
    "variacao_pct": null,
@@ -62753,7 +62564,7 @@
    "id": "palacio-1610274",
    "titulo": "- LAVADORA DE ALTA PRESSÃO WAP 5100 TURBO, 22...",
    "categoria": "Eletrônicos e eletrodomésticos",
-   "lance_atual": 150.0,
+   "lance_atual": 250.0,
    "encerramento": "2026-12-15 10:00",
    "cidade": "Juatuba",
    "uf": "MG",
@@ -62778,13 +62589,17 @@
     {
      "data": "2026-12-11",
      "preco": 150.0
+    },
+    {
+     "data": "2026-12-12",
+     "preco": 250.0
     }
    ],
-   "preco_anterior": 100.0,
-   "variacao": 50.0,
-   "variacao_pct": 50.0,
-   "variacao_em": "2026-12-11",
-   "variacao_total_pct": 50.0,
+   "preco_anterior": 150.0,
+   "variacao": 100.0,
+   "variacao_pct": 66.7,
+   "variacao_em": "2026-12-12",
+   "variacao_total_pct": 150.0,
    "baixou_preco": false,
    "subiu_preco": true
   },
@@ -62823,7 +62638,7 @@
    "id": "palacio-1610932",
    "titulo": "- LAVADORA DE ALTA PRESSÃO KÄRCHER K3.98, 1.5...",
    "categoria": "Eletrônicos e eletrodomésticos",
-   "lance_atual": 50.0,
+   "lance_atual": 100.0,
    "encerramento": "2026-12-15 10:00",
    "cidade": "Juatuba",
    "uf": "MG",
@@ -62844,14 +62659,19 @@
     {
      "data": "2026-12-11",
      "preco": 50.0
+    },
+    {
+     "data": "2026-12-12",
+     "preco": 100.0
     }
    ],
-   "preco_anterior": null,
-   "variacao": null,
-   "variacao_pct": null,
-   "variacao_em": null,
+   "preco_anterior": 50.0,
+   "variacao": 50.0,
+   "variacao_pct": 100.0,
+   "variacao_em": "2026-12-12",
+   "variacao_total_pct": 100.0,
    "baixou_preco": false,
-   "subiu_preco": false
+   "subiu_preco": true
   },
   {
    "fonte": "Palácio dos Leilões",
@@ -63023,7 +62843,7 @@
    "id": "palacio-1610416",
    "titulo": "- 5 LIQUIDIFICADOR OSTER SUPER POTENTE 1400 W...",
    "categoria": "Eletrônicos e eletrodomésticos",
-   "lance_atual": null,
+   "lance_atual": 50.0,
    "encerramento": "2026-12-15 10:00",
    "cidade": "Juatuba",
    "uf": "MG",
@@ -63040,7 +62860,12 @@
    "destaque": false,
    "coletor": "Palácio dos Leilões",
    "primeiro_visto": "2026-12-10",
-   "historico_precos": [],
+   "historico_precos": [
+    {
+     "data": "2026-12-12",
+     "preco": 50.0
+    }
+   ],
    "preco_anterior": null,
    "variacao": null,
    "variacao_pct": null,
@@ -63088,7 +62913,7 @@
    "id": "palacio-1610275",
    "titulo": "- REFRIGERADOR ELECTROLUX IM8S FROST FREE INV...",
    "categoria": "Eletrônicos e eletrodomésticos",
-   "lance_atual": 1200.0,
+   "lance_atual": 1350.0,
    "encerramento": "2026-12-15 10:00",
    "cidade": "Juatuba",
    "uf": "MG",
@@ -63113,13 +62938,17 @@
     {
      "data": "2026-12-11",
      "preco": 1200.0
+    },
+    {
+     "data": "2026-12-12",
+     "preco": 1350.0
     }
    ],
-   "preco_anterior": 600.0,
-   "variacao": 600.0,
-   "variacao_pct": 100.0,
-   "variacao_em": "2026-12-11",
-   "variacao_total_pct": 100.0,
+   "preco_anterior": 1200.0,
+   "variacao": 150.0,
+   "variacao_pct": 12.5,
+   "variacao_em": "2026-12-12",
+   "variacao_total_pct": 125.0,
    "baixou_preco": false,
    "subiu_preco": true
   },
@@ -65940,7 +65769,7 @@
    "id": "bolsa-112871",
    "titulo": "Celular, Fone e Smartwatch - 6 itens",
    "categoria": "Eletrônicos e eletrodomésticos",
-   "lance_atual": 700.0,
+   "lance_atual": 800.0,
    "encerramento": "2026-12-16 10:00",
    "cidade": "Betim",
    "uf": "MG",
@@ -65958,14 +65787,19 @@
     {
      "data": "2026-12-10",
      "preco": 700.0
+    },
+    {
+     "data": "2026-12-12",
+     "preco": 800.0
     }
    ],
-   "preco_anterior": null,
-   "variacao": null,
-   "variacao_pct": null,
-   "variacao_em": null,
+   "preco_anterior": 700.0,
+   "variacao": 100.0,
+   "variacao_pct": 14.3,
+   "variacao_em": "2026-12-12",
+   "variacao_total_pct": 14.3,
    "baixou_preco": false,
-   "subiu_preco": false
+   "subiu_preco": true
   },
   {
    "fonte": "Bolsa de Leilões",
@@ -66036,7 +65870,7 @@
    "id": "bolsa-112878",
    "titulo": "Iphone , Fone e Smartphone - 3 itens",
    "categoria": "Eletrônicos e eletrodomésticos",
-   "lance_atual": 2300.0,
+   "lance_atual": 2400.0,
    "encerramento": "2026-12-16 10:00",
    "cidade": "Betim",
    "uf": "MG",
@@ -66054,14 +65888,19 @@
     {
      "data": "2026-12-10",
      "preco": 2300.0
+    },
+    {
+     "data": "2026-12-12",
+     "preco": 2400.0
     }
    ],
-   "preco_anterior": null,
-   "variacao": null,
-   "variacao_pct": null,
-   "variacao_em": null,
+   "preco_anterior": 2300.0,
+   "variacao": 100.0,
+   "variacao_pct": 4.3,
+   "variacao_em": "2026-12-12",
+   "variacao_total_pct": 4.3,
    "baixou_preco": false,
-   "subiu_preco": false
+   "subiu_preco": true
   },
   {
    "fonte": "Bolsa de Leilões",
@@ -66292,7 +66131,7 @@
    "id": "bolsa-112889",
    "titulo": "Soundbar, Projetor e Eletrônico - 3 itens",
    "categoria": "Eletrônicos e eletrodomésticos",
-   "lance_atual": 550.0,
+   "lance_atual": 650.0,
    "encerramento": "2026-12-16 10:00",
    "cidade": "Betim",
    "uf": "MG",
@@ -66310,14 +66149,19 @@
     {
      "data": "2026-12-10",
      "preco": 550.0
+    },
+    {
+     "data": "2026-12-12",
+     "preco": 650.0
     }
    ],
-   "preco_anterior": null,
-   "variacao": null,
-   "variacao_pct": null,
-   "variacao_em": null,
+   "preco_anterior": 550.0,
+   "variacao": 100.0,
+   "variacao_pct": 18.2,
+   "variacao_em": "2026-12-12",
+   "variacao_total_pct": 18.2,
    "baixou_preco": false,
-   "subiu_preco": false
+   "subiu_preco": true
   },
   {
    "fonte": "Bolsa de Leilões",
@@ -66968,7 +66812,7 @@
    "id": "palacio-1611425",
    "titulo": "APROXIMADAMENTE 14 ITENS ELETRONICOS, ENTRE E...",
    "categoria": "Eletrônicos e eletrodomésticos",
-   "lance_atual": 150.0,
+   "lance_atual": 400.0,
    "encerramento": "2026-12-17 10:00",
    "cidade": "Juatuba",
    "uf": "MG",
@@ -66989,14 +66833,19 @@
     {
      "data": "2026-12-11",
      "preco": 150.0
+    },
+    {
+     "data": "2026-12-12",
+     "preco": 400.0
     }
    ],
-   "preco_anterior": null,
-   "variacao": null,
-   "variacao_pct": null,
-   "variacao_em": null,
+   "preco_anterior": 150.0,
+   "variacao": 250.0,
+   "variacao_pct": 166.7,
+   "variacao_em": "2026-12-12",
+   "variacao_total_pct": 166.7,
    "baixou_preco": false,
-   "subiu_preco": false
+   "subiu_preco": true
   },
   {
    "fonte": "Palácio dos Leilões",
@@ -67163,7 +67012,7 @@
    "id": "palacio-1610938",
    "titulo": "- COMPUTADOR MONTADO EM GABINETE, COM PLACA D...",
    "categoria": "Eletrônicos e eletrodomésticos",
-   "lance_atual": 350.0,
+   "lance_atual": 450.0,
    "encerramento": "2026-12-17 10:00",
    "cidade": "Juatuba",
    "uf": "MG",
@@ -67184,14 +67033,19 @@
     {
      "data": "2026-12-11",
      "preco": 350.0
+    },
+    {
+     "data": "2026-12-12",
+     "preco": 450.0
     }
    ],
-   "preco_anterior": null,
-   "variacao": null,
-   "variacao_pct": null,
-   "variacao_em": null,
+   "preco_anterior": 350.0,
+   "variacao": 100.0,
+   "variacao_pct": 28.6,
+   "variacao_em": "2026-12-12",
+   "variacao_total_pct": 28.6,
    "baixou_preco": false,
-   "subiu_preco": false
+   "subiu_preco": true
   },
   {
    "fonte": "Bolsa de Leilões",
@@ -67294,7 +67148,7 @@
    "id": "bolsa-113194",
    "titulo": "Refrigerador - 1 item",
    "categoria": "Eletrônicos e eletrodomésticos",
-   "lance_atual": 800.0,
+   "lance_atual": 900.0,
    "encerramento": "2026-12-18 13:00",
    "cidade": "Contagem",
    "uf": "MG",
@@ -67312,21 +67166,26 @@
     {
      "data": "2026-12-11",
      "preco": 800.0
+    },
+    {
+     "data": "2026-12-12",
+     "preco": 900.0
     }
    ],
-   "preco_anterior": null,
-   "variacao": null,
-   "variacao_pct": null,
-   "variacao_em": null,
+   "preco_anterior": 800.0,
+   "variacao": 100.0,
+   "variacao_pct": 12.5,
+   "variacao_em": "2026-12-12",
+   "variacao_total_pct": 12.5,
    "baixou_preco": false,
-   "subiu_preco": false
+   "subiu_preco": true
   },
   {
    "fonte": "Bolsa de Leilões",
    "id": "bolsa-113195",
    "titulo": "Refrigerador - 1 item",
    "categoria": "Eletrônicos e eletrodomésticos",
-   "lance_atual": 300.0,
+   "lance_atual": 400.0,
    "encerramento": "2026-12-18 13:00",
    "cidade": "Contagem",
    "uf": "MG",
@@ -67344,14 +67203,19 @@
     {
      "data": "2026-12-11",
      "preco": 300.0
+    },
+    {
+     "data": "2026-12-12",
+     "preco": 400.0
     }
    ],
-   "preco_anterior": null,
-   "variacao": null,
-   "variacao_pct": null,
-   "variacao_em": null,
+   "preco_anterior": 300.0,
+   "variacao": 100.0,
+   "variacao_pct": 33.3,
+   "variacao_em": "2026-12-12",
+   "variacao_total_pct": 33.3,
    "baixou_preco": false,
-   "subiu_preco": false
+   "subiu_preco": true
   },
   {
    "fonte": "Bolsa de Leilões",
@@ -67454,7 +67318,7 @@
    "id": "bolsa-113199",
    "titulo": "Refrigerador - 1 item",
    "categoria": "Eletrônicos e eletrodomésticos",
-   "lance_atual": 1000.0,
+   "lance_atual": 1200.0,
    "encerramento": "2026-12-18 13:00",
    "cidade": "Contagem",
    "uf": "MG",
@@ -67472,14 +67336,19 @@
     {
      "data": "2026-12-11",
      "preco": 1000.0
+    },
+    {
+     "data": "2026-12-12",
+     "preco": 1200.0
     }
    ],
-   "preco_anterior": null,
-   "variacao": null,
-   "variacao_pct": null,
-   "variacao_em": null,
+   "preco_anterior": 1000.0,
+   "variacao": 200.0,
+   "variacao_pct": 20.0,
+   "variacao_em": "2026-12-12",
+   "variacao_total_pct": 20.0,
    "baixou_preco": false,
-   "subiu_preco": false
+   "subiu_preco": true
   },
   {
    "fonte": "Bolsa de Leilões",
@@ -67678,7 +67547,7 @@
    "id": "bolsa-113206",
    "titulo": "Refrigerador - 1 item",
    "categoria": "Eletrônicos e eletrodomésticos",
-   "lance_atual": 750.0,
+   "lance_atual": 850.0,
    "encerramento": "2026-12-18 13:00",
    "cidade": "Contagem",
    "uf": "MG",
@@ -67696,14 +67565,19 @@
     {
      "data": "2026-12-11",
      "preco": 750.0
+    },
+    {
+     "data": "2026-12-12",
+     "preco": 850.0
     }
    ],
-   "preco_anterior": null,
-   "variacao": null,
-   "variacao_pct": null,
-   "variacao_em": null,
+   "preco_anterior": 750.0,
+   "variacao": 100.0,
+   "variacao_pct": 13.3,
+   "variacao_em": "2026-12-12",
+   "variacao_total_pct": 13.3,
    "baixou_preco": false,
-   "subiu_preco": false
+   "subiu_preco": true
   },
   {
    "fonte": "Bolsa de Leilões",
@@ -68094,7 +67968,7 @@
    "id": "bolsa-113219",
    "titulo": "Lavadora - 1 item",
    "categoria": "Eletrônicos e eletrodomésticos",
-   "lance_atual": 1200.0,
+   "lance_atual": 1300.0,
    "encerramento": "2026-12-18 13:00",
    "cidade": "Contagem",
    "uf": "MG",
@@ -68112,14 +67986,19 @@
     {
      "data": "2026-12-11",
      "preco": 1200.0
+    },
+    {
+     "data": "2026-12-12",
+     "preco": 1300.0
     }
    ],
-   "preco_anterior": null,
-   "variacao": null,
-   "variacao_pct": null,
-   "variacao_em": null,
+   "preco_anterior": 1200.0,
+   "variacao": 100.0,
+   "variacao_pct": 8.3,
+   "variacao_em": "2026-12-12",
+   "variacao_total_pct": 8.3,
    "baixou_preco": false,
-   "subiu_preco": false
+   "subiu_preco": true
   },
   {
    "fonte": "Bolsa de Leilões",
@@ -69840,7 +69719,7 @@
    "id": "superbid-5130144",
    "titulo": "1500 un. de Capinhas para Celulares",
    "categoria": "Telefonia",
-   "lance_atual": 250,
+   "lance_atual": 275,
    "encerramento": "2027-01-12 10:18",
    "cidade": "Jardim Alegre",
    "uf": "PR",
@@ -69852,7 +69731,7 @@
     "Confirme nas condições do leilão se aceita pessoa física"
    ],
    "detalhes": {
-    "lances": 1,
+    "lances": 2,
     "leiloeiro": "ANDRÉ LUIZ LEILÕES",
     "leilao": "Lga Shop"
    },
@@ -69864,14 +69743,19 @@
     {
      "data": "2026-12-04",
      "preco": 250
+    },
+    {
+     "data": "2026-12-12",
+     "preco": 275
     }
    ],
-   "preco_anterior": null,
-   "variacao": null,
-   "variacao_pct": null,
-   "variacao_em": null,
+   "preco_anterior": 250,
+   "variacao": 25,
+   "variacao_pct": 10.0,
+   "variacao_em": "2026-12-12",
+   "variacao_total_pct": 10.0,
    "baixou_preco": false,
-   "subiu_preco": false
+   "subiu_preco": true
   },
   {
    "fonte": "Superbid",
@@ -72303,7 +72187,7 @@
     "Confirme nas condições do leilão se aceita pessoa física"
    ],
    "detalhes": {
-    "lances": 0,
+    "lances": 1,
     "leiloeiro": "NP LEILÕES",
     "leilao": "GRANDE LEILÃO DE BENS ELETRONICOS E APPLE"
    },
