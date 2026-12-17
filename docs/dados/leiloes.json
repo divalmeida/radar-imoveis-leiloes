@@ -46,9 +46,12 @@
   "João Emílio / Leilão Prime / Tudo Leilão": {
    "ok": true,
    "lotes": 50,
-   "dados_de": "2026-12-16 21:04",
+   "dados_de": "2026-12-17 08:07",
    "local": true,
-   "segundos": 47
+   "novos_pendentes": [],
+   "precos_pendentes": {
+    "tudoleilao-20535": 1685.28
+   }
   },
   "Bolsa de Leilões / Hisa": {
    "ok": true,
@@ -99229,9 +99232,9 @@
   {
    "fonte": "Tudo Leilão",
    "id": "tudoleilao-20535",
-   "titulo": "Lote 6832 GELADEIRA 480L ELECTROLUX IM7S 127V INOX Local de Exposição: Jundiaí - SP Aberto para Lances Maior Lance R$1.685,28 c*******n Detalhes do Lote",
+   "titulo": "Lote 6832 GELADEIRA 480L ELECTROLUX IM7S 127V INOX Local de Exposição: Jundiaí - SP Aberto para Lances Maior Lance R$1.785,28 k********o Detalhes do Lote",
    "categoria": "Eletrônicos e eletrodomésticos",
-   "lance_atual": 1685.28,
+   "lance_atual": 1785.28,
    "encerramento": "2026-12-21 11:00",
    "cidade": "Jundiaí",
    "uf": "SP",
@@ -99255,13 +99258,17 @@
     {
      "data": "2026-12-16",
      "preco": 1685.28
+    },
+    {
+     "data": "2026-12-17",
+     "preco": 1785.28
     }
    ],
-   "preco_anterior": 1585.28,
+   "preco_anterior": 1685.28,
    "variacao": 100.0,
-   "variacao_pct": 6.3,
-   "variacao_em": "2026-12-16",
-   "variacao_total_pct": 6.3,
+   "variacao_pct": 5.9,
+   "variacao_em": "2026-12-17",
+   "variacao_total_pct": 12.6,
    "baixou_preco": false,
    "subiu_preco": true
   },
