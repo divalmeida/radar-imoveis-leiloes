@@ -47,10 +47,15 @@
   },
   "João Emílio / Leilão Prime / Tudo Leilão": {
    "ok": true,
-   "lotes": 50,
-   "dados_de": "2026-12-17 08:07",
+   "lotes": 49,
+   "dados_de": "2026-12-17 19:07",
    "local": true,
-   "segundos": 900
+   "novos_pendentes": [],
+   "precos_pendentes": {
+    "tudoleilao-20535": 1785.28,
+    "tudoleilao-20528": 599.02,
+    "tudoleilao-20970": 3139.03
+   }
   },
   "Bolsa de Leilões / Hisa": {
    "ok": true,
@@ -98282,40 +98287,6 @@
   },
   {
    "fonte": "Tudo Leilão",
-   "id": "tudoleilao-20986",
-   "titulo": "LOTE. 83 1 PALETE LACRADO — Eletrônicos, Eletros e Diversos de Plataforma Digital Líder de Mercado Itens provenientes de logística reversa. Produtos não testados. Leia o edital para mais informações.",
-   "categoria": "Eletrônicos e eletrodomésticos",
-   "lance_atual": 4000.0,
-   "encerramento": "2026-12-19 11:00",
-   "cidade": "Cotia",
-   "uf": "SP",
-   "publico": "PF e PJ",
-   "link": "https://www.tudoleilao.com.br/item/20986/detalhes",
-   "valor_avaliacao": null,
-   "imagem": "https://d2hmn75ryniytp.cloudfront.net/bens/0000017636/img-17636-6b18257308772.jpeg",
-   "observacoes": [
-    "Comissão do leiloeiro: 5%"
-   ],
-   "detalhes": {},
-   "prioridade": false,
-   "destaque": true,
-   "coletor": "João Emílio / Leilão Prime / Tudo Leilão",
-   "primeiro_visto": "2026-12-15",
-   "historico_precos": [
-    {
-     "data": "2026-12-15",
-     "preco": 4000.0
-    }
-   ],
-   "preco_anterior": null,
-   "variacao": null,
-   "variacao_pct": null,
-   "variacao_em": null,
-   "baixou_preco": false,
-   "subiu_preco": false
-  },
-  {
-   "fonte": "Tudo Leilão",
    "id": "tudoleilao-20471",
    "titulo": "LOTE. 6488 1 - GELADEIRA FF 455L CONSUL CRM53MB BRANCA 220V. Itens provenientes de logística reversa. PRODUTOS NÃO TESTADOS, podendo apresentar avarias, falta de peças, acessórios e/ou componentes,NÃO ENTREGAMOS.",
    "categoria": "Eletrônicos e eletrodomésticos",
@@ -98424,9 +98395,9 @@
   {
    "fonte": "Tudo Leilão",
    "id": "tudoleilao-20535",
-   "titulo": "Lote 6832 GELADEIRA 480L ELECTROLUX IM7S 127V INOX Local de Exposição: Jundiaí - SP Aberto para Lances Maior Lance R$1.785,28 k********o Detalhes do Lote",
+   "titulo": "Lote 6832 GELADEIRA 480L ELECTROLUX IM7S 127V INOX Local de Exposição: Jundiaí - SP Aberto para Lances Maior Lance R$1.885,28 n********a Detalhes do Lote",
    "categoria": "Eletrônicos e eletrodomésticos",
-   "lance_atual": 1785.28,
+   "lance_atual": 1885.28,
    "encerramento": "2026-12-21 11:00",
    "cidade": "Jundiaí",
    "uf": "SP",
@@ -98454,22 +98425,26 @@
     {
      "data": "2026-12-17",
      "preco": 1785.28
+    },
+    {
+     "data": "2026-12-17",
+     "preco": 1885.28
     }
    ],
-   "preco_anterior": 1685.28,
+   "preco_anterior": 1785.28,
    "variacao": 100.0,
-   "variacao_pct": 5.9,
+   "variacao_pct": 5.6,
    "variacao_em": "2026-12-17",
-   "variacao_total_pct": 12.6,
+   "variacao_total_pct": 18.9,
    "baixou_preco": false,
    "subiu_preco": true
   },
   {
    "fonte": "Tudo Leilão",
    "id": "tudoleilao-20528",
-   "titulo": "Lote 6833 GELADEIRA FF 380L ELECTROLUX INVERTER IF41 110V BRANCO Local de Exposição: Jundiaí - SP Aberto para Lances Maior Lance R$599,02 n********a Detalhes do Lote",
+   "titulo": "Lote 6833 GELADEIRA FF 380L ELECTROLUX INVERTER IF41 110V BRANCO Local de Exposição: Jundiaí - SP Aberto para Lances Maior Lance R$699,02 t****o Detalhes do Lote",
    "categoria": "Eletrônicos e eletrodomésticos",
-   "lance_atual": 599.02,
+   "lance_atual": 699.02,
    "encerramento": "2026-12-21 11:00",
    "cidade": "Jundiaí",
    "uf": "SP",
@@ -98489,14 +98464,19 @@
     {
      "data": "2026-12-14",
      "preco": 599.02
+    },
+    {
+     "data": "2026-12-17",
+     "preco": 699.02
     }
    ],
-   "preco_anterior": null,
-   "variacao": null,
-   "variacao_pct": null,
-   "variacao_em": null,
+   "preco_anterior": 599.02,
+   "variacao": 100.0,
+   "variacao_pct": 16.7,
+   "variacao_em": "2026-12-17",
+   "variacao_total_pct": 16.7,
    "baixou_preco": false,
-   "subiu_preco": false
+   "subiu_preco": true
   },
   {
    "fonte": "Tudo Leilão",
@@ -99456,7 +99436,7 @@
    "id": "tudoleilao-20970",
    "titulo": "LOTE 01. 2 Monitor Gamer Samsung Odyssey G5, 27 , Qhd, 165hz Cor Preto 2 Smart Tv 32 Philco Roku Tv Dolby Áudio Hdr10 P32crb 1 Monitor Philips 21.5 - 221v8lw Branco 2 Monitor Gamer Samsung Odyssey G5, 32 ,qhd, 165hz,1ms,hdmi,dp Preto 2 Smart TV Philc",
    "categoria": "Eletrônicos e eletrodomésticos",
-   "lance_atual": 3139.03,
+   "lance_atual": 3239.03,
    "encerramento": "2026-12-22 20:00",
    "cidade": "Cotia",
    "uf": "SP",
@@ -99476,14 +99456,19 @@
     {
      "data": "2026-12-16",
      "preco": 3139.03
+    },
+    {
+     "data": "2026-12-17",
+     "preco": 3239.03
     }
    ],
-   "preco_anterior": null,
-   "variacao": null,
-   "variacao_pct": null,
-   "variacao_em": null,
+   "preco_anterior": 3139.03,
+   "variacao": 100.0,
+   "variacao_pct": 3.2,
+   "variacao_em": "2026-12-17",
+   "variacao_total_pct": 3.2,
    "baixou_preco": false,
-   "subiu_preco": false
+   "subiu_preco": true
   }
  ]
 }
