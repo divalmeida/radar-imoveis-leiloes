@@ -46,9 +46,14 @@
   "João Emílio / Leilão Prime / Tudo Leilão": {
    "ok": true,
    "lotes": 49,
-   "dados_de": "2026-12-17 19:07",
+   "dados_de": "2026-12-18 08:07",
    "local": true,
-   "segundos": 45
+   "novos_pendentes": [],
+   "precos_pendentes": {
+    "tudoleilao-20535": 1885.28,
+    "tudoleilao-20522": 1200.0,
+    "tudoleilao-20534": 1671.72
+   }
   },
   "Bolsa de Leilões / Hisa": {
    "ok": true,
@@ -100339,9 +100344,9 @@
   {
    "fonte": "Tudo Leilão",
    "id": "tudoleilao-20535",
-   "titulo": "Lote 6832 GELADEIRA 480L ELECTROLUX IM7S 127V INOX Local de Exposição: Jundiaí - SP Aberto para Lances Maior Lance R$1.885,28 n********a Detalhes do Lote",
+   "titulo": "Lote 6832 GELADEIRA 480L ELECTROLUX IM7S 127V INOX Local de Exposição: Jundiaí - SP Aberto para Lances Maior Lance R$2.285,28 k********o Detalhes do Lote",
    "categoria": "Eletrônicos e eletrodomésticos",
-   "lance_atual": 1885.28,
+   "lance_atual": 2285.28,
    "encerramento": "2026-12-21 11:00",
    "cidade": "Jundiaí",
    "uf": "SP",
@@ -100373,13 +100378,17 @@
     {
      "data": "2026-12-17",
      "preco": 1885.28
+    },
+    {
+     "data": "2026-12-18",
+     "preco": 2285.28
     }
    ],
-   "preco_anterior": 1785.28,
-   "variacao": 100.0,
-   "variacao_pct": 5.6,
-   "variacao_em": "2026-12-17",
-   "variacao_total_pct": 18.9,
+   "preco_anterior": 1885.28,
+   "variacao": 400.0,
+   "variacao_pct": 21.2,
+   "variacao_em": "2026-12-18",
+   "variacao_total_pct": 44.2,
    "baixou_preco": false,
    "subiu_preco": true
   },
@@ -100498,9 +100507,9 @@
   {
    "fonte": "Tudo Leilão",
    "id": "tudoleilao-20522",
-   "titulo": "Lote 6836 GELADEIRA FF 447L BRASTEMP BRE57FB INVERSE 220V BRANCO Local de Exposição: Jundiaí - SP Aberto para Lances Maior Lance R$1.200,00 d*****a Detalhes do Lote",
+   "titulo": "Lote 6836 GELADEIRA FF 447L BRASTEMP BRE57FB INVERSE 220V BRANCO Local de Exposição: Jundiaí - SP Aberto para Lances Maior Lance R$1.300,00 g********s Detalhes do Lote",
    "categoria": "Eletrônicos e eletrodomésticos",
-   "lance_atual": 1200.0,
+   "lance_atual": 1300.0,
    "encerramento": "2026-12-21 11:00",
    "cidade": "Jundiaí",
    "uf": "SP",
@@ -100524,13 +100533,17 @@
     {
      "data": "2026-12-15",
      "preco": 1200.0
+    },
+    {
+     "data": "2026-12-18",
+     "preco": 1300.0
     }
    ],
-   "preco_anterior": 1136.78,
-   "variacao": 63.22,
-   "variacao_pct": 5.6,
-   "variacao_em": "2026-12-15",
-   "variacao_total_pct": 5.6,
+   "preco_anterior": 1200.0,
+   "variacao": 100.0,
+   "variacao_pct": 8.3,
+   "variacao_em": "2026-12-18",
+   "variacao_total_pct": 14.4,
    "baixou_preco": false,
    "subiu_preco": true
   },
@@ -100814,9 +100827,9 @@
   {
    "fonte": "Tudo Leilão",
    "id": "tudoleilao-20534",
-   "titulo": "Lote 6845 GELADEIRA 590L ELECTROLUX IM8S 127V INOX. Local de Exposição: Jundiaí - SP Aberto para Lances Maior Lance R$1.671,72 j****4 Detalhes do Lote",
+   "titulo": "Lote 6845 GELADEIRA 590L ELECTROLUX IM8S 127V INOX. Local de Exposição: Jundiaí - SP Aberto para Lances Maior Lance R$1.971,72 j****4 Detalhes do Lote",
    "categoria": "Eletrônicos e eletrodomésticos",
-   "lance_atual": 1671.72,
+   "lance_atual": 1971.72,
    "encerramento": "2026-12-21 11:00",
    "cidade": "Jundiaí",
    "uf": "SP",
@@ -100836,14 +100849,19 @@
     {
      "data": "2026-12-14",
      "preco": 1671.72
+    },
+    {
+     "data": "2026-12-18",
+     "preco": 1971.72
     }
    ],
-   "preco_anterior": null,
-   "variacao": null,
-   "variacao_pct": null,
-   "variacao_em": null,
+   "preco_anterior": 1671.72,
+   "variacao": 300.0,
+   "variacao_pct": 17.9,
+   "variacao_em": "2026-12-18",
+   "variacao_total_pct": 17.9,
    "baixou_preco": false,
-   "subiu_preco": false
+   "subiu_preco": true
   },
   {
    "fonte": "Tudo Leilão",
