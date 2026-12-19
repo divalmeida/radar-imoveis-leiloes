@@ -1,64 +1,64 @@
 {
- "atualizado_em": "2026-12-19 12:01",
+ "atualizado_em": "2026-12-19 16:08",
  "fontes": {
   "Receita Federal": {
    "ok": true,
    "lotes": 20,
-   "segundos": 27
+   "segundos": 24
   },
   "Superbid": {
    "ok": true,
-   "lotes": 1258,
-   "segundos": 27
+   "lotes": 1299,
+   "segundos": 24
   },
   "Caixa": {
    "ok": true,
    "lotes": 578,
    "dados_de": "2026-12-15 20:05",
    "local": true,
-   "segundos": 27
+   "segundos": 24
   },
   "Kwara": {
    "ok": true,
    "lotes": 207,
-   "segundos": 27
+   "segundos": 24
   },
   "Mega Leilões": {
    "ok": true,
    "lotes": 22,
-   "segundos": 27
+   "segundos": 24
   },
   "Freitas": {
    "ok": true,
    "lotes": 68,
-   "segundos": 27
+   "segundos": 24
   },
   "Palácio dos Leilões": {
    "ok": true,
    "lotes": 124,
-   "segundos": 53
+   "segundos": 46
   },
   "Parque dos Leilões": {
    "ok": true,
    "lotes": 1,
-   "segundos": 53
+   "segundos": 46
   },
   "João Emílio / Leilão Prime / Tudo Leilão": {
    "ok": true,
    "lotes": 216,
    "dados_de": "2026-12-18 22:54",
    "local": true,
-   "segundos": 53
+   "segundos": 46
   },
   "Bolsa de Leilões / Hisa": {
    "ok": true,
    "lotes": 41,
-   "segundos": 53
+   "segundos": 46
   },
   "Zuk / Frazão (imóveis BA)": {
    "ok": true,
    "lotes": 34,
-   "segundos": 53
+   "segundos": 46
   }
  },
  "lotes": [
@@ -2004,7 +2004,7 @@
    "id": "kwara-1775281013446935851",
    "titulo": "Volante gamer para PC PS3 PS4 e microfone Fifine",
    "categoria": "Eletrônicos e eletrodomésticos",
-   "lance_atual": 130.0,
+   "lance_atual": 150.0,
    "encerramento": "2026-12-21 10:19",
    "cidade": "Taboão da Serra",
    "uf": "SP",
@@ -2014,7 +2014,7 @@
    "imagem": "https://cdn.kwara.com.br/lot-images/dd16f970-1f14-42f1-ae6c-334d08d7981f.thumbnail.jpg",
    "observacoes": [],
    "detalhes": {
-    "lances": 3,
+    "lances": 4,
     "vendedor": "Assurant"
    },
    "prioridade": false,
@@ -2029,13 +2029,17 @@
     {
      "data": "2026-12-19",
      "preco": 130.0
+    },
+    {
+     "data": "2026-12-19",
+     "preco": 150.0
     }
    ],
-   "preco_anterior": 110.0,
+   "preco_anterior": 130.0,
    "variacao": 20.0,
-   "variacao_pct": 18.2,
+   "variacao_pct": 15.4,
    "variacao_em": "2026-12-19",
-   "variacao_total_pct": 18.2,
+   "variacao_total_pct": 36.4,
    "baixou_preco": false,
    "subiu_preco": true
   },
@@ -2114,7 +2118,7 @@
    "id": "kwara-1776916639401379432",
    "titulo": "4 Smart TV's 32\" (TCL LED / AOC Roku)",
    "categoria": "Eletrônicos e eletrodomésticos",
-   "lance_atual": 972.0,
+   "lance_atual": 1072.0,
    "encerramento": "2026-12-21 10:22",
    "cidade": "Taboão da Serra",
    "uf": "SP",
@@ -2124,7 +2128,7 @@
    "imagem": "https://cdn.kwara.com.br/lot-images/a2b00d5b-83ae-41fe-9cbc-c61dbe667477.thumbnail.jpg",
    "observacoes": [],
    "detalhes": {
-    "lances": 1,
+    "lances": 2,
     "vendedor": "Shopee"
    },
    "prioridade": false,
@@ -2135,14 +2139,19 @@
     {
      "data": "2026-12-17",
      "preco": 972.0
+    },
+    {
+     "data": "2026-12-19",
+     "preco": 1072.0
     }
    ],
-   "preco_anterior": null,
-   "variacao": null,
-   "variacao_pct": null,
-   "variacao_em": null,
+   "preco_anterior": 972.0,
+   "variacao": 100.0,
+   "variacao_pct": 10.3,
+   "variacao_em": "2026-12-19",
+   "variacao_total_pct": 10.3,
    "baixou_preco": false,
-   "subiu_preco": false
+   "subiu_preco": true
   },
   {
    "fonte": "Kwara",
@@ -2456,7 +2465,7 @@
    "id": "kwara-1771167941815960706",
    "titulo": "Refrigerador Frost Free Consul CRM40MB",
    "categoria": "Eletrônicos e eletrodomésticos",
-   "lance_atual": 836.0,
+   "lance_atual": 886.0,
    "encerramento": "2026-12-21 10:45",
    "cidade": "Duque de Caxias",
    "uf": "RJ",
@@ -2468,7 +2477,7 @@
     "Comissão do comprador: 0.15%"
    ],
    "detalhes": {
-    "lances": 3,
+    "lances": 4,
     "vendedor": "Casas Bahia"
    },
    "prioridade": false,
@@ -2479,14 +2488,19 @@
     {
      "data": "2026-12-17",
      "preco": 836.0
+    },
+    {
+     "data": "2026-12-19",
+     "preco": 886.0
     }
    ],
-   "preco_anterior": null,
-   "variacao": null,
-   "variacao_pct": null,
-   "variacao_em": null,
+   "preco_anterior": 836.0,
+   "variacao": 50.0,
+   "variacao_pct": 6.0,
+   "variacao_em": "2026-12-19",
+   "variacao_total_pct": 6.0,
    "baixou_preco": false,
-   "subiu_preco": false
+   "subiu_preco": true
   },
   {
    "fonte": "Kwara",
@@ -4564,7 +4578,7 @@
    "id": "kwara-1770334163799377594",
    "titulo": "Ar condicionado Midea",
    "categoria": "Eletrônicos e eletrodomésticos",
-   "lance_atual": 510.0,
+   "lance_atual": 610.0,
    "encerramento": "2026-12-21 16:37",
    "cidade": "",
    "uf": "RJ",
@@ -4574,7 +4588,7 @@
    "imagem": "https://cdn.kwara.com.br/lot-images/6df47a93-563f-419f-9568-6848ae5048cf.thumbnail.jpg",
    "observacoes": [],
    "detalhes": {
-    "lances": 1,
+    "lances": 3,
     "vendedor": "Living RJZ Cyrela - Depósito"
    },
    "prioridade": false,
@@ -4585,14 +4599,19 @@
     {
      "data": "2026-12-17",
      "preco": 510.0
+    },
+    {
+     "data": "2026-12-19",
+     "preco": 610.0
     }
    ],
-   "preco_anterior": null,
-   "variacao": null,
-   "variacao_pct": null,
-   "variacao_em": null,
+   "preco_anterior": 510.0,
+   "variacao": 100.0,
+   "variacao_pct": 19.6,
+   "variacao_em": "2026-12-19",
+   "variacao_total_pct": 19.6,
    "baixou_preco": false,
-   "subiu_preco": false
+   "subiu_preco": true
   },
   {
    "fonte": "Kwara",
@@ -5093,7 +5112,7 @@
    "id": "superbid-5141362",
    "titulo": "PERFUMES ARABE: LATTAFA, ALWATANIAH, ARMAF, MAISON ALHAMBRA (20 UN) (REF.:SB0000436)",
    "categoria": "Eletroportáteis",
-   "lance_atual": 1484,
+   "lance_atual": 1584,
    "encerramento": "2026-12-21 17:16",
    "cidade": "Embu das Artes",
    "uf": "SP",
@@ -5105,7 +5124,7 @@
     "Confirme nas condições do leilão se aceita pessoa física"
    ],
    "detalhes": {
-    "lances": 12,
+    "lances": 13,
     "leiloeiro": "SOLD",
     "leilao": "Logística Reversa"
    },
@@ -5137,13 +5156,17 @@
     {
      "data": "2026-12-19",
      "preco": 1484
+    },
+    {
+     "data": "2026-12-19",
+     "preco": 1584
     }
    ],
-   "preco_anterior": 1384,
+   "preco_anterior": 1484,
    "variacao": 100,
-   "variacao_pct": 7.2,
+   "variacao_pct": 6.7,
    "variacao_em": "2026-12-19",
-   "variacao_total_pct": 286.5,
+   "variacao_total_pct": 312.5,
    "baixou_preco": false,
    "subiu_preco": true
   },
@@ -5738,7 +5761,7 @@
    "id": "superbid-5137533",
    "titulo": "COSMÉTICOS DIVERSOS: HIDRATEI, LOREAL ELSEVE, BOOMA, KERASTASE, HIDRABENE E OUTROS (APROX.500 UN) (REF.:SB0000280)",
    "categoria": "Eletroportáteis",
-   "lance_atual": 1904,
+   "lance_atual": 2004,
    "encerramento": "2026-12-21 17:33",
    "cidade": "Embu das Artes",
    "uf": "SP",
@@ -5750,7 +5773,7 @@
     "Confirme nas condições do leilão se aceita pessoa física"
    ],
    "detalhes": {
-    "lances": 20,
+    "lances": 21,
     "leiloeiro": "SOLD",
     "leilao": "Logística Reversa"
    },
@@ -5782,13 +5805,17 @@
     {
      "data": "2026-12-19",
      "preco": 1904
+    },
+    {
+     "data": "2026-12-19",
+     "preco": 2004
     }
    ],
-   "preco_anterior": 1804,
+   "preco_anterior": 1904,
    "variacao": 100,
-   "variacao_pct": 5.5,
+   "variacao_pct": 5.3,
    "variacao_em": "2026-12-19",
-   "variacao_total_pct": 1730.8,
+   "variacao_total_pct": 1826.9,
    "baixou_preco": false,
    "subiu_preco": true
   },
@@ -6040,7 +6067,7 @@
    "id": "superbid-5142932",
    "titulo": "CREME BEIGE, KAYALI EDEN, PERFUME CAROLINA HERRERA E OUTROS (07 UN) (Ref.: SB0033758)",
    "categoria": "Eletroportáteis",
-   "lance_atual": 790,
+   "lance_atual": 990,
    "encerramento": "2026-12-21 17:39",
    "cidade": "Embu das Artes",
    "uf": "SP",
@@ -6052,7 +6079,7 @@
     "Confirme nas condições do leilão se aceita pessoa física"
    ],
    "detalhes": {
-    "lances": 1,
+    "lances": 3,
     "leiloeiro": "SOLD",
     "leilao": "Logística Reversa"
    },
@@ -6064,21 +6091,26 @@
     {
      "data": "2026-12-16",
      "preco": 790
+    },
+    {
+     "data": "2026-12-19",
+     "preco": 990
     }
    ],
-   "preco_anterior": null,
-   "variacao": null,
-   "variacao_pct": null,
-   "variacao_em": null,
+   "preco_anterior": 790,
+   "variacao": 200,
+   "variacao_pct": 25.3,
+   "variacao_em": "2026-12-19",
+   "variacao_total_pct": 25.3,
    "baixou_preco": false,
-   "subiu_preco": false
+   "subiu_preco": true
   },
   {
    "fonte": "Superbid",
    "id": "superbid-5142931",
    "titulo": "KIT STARLINK MINI E MINI ROTEADOR (03 UN) (Ref.: SB0033756)",
    "categoria": "Telefonia",
-   "lance_atual": 380,
+   "lance_atual": 480,
    "encerramento": "2026-12-21 17:39",
    "cidade": "Embu das Artes",
    "uf": "SP",
@@ -6090,7 +6122,7 @@
     "Confirme nas condições do leilão se aceita pessoa física"
    ],
    "detalhes": {
-    "lances": 1,
+    "lances": 2,
     "leiloeiro": "SOLD",
     "leilao": "Logística Reversa"
    },
@@ -6102,14 +6134,19 @@
     {
      "data": "2026-12-16",
      "preco": 380
+    },
+    {
+     "data": "2026-12-19",
+     "preco": 480
     }
    ],
-   "preco_anterior": null,
-   "variacao": null,
-   "variacao_pct": null,
-   "variacao_em": null,
+   "preco_anterior": 380,
+   "variacao": 100,
+   "variacao_pct": 26.3,
+   "variacao_em": "2026-12-19",
+   "variacao_total_pct": 26.3,
    "baixou_preco": false,
-   "subiu_preco": false
+   "subiu_preco": true
   },
   {
    "fonte": "Superbid",
@@ -8486,7 +8523,7 @@
    "id": "kwara-1772612780726159033",
    "titulo": "2 Projetores Dell",
    "categoria": "Eletrônicos e eletrodomésticos",
-   "lance_atual": 200.0,
+   "lance_atual": 220.0,
    "encerramento": "2026-12-22 13:14",
    "cidade": "Embu das Artes",
    "uf": "SP",
@@ -8496,7 +8533,7 @@
    "imagem": "https://cdn.kwara.com.br/lot-images/c56a3f81-8109-4fa1-9d95-eac6a7f2f25d.thumbnail.jpg",
    "observacoes": [],
    "detalhes": {
-    "lances": 6,
+    "lances": 7,
     "vendedor": "FAMA RE.CAPITAL"
    },
    "prioridade": false,
@@ -8523,13 +8560,17 @@
     {
      "data": "2026-12-19",
      "preco": 200.0
+    },
+    {
+     "data": "2026-12-19",
+     "preco": 220.0
     }
    ],
-   "preco_anterior": 160.0,
-   "variacao": 40.0,
-   "variacao_pct": 25.0,
+   "preco_anterior": 200.0,
+   "variacao": 20.0,
+   "variacao_pct": 10.0,
    "variacao_em": "2026-12-19",
-   "variacao_total_pct": 100.0,
+   "variacao_total_pct": 120.0,
    "baixou_preco": false,
    "subiu_preco": true
   },
@@ -21614,7 +21655,7 @@
    "id": "superbid-5139688",
    "titulo": "ITENS INFORMÁTICAS DIVERSOS (SALDO B): TECLADO GAMER, MOUSE PAD, HEADPHONE GAMER E OUTROS (40 PÇ) (Ref.: SB218)",
    "categoria": "Informática",
-   "lance_atual": 600,
+   "lance_atual": 700,
    "encerramento": "2026-12-30 13:25",
    "cidade": "São Paulo",
    "uf": "SP",
@@ -21626,7 +21667,7 @@
     "Confirme nas condições do leilão se aceita pessoa física"
    ],
    "detalhes": {
-    "lances": 1,
+    "lances": 2,
     "leiloeiro": "SOLD",
     "leilao": "Armazém 7"
    },
@@ -21638,14 +21679,19 @@
     {
      "data": "2026-12-11",
      "preco": 600
+    },
+    {
+     "data": "2026-12-19",
+     "preco": 700
     }
    ],
-   "preco_anterior": null,
-   "variacao": null,
-   "variacao_pct": null,
-   "variacao_em": null,
+   "preco_anterior": 600,
+   "variacao": 100,
+   "variacao_pct": 16.7,
+   "variacao_em": "2026-12-19",
+   "variacao_total_pct": 16.7,
    "baixou_preco": false,
-   "subiu_preco": false
+   "subiu_preco": true
   },
   {
    "fonte": "Superbid",
@@ -31276,7 +31322,7 @@
    "id": "superbid-5128034",
    "titulo": "MÁQUINA DE LAVAR ROUPAS MIDEA 13KG - SAFETY DOOR-   -MEDIDAS APROX.1000X570X570MM - CÓDIGO:15160",
    "categoria": "Limpeza",
-   "lance_atual": 360,
+   "lance_atual": 410,
    "encerramento": "2027-01-07 14:38",
    "cidade": "São Paulo",
    "uf": "SP",
@@ -31288,7 +31334,7 @@
     "Confirme nas condições do leilão se aceita pessoa física"
    ],
    "detalhes": {
-    "lances": 1,
+    "lances": 2,
     "leiloeiro": "ECONEXSI",
     "leilao": "Casa Show - Logística Reversa"
    },
@@ -31300,14 +31346,19 @@
     {
      "data": "2026-12-08",
      "preco": 360
+    },
+    {
+     "data": "2026-12-19",
+     "preco": 410
     }
    ],
-   "preco_anterior": null,
-   "variacao": null,
-   "variacao_pct": null,
-   "variacao_em": null,
+   "preco_anterior": 360,
+   "variacao": 50,
+   "variacao_pct": 13.9,
+   "variacao_em": "2026-12-19",
+   "variacao_total_pct": 13.9,
    "baixou_preco": false,
-   "subiu_preco": false
+   "subiu_preco": true
   },
   {
    "fonte": "Superbid",
@@ -39094,6 +39145,1564 @@
   },
   {
    "fonte": "Superbid",
+   "id": "superbid-5146037",
+   "titulo": "APROX. CONTROLADORA HONEYWELL - CÓDIGOS: 15374",
+   "categoria": "Informática",
+   "lance_atual": 120,
+   "encerramento": "2027-01-13 15:05",
+   "cidade": "São Paulo",
+   "uf": "SP",
+   "publico": "PF e PJ",
+   "link": "https://www.superbid.net/oferta/aprox-controladora-honeywell-codigos-15374-5146037",
+   "valor_avaliacao": null,
+   "imagem": "https://ms.sbwebservices.net/photos/c5ce77b4-4469-4ede-a291-e0c647eb57d1.jpg",
+   "observacoes": [
+    "Confirme nas condições do leilão se aceita pessoa física"
+   ],
+   "detalhes": {
+    "lances": 0,
+    "leiloeiro": "ECONEXSI",
+    "leilao": "Materiais de Limpeza e Escritório"
+   },
+   "prioridade": false,
+   "destaque": true,
+   "coletor": "Superbid",
+   "primeiro_visto": "2026-12-19",
+   "historico_precos": [
+    {
+     "data": "2026-12-19",
+     "preco": 120
+    }
+   ],
+   "preco_anterior": null,
+   "variacao": null,
+   "variacao_pct": null,
+   "variacao_em": null,
+   "baixou_preco": false,
+   "subiu_preco": false
+  },
+  {
+   "fonte": "Superbid",
+   "id": "superbid-5146023",
+   "titulo": "APROX. PCTES: 26 SACO PARA LIXO PAPALIX LARANJA PARA QUÍMICOS 30 LITROS - PACOTE COM 100 UNIDADES - MARCA: PAPALIX - CÓDIGOS: 15338 - 1048",
+   "categoria": "Limpeza",
+   "lance_atual": 280,
+   "encerramento": "2027-01-13 15:06",
+   "cidade": "São Paulo",
+   "uf": "SP",
+   "publico": "PF e PJ",
+   "link": "https://www.superbid.net/oferta/aprox-pctes-26-saco-para-lixo-papalix-laranja-para-quimicos-30-litros-pacote-com-5146023",
+   "valor_avaliacao": null,
+   "imagem": "https://ms.sbwebservices.net/photos/7c79ce60-8949-404e-8be6-434d083a2553.jpg",
+   "observacoes": [
+    "Confirme nas condições do leilão se aceita pessoa física"
+   ],
+   "detalhes": {
+    "lances": 0,
+    "leiloeiro": "ECONEXSI",
+    "leilao": "Materiais de Limpeza e Escritório"
+   },
+   "prioridade": false,
+   "destaque": true,
+   "coletor": "Superbid",
+   "primeiro_visto": "2026-12-19",
+   "historico_precos": [
+    {
+     "data": "2026-12-19",
+     "preco": 280
+    }
+   ],
+   "preco_anterior": null,
+   "variacao": null,
+   "variacao_pct": null,
+   "variacao_em": null,
+   "baixou_preco": false,
+   "subiu_preco": false
+  },
+  {
+   "fonte": "Superbid",
+   "id": "superbid-5146022",
+   "titulo": "APROX. 26 UNIDADES: DISPENSER PARA PAPEL HIGIÊNICO INTERFOLHA BRANCO REF 30193249 - MARCA: KIMBERLY - CÓDIGOS: 15351 - 6208",
+   "categoria": "Limpeza",
+   "lance_atual": 800,
+   "encerramento": "2027-01-13 15:10",
+   "cidade": "São Paulo",
+   "uf": "SP",
+   "publico": "PF e PJ",
+   "link": "https://www.superbid.net/oferta/aprox-26-unidades-dispenser-para-papel-higienico-interfolha-branco-ref-30193249--5146022",
+   "valor_avaliacao": null,
+   "imagem": "https://ms.sbwebservices.net/photos/e99aed3e-c6e1-480a-8fff-7775a878d6b7.jpg",
+   "observacoes": [
+    "Confirme nas condições do leilão se aceita pessoa física"
+   ],
+   "detalhes": {
+    "lances": 0,
+    "leiloeiro": "ECONEXSI",
+    "leilao": "Materiais de Limpeza e Escritório"
+   },
+   "prioridade": false,
+   "destaque": true,
+   "coletor": "Superbid",
+   "primeiro_visto": "2026-12-19",
+   "historico_precos": [
+    {
+     "data": "2026-12-19",
+     "preco": 800
+    }
+   ],
+   "preco_anterior": null,
+   "variacao": null,
+   "variacao_pct": null,
+   "variacao_em": null,
+   "baixou_preco": false,
+   "subiu_preco": false
+  },
+  {
+   "fonte": "Superbid",
+   "id": "superbid-5150121",
+   "titulo": "APROX. 39 ITENS:  ESTOPA 1 KG - FIBRAS DE LIMPEZA E PANO MULTIUSO - CÓDIGOS: 15302 - CLIQUE NO ANEXO PARA ACESSAR AS INFORMAÇÕES DO LOTE",
+   "categoria": "Limpeza",
+   "lance_atual": 50,
+   "encerramento": "2027-01-13 15:14",
+   "cidade": "São Paulo",
+   "uf": "SP",
+   "publico": "PF e PJ",
+   "link": "https://www.superbid.net/oferta/aprox-39-itens-estopa-1-kg-fibras-de-limpeza-e-pano-multiuso-codigos-15302-cliqu-5150121",
+   "valor_avaliacao": null,
+   "imagem": "https://ms.sbwebservices.net/photos/2242efbc-a415-4682-8121-8eb1f24cc62f.jpg",
+   "observacoes": [
+    "Confirme nas condições do leilão se aceita pessoa física"
+   ],
+   "detalhes": {
+    "lances": 0,
+    "leiloeiro": "ECONEXSI",
+    "leilao": "Materiais de Limpeza e Escritório"
+   },
+   "prioridade": false,
+   "destaque": true,
+   "coletor": "Superbid",
+   "primeiro_visto": "2026-12-19",
+   "historico_precos": [
+    {
+     "data": "2026-12-19",
+     "preco": 50
+    }
+   ],
+   "preco_anterior": null,
+   "variacao": null,
+   "variacao_pct": null,
+   "variacao_em": null,
+   "baixou_preco": false,
+   "subiu_preco": false
+  },
+  {
+   "fonte": "Superbid",
+   "id": "superbid-5146021",
+   "titulo": "APROX. 102 PARES DE  LUVA P/LIMPEZA BORRACHA DE LATEX NATURAL AMARELA (P) E (G) - MARCA: SANRO FIT - CÓDIGOS: 15361 - 6817",
+   "categoria": "Limpeza",
+   "lance_atual": 130,
+   "encerramento": "2027-01-13 15:16",
+   "cidade": "São Paulo",
+   "uf": "SP",
+   "publico": "PF e PJ",
+   "link": "https://www.superbid.net/oferta/aprox-102-pares-de-luva-p-limpeza-borracha-de-latex-natural-amarela-p-e-g-marca--5146021",
+   "valor_avaliacao": null,
+   "imagem": "https://ms.sbwebservices.net/photos/9230321e-037d-44d9-8d5f-218f926791ae.jpg",
+   "observacoes": [
+    "Confirme nas condições do leilão se aceita pessoa física"
+   ],
+   "detalhes": {
+    "lances": 0,
+    "leiloeiro": "ECONEXSI",
+    "leilao": "Materiais de Limpeza e Escritório"
+   },
+   "prioridade": false,
+   "destaque": true,
+   "coletor": "Superbid",
+   "primeiro_visto": "2026-12-19",
+   "historico_precos": [
+    {
+     "data": "2026-12-19",
+     "preco": 130
+    }
+   ],
+   "preco_anterior": null,
+   "variacao": null,
+   "variacao_pct": null,
+   "variacao_em": null,
+   "baixou_preco": false,
+   "subiu_preco": false
+  },
+  {
+   "fonte": "Superbid",
+   "id": "superbid-5146020",
+   "titulo": "APROX. 116 ITENS: ÓLEO DE PEROBA 200ML - LIMPA ALUMÍNIO - GUARDANAPOS - MOPP, ETC.- CÓDIGOS: 15360 - CLIQUE NO ANEXO PARA ACESSAR AS INFORMAÇÕES DO LOTE",
+   "categoria": "Limpeza",
+   "lance_atual": 400,
+   "encerramento": "2027-01-13 15:17",
+   "cidade": "São Paulo",
+   "uf": "SP",
+   "publico": "PF e PJ",
+   "link": "https://www.superbid.net/oferta/aprox-116-itens-oleo-de-peroba-200ml-limpa-aluminio-guardanapos-mopp-etc-codigos-5146020",
+   "valor_avaliacao": null,
+   "imagem": "https://ms.sbwebservices.net/photos/70b63c50-8356-4cd8-b4eb-01bc263171ef.jpg",
+   "observacoes": [
+    "Confirme nas condições do leilão se aceita pessoa física"
+   ],
+   "detalhes": {
+    "lances": 0,
+    "leiloeiro": "ECONEXSI",
+    "leilao": "Materiais de Limpeza e Escritório"
+   },
+   "prioridade": false,
+   "destaque": true,
+   "coletor": "Superbid",
+   "primeiro_visto": "2026-12-19",
+   "historico_precos": [
+    {
+     "data": "2026-12-19",
+     "preco": 400
+    }
+   ],
+   "preco_anterior": null,
+   "variacao": null,
+   "variacao_pct": null,
+   "variacao_em": null,
+   "baixou_preco": false,
+   "subiu_preco": false
+  },
+  {
+   "fonte": "Superbid",
+   "id": "superbid-5150120",
+   "titulo": "APROX. 30 PCTES SACO PARA LIXO DIVERSOS TAMANHOS - MARCAS E APLICAÇÕES - CÓDIGOS: 15339 - CLIQUE NO ANEXO PARA ACESSAR AS INFORMAÇÕES DO LOTE",
+   "categoria": "Limpeza",
+   "lance_atual": 350,
+   "encerramento": "2027-01-13 15:20",
+   "cidade": "São Paulo",
+   "uf": "SP",
+   "publico": "PF e PJ",
+   "link": "https://www.superbid.net/oferta/aprox-30-pctes-saco-para-lixo-diversos-tamanhos-marcas-e-aplicacoes-codigos-1533-5150120",
+   "valor_avaliacao": null,
+   "imagem": "https://ms.sbwebservices.net/photos/88c19ec7-b2b3-45b1-acec-d9d304e0b571.jpg",
+   "observacoes": [
+    "Confirme nas condições do leilão se aceita pessoa física"
+   ],
+   "detalhes": {
+    "lances": 0,
+    "leiloeiro": "ECONEXSI",
+    "leilao": "Materiais de Limpeza e Escritório"
+   },
+   "prioridade": false,
+   "destaque": true,
+   "coletor": "Superbid",
+   "primeiro_visto": "2026-12-19",
+   "historico_precos": [
+    {
+     "data": "2026-12-19",
+     "preco": 350
+    }
+   ],
+   "preco_anterior": null,
+   "variacao": null,
+   "variacao_pct": null,
+   "variacao_em": null,
+   "baixou_preco": false,
+   "subiu_preco": false
+  },
+  {
+   "fonte": "Superbid",
+   "id": "superbid-5150126",
+   "titulo": "APROX. 3 CARTUCHOS DE TONER - PRO RESOLUTION - CÓDIGOS: 15384",
+   "categoria": "Informática",
+   "lance_atual": 100,
+   "encerramento": "2027-01-13 15:23",
+   "cidade": "São Paulo",
+   "uf": "SP",
+   "publico": "PF e PJ",
+   "link": "https://www.superbid.net/oferta/aprox-3-cartuchos-de-toner-pro-resolution-codigos-15384-5150126",
+   "valor_avaliacao": null,
+   "imagem": "https://ms.sbwebservices.net/photos/ff26dc79-d8d0-471b-aacb-2c20c6aa8c02.jpg",
+   "observacoes": [
+    "Confirme nas condições do leilão se aceita pessoa física"
+   ],
+   "detalhes": {
+    "lances": 0,
+    "leiloeiro": "ECONEXSI",
+    "leilao": "Materiais de Limpeza e Escritório"
+   },
+   "prioridade": false,
+   "destaque": true,
+   "coletor": "Superbid",
+   "primeiro_visto": "2026-12-19",
+   "historico_precos": [
+    {
+     "data": "2026-12-19",
+     "preco": 100
+    }
+   ],
+   "preco_anterior": null,
+   "variacao": null,
+   "variacao_pct": null,
+   "variacao_em": null,
+   "baixou_preco": false,
+   "subiu_preco": false
+  },
+  {
+   "fonte": "Superbid",
+   "id": "superbid-5150125",
+   "titulo": "APROX. 2 COMPUTADORES ALL IN ONE - CÓDIGOS: 15382",
+   "categoria": "Informática",
+   "lance_atual": 280,
+   "encerramento": "2027-01-13 15:25",
+   "cidade": "São Paulo",
+   "uf": "SP",
+   "publico": "PF e PJ",
+   "link": "https://www.superbid.net/oferta/aprox-2-computadores-all-in-one-codigos-15382-5150125",
+   "valor_avaliacao": null,
+   "imagem": "https://ms.sbwebservices.net/photos/c583241b-4c13-45fb-9e33-e551db8cdd12.jpg",
+   "observacoes": [
+    "Confirme nas condições do leilão se aceita pessoa física"
+   ],
+   "detalhes": {
+    "lances": 0,
+    "leiloeiro": "ECONEXSI",
+    "leilao": "Materiais de Limpeza e Escritório"
+   },
+   "prioridade": false,
+   "destaque": true,
+   "coletor": "Superbid",
+   "primeiro_visto": "2026-12-19",
+   "historico_precos": [
+    {
+     "data": "2026-12-19",
+     "preco": 280
+    }
+   ],
+   "preco_anterior": null,
+   "variacao": null,
+   "variacao_pct": null,
+   "variacao_em": null,
+   "baixou_preco": false,
+   "subiu_preco": false
+  },
+  {
+   "fonte": "Superbid",
+   "id": "superbid-5146019",
+   "titulo": "APROX. 32 ROLOS: PAPEL HIGIÊNICO GRAMPEL BRANCO - 300 METROS POR ROLO - MARCA: GRAMPEL  - CÓDIGOS: 15306 - 2022 - (VENDA POR AMOSTRAGEM)",
+   "categoria": "Limpeza",
+   "lance_atual": 110,
+   "encerramento": "2027-01-13 15:28",
+   "cidade": "São Paulo",
+   "uf": "SP",
+   "publico": "PF e PJ",
+   "link": "https://www.superbid.net/oferta/aprox-32-rolos-papel-higienico-grampel-branco-300-metros-por-rolo-marca-grampel--5146019",
+   "valor_avaliacao": null,
+   "imagem": "https://ms.sbwebservices.net/photos/8d4f8835-e5e4-4e20-bb40-3c0633922bd4.jpg",
+   "observacoes": [
+    "Confirme nas condições do leilão se aceita pessoa física"
+   ],
+   "detalhes": {
+    "lances": 0,
+    "leiloeiro": "ECONEXSI",
+    "leilao": "Materiais de Limpeza e Escritório"
+   },
+   "prioridade": false,
+   "destaque": true,
+   "coletor": "Superbid",
+   "primeiro_visto": "2026-12-19",
+   "historico_precos": [
+    {
+     "data": "2026-12-19",
+     "preco": 110
+    }
+   ],
+   "preco_anterior": null,
+   "variacao": null,
+   "variacao_pct": null,
+   "variacao_em": null,
+   "baixou_preco": false,
+   "subiu_preco": false
+  },
+  {
+   "fonte": "Superbid",
+   "id": "superbid-5146036",
+   "titulo": "APROX. COMPUTADOR ALL IN ONE AOC - SEM FONTE - SEM HD - CÓDIGOS: 15372",
+   "categoria": "Informática",
+   "lance_atual": 240,
+   "encerramento": "2027-01-13 15:29",
+   "cidade": "São Paulo",
+   "uf": "SP",
+   "publico": "PF e PJ",
+   "link": "https://www.superbid.net/oferta/aprox-computador-all-in-one-aoc-sem-fonte-sem-hd-codigos-15372-5146036",
+   "valor_avaliacao": null,
+   "imagem": "https://ms.sbwebservices.net/photos/a0dd970e-4e29-41d8-b31a-7efdfb8f4cc0.jpg",
+   "observacoes": [
+    "Confirme nas condições do leilão se aceita pessoa física"
+   ],
+   "detalhes": {
+    "lances": 0,
+    "leiloeiro": "ECONEXSI",
+    "leilao": "Materiais de Limpeza e Escritório"
+   },
+   "prioridade": false,
+   "destaque": true,
+   "coletor": "Superbid",
+   "primeiro_visto": "2026-12-19",
+   "historico_precos": [
+    {
+     "data": "2026-12-19",
+     "preco": 240
+    }
+   ],
+   "preco_anterior": null,
+   "variacao": null,
+   "variacao_pct": null,
+   "variacao_em": null,
+   "baixou_preco": false,
+   "subiu_preco": false
+  },
+  {
+   "fonte": "Superbid",
+   "id": "superbid-5150124",
+   "titulo": "APROX. COMPUTADOR ALL IN ONE AOC - SEM FONTE - SEM HD - CÓDIGOS: 15371",
+   "categoria": "Informática",
+   "lance_atual": 240,
+   "encerramento": "2027-01-13 15:31",
+   "cidade": "São Paulo",
+   "uf": "SP",
+   "publico": "PF e PJ",
+   "link": "https://www.superbid.net/oferta/aprox-computador-all-in-one-aoc-sem-fonte-sem-hd-codigos-15371-5150124",
+   "valor_avaliacao": null,
+   "imagem": "https://ms.sbwebservices.net/photos/f5557415-0953-40b2-8146-f8b57b72a2d7.jpg",
+   "observacoes": [
+    "Confirme nas condições do leilão se aceita pessoa física"
+   ],
+   "detalhes": {
+    "lances": 0,
+    "leiloeiro": "ECONEXSI",
+    "leilao": "Materiais de Limpeza e Escritório"
+   },
+   "prioridade": false,
+   "destaque": true,
+   "coletor": "Superbid",
+   "primeiro_visto": "2026-12-19",
+   "historico_precos": [
+    {
+     "data": "2026-12-19",
+     "preco": 240
+    }
+   ],
+   "preco_anterior": null,
+   "variacao": null,
+   "variacao_pct": null,
+   "variacao_em": null,
+   "baixou_preco": false,
+   "subiu_preco": false
+  },
+  {
+   "fonte": "Superbid",
+   "id": "superbid-5146018",
+   "titulo": "APROX. 7 FARDOS: PAPEL TOALHA EM BOBINA CELULOSE - FARDO COM 6 ROLOS (200M CADA) - MARCA: GRAMPEL  - CÓDIGOS: 15307 - 2283 - (VENDA POR AMOSTRAGEM)",
+   "categoria": "Limpeza",
+   "lance_atual": 300,
+   "encerramento": "2027-01-13 15:32",
+   "cidade": "São Paulo",
+   "uf": "SP",
+   "publico": "PF e PJ",
+   "link": "https://www.superbid.net/oferta/aprox-7-fardos-papel-toalha-em-bobina-celulose-fardo-com-6-rolos-200m-cada-marca-5146018",
+   "valor_avaliacao": null,
+   "imagem": "https://ms.sbwebservices.net/photos/e5087bc0-db8d-4af7-8e9d-60d8e1df49fe.jpg",
+   "observacoes": [
+    "Confirme nas condições do leilão se aceita pessoa física"
+   ],
+   "detalhes": {
+    "lances": 0,
+    "leiloeiro": "ECONEXSI",
+    "leilao": "Materiais de Limpeza e Escritório"
+   },
+   "prioridade": false,
+   "destaque": true,
+   "coletor": "Superbid",
+   "primeiro_visto": "2026-12-19",
+   "historico_precos": [
+    {
+     "data": "2026-12-19",
+     "preco": 300
+    }
+   ],
+   "preco_anterior": null,
+   "variacao": null,
+   "variacao_pct": null,
+   "variacao_em": null,
+   "baixou_preco": false,
+   "subiu_preco": false
+  },
+  {
+   "fonte": "Superbid",
+   "id": "superbid-5146017",
+   "titulo": "APROX. 19 DISPENSERS DIVERSOS -  PARA  VÁRIAS APLICAÇÕES - MARCA: DIVERSAS - CÓDIGOS: 15366 - CLIQUE NO ANEXO PARA ACESSAR AS INFORMAÇÕES DO LOTE",
+   "categoria": "Limpeza",
+   "lance_atual": 500,
+   "encerramento": "2027-01-13 15:34",
+   "cidade": "São Paulo",
+   "uf": "SP",
+   "publico": "PF e PJ",
+   "link": "https://www.superbid.net/oferta/aprox-19-dispensers-diversos-para-varias-aplicacoes-marca-diversas-codigos-15366-5146017",
+   "valor_avaliacao": null,
+   "imagem": "https://ms.sbwebservices.net/photos/35558144-41da-4b7f-bbd9-1c64cacad74e.jpg",
+   "observacoes": [
+    "Confirme nas condições do leilão se aceita pessoa física"
+   ],
+   "detalhes": {
+    "lances": 0,
+    "leiloeiro": "ECONEXSI",
+    "leilao": "Materiais de Limpeza e Escritório"
+   },
+   "prioridade": false,
+   "destaque": true,
+   "coletor": "Superbid",
+   "primeiro_visto": "2026-12-19",
+   "historico_precos": [
+    {
+     "data": "2026-12-19",
+     "preco": 500
+    }
+   ],
+   "preco_anterior": null,
+   "variacao": null,
+   "variacao_pct": null,
+   "variacao_em": null,
+   "baixou_preco": false,
+   "subiu_preco": false
+  },
+  {
+   "fonte": "Superbid",
+   "id": "superbid-5150123",
+   "titulo": "CPU LENOVO THINK CENTRE - CÓDIGOS: 15376",
+   "categoria": "Informática",
+   "lance_atual": 200,
+   "encerramento": "2027-01-13 15:35",
+   "cidade": "São Paulo",
+   "uf": "SP",
+   "publico": "PF e PJ",
+   "link": "https://www.superbid.net/oferta/cpu-lenovo-think-centre-codigos-15376-5150123",
+   "valor_avaliacao": null,
+   "imagem": "https://ms.sbwebservices.net/photos/8eae2e9d-3639-4f80-8a11-0d8eeee1655c.jpg",
+   "observacoes": [
+    "Confirme nas condições do leilão se aceita pessoa física"
+   ],
+   "detalhes": {
+    "lances": 0,
+    "leiloeiro": "ECONEXSI",
+    "leilao": "Materiais de Limpeza e Escritório"
+   },
+   "prioridade": false,
+   "destaque": true,
+   "coletor": "Superbid",
+   "primeiro_visto": "2026-12-19",
+   "historico_precos": [
+    {
+     "data": "2026-12-19",
+     "preco": 200
+    }
+   ],
+   "preco_anterior": null,
+   "variacao": null,
+   "variacao_pct": null,
+   "variacao_em": null,
+   "baixou_preco": false,
+   "subiu_preco": false
+  },
+  {
+   "fonte": "Superbid",
+   "id": "superbid-5146035",
+   "titulo": "APROX. COMPUTADOR ALL IN ONE AOC - SEM FONTE - SEM HD - CÓDIGOS: 15373",
+   "categoria": "Informática",
+   "lance_atual": 240,
+   "encerramento": "2027-01-13 15:36",
+   "cidade": "São Paulo",
+   "uf": "SP",
+   "publico": "PF e PJ",
+   "link": "https://www.superbid.net/oferta/aprox-computador-all-in-one-aoc-sem-fonte-sem-hd-codigos-15373-5146035",
+   "valor_avaliacao": null,
+   "imagem": "https://ms.sbwebservices.net/photos/04b80e07-4e3d-4c3a-a808-2e0ba89ef894.jpg",
+   "observacoes": [
+    "Confirme nas condições do leilão se aceita pessoa física"
+   ],
+   "detalhes": {
+    "lances": 0,
+    "leiloeiro": "ECONEXSI",
+    "leilao": "Materiais de Limpeza e Escritório"
+   },
+   "prioridade": false,
+   "destaque": true,
+   "coletor": "Superbid",
+   "primeiro_visto": "2026-12-19",
+   "historico_precos": [
+    {
+     "data": "2026-12-19",
+     "preco": 240
+    }
+   ],
+   "preco_anterior": null,
+   "variacao": null,
+   "variacao_pct": null,
+   "variacao_em": null,
+   "baixou_preco": false,
+   "subiu_preco": false
+  },
+  {
+   "fonte": "Superbid",
+   "id": "superbid-5146034",
+   "titulo": "APROX. COMPUTADOR ALL IN ONE AOC - SEM FONTE - SEM HD - CÓDIGOS: 15369",
+   "categoria": "Informática",
+   "lance_atual": 240,
+   "encerramento": "2027-01-13 15:36",
+   "cidade": "São Paulo",
+   "uf": "SP",
+   "publico": "PF e PJ",
+   "link": "https://www.superbid.net/oferta/aprox-computador-all-in-one-aoc-sem-fonte-sem-hd-codigos-15369-5146034",
+   "valor_avaliacao": null,
+   "imagem": "https://ms.sbwebservices.net/photos/80316ae2-d17a-4994-a21c-d7a0add8ccd5.jpg",
+   "observacoes": [
+    "Confirme nas condições do leilão se aceita pessoa física"
+   ],
+   "detalhes": {
+    "lances": 0,
+    "leiloeiro": "ECONEXSI",
+    "leilao": "Materiais de Limpeza e Escritório"
+   },
+   "prioridade": false,
+   "destaque": true,
+   "coletor": "Superbid",
+   "primeiro_visto": "2026-12-19",
+   "historico_precos": [
+    {
+     "data": "2026-12-19",
+     "preco": 240
+    }
+   ],
+   "preco_anterior": null,
+   "variacao": null,
+   "variacao_pct": null,
+   "variacao_em": null,
+   "baixou_preco": false,
+   "subiu_preco": false
+  },
+  {
+   "fonte": "Superbid",
+   "id": "superbid-5146016",
+   "titulo": "APROX. 221 UNIDADES: FIBRA DE LIMPEZA GERAL FIBRAÇO 87X125MM - MARCA: BETTANIN  - CÓDIGOS: 15301 - 1046 - (VENDA POR AMOSTRAGEM)",
+   "categoria": "Limpeza",
+   "lance_atual": 150,
+   "encerramento": "2027-01-13 15:37",
+   "cidade": "São Paulo",
+   "uf": "SP",
+   "publico": "PF e PJ",
+   "link": "https://www.superbid.net/oferta/aprox-221-unidades-fibra-de-limpeza-geral-fibraco-87x125mm-marca-bettanin-codigo-5146016",
+   "valor_avaliacao": null,
+   "imagem": "https://ms.sbwebservices.net/photos/14281aa5-e9e6-4d88-afe9-decac508c1dc.jpg",
+   "observacoes": [
+    "Confirme nas condições do leilão se aceita pessoa física"
+   ],
+   "detalhes": {
+    "lances": 0,
+    "leiloeiro": "ECONEXSI",
+    "leilao": "Materiais de Limpeza e Escritório"
+   },
+   "prioridade": false,
+   "destaque": true,
+   "coletor": "Superbid",
+   "primeiro_visto": "2026-12-19",
+   "historico_precos": [
+    {
+     "data": "2026-12-19",
+     "preco": 150
+    }
+   ],
+   "preco_anterior": null,
+   "variacao": null,
+   "variacao_pct": null,
+   "variacao_em": null,
+   "baixou_preco": false,
+   "subiu_preco": false
+  },
+  {
+   "fonte": "Superbid",
+   "id": "superbid-5146015",
+   "titulo": "APROX. 54 UNIDADES: VASSOURA TIPO CAIPIRA PALHA 5 FIOS CABO DE MADEIRA 120CM - MARCA: CAMPESTRE - CÓDIGOS: 15329 - 6872 - (VENDA POR AMOSTRAGEM)",
+   "categoria": "Limpeza",
+   "lance_atual": 1100,
+   "encerramento": "2027-01-13 15:38",
+   "cidade": "São Paulo",
+   "uf": "SP",
+   "publico": "PF e PJ",
+   "link": "https://www.superbid.net/oferta/aprox-54-unidades-vassoura-tipo-caipira-palha-5-fios-cabo-de-madeira-120cm-marca-5146015",
+   "valor_avaliacao": null,
+   "imagem": "https://ms.sbwebservices.net/photos/20b9902c-401f-4449-abc4-12f03e32384c.jpg",
+   "observacoes": [
+    "Confirme nas condições do leilão se aceita pessoa física"
+   ],
+   "detalhes": {
+    "lances": 0,
+    "leiloeiro": "ECONEXSI",
+    "leilao": "Materiais de Limpeza e Escritório"
+   },
+   "prioridade": false,
+   "destaque": true,
+   "coletor": "Superbid",
+   "primeiro_visto": "2026-12-19",
+   "historico_precos": [
+    {
+     "data": "2026-12-19",
+     "preco": 1100
+    }
+   ],
+   "preco_anterior": null,
+   "variacao": null,
+   "variacao_pct": null,
+   "variacao_em": null,
+   "baixou_preco": false,
+   "subiu_preco": false
+  },
+  {
+   "fonte": "Superbid",
+   "id": "superbid-5146014",
+   "titulo": "APROX. 100 PCTE: SABÃO EM PÓ -  FLORES DO CAMPO 1KG  - MARCA: ARES - CÓDIGOS: 15316 - 2341 - (VENDA POR AMOSTRAGEM)",
+   "categoria": "Limpeza",
+   "lance_atual": 300,
+   "encerramento": "2027-01-13 15:39",
+   "cidade": "São Paulo",
+   "uf": "SP",
+   "publico": "PF e PJ",
+   "link": "https://www.superbid.net/oferta/aprox-100-pcte-sabao-em-po-flores-do-campo-1kg-marca-ares-codigos-15316-2341-ven-5146014",
+   "valor_avaliacao": null,
+   "imagem": "https://ms.sbwebservices.net/photos/38e1dd90-2ebd-40d3-b7d0-f9f912e4c1e5.jpg",
+   "observacoes": [
+    "Confirme nas condições do leilão se aceita pessoa física"
+   ],
+   "detalhes": {
+    "lances": 0,
+    "leiloeiro": "ECONEXSI",
+    "leilao": "Materiais de Limpeza e Escritório"
+   },
+   "prioridade": false,
+   "destaque": true,
+   "coletor": "Superbid",
+   "primeiro_visto": "2026-12-19",
+   "historico_precos": [
+    {
+     "data": "2026-12-19",
+     "preco": 300
+    }
+   ],
+   "preco_anterior": null,
+   "variacao": null,
+   "variacao_pct": null,
+   "variacao_em": null,
+   "baixou_preco": false,
+   "subiu_preco": false
+  },
+  {
+   "fonte": "Superbid",
+   "id": "superbid-5146033",
+   "titulo": "APROX. COMPUTADOR ALL IN ONE AOC - SEM FONTE - SEM HD - CÓDIGOS: 15368",
+   "categoria": "Informática",
+   "lance_atual": 240,
+   "encerramento": "2027-01-13 15:40",
+   "cidade": "São Paulo",
+   "uf": "SP",
+   "publico": "PF e PJ",
+   "link": "https://www.superbid.net/oferta/aprox-computador-all-in-one-aoc-sem-fonte-sem-hd-codigos-15368-5146033",
+   "valor_avaliacao": null,
+   "imagem": "https://ms.sbwebservices.net/photos/ef4d91b7-d2bb-46c4-b3c2-b4b159894858.jpg",
+   "observacoes": [
+    "Confirme nas condições do leilão se aceita pessoa física"
+   ],
+   "detalhes": {
+    "lances": 0,
+    "leiloeiro": "ECONEXSI",
+    "leilao": "Materiais de Limpeza e Escritório"
+   },
+   "prioridade": false,
+   "destaque": true,
+   "coletor": "Superbid",
+   "primeiro_visto": "2026-12-19",
+   "historico_precos": [
+    {
+     "data": "2026-12-19",
+     "preco": 240
+    }
+   ],
+   "preco_anterior": null,
+   "variacao": null,
+   "variacao_pct": null,
+   "variacao_em": null,
+   "baixou_preco": false,
+   "subiu_preco": false
+  },
+  {
+   "fonte": "Superbid",
+   "id": "superbid-5146032",
+   "titulo": "CPU DELL VOSTRO 220S - CÓDIGOS: 15378",
+   "categoria": "Informática",
+   "lance_atual": 200,
+   "encerramento": "2027-01-13 15:41",
+   "cidade": "São Paulo",
+   "uf": "SP",
+   "publico": "PF e PJ",
+   "link": "https://www.superbid.net/oferta/cpu-dell-vostro-220s-codigos-15378-5146032",
+   "valor_avaliacao": null,
+   "imagem": "https://ms.sbwebservices.net/photos/3e16f098-b9d3-414a-9d14-98e9931f0ea7.jpg",
+   "observacoes": [
+    "Confirme nas condições do leilão se aceita pessoa física"
+   ],
+   "detalhes": {
+    "lances": 0,
+    "leiloeiro": "ECONEXSI",
+    "leilao": "Materiais de Limpeza e Escritório"
+   },
+   "prioridade": false,
+   "destaque": true,
+   "coletor": "Superbid",
+   "primeiro_visto": "2026-12-19",
+   "historico_precos": [
+    {
+     "data": "2026-12-19",
+     "preco": 200
+    }
+   ],
+   "preco_anterior": null,
+   "variacao": null,
+   "variacao_pct": null,
+   "variacao_em": null,
+   "baixou_preco": false,
+   "subiu_preco": false
+  },
+  {
+   "fonte": "Superbid",
+   "id": "superbid-5146031",
+   "titulo": "APROX. COMPUTADOR ALL IN ONE AOC - SEM FONTE - SEM HD - CÓDIGOS: 15370",
+   "categoria": "Informática",
+   "lance_atual": 240,
+   "encerramento": "2027-01-13 15:42",
+   "cidade": "São Paulo",
+   "uf": "SP",
+   "publico": "PF e PJ",
+   "link": "https://www.superbid.net/oferta/aprox-computador-all-in-one-aoc-sem-fonte-sem-hd-codigos-15370-5146031",
+   "valor_avaliacao": null,
+   "imagem": "https://ms.sbwebservices.net/photos/671ff9eb-5ad0-4002-a239-0d59dad63c7f.jpg",
+   "observacoes": [
+    "Confirme nas condições do leilão se aceita pessoa física"
+   ],
+   "detalhes": {
+    "lances": 0,
+    "leiloeiro": "ECONEXSI",
+    "leilao": "Materiais de Limpeza e Escritório"
+   },
+   "prioridade": false,
+   "destaque": true,
+   "coletor": "Superbid",
+   "primeiro_visto": "2026-12-19",
+   "historico_precos": [
+    {
+     "data": "2026-12-19",
+     "preco": 240
+    }
+   ],
+   "preco_anterior": null,
+   "variacao": null,
+   "variacao_pct": null,
+   "variacao_em": null,
+   "baixou_preco": false,
+   "subiu_preco": false
+  },
+  {
+   "fonte": "Superbid",
+   "id": "superbid-5146013",
+   "titulo": "APROX. 200 UNIDADES: FLANELA 100% ALGODAO 30X40 LARANJA - MARCA: SAGA - CÓDIGOS: 15335 - 6802 - (VENDA POR AMOSTRAGEM)",
+   "categoria": "Limpeza",
+   "lance_atual": 130,
+   "encerramento": "2027-01-13 15:44",
+   "cidade": "São Paulo",
+   "uf": "SP",
+   "publico": "PF e PJ",
+   "link": "https://www.superbid.net/oferta/aprox-200-unidades-flanela-100-algodao-30x40-laranja-marca-saga-codigos-15335-68-5146013",
+   "valor_avaliacao": null,
+   "imagem": "https://ms.sbwebservices.net/photos/3fbddb6e-f3a9-4a79-8e3d-2d127fa1666a.jpg",
+   "observacoes": [
+    "Confirme nas condições do leilão se aceita pessoa física"
+   ],
+   "detalhes": {
+    "lances": 0,
+    "leiloeiro": "ECONEXSI",
+    "leilao": "Materiais de Limpeza e Escritório"
+   },
+   "prioridade": false,
+   "destaque": true,
+   "coletor": "Superbid",
+   "primeiro_visto": "2026-12-19",
+   "historico_precos": [
+    {
+     "data": "2026-12-19",
+     "preco": 130
+    }
+   ],
+   "preco_anterior": null,
+   "variacao": null,
+   "variacao_pct": null,
+   "variacao_em": null,
+   "baixou_preco": false,
+   "subiu_preco": false
+  },
+  {
+   "fonte": "Superbid",
+   "id": "superbid-5146012",
+   "titulo": "APROX. 7 FARDOS: PAPEL TOALHA EM BOBINA CELULOSE - FARDO COM 6 ROLOS (200M CADA) - MARCA: GRAMPEL  - CÓDIGOS: 15307 - 2283 - (VENDA POR AMOSTRAGEM)",
+   "categoria": "Limpeza",
+   "lance_atual": 300,
+   "encerramento": "2027-01-13 15:46",
+   "cidade": "São Paulo",
+   "uf": "SP",
+   "publico": "PF e PJ",
+   "link": "https://www.superbid.net/oferta/aprox-7-fardos-papel-toalha-em-bobina-celulose-fardo-com-6-rolos-200m-cada-marca-5146012",
+   "valor_avaliacao": null,
+   "imagem": "https://ms.sbwebservices.net/photos/86831cd7-a0dd-4600-afe6-83201f039b09.jpg",
+   "observacoes": [
+    "Confirme nas condições do leilão se aceita pessoa física"
+   ],
+   "detalhes": {
+    "lances": 0,
+    "leiloeiro": "ECONEXSI",
+    "leilao": "Materiais de Limpeza e Escritório"
+   },
+   "prioridade": false,
+   "destaque": true,
+   "coletor": "Superbid",
+   "primeiro_visto": "2026-12-19",
+   "historico_precos": [
+    {
+     "data": "2026-12-19",
+     "preco": 300
+    }
+   ],
+   "preco_anterior": null,
+   "variacao": null,
+   "variacao_pct": null,
+   "variacao_em": null,
+   "baixou_preco": false,
+   "subiu_preco": false
+  },
+  {
+   "fonte": "Superbid",
+   "id": "superbid-5146030",
+   "titulo": "CPU DELL OPTIPLEX 790 - CÓDIGOS: 15375",
+   "categoria": "Informática",
+   "lance_atual": 200,
+   "encerramento": "2027-01-13 15:49",
+   "cidade": "São Paulo",
+   "uf": "SP",
+   "publico": "PF e PJ",
+   "link": "https://www.superbid.net/oferta/cpu-dell-optiplex-790-codigos-15375-5146030",
+   "valor_avaliacao": null,
+   "imagem": "https://ms.sbwebservices.net/photos/c3ea80b6-af2c-4c41-8dd9-3a89cc17befa.jpg",
+   "observacoes": [
+    "Confirme nas condições do leilão se aceita pessoa física"
+   ],
+   "detalhes": {
+    "lances": 0,
+    "leiloeiro": "ECONEXSI",
+    "leilao": "Materiais de Limpeza e Escritório"
+   },
+   "prioridade": false,
+   "destaque": true,
+   "coletor": "Superbid",
+   "primeiro_visto": "2026-12-19",
+   "historico_precos": [
+    {
+     "data": "2026-12-19",
+     "preco": 200
+    }
+   ],
+   "preco_anterior": null,
+   "variacao": null,
+   "variacao_pct": null,
+   "variacao_em": null,
+   "baixou_preco": false,
+   "subiu_preco": false
+  },
+  {
+   "fonte": "Superbid",
+   "id": "superbid-5146011",
+   "titulo": "APROX. 221 UNIDADES: FIBRA DE LIMPEZA GERAL FIBRAÇO 87X125MM - MARCA: BETTANIN  - CÓDIGOS: 15301 - 1046 - (VENDA POR AMOSTRAGEM)",
+   "categoria": "Limpeza",
+   "lance_atual": 150,
+   "encerramento": "2027-01-13 15:52",
+   "cidade": "São Paulo",
+   "uf": "SP",
+   "publico": "PF e PJ",
+   "link": "https://www.superbid.net/oferta/aprox-221-unidades-fibra-de-limpeza-geral-fibraco-87x125mm-marca-bettanin-codigo-5146011",
+   "valor_avaliacao": null,
+   "imagem": "https://ms.sbwebservices.net/photos/4ca1ef22-dcb5-4e7a-9815-8c1cdaf7a257.jpg",
+   "observacoes": [
+    "Confirme nas condições do leilão se aceita pessoa física"
+   ],
+   "detalhes": {
+    "lances": 0,
+    "leiloeiro": "ECONEXSI",
+    "leilao": "Materiais de Limpeza e Escritório"
+   },
+   "prioridade": false,
+   "destaque": true,
+   "coletor": "Superbid",
+   "primeiro_visto": "2026-12-19",
+   "historico_precos": [
+    {
+     "data": "2026-12-19",
+     "preco": 150
+    }
+   ],
+   "preco_anterior": null,
+   "variacao": null,
+   "variacao_pct": null,
+   "variacao_em": null,
+   "baixou_preco": false,
+   "subiu_preco": false
+  },
+  {
+   "fonte": "Superbid",
+   "id": "superbid-5146009",
+   "titulo": "APROX. 210 UNIDADES: FLANELA 100% ALGODAO 30X40 LARANJA - MARCA: SAGA - CÓDIGOS: 15335 - 6802 - (VENDA POR AMOSTRAGEM)",
+   "categoria": "Limpeza",
+   "lance_atual": 130,
+   "encerramento": "2027-01-13 15:54",
+   "cidade": "São Paulo",
+   "uf": "SP",
+   "publico": "PF e PJ",
+   "link": "https://www.superbid.net/oferta/aprox-210-unidades-flanela-100-algodao-30x40-laranja-marca-saga-codigos-15335-68-5146009",
+   "valor_avaliacao": null,
+   "imagem": "https://ms.sbwebservices.net/photos/e9cd8508-ef3b-4d05-a972-fe9b4342f0e4.jpg",
+   "observacoes": [
+    "Confirme nas condições do leilão se aceita pessoa física"
+   ],
+   "detalhes": {
+    "lances": 0,
+    "leiloeiro": "ECONEXSI",
+    "leilao": "Materiais de Limpeza e Escritório"
+   },
+   "prioridade": false,
+   "destaque": true,
+   "coletor": "Superbid",
+   "primeiro_visto": "2026-12-19",
+   "historico_precos": [
+    {
+     "data": "2026-12-19",
+     "preco": 130
+    }
+   ],
+   "preco_anterior": null,
+   "variacao": null,
+   "variacao_pct": null,
+   "variacao_em": null,
+   "baixou_preco": false,
+   "subiu_preco": false
+  },
+  {
+   "fonte": "Superbid",
+   "id": "superbid-5146029",
+   "titulo": "CPU DELL VOSTRO - CÓDIGOS: 15379",
+   "categoria": "Informática",
+   "lance_atual": 200,
+   "encerramento": "2027-01-13 16:00",
+   "cidade": "São Paulo",
+   "uf": "SP",
+   "publico": "PF e PJ",
+   "link": "https://www.superbid.net/oferta/cpu-dell-vostro-codigos-15379-5146029",
+   "valor_avaliacao": null,
+   "imagem": "https://ms.sbwebservices.net/photos/844a3175-b737-4b44-8253-d8e62c9a7e61.jpg",
+   "observacoes": [
+    "Confirme nas condições do leilão se aceita pessoa física"
+   ],
+   "detalhes": {
+    "lances": 0,
+    "leiloeiro": "ECONEXSI",
+    "leilao": "Materiais de Limpeza e Escritório"
+   },
+   "prioridade": false,
+   "destaque": true,
+   "coletor": "Superbid",
+   "primeiro_visto": "2026-12-19",
+   "historico_precos": [
+    {
+     "data": "2026-12-19",
+     "preco": 200
+    }
+   ],
+   "preco_anterior": null,
+   "variacao": null,
+   "variacao_pct": null,
+   "variacao_em": null,
+   "baixou_preco": false,
+   "subiu_preco": false
+  },
+  {
+   "fonte": "Superbid",
+   "id": "superbid-5146010",
+   "titulo": "APROX. 101 DISCOS DE LIMPEZA DIVERSAS MARCAS - MODELOS E APLICAÇÕES CÓDIGOS: 15300  - CLIQUE NO ANEXO PARA ACESSAR AS INFORMAÇÕES DO LOTE",
+   "categoria": "Limpeza",
+   "lance_atual": 900,
+   "encerramento": "2027-01-13 16:02",
+   "cidade": "São Paulo",
+   "uf": "SP",
+   "publico": "PF e PJ",
+   "link": "https://www.superbid.net/oferta/aprox-101-discos-de-limpeza-diversas-marcas-modelos-e-aplicacoes-codigos-15300-c-5146010",
+   "valor_avaliacao": null,
+   "imagem": "https://ms.sbwebservices.net/photos/2dc87cc8-ca9d-4d62-a4a3-492a18954c97.jpg",
+   "observacoes": [
+    "Confirme nas condições do leilão se aceita pessoa física"
+   ],
+   "detalhes": {
+    "lances": 0,
+    "leiloeiro": "ECONEXSI",
+    "leilao": "Materiais de Limpeza e Escritório"
+   },
+   "prioridade": false,
+   "destaque": true,
+   "coletor": "Superbid",
+   "primeiro_visto": "2026-12-19",
+   "historico_precos": [
+    {
+     "data": "2026-12-19",
+     "preco": 900
+    }
+   ],
+   "preco_anterior": null,
+   "variacao": null,
+   "variacao_pct": null,
+   "variacao_em": null,
+   "baixou_preco": false,
+   "subiu_preco": false
+  },
+  {
+   "fonte": "Superbid",
+   "id": "superbid-5146028",
+   "titulo": "CPU - CÓDIGOS: 15380",
+   "categoria": "Informática",
+   "lance_atual": 120,
+   "encerramento": "2027-01-13 16:02",
+   "cidade": "São Paulo",
+   "uf": "SP",
+   "publico": "PF e PJ",
+   "link": "https://www.superbid.net/oferta/cpu-codigos-15380-5146028",
+   "valor_avaliacao": null,
+   "imagem": "https://ms.sbwebservices.net/photos/324411a3-7d77-417c-b571-2d80168832c9.jpg",
+   "observacoes": [
+    "Confirme nas condições do leilão se aceita pessoa física"
+   ],
+   "detalhes": {
+    "lances": 0,
+    "leiloeiro": "ECONEXSI",
+    "leilao": "Materiais de Limpeza e Escritório"
+   },
+   "prioridade": false,
+   "destaque": true,
+   "coletor": "Superbid",
+   "primeiro_visto": "2026-12-19",
+   "historico_precos": [
+    {
+     "data": "2026-12-19",
+     "preco": 120
+    }
+   ],
+   "preco_anterior": null,
+   "variacao": null,
+   "variacao_pct": null,
+   "variacao_em": null,
+   "baixou_preco": false,
+   "subiu_preco": false
+  },
+  {
+   "fonte": "Superbid",
+   "id": "superbid-5146008",
+   "titulo": "APROX. 31 PCTES: PAPEL TOALHA GRAMPEL 2 DOBRAS BRANCO 1000 FLS 23X21CM - MARCA: GRAMPEL - CÓDIGOS: 15309 - 1032",
+   "categoria": "Limpeza",
+   "lance_atual": 200,
+   "encerramento": "2027-01-13 16:03",
+   "cidade": "São Paulo",
+   "uf": "SP",
+   "publico": "PF e PJ",
+   "link": "https://www.superbid.net/oferta/aprox-31-pctes-papel-toalha-grampel-2-dobras-branco-1000-fls-23x21cm-marca-gramp-5146008",
+   "valor_avaliacao": null,
+   "imagem": "https://ms.sbwebservices.net/photos/19c09a18-41c8-44d9-bf52-b786aa6e8ce5.jpg",
+   "observacoes": [
+    "Confirme nas condições do leilão se aceita pessoa física"
+   ],
+   "detalhes": {
+    "lances": 0,
+    "leiloeiro": "ECONEXSI",
+    "leilao": "Materiais de Limpeza e Escritório"
+   },
+   "prioridade": false,
+   "destaque": true,
+   "coletor": "Superbid",
+   "primeiro_visto": "2026-12-19",
+   "historico_precos": [
+    {
+     "data": "2026-12-19",
+     "preco": 200
+    }
+   ],
+   "preco_anterior": null,
+   "variacao": null,
+   "variacao_pct": null,
+   "variacao_em": null,
+   "baixou_preco": false,
+   "subiu_preco": false
+  },
+  {
+   "fonte": "Superbid",
+   "id": "superbid-5150122",
+   "titulo": "APROX. IMPRESSORA HP - LASER JET PRO 400 COLOR M451DW - CÓDIGOS: 15367",
+   "categoria": "Informática",
+   "lance_atual": 280,
+   "encerramento": "2027-01-13 16:03",
+   "cidade": "São Paulo",
+   "uf": "SP",
+   "publico": "PF e PJ",
+   "link": "https://www.superbid.net/oferta/aprox-impressora-hp-laser-jet-pro-400-color-m451dw-codigos-15367-5150122",
+   "valor_avaliacao": null,
+   "imagem": "https://ms.sbwebservices.net/photos/1aaadc91-1ac9-4948-88c0-1999d7a158a2.jpg",
+   "observacoes": [
+    "Confirme nas condições do leilão se aceita pessoa física"
+   ],
+   "detalhes": {
+    "lances": 0,
+    "leiloeiro": "ECONEXSI",
+    "leilao": "Materiais de Limpeza e Escritório"
+   },
+   "prioridade": false,
+   "destaque": true,
+   "coletor": "Superbid",
+   "primeiro_visto": "2026-12-19",
+   "historico_precos": [
+    {
+     "data": "2026-12-19",
+     "preco": 280
+    }
+   ],
+   "preco_anterior": null,
+   "variacao": null,
+   "variacao_pct": null,
+   "variacao_em": null,
+   "baixou_preco": false,
+   "subiu_preco": false
+  },
+  {
+   "fonte": "Superbid",
+   "id": "superbid-5146006",
+   "titulo": "APROX. 89 PCTE: SABÃO EM PÓ -  FLORES DO CAMPO 1KG  - MARCA: ARES - CÓDIGOS: 15316 - 2341 - (VENDA POR AMOSTRAGEM)",
+   "categoria": "Limpeza",
+   "lance_atual": 300,
+   "encerramento": "2027-01-13 16:04",
+   "cidade": "São Paulo",
+   "uf": "SP",
+   "publico": "PF e PJ",
+   "link": "https://www.superbid.net/oferta/aprox-89-pcte-sabao-em-po-flores-do-campo-1kg-marca-ares-codigos-15316-2341-vend-5146006",
+   "valor_avaliacao": null,
+   "imagem": "https://ms.sbwebservices.net/photos/26d37d27-3e61-47e4-b18d-7d3468b7c06c.jpg",
+   "observacoes": [
+    "Confirme nas condições do leilão se aceita pessoa física"
+   ],
+   "detalhes": {
+    "lances": 0,
+    "leiloeiro": "ECONEXSI",
+    "leilao": "Materiais de Limpeza e Escritório"
+   },
+   "prioridade": false,
+   "destaque": true,
+   "coletor": "Superbid",
+   "primeiro_visto": "2026-12-19",
+   "historico_precos": [
+    {
+     "data": "2026-12-19",
+     "preco": 300
+    }
+   ],
+   "preco_anterior": null,
+   "variacao": null,
+   "variacao_pct": null,
+   "variacao_em": null,
+   "baixou_preco": false,
+   "subiu_preco": false
+  },
+  {
+   "fonte": "Superbid",
+   "id": "superbid-5146007",
+   "titulo": "APROX. 241 REFIL DE BORRACHA PARA RODO CERTEC 40CM E 60 CM- MARCA: CERTEC - DRS - CÓDIGOS: 15315 - CLIQUE NO ANEXO PARA ACESSAR AS INFORMAÇÕES DO LOTE",
+   "categoria": "Limpeza",
+   "lance_atual": 900,
+   "encerramento": "2027-01-13 16:07",
+   "cidade": "São Paulo",
+   "uf": "SP",
+   "publico": "PF e PJ",
+   "link": "https://www.superbid.net/oferta/aprox-241-refil-de-borracha-para-rodo-certec-40cm-e-60-cm-marca-certec-drs-codig-5146007",
+   "valor_avaliacao": null,
+   "imagem": "https://ms.sbwebservices.net/photos/c7777111-596b-449c-a0ad-20ba075c6bc2.jpg",
+   "observacoes": [
+    "Confirme nas condições do leilão se aceita pessoa física"
+   ],
+   "detalhes": {
+    "lances": 0,
+    "leiloeiro": "ECONEXSI",
+    "leilao": "Materiais de Limpeza e Escritório"
+   },
+   "prioridade": false,
+   "destaque": true,
+   "coletor": "Superbid",
+   "primeiro_visto": "2026-12-19",
+   "historico_precos": [
+    {
+     "data": "2026-12-19",
+     "preco": 900
+    }
+   ],
+   "preco_anterior": null,
+   "variacao": null,
+   "variacao_pct": null,
+   "variacao_em": null,
+   "baixou_preco": false,
+   "subiu_preco": false
+  },
+  {
+   "fonte": "Superbid",
+   "id": "superbid-5146027",
+   "titulo": "CPU DELL VOSTRO - CÓDIGOS: 15377",
+   "categoria": "Informática",
+   "lance_atual": 200,
+   "encerramento": "2027-01-13 16:08",
+   "cidade": "São Paulo",
+   "uf": "SP",
+   "publico": "PF e PJ",
+   "link": "https://www.superbid.net/oferta/cpu-dell-vostro-codigos-15377-5146027",
+   "valor_avaliacao": null,
+   "imagem": "https://ms.sbwebservices.net/photos/6b14bc42-2663-477c-a661-440dba6eebd1.jpg",
+   "observacoes": [
+    "Confirme nas condições do leilão se aceita pessoa física"
+   ],
+   "detalhes": {
+    "lances": 0,
+    "leiloeiro": "ECONEXSI",
+    "leilao": "Materiais de Limpeza e Escritório"
+   },
+   "prioridade": false,
+   "destaque": true,
+   "coletor": "Superbid",
+   "primeiro_visto": "2026-12-19",
+   "historico_precos": [
+    {
+     "data": "2026-12-19",
+     "preco": 200
+    }
+   ],
+   "preco_anterior": null,
+   "variacao": null,
+   "variacao_pct": null,
+   "variacao_em": null,
+   "baixou_preco": false,
+   "subiu_preco": false
+  },
+  {
+   "fonte": "Superbid",
+   "id": "superbid-5146026",
+   "titulo": "RACK PARA SERVIDOR COM RÉGUA DE ALIMENTAÇÃO APC - CÓDIGOS: 15386",
+   "categoria": "Informática",
+   "lance_atual": 80,
+   "encerramento": "2027-01-13 16:09",
+   "cidade": "São Paulo",
+   "uf": "SP",
+   "publico": "PF e PJ",
+   "link": "https://www.superbid.net/oferta/rack-para-servidor-com-regua-de-alimentacao-apc-codigos-15386-5146026",
+   "valor_avaliacao": null,
+   "imagem": "https://ms.sbwebservices.net/photos/322c678b-3211-415a-ac73-fb0899d89da4.jpg",
+   "observacoes": [
+    "Confirme nas condições do leilão se aceita pessoa física"
+   ],
+   "detalhes": {
+    "lances": 0,
+    "leiloeiro": "ECONEXSI",
+    "leilao": "Materiais de Limpeza e Escritório"
+   },
+   "prioridade": false,
+   "destaque": true,
+   "coletor": "Superbid",
+   "primeiro_visto": "2026-12-19",
+   "historico_precos": [
+    {
+     "data": "2026-12-19",
+     "preco": 80
+    }
+   ],
+   "preco_anterior": null,
+   "variacao": null,
+   "variacao_pct": null,
+   "variacao_em": null,
+   "baixou_preco": false,
+   "subiu_preco": false
+  },
+  {
+   "fonte": "Superbid",
+   "id": "superbid-5146025",
+   "titulo": "APROX. 30 PEÇAS: CAIXA COM CABOS E FONTES DIVERSAS + TECLADOS + MOUSES - CÓDIGOS: 15385",
+   "categoria": "Informática",
+   "lance_atual": 80,
+   "encerramento": "2027-01-13 16:09",
+   "cidade": "São Paulo",
+   "uf": "SP",
+   "publico": "PF e PJ",
+   "link": "https://www.superbid.net/oferta/aprox-30-pecas-caixa-com-cabos-e-fontes-diversas-teclados-mouses-codigos-15385-5146025",
+   "valor_avaliacao": null,
+   "imagem": "https://ms.sbwebservices.net/photos/a1ec7818-e95b-41bf-b4bc-1455b3a8867a.jpg",
+   "observacoes": [
+    "Confirme nas condições do leilão se aceita pessoa física"
+   ],
+   "detalhes": {
+    "lances": 0,
+    "leiloeiro": "ECONEXSI",
+    "leilao": "Materiais de Limpeza e Escritório"
+   },
+   "prioridade": false,
+   "destaque": true,
+   "coletor": "Superbid",
+   "primeiro_visto": "2026-12-19",
+   "historico_precos": [
+    {
+     "data": "2026-12-19",
+     "preco": 80
+    }
+   ],
+   "preco_anterior": null,
+   "variacao": null,
+   "variacao_pct": null,
+   "variacao_em": null,
+   "baixou_preco": false,
+   "subiu_preco": false
+  },
+  {
+   "fonte": "Superbid",
+   "id": "superbid-5150119",
+   "titulo": "APROX. 40 ITENS:  APLICADOR DE CERA - RASPADOR - RODO APLICADOR, ÓCULOS EPI, ETC - CÓDIGOS: 15331 - CLIQUE NO ANEXO PARA ACESSAR AS INFORMAÇÕES DO LOTE",
+   "categoria": "Limpeza",
+   "lance_atual": 500,
+   "encerramento": "2027-01-13 16:10",
+   "cidade": "São Paulo",
+   "uf": "SP",
+   "publico": "PF e PJ",
+   "link": "https://www.superbid.net/oferta/aprox-40-itens-aplicador-de-cera-raspador-rodo-aplicador-oculos-epi-etc-codigos--5150119",
+   "valor_avaliacao": null,
+   "imagem": "https://ms.sbwebservices.net/photos/00ce9a77-0b38-4d6f-aea5-136c33c00e9c.jpg",
+   "observacoes": [
+    "Confirme nas condições do leilão se aceita pessoa física"
+   ],
+   "detalhes": {
+    "lances": 0,
+    "leiloeiro": "ECONEXSI",
+    "leilao": "Materiais de Limpeza e Escritório"
+   },
+   "prioridade": false,
+   "destaque": true,
+   "coletor": "Superbid",
+   "primeiro_visto": "2026-12-19",
+   "historico_precos": [
+    {
+     "data": "2026-12-19",
+     "preco": 500
+    }
+   ],
+   "preco_anterior": null,
+   "variacao": null,
+   "variacao_pct": null,
+   "variacao_em": null,
+   "baixou_preco": false,
+   "subiu_preco": false
+  },
+  {
+   "fonte": "Superbid",
+   "id": "superbid-5146005",
+   "titulo": "APROX. 19 PACOTES: SACO PARA LIXO CINZA 60 LITROS - ESPESSURA 0,05MM - PACOTE COM 100 UNIDADES - CÓDIGOS: 15340 - 1178 + 10 SACO PARA LIXO VERDE 60 LITROS 0,05MM - PACOTE COM 100 UNIDADES - CÓDIGOS: 15340 - 1177",
+   "categoria": "Limpeza",
+   "lance_atual": 280,
+   "encerramento": "2027-01-13 16:18",
+   "cidade": "São Paulo",
+   "uf": "SP",
+   "publico": "PF e PJ",
+   "link": "https://www.superbid.net/oferta/aprox-19-pacotes-saco-para-lixo-cinza-60-litros-espessura-0-05mm-pacote-com-100--5146005",
+   "valor_avaliacao": null,
+   "imagem": "https://ms.sbwebservices.net/photos/d47bc7cf-496a-4e97-8fb5-05f71764c1c3.jpg",
+   "observacoes": [
+    "Confirme nas condições do leilão se aceita pessoa física"
+   ],
+   "detalhes": {
+    "lances": 0,
+    "leiloeiro": "ECONEXSI",
+    "leilao": "Materiais de Limpeza e Escritório"
+   },
+   "prioridade": false,
+   "destaque": true,
+   "coletor": "Superbid",
+   "primeiro_visto": "2026-12-19",
+   "historico_precos": [
+    {
+     "data": "2026-12-19",
+     "preco": 280
+    }
+   ],
+   "preco_anterior": null,
+   "variacao": null,
+   "variacao_pct": null,
+   "variacao_em": null,
+   "baixou_preco": false,
+   "subiu_preco": false
+  },
+  {
+   "fonte": "Superbid",
+   "id": "superbid-5146024",
+   "titulo": "APROX. 5 MONITORES DIVERSOS - CÓDIGOS: 15381",
+   "categoria": "Informática",
+   "lance_atual": 160,
+   "encerramento": "2027-01-13 16:19",
+   "cidade": "São Paulo",
+   "uf": "SP",
+   "publico": "PF e PJ",
+   "link": "https://www.superbid.net/oferta/aprox-5-monitores-diversos-codigos-15381-5146024",
+   "valor_avaliacao": null,
+   "imagem": "https://ms.sbwebservices.net/photos/1a956958-bebb-4038-aec5-e5fcf05a941f.jpg",
+   "observacoes": [
+    "Confirme nas condições do leilão se aceita pessoa física"
+   ],
+   "detalhes": {
+    "lances": 0,
+    "leiloeiro": "ECONEXSI",
+    "leilao": "Materiais de Limpeza e Escritório"
+   },
+   "prioridade": false,
+   "destaque": true,
+   "coletor": "Superbid",
+   "primeiro_visto": "2026-12-19",
+   "historico_precos": [
+    {
+     "data": "2026-12-19",
+     "preco": 160
+    }
+   ],
+   "preco_anterior": null,
+   "variacao": null,
+   "variacao_pct": null,
+   "variacao_em": null,
+   "baixou_preco": false,
+   "subiu_preco": false
+  },
+  {
+   "fonte": "Superbid",
    "id": "superbid-5142027",
    "titulo": "DETECTOR DE METAIS BRAPENTA",
    "categoria": "Eletroportáteis",
@@ -42831,7 +44440,7 @@
    "id": "superbid-5144940",
    "titulo": "TABLETS DIVERSOS: HUAWEI, SAMSUNG, APPLE, I. SAFE MOBILE, HONOR (16 UN)(REF.:SB0000276)",
    "categoria": "Eletrônicos",
-   "lance_atual": 680,
+   "lance_atual": 780,
    "encerramento": "2027-01-14 15:03",
    "cidade": "Embu das Artes",
    "uf": "SP",
@@ -42843,7 +44452,7 @@
     "Confirme nas condições do leilão se aceita pessoa física"
    ],
    "detalhes": {
-    "lances": 2,
+    "lances": 3,
     "leiloeiro": "SOLD",
     "leilao": "SBM Offshore"
    },
@@ -42859,13 +44468,17 @@
     {
      "data": "2026-12-18",
      "preco": 680
+    },
+    {
+     "data": "2026-12-19",
+     "preco": 780
     }
    ],
-   "preco_anterior": 580,
+   "preco_anterior": 680,
    "variacao": 100,
-   "variacao_pct": 17.2,
-   "variacao_em": "2026-12-18",
-   "variacao_total_pct": 17.2,
+   "variacao_pct": 14.7,
+   "variacao_em": "2026-12-19",
+   "variacao_total_pct": 34.5,
    "baixou_preco": false,
    "subiu_preco": true
   },
@@ -48204,7 +49817,7 @@
    "id": "palacio-1613303",
    "titulo": "LAVADORA DE ROUPAS BWF16AB BR 110V-11 (PO...",
    "categoria": "Eletrônicos e eletrodomésticos",
-   "lance_atual": 750.0,
+   "lance_atual": 800.0,
    "encerramento": "2026-12-21 10:00",
    "cidade": "Juatuba",
    "uf": "MG",
@@ -48241,13 +49854,17 @@
     {
      "data": "2026-12-19",
      "preco": 750.0
+    },
+    {
+     "data": "2026-12-19",
+     "preco": 800.0
     }
    ],
-   "preco_anterior": 550.0,
-   "variacao": 200.0,
-   "variacao_pct": 36.4,
+   "preco_anterior": 750.0,
+   "variacao": 50.0,
+   "variacao_pct": 6.7,
    "variacao_em": "2026-12-19",
-   "variacao_total_pct": 275.0,
+   "variacao_total_pct": 300.0,
    "baixou_preco": false,
    "subiu_preco": true
   },
@@ -48296,7 +49913,7 @@
    "id": "palacio-1612525",
    "titulo": "LAVADORA DE ALTA PRESSÃO LAV 1300,1300 IB...",
    "categoria": "Eletrônicos e eletrodomésticos",
-   "lance_atual": 650.0,
+   "lance_atual": 700.0,
    "encerramento": "2026-12-21 10:00",
    "cidade": "Juatuba",
    "uf": "MG",
@@ -48333,13 +49950,17 @@
     {
      "data": "2026-12-18",
      "preco": 650.0
+    },
+    {
+     "data": "2026-12-19",
+     "preco": 700.0
     }
    ],
-   "preco_anterior": 600.0,
+   "preco_anterior": 650.0,
    "variacao": 50.0,
-   "variacao_pct": 8.3,
-   "variacao_em": "2026-12-18",
-   "variacao_total_pct": 420.0,
+   "variacao_pct": 7.7,
+   "variacao_em": "2026-12-19",
+   "variacao_total_pct": 460.0,
    "baixou_preco": false,
    "subiu_preco": true
   },
@@ -48668,7 +50289,7 @@
    "id": "palacio-1614897",
    "titulo": "MONITOR GAMER CURVO TRACE 23,8- 1- MONITOR...",
    "categoria": "Eletrônicos e eletrodomésticos",
-   "lance_atual": 650.0,
+   "lance_atual": 700.0,
    "encerramento": "2026-12-21 10:00",
    "cidade": "Juatuba",
    "uf": "MG",
@@ -48701,13 +50322,17 @@
     {
      "data": "2026-12-19",
      "preco": 650.0
+    },
+    {
+     "data": "2026-12-19",
+     "preco": 700.0
     }
    ],
-   "preco_anterior": 600.0,
+   "preco_anterior": 650.0,
    "variacao": 50.0,
-   "variacao_pct": 8.3,
+   "variacao_pct": 7.7,
    "variacao_em": "2026-12-19",
-   "variacao_total_pct": 85.7,
+   "variacao_total_pct": 100.0,
    "baixou_preco": false,
    "subiu_preco": true
   },
@@ -49060,7 +50685,7 @@
    "id": "palacio-1613844",
    "titulo": "1 - PURIFICADOR ELETROLUX PE15B ELETRONICO BR...",
    "categoria": "Eletrônicos e eletrodomésticos",
-   "lance_atual": 50.0,
+   "lance_atual": 100.0,
    "encerramento": "2026-12-21 10:00",
    "cidade": "Juatuba",
    "uf": "MG",
@@ -49081,14 +50706,19 @@
     {
      "data": "2026-12-16",
      "preco": 50.0
+    },
+    {
+     "data": "2026-12-19",
+     "preco": 100.0
     }
    ],
-   "preco_anterior": null,
-   "variacao": null,
-   "variacao_pct": null,
-   "variacao_em": null,
+   "preco_anterior": 50.0,
+   "variacao": 50.0,
+   "variacao_pct": 100.0,
+   "variacao_em": "2026-12-19",
+   "variacao_total_pct": 100.0,
    "baixou_preco": false,
-   "subiu_preco": false
+   "subiu_preco": true
   },
   {
    "fonte": "Palácio dos Leilões",
@@ -49299,7 +50929,7 @@
    "id": "palacio-1613331",
    "titulo": "LAVADORA ELETROLUX LEE15 14,5 KG BR 110V- ...",
    "categoria": "Eletrônicos e eletrodomésticos",
-   "lance_atual": 550.0,
+   "lance_atual": 600.0,
    "encerramento": "2026-12-21 10:00",
    "cidade": "Juatuba",
    "uf": "MG",
@@ -49344,13 +50974,17 @@
     {
      "data": "2026-12-19",
      "preco": 550.0
+    },
+    {
+     "data": "2026-12-19",
+     "preco": 600.0
     }
    ],
-   "preco_anterior": 500.0,
+   "preco_anterior": 550.0,
    "variacao": 50.0,
-   "variacao_pct": 10.0,
+   "variacao_pct": 9.1,
    "variacao_em": "2026-12-19",
-   "variacao_total_pct": 1000.0,
+   "variacao_total_pct": 1100.0,
    "baixou_preco": false,
    "subiu_preco": true
   },
@@ -49459,7 +51093,7 @@
    "id": "palacio-1613315",
    "titulo": "REFRIGERADOR SAMSUNG DUPLEX RT42 411L INO...",
    "categoria": "Eletrônicos e eletrodomésticos",
-   "lance_atual": 450.0,
+   "lance_atual": 700.0,
    "encerramento": "2026-12-21 10:00",
    "cidade": "Juatuba",
    "uf": "MG",
@@ -49500,13 +51134,17 @@
     {
      "data": "2026-12-19",
      "preco": 450.0
+    },
+    {
+     "data": "2026-12-19",
+     "preco": 700.0
     }
    ],
-   "preco_anterior": 400.0,
-   "variacao": 50.0,
-   "variacao_pct": 12.5,
+   "preco_anterior": 450.0,
+   "variacao": 250.0,
+   "variacao_pct": 55.6,
    "variacao_em": "2026-12-19",
-   "variacao_total_pct": 350.0,
+   "variacao_total_pct": 600.0,
    "baixou_preco": false,
    "subiu_preco": true
   },
@@ -49563,7 +51201,7 @@
    "id": "palacio-1613330",
    "titulo": "LAVADORA MIDEA MA500 13KG BR 110V- (PODEN...",
    "categoria": "Eletrônicos e eletrodomésticos",
-   "lance_atual": 250.0,
+   "lance_atual": 350.0,
    "encerramento": "2026-12-21 10:00",
    "cidade": "Juatuba",
    "uf": "MG",
@@ -49592,13 +51230,17 @@
     {
      "data": "2026-12-19",
      "preco": 250.0
+    },
+    {
+     "data": "2026-12-19",
+     "preco": 350.0
     }
    ],
-   "preco_anterior": 200.0,
-   "variacao": 50.0,
-   "variacao_pct": 25.0,
+   "preco_anterior": 250.0,
+   "variacao": 100.0,
+   "variacao_pct": 40.0,
    "variacao_em": "2026-12-19",
-   "variacao_total_pct": 66.7,
+   "variacao_total_pct": 133.3,
    "baixou_preco": false,
    "subiu_preco": true
   },
@@ -49839,7 +51481,7 @@
    "id": "palacio-1614904",
    "titulo": "FREEZER HORIZ ELECTROLUX 314L HI330 BR 110...",
    "categoria": "Eletrônicos e eletrodomésticos",
-   "lance_atual": 750.0,
+   "lance_atual": 800.0,
    "encerramento": "2026-12-21 10:00",
    "cidade": "Juatuba",
    "uf": "MG",
@@ -49872,13 +51514,17 @@
     {
      "data": "2026-12-19",
      "preco": 750.0
+    },
+    {
+     "data": "2026-12-19",
+     "preco": 800.0
     }
    ],
-   "preco_anterior": 600.0,
-   "variacao": 150.0,
-   "variacao_pct": 25.0,
+   "preco_anterior": 750.0,
+   "variacao": 50.0,
+   "variacao_pct": 6.7,
    "variacao_em": "2026-12-19",
-   "variacao_total_pct": 200.0,
+   "variacao_total_pct": 220.0,
    "baixou_preco": false,
    "subiu_preco": true
   },
@@ -49887,7 +51533,7 @@
    "id": "palacio-1613819",
    "titulo": "- APROXIMADAMENTE 40 ITENS DE ELETRONICOS - S...",
    "categoria": "Eletrônicos e eletrodomésticos",
-   "lance_atual": 250.0,
+   "lance_atual": 300.0,
    "encerramento": "2026-12-21 10:00",
    "cidade": "Juatuba",
    "uf": "MG",
@@ -49920,13 +51566,17 @@
     {
      "data": "2026-12-19",
      "preco": 250.0
+    },
+    {
+     "data": "2026-12-19",
+     "preco": 300.0
     }
    ],
-   "preco_anterior": 200.0,
+   "preco_anterior": 250.0,
    "variacao": 50.0,
-   "variacao_pct": 25.0,
+   "variacao_pct": 20.0,
    "variacao_em": "2026-12-19",
-   "variacao_total_pct": 400.0,
+   "variacao_total_pct": 500.0,
    "baixou_preco": false,
    "subiu_preco": true
   },
@@ -49935,7 +51585,7 @@
    "id": "palacio-1613907",
    "titulo": "MONITOR 24 HD 192X 1080 VESA 60HZ BIVOLT...",
    "categoria": "Eletrônicos e eletrodomésticos",
-   "lance_atual": 300.0,
+   "lance_atual": 400.0,
    "encerramento": "2026-12-21 10:00",
    "cidade": "Juatuba",
    "uf": "MG",
@@ -49968,13 +51618,17 @@
     {
      "data": "2026-12-19",
      "preco": 300.0
+    },
+    {
+     "data": "2026-12-19",
+     "preco": 400.0
     }
    ],
-   "preco_anterior": 250.0,
-   "variacao": 50.0,
-   "variacao_pct": 20.0,
+   "preco_anterior": 300.0,
+   "variacao": 100.0,
+   "variacao_pct": 33.3,
    "variacao_em": "2026-12-19",
-   "variacao_total_pct": 200.0,
+   "variacao_total_pct": 300.0,
    "baixou_preco": false,
    "subiu_preco": true
   },
@@ -49983,7 +51637,7 @@
    "id": "palacio-1613834",
    "titulo": "FRIGOBAR CONSUL CDZ12ATANA 110V- (PODENDO ...",
    "categoria": "Eletrônicos e eletrodomésticos",
-   "lance_atual": 400.0,
+   "lance_atual": 450.0,
    "encerramento": "2026-12-21 10:00",
    "cidade": "Juatuba",
    "uf": "MG",
@@ -50016,13 +51670,17 @@
     {
      "data": "2026-12-19",
      "preco": 400.0
+    },
+    {
+     "data": "2026-12-19",
+     "preco": 450.0
     }
    ],
-   "preco_anterior": 300.0,
-   "variacao": 100.0,
-   "variacao_pct": 33.3,
+   "preco_anterior": 400.0,
+   "variacao": 50.0,
+   "variacao_pct": 12.5,
    "variacao_em": "2026-12-19",
-   "variacao_total_pct": 166.7,
+   "variacao_total_pct": 200.0,
    "baixou_preco": false,
    "subiu_preco": true
   },
@@ -50379,7 +52037,7 @@
    "id": "palacio-1614900",
    "titulo": "-LAVADORA DE ROUPAS ELECTROLUX, LEE 18, 18KG,...",
    "categoria": "Eletrônicos e eletrodomésticos",
-   "lance_atual": 850.0,
+   "lance_atual": 950.0,
    "encerramento": "2026-12-21 10:00",
    "cidade": "Juatuba",
    "uf": "MG",
@@ -50416,13 +52074,17 @@
     {
      "data": "2026-12-19",
      "preco": 850.0
+    },
+    {
+     "data": "2026-12-19",
+     "preco": 950.0
     }
    ],
-   "preco_anterior": 650.0,
-   "variacao": 200.0,
-   "variacao_pct": 30.8,
+   "preco_anterior": 850.0,
+   "variacao": 100.0,
+   "variacao_pct": 11.8,
    "variacao_em": "2026-12-19",
-   "variacao_total_pct": 1600.0,
+   "variacao_total_pct": 1800.0,
    "baixou_preco": false,
    "subiu_preco": true
   },
@@ -50431,7 +52093,7 @@
    "id": "palacio-1613323",
    "titulo": "LAVA E SECA 14KG LG VC4 CV5014PC4 INOX 110...",
    "categoria": "Eletrônicos e eletrodomésticos",
-   "lance_atual": 1300.0,
+   "lance_atual": 1450.0,
    "encerramento": "2026-12-21 10:00",
    "cidade": "Juatuba",
    "uf": "MG",
@@ -50472,13 +52134,17 @@
     {
      "data": "2026-12-19",
      "preco": 1300.0
+    },
+    {
+     "data": "2026-12-19",
+     "preco": 1450.0
     }
    ],
-   "preco_anterior": 1200.0,
-   "variacao": 100.0,
-   "variacao_pct": 8.3,
+   "preco_anterior": 1300.0,
+   "variacao": 150.0,
+   "variacao_pct": 11.5,
    "variacao_em": "2026-12-19",
-   "variacao_total_pct": 550.0,
+   "variacao_total_pct": 625.0,
    "baixou_preco": false,
    "subiu_preco": true
   },
@@ -50967,7 +52633,7 @@
    "id": "palacio-1614989",
    "titulo": "- 1 REFRIGERADOR PANASONIC NR-BB65GV7MC, 467...",
    "categoria": "Eletrônicos e eletrodomésticos",
-   "lance_atual": 1450.0,
+   "lance_atual": 1800.0,
    "encerramento": "2026-12-21 10:00",
    "cidade": "Juatuba",
    "uf": "MG",
@@ -51004,13 +52670,17 @@
     {
      "data": "2026-12-19",
      "preco": 1450.0
+    },
+    {
+     "data": "2026-12-19",
+     "preco": 1800.0
     }
    ],
-   "preco_anterior": 1300.0,
-   "variacao": 150.0,
-   "variacao_pct": 11.5,
+   "preco_anterior": 1450.0,
+   "variacao": 350.0,
+   "variacao_pct": 24.1,
    "variacao_em": "2026-12-19",
-   "variacao_total_pct": 480.0,
+   "variacao_total_pct": 620.0,
    "baixou_preco": false,
    "subiu_preco": true
   },
@@ -51265,7 +52935,7 @@
    "id": "palacio-1613306",
    "titulo": "REFRIGERADOR ELECTROLUX IB51S 490L- (PODEN...",
    "categoria": "Eletrônicos e eletrodomésticos",
-   "lance_atual": 350.0,
+   "lance_atual": 400.0,
    "encerramento": "2026-12-21 10:00",
    "cidade": "Juatuba",
    "uf": "MG",
@@ -51298,13 +52968,17 @@
     {
      "data": "2026-12-19",
      "preco": 350.0
+    },
+    {
+     "data": "2026-12-19",
+     "preco": 400.0
     }
    ],
-   "preco_anterior": 300.0,
+   "preco_anterior": 350.0,
    "variacao": 50.0,
-   "variacao_pct": 16.7,
+   "variacao_pct": 14.3,
    "variacao_em": "2026-12-19",
-   "variacao_total_pct": 133.3,
+   "variacao_total_pct": 166.7,
    "baixou_preco": false,
    "subiu_preco": true
   },
@@ -51432,7 +53106,7 @@
    "id": "palacio-1613305",
    "titulo": "REFRIGERADOR ELECTROLUX TF38 320L 110V- (P...",
    "categoria": "Eletrônicos e eletrodomésticos",
-   "lance_atual": 400.0,
+   "lance_atual": 450.0,
    "encerramento": "2026-12-21 10:00",
    "cidade": "Juatuba",
    "uf": "MG",
@@ -51469,13 +53143,17 @@
     {
      "data": "2026-12-18",
      "preco": 400.0
+    },
+    {
+     "data": "2026-12-19",
+     "preco": 450.0
     }
    ],
-   "preco_anterior": 350.0,
+   "preco_anterior": 400.0,
    "variacao": 50.0,
-   "variacao_pct": 14.3,
-   "variacao_em": "2026-12-18",
-   "variacao_total_pct": 300.0,
+   "variacao_pct": 12.5,
+   "variacao_em": "2026-12-19",
+   "variacao_total_pct": 350.0,
    "baixou_preco": false,
    "subiu_preco": true
   },
@@ -51484,7 +53162,7 @@
    "id": "palacio-1613319",
    "titulo": "LAVADORA BRASTEMP BWD16A9 16KG TITA 110V- ...",
    "categoria": "Eletrônicos e eletrodomésticos",
-   "lance_atual": 750.0,
+   "lance_atual": 800.0,
    "encerramento": "2026-12-21 10:00",
    "cidade": "Juatuba",
    "uf": "MG",
@@ -51525,13 +53203,17 @@
     {
      "data": "2026-12-19",
      "preco": 750.0
+    },
+    {
+     "data": "2026-12-19",
+     "preco": 800.0
     }
    ],
-   "preco_anterior": 700.0,
+   "preco_anterior": 750.0,
    "variacao": 50.0,
-   "variacao_pct": 7.1,
+   "variacao_pct": 6.7,
    "variacao_em": "2026-12-19",
-   "variacao_total_pct": 150.0,
+   "variacao_total_pct": 166.7,
    "baixou_preco": false,
    "subiu_preco": true
   },
@@ -52402,7 +54084,7 @@
     "Confirme nas condições do leilão se aceita pessoa física"
    ],
    "detalhes": {
-    "lances": 0,
+    "lances": 1,
     "leiloeiro": "SOLD",
     "leilao": "Gaka"
    },
@@ -53004,7 +54686,7 @@
    "id": "palacio-1614893",
    "titulo": "- TELEVISOR SAMSUNG QLED Q5F DE 43 POLEGADAS,...",
    "categoria": "Eletrônicos e eletrodomésticos",
-   "lance_atual": 450.0,
+   "lance_atual": 550.0,
    "encerramento": "2026-12-22 10:00",
    "cidade": "Juatuba",
    "uf": "MG",
@@ -53037,13 +54719,17 @@
     {
      "data": "2026-12-19",
      "preco": 450.0
+    },
+    {
+     "data": "2026-12-19",
+     "preco": 550.0
     }
    ],
-   "preco_anterior": 400.0,
-   "variacao": 50.0,
-   "variacao_pct": 12.5,
+   "preco_anterior": 450.0,
+   "variacao": 100.0,
+   "variacao_pct": 22.2,
    "variacao_em": "2026-12-19",
-   "variacao_total_pct": 800.0,
+   "variacao_total_pct": 1000.0,
    "baixou_preco": false,
    "subiu_preco": true
   },
@@ -53052,7 +54738,7 @@
    "id": "palacio-1614644",
    "titulo": "- FRITADEIRA SEM ÓLEO MONDIAL DUAL AIR FRYER,...",
    "categoria": "Eletrônicos e eletrodomésticos",
-   "lance_atual": 100.0,
+   "lance_atual": 150.0,
    "encerramento": "2026-12-22 10:00",
    "cidade": "Juatuba",
    "uf": "MG",
@@ -53077,13 +54763,17 @@
     {
      "data": "2026-12-18",
      "preco": 100.0
+    },
+    {
+     "data": "2026-12-19",
+     "preco": 150.0
     }
    ],
-   "preco_anterior": 50.0,
+   "preco_anterior": 100.0,
    "variacao": 50.0,
-   "variacao_pct": 100.0,
-   "variacao_em": "2026-12-18",
-   "variacao_total_pct": 100.0,
+   "variacao_pct": 50.0,
+   "variacao_em": "2026-12-19",
+   "variacao_total_pct": 200.0,
    "baixou_preco": false,
    "subiu_preco": true
   },
@@ -53580,7 +55270,7 @@
    "id": "palacio-1615477",
    "titulo": "- 01 SMART TV LG LB65, HD, 32 POLEGADAS, WEBO...",
    "categoria": "Eletrônicos e eletrodomésticos",
-   "lance_atual": 350.0,
+   "lance_atual": 600.0,
    "encerramento": "2026-12-22 10:00",
    "cidade": "Juatuba",
    "uf": "MG",
@@ -53601,14 +55291,19 @@
     {
      "data": "2026-12-18",
      "preco": 350.0
+    },
+    {
+     "data": "2026-12-19",
+     "preco": 600.0
     }
    ],
-   "preco_anterior": null,
-   "variacao": null,
-   "variacao_pct": null,
-   "variacao_em": null,
+   "preco_anterior": 350.0,
+   "variacao": 250.0,
+   "variacao_pct": 71.4,
+   "variacao_em": "2026-12-19",
+   "variacao_total_pct": 71.4,
    "baixou_preco": false,
-   "subiu_preco": false
+   "subiu_preco": true
   },
   {
    "fonte": "Palácio dos Leilões",
@@ -53778,7 +55473,7 @@
    "id": "palacio-1613916",
    "titulo": "- 1 CHUVEIRO ELETRÔNICO LORENZETTI ACQUA DUO ...",
    "categoria": "Eletrônicos e eletrodomésticos",
-   "lance_atual": 250.0,
+   "lance_atual": 300.0,
    "encerramento": "2026-12-22 10:00",
    "cidade": "Juatuba",
    "uf": "MG",
@@ -53803,13 +55498,17 @@
     {
      "data": "2026-12-18",
      "preco": 250.0
+    },
+    {
+     "data": "2026-12-19",
+     "preco": 300.0
     }
    ],
-   "preco_anterior": 200.0,
+   "preco_anterior": 250.0,
    "variacao": 50.0,
-   "variacao_pct": 25.0,
-   "variacao_em": "2026-12-18",
-   "variacao_total_pct": 25.0,
+   "variacao_pct": 20.0,
+   "variacao_em": "2026-12-19",
+   "variacao_total_pct": 50.0,
    "baixou_preco": false,
    "subiu_preco": true
   },
@@ -53931,7 +55630,7 @@
    "id": "palacio-1615171",
    "titulo": "APROXIMADAMENTE 60 ITENS DE ELETRÔNICO, SENDO...",
    "categoria": "Eletrônicos e eletrodomésticos",
-   "lance_atual": null,
+   "lance_atual": 50.0,
    "encerramento": "2026-12-22 10:00",
    "cidade": "Juatuba",
    "uf": "MG",
@@ -53948,7 +55647,12 @@
    "destaque": false,
    "coletor": "Palácio dos Leilões",
    "primeiro_visto": "2026-12-17",
-   "historico_precos": [],
+   "historico_precos": [
+    {
+     "data": "2026-12-19",
+     "preco": 50.0
+    }
+   ],
    "preco_anterior": null,
    "variacao": null,
    "variacao_pct": null,
@@ -56146,7 +57850,7 @@
     "Confirme nas condições do leilão se aceita pessoa física"
    ],
    "detalhes": {
-    "lances": 0,
+    "lances": 1,
     "leiloeiro": "JONEY MARCELO LOPES FERREIRA",
     "leilao": "CORPORATIVO"
    },
@@ -60341,7 +62045,7 @@
    "id": "superbid-5144946",
    "titulo": "MacBook m4 pro - 48GB",
    "categoria": "Informática",
-   "lance_atual": 3200,
+   "lance_atual": 3300,
    "encerramento": "2027-01-20 10:00",
    "cidade": "Belo Horizonte",
    "uf": "MG",
@@ -60353,7 +62057,7 @@
     "Confirme nas condições do leilão se aceita pessoa física"
    ],
    "detalhes": {
-    "lances": 8,
+    "lances": 9,
     "leiloeiro": "SALA DE LEILÕES",
     "leilao": "Impressoras e eletronicos"
    },
@@ -60377,13 +62081,17 @@
     {
      "data": "2026-12-19",
      "preco": 3200
+    },
+    {
+     "data": "2026-12-19",
+     "preco": 3300
     }
    ],
-   "preco_anterior": 3000,
-   "variacao": 200,
-   "variacao_pct": 6.7,
+   "preco_anterior": 3200,
+   "variacao": 100,
+   "variacao_pct": 3.1,
    "variacao_em": "2026-12-19",
-   "variacao_total_pct": 23.1,
+   "variacao_total_pct": 26.9,
    "baixou_preco": false,
    "subiu_preco": true
   },
