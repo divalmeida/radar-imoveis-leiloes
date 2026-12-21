@@ -1,64 +1,66 @@
 {
- "atualizado_em": "2026-12-20 16:25",
+ "atualizado_em": "2026-12-20 21:42",
  "fontes": {
   "Receita Federal": {
-   "ok": true,
+   "ok": false,
+   "erro": "passou de 15 minutos e foi interrompido",
+   "dados_de": "2026-12-20 16:25",
    "lotes": 20,
-   "segundos": 26
+   "segundos": 900
   },
   "Superbid": {
    "ok": true,
    "lotes": 1299,
-   "segundos": 26
+   "segundos": 900
   },
   "Caixa": {
    "ok": true,
    "lotes": 578,
    "dados_de": "2026-12-15 20:05",
    "local": true,
-   "segundos": 26
+   "segundos": 900
   },
   "Kwara": {
    "ok": true,
    "lotes": 207,
-   "segundos": 26
+   "segundos": 900
   },
   "Mega Leilões": {
    "ok": true,
    "lotes": 22,
-   "segundos": 26
+   "segundos": 900
   },
   "Freitas": {
    "ok": true,
    "lotes": 68,
-   "segundos": 26
+   "segundos": 900
   },
   "Palácio dos Leilões": {
    "ok": true,
    "lotes": 124,
-   "segundos": 46
+   "segundos": 900
   },
   "Parque dos Leilões": {
    "ok": true,
    "lotes": 1,
-   "segundos": 46
+   "segundos": 900
   },
   "João Emílio / Leilão Prime / Tudo Leilão": {
    "ok": true,
    "lotes": 111,
    "dados_de": "2026-12-20 12:52",
    "local": true,
-   "segundos": 46
+   "segundos": 900
   },
   "Bolsa de Leilões / Hisa": {
    "ok": true,
    "lotes": 41,
-   "segundos": 46
+   "segundos": 900
   },
   "Zuk / Frazão (imóveis BA)": {
    "ok": true,
    "lotes": 34,
-   "segundos": 46
+   "segundos": 900
   }
  },
  "lotes": [
@@ -700,176 +702,6 @@
     {
      "data": "2026-12-03",
      "preco": 129120.0
-    }
-   ],
-   "preco_anterior": null,
-   "variacao": null,
-   "variacao_pct": null,
-   "variacao_em": null,
-   "baixou_preco": false,
-   "subiu_preco": false
-  },
-  {
-   "fonte": "Receita Federal",
-   "id": "receita-700100/16/2026-4",
-   "titulo": "RADIO UHF/VHF/FM - WALKY TALKY/BAOFENG/BF-388A (e mais 1 itens)",
-   "categoria": "ELETRÔNICO/ÁUDIO/VÍDEO",
-   "lance_atual": 900,
-   "encerramento": "2026-12-18 18:00",
-   "cidade": "Rio de Janeiro",
-   "uf": "RJ",
-   "publico": "Só PJ (CNPJ)",
-   "link": "https://www25.receita.fazenda.gov.br/sle-sociedade/portal/edital/700100/16/2026/lote/4",
-   "valor_avaliacao": 5283,
-   "imagem": null,
-   "observacoes": [
-    "Proposta fechada: valor mostrado é o lance mínimo"
-   ],
-   "detalhes": {},
-   "prioridade": false,
-   "destaque": true,
-   "coletor": "Receita Federal",
-   "primeiro_visto": "2026-11-25",
-   "historico_precos": [
-    {
-     "data": "2026-11-25",
-     "preco": 900
-    }
-   ],
-   "preco_anterior": null,
-   "variacao": null,
-   "variacao_pct": null,
-   "variacao_em": null,
-   "baixou_preco": false,
-   "subiu_preco": false
-  },
-  {
-   "fonte": "Receita Federal",
-   "id": "receita-700100/16/2026-6",
-   "titulo": "DVR MODELO H-264 NW (COMPONENTE DO KIT DVR2016 - REF. SY603 - 40 PEÇAS (e mais 11 itens)",
-   "categoria": "ELETRÔNICO/ÁUDIO/VÍDEO",
-   "lance_atual": 12000,
-   "encerramento": "2026-12-18 18:00",
-   "cidade": "Rio de Janeiro",
-   "uf": "RJ",
-   "publico": "Só PJ (CNPJ)",
-   "link": "https://www25.receita.fazenda.gov.br/sle-sociedade/portal/edital/700100/16/2026/lote/6",
-   "valor_avaliacao": 75337.43,
-   "imagem": null,
-   "observacoes": [
-    "Proposta fechada: valor mostrado é o lance mínimo"
-   ],
-   "detalhes": {},
-   "prioridade": false,
-   "destaque": true,
-   "coletor": "Receita Federal",
-   "primeiro_visto": "2026-11-25",
-   "historico_precos": [
-    {
-     "data": "2026-11-25",
-     "preco": 12000
-    }
-   ],
-   "preco_anterior": null,
-   "variacao": null,
-   "variacao_pct": null,
-   "variacao_em": null,
-   "baixou_preco": false,
-   "subiu_preco": false
-  },
-  {
-   "fonte": "Receita Federal",
-   "id": "receita-700100/16/2026-14",
-   "titulo": "RADIO AM/FM REF HF-Q3 B-13 SD-610 E9 BS-12 YST-888 B-30 (e mais 2 itens)",
-   "categoria": "ELETRÔNICO/ÁUDIO/VÍDEO",
-   "lance_atual": 24820,
-   "encerramento": "2026-12-18 18:00",
-   "cidade": "Rio de Janeiro",
-   "uf": "RJ",
-   "publico": "Só PJ (CNPJ)",
-   "link": "https://www25.receita.fazenda.gov.br/sle-sociedade/portal/edital/700100/16/2026/lote/14",
-   "valor_avaliacao": 706470.15,
-   "imagem": null,
-   "observacoes": [
-    "Proposta fechada: valor mostrado é o lance mínimo"
-   ],
-   "detalhes": {},
-   "prioridade": false,
-   "destaque": true,
-   "coletor": "Receita Federal",
-   "primeiro_visto": "2026-11-25",
-   "historico_precos": [
-    {
-     "data": "2026-11-25",
-     "preco": 24820
-    }
-   ],
-   "preco_anterior": null,
-   "variacao": null,
-   "variacao_pct": null,
-   "variacao_em": null,
-   "baixou_preco": false,
-   "subiu_preco": false
-  },
-  {
-   "fonte": "Receita Federal",
-   "id": "receita-700100/16/2026-15",
-   "titulo": "CAMERA FOTOGRAFICA DIGIT. NAO INFORMADO NAO INFORMADO DYQ-SJ4000 - CAMERA ESPORTIVA DIGITAL RESOLUCAO 4K (e mais 21 itens)",
-   "categoria": "ELETRÔNICO/ÁUDIO/VÍDEO",
-   "lance_atual": 2670,
-   "encerramento": "2026-12-18 18:00",
-   "cidade": "Rio de Janeiro",
-   "uf": "RJ",
-   "publico": "Só PJ (CNPJ)",
-   "link": "https://www25.receita.fazenda.gov.br/sle-sociedade/portal/edital/700100/16/2026/lote/15",
-   "valor_avaliacao": 75975.29,
-   "imagem": null,
-   "observacoes": [
-    "Proposta fechada: valor mostrado é o lance mínimo"
-   ],
-   "detalhes": {},
-   "prioridade": false,
-   "destaque": true,
-   "coletor": "Receita Federal",
-   "primeiro_visto": "2026-11-25",
-   "historico_precos": [
-    {
-     "data": "2026-11-25",
-     "preco": 2670
-    }
-   ],
-   "preco_anterior": null,
-   "variacao": null,
-   "variacao_pct": null,
-   "variacao_em": null,
-   "baixou_preco": false,
-   "subiu_preco": false
-  },
-  {
-   "fonte": "Receita Federal",
-   "id": "receita-700100/16/2026-16",
-   "titulo": "BABA ELETRONICA REF L-84VB601 (e mais 28 itens)",
-   "categoria": "ELETRÔNICO/ÁUDIO/VÍDEO",
-   "lance_atual": 3530,
-   "encerramento": "2026-12-18 18:00",
-   "cidade": "Rio de Janeiro",
-   "uf": "RJ",
-   "publico": "Só PJ (CNPJ)",
-   "link": "https://www25.receita.fazenda.gov.br/sle-sociedade/portal/edital/700100/16/2026/lote/16",
-   "valor_avaliacao": 100346.15,
-   "imagem": null,
-   "observacoes": [
-    "Proposta fechada: valor mostrado é o lance mínimo"
-   ],
-   "detalhes": {},
-   "prioridade": false,
-   "destaque": true,
-   "coletor": "Receita Federal",
-   "primeiro_visto": "2026-11-25",
-   "historico_precos": [
-    {
-     "data": "2026-11-25",
-     "preco": 3530
     }
    ],
    "preco_anterior": null,
@@ -5052,7 +4884,7 @@
    "id": "superbid-5137531",
    "titulo": "PLAYSTATION 5 SLIM DIGITAL 825GB  PACOTE ASTRO BOT E GRAN TURISMO 7 | CONTROLE SEM FIO DUALSENSE BRANCO EDIÇÃO LIMITADA DO GRAND THEFT AUTO VI | GRAND THEFT AUTO VI - PLAYSTATION (03 UN) (REF.:SB0000435)",
    "categoria": "Eletrônicos",
-   "lance_atual": 3891,
+   "lance_atual": 3991,
    "encerramento": "2026-12-21 17:15",
    "cidade": "Embu das Artes",
    "uf": "SP",
@@ -5064,7 +4896,7 @@
     "Confirme nas condições do leilão se aceita pessoa física"
    ],
    "detalhes": {
-    "lances": 28,
+    "lances": 29,
     "leiloeiro": "SOLD",
     "leilao": "Logística Reversa"
    },
@@ -5100,13 +4932,17 @@
     {
      "data": "2026-12-19",
      "preco": 3891
+    },
+    {
+     "data": "2026-12-20",
+     "preco": 3991
     }
    ],
-   "preco_anterior": 3791,
+   "preco_anterior": 3891,
    "variacao": 100,
    "variacao_pct": 2.6,
-   "variacao_em": "2026-12-19",
-   "variacao_total_pct": 201.4,
+   "variacao_em": "2026-12-20",
+   "variacao_total_pct": 209.1,
    "baixou_preco": false,
    "subiu_preco": true
   },
@@ -5327,7 +5163,7 @@
    "id": "superbid-5141361",
    "titulo": "XERJOFF JTC TORINO21 EDP 100ML | ESCALE À PORTOFINO DIOR - PERFUME UNISSEX - EAU DE TOILETTE 75ML | RABANNE 1 MILLION PARFUM - PERFUME MASCULINO 100ML E OUTROS (14 UN)(REF.:SB0000439)",
    "categoria": "Eletroportáteis",
-   "lance_atual": 2431,
+   "lance_atual": 2531,
    "encerramento": "2026-12-21 17:17",
    "cidade": "Embu das Artes",
    "uf": "SP",
@@ -5339,7 +5175,7 @@
     "Confirme nas condições do leilão se aceita pessoa física"
    ],
    "detalhes": {
-    "lances": 11,
+    "lances": 12,
     "leiloeiro": "SOLD",
     "leilao": "Logística Reversa"
    },
@@ -5375,13 +5211,17 @@
     {
      "data": "2026-12-20",
      "preco": 2431
+    },
+    {
+     "data": "2026-12-20",
+     "preco": 2531
     }
    ],
-   "preco_anterior": 2231,
-   "variacao": 200,
-   "variacao_pct": 9.0,
+   "preco_anterior": 2431,
+   "variacao": 100,
+   "variacao_pct": 4.1,
    "variacao_em": "2026-12-20",
-   "variacao_total_pct": 82.6,
+   "variacao_total_pct": 90.2,
    "baixou_preco": false,
    "subiu_preco": true
   },
@@ -5488,7 +5328,7 @@
    "id": "superbid-5137526",
    "titulo": "PERFUME XERJOFF ERBA PURA COMPARTILHADO EAU DE PARFUM NEW | COFRRET AZZARO KIT - PERFUME POUR HOMME EDT + GEL DE BANHO | CAROLINA HERRERA 212 VIP BLACK EAU DE PARFUM PERFUME MASCULINO 100ML + SHOWER GEL 100ML E OUTROS (12 UN)(REF.:SB0000443)",
    "categoria": "Eletroportáteis",
-   "lance_atual": 2076,
+   "lance_atual": 2176,
    "encerramento": "2026-12-21 17:19",
    "cidade": "Embu das Artes",
    "uf": "SP",
@@ -5500,7 +5340,7 @@
     "Confirme nas condições do leilão se aceita pessoa física"
    ],
    "detalhes": {
-    "lances": 9,
+    "lances": 10,
     "leiloeiro": "SOLD",
     "leilao": "Logística Reversa"
    },
@@ -5540,13 +5380,17 @@
     {
      "data": "2026-12-20",
      "preco": 2076
+    },
+    {
+     "data": "2026-12-20",
+     "preco": 2176
     }
    ],
-   "preco_anterior": 1776,
-   "variacao": 300,
-   "variacao_pct": 16.9,
+   "preco_anterior": 2076,
+   "variacao": 100,
+   "variacao_pct": 4.8,
    "variacao_em": "2026-12-20",
-   "variacao_total_pct": 92.9,
+   "variacao_total_pct": 102.2,
    "baixou_preco": false,
    "subiu_preco": true
   },
@@ -5723,7 +5567,7 @@
    "id": "superbid-5137532",
    "titulo": "AMACIANTE ACONCHEGO YPÊ 5 LITROS | SABÃO LÍQUIDO ARIEL TOQUE DE DOWNY 2L | SABÃO LIQUIDO BRILHANTE LIMPEZA TOTAL 5L| LAVA ROUPAS LAVANDA POSITIV.A 3L E OUTROS        (APROX. 171 UN) (REF.:SB0000342)",
    "categoria": "Limpeza",
-   "lance_atual": 1450,
+   "lance_atual": 1550,
    "encerramento": "2026-12-21 17:31",
    "cidade": "Embu das Artes",
    "uf": "SP",
@@ -5735,7 +5579,7 @@
     "Confirme nas condições do leilão se aceita pessoa física"
    ],
    "detalhes": {
-    "lances": 7,
+    "lances": 8,
     "leiloeiro": "SOLD",
     "leilao": "Logística Reversa"
    },
@@ -5763,13 +5607,17 @@
     {
      "data": "2026-12-20",
      "preco": 1450
+    },
+    {
+     "data": "2026-12-20",
+     "preco": 1550
     }
    ],
-   "preco_anterior": 1350,
+   "preco_anterior": 1450,
    "variacao": 100,
-   "variacao_pct": 7.4,
+   "variacao_pct": 6.9,
    "variacao_em": "2026-12-20",
-   "variacao_total_pct": 70.6,
+   "variacao_total_pct": 82.4,
    "baixou_preco": false,
    "subiu_preco": true
   },
@@ -5829,7 +5677,7 @@
    "id": "superbid-5137533",
    "titulo": "COSMÉTICOS DIVERSOS: HIDRATEI, LOREAL ELSEVE, BOOMA, KERASTASE, HIDRABENE E OUTROS (APROX.500 UN) (REF.:SB0000280)",
    "categoria": "Eletroportáteis",
-   "lance_atual": 2204,
+   "lance_atual": 2404,
    "encerramento": "2026-12-21 17:33",
    "cidade": "Embu das Artes",
    "uf": "SP",
@@ -5841,7 +5689,7 @@
     "Confirme nas condições do leilão se aceita pessoa física"
    ],
    "detalhes": {
-    "lances": 23,
+    "lances": 25,
     "leiloeiro": "SOLD",
     "leilao": "Logística Reversa"
    },
@@ -5885,13 +5733,17 @@
     {
      "data": "2026-12-20",
      "preco": 2204
+    },
+    {
+     "data": "2026-12-20",
+     "preco": 2404
     }
    ],
-   "preco_anterior": 2104,
-   "variacao": 100,
-   "variacao_pct": 4.8,
+   "preco_anterior": 2204,
+   "variacao": 200,
+   "variacao_pct": 9.1,
    "variacao_em": "2026-12-20",
-   "variacao_total_pct": 2019.2,
+   "variacao_total_pct": 2211.5,
    "baixou_preco": false,
    "subiu_preco": true
   },
@@ -5951,7 +5803,7 @@
    "id": "superbid-5141366",
    "titulo": "AMACIANTE PARA ROUPAS YPÊ |TIXAN YPÊ LAVA ROUPAS LÍQUIDO| COALA DIFUSOR 100ML| DETERGENTE NEUTRO 5L E OUTROS (APROX. 342 UN)(REF.:SB0000268)",
    "categoria": "Limpeza",
-   "lance_atual": 1684,
+   "lance_atual": 1784,
    "encerramento": "2026-12-21 17:34",
    "cidade": "Embu das Artes",
    "uf": "SP",
@@ -5963,7 +5815,7 @@
     "Confirme nas condições do leilão se aceita pessoa física"
    ],
    "detalhes": {
-    "lances": 5,
+    "lances": 6,
     "leiloeiro": "SOLD",
     "leilao": "Logística Reversa"
    },
@@ -5987,13 +5839,17 @@
     {
      "data": "2026-12-20",
      "preco": 1684
+    },
+    {
+     "data": "2026-12-20",
+     "preco": 1784
     }
    ],
-   "preco_anterior": 1584,
+   "preco_anterior": 1684,
    "variacao": 100,
-   "variacao_pct": 6.3,
+   "variacao_pct": 5.9,
    "variacao_em": "2026-12-20",
-   "variacao_total_pct": 31.2,
+   "variacao_total_pct": 38.9,
    "baixou_preco": false,
    "subiu_preco": true
   },
@@ -6151,7 +6007,7 @@
    "id": "superbid-5142932",
    "titulo": "CREME BEIGE, KAYALI EDEN, PERFUME CAROLINA HERRERA E OUTROS (07 UN) (Ref.: SB0033758)",
    "categoria": "Eletroportáteis",
-   "lance_atual": 990,
+   "lance_atual": 1090,
    "encerramento": "2026-12-21 17:39",
    "cidade": "Embu das Artes",
    "uf": "SP",
@@ -6163,7 +6019,7 @@
     "Confirme nas condições do leilão se aceita pessoa física"
    ],
    "detalhes": {
-    "lances": 3,
+    "lances": 4,
     "leiloeiro": "SOLD",
     "leilao": "Logística Reversa"
    },
@@ -6179,13 +6035,17 @@
     {
      "data": "2026-12-19",
      "preco": 990
+    },
+    {
+     "data": "2026-12-20",
+     "preco": 1090
     }
    ],
-   "preco_anterior": 790,
-   "variacao": 200,
-   "variacao_pct": 25.3,
-   "variacao_em": "2026-12-19",
-   "variacao_total_pct": 25.3,
+   "preco_anterior": 990,
+   "variacao": 100,
+   "variacao_pct": 10.1,
+   "variacao_em": "2026-12-20",
+   "variacao_total_pct": 38.0,
    "baixou_preco": false,
    "subiu_preco": true
   },
@@ -6237,7 +6097,7 @@
    "id": "superbid-5143941",
    "titulo": "STARLINK KIT ANTENA INTERNET VIA SATÉLITE (04 UN) (REF.: SB0034439)",
    "categoria": "Telefonia",
-   "lance_atual": 480,
+   "lance_atual": 580,
    "encerramento": "2026-12-21 17:40",
    "cidade": "Embu das Artes",
    "uf": "SP",
@@ -6249,7 +6109,7 @@
     "Confirme nas condições do leilão se aceita pessoa física"
    ],
    "detalhes": {
-    "lances": 1,
+    "lances": 2,
     "leiloeiro": "SOLD",
     "leilao": "Logística Reversa"
    },
@@ -6261,524 +6121,19 @@
     {
      "data": "2026-12-16",
      "preco": 480
-    }
-   ],
-   "preco_anterior": null,
-   "variacao": null,
-   "variacao_pct": null,
-   "variacao_em": null,
-   "baixou_preco": false,
-   "subiu_preco": false
-  },
-  {
-   "fonte": "Receita Federal",
-   "id": "receita-717800/5/2026-2",
-   "titulo": "CAPA PARA TABLET REF. 6302-A (e mais 51 itens)",
-   "categoria": "CELULAR/ACESSÓRIO",
-   "lance_atual": 140000,
-   "encerramento": "2026-12-21 18:00",
-   "cidade": "Itaguaí",
-   "uf": "RJ",
-   "publico": "Só PJ (CNPJ)",
-   "link": "https://www25.receita.fazenda.gov.br/sle-sociedade/portal/edital/717800/5/2026/lote/2",
-   "valor_avaliacao": 400000,
-   "imagem": "https://storagegw.estaleiro.serpro.gov.br/sle-pro-publico/arquivos/images/2026/717800/5/foto_pq_717800_2026_5_2_557781_d7f0b76d18c48876e9ad0b4dbb7941b5.jpg",
-   "observacoes": [
-    "Proposta fechada: valor mostrado é o lance mínimo"
-   ],
-   "detalhes": {},
-   "prioridade": false,
-   "destaque": true,
-   "coletor": "Receita Federal",
-   "primeiro_visto": "2026-11-23",
-   "historico_precos": [
+    },
     {
-     "data": "2026-11-23",
-     "preco": 140000
+     "data": "2026-12-20",
+     "preco": 580
     }
    ],
-   "preco_anterior": null,
-   "variacao": null,
-   "variacao_pct": null,
-   "variacao_em": null,
+   "preco_anterior": 480,
+   "variacao": 100,
+   "variacao_pct": 20.8,
+   "variacao_em": "2026-12-20",
+   "variacao_total_pct": 20.8,
    "baixou_preco": false,
-   "subiu_preco": false
-  },
-  {
-   "fonte": "Receita Federal",
-   "id": "receita-717800/5/2026-7",
-   "titulo": "CABO DE CONEXAO GEDAY CABO USB CB-7059-C (e mais 23 itens)",
-   "categoria": "ELETRÔNICO/ÁUDIO/VÍDEO",
-   "lance_atual": 20400,
-   "encerramento": "2026-12-21 18:00",
-   "cidade": "Itaguaí",
-   "uf": "RJ",
-   "publico": "Só PJ (CNPJ)",
-   "link": "https://www25.receita.fazenda.gov.br/sle-sociedade/portal/edital/717800/5/2026/lote/7",
-   "valor_avaliacao": 64000,
-   "imagem": "https://storagegw.estaleiro.serpro.gov.br/sle-pro-publico/arquivos/images/2026/717800/5/foto_pq_717800_2026_5_7_557887_a039ae33ea3c432e6ad5d699d98668e1.jpg",
-   "observacoes": [
-    "Proposta fechada: valor mostrado é o lance mínimo"
-   ],
-   "detalhes": {},
-   "prioridade": false,
-   "destaque": true,
-   "coletor": "Receita Federal",
-   "primeiro_visto": "2026-11-23",
-   "historico_precos": [
-    {
-     "data": "2026-11-23",
-     "preco": 20400
-    }
-   ],
-   "preco_anterior": null,
-   "variacao": null,
-   "variacao_pct": null,
-   "variacao_em": null,
-   "baixou_preco": false,
-   "subiu_preco": false
-  },
-  {
-   "fonte": "Receita Federal",
-   "id": "receita-717800/5/2026-8",
-   "titulo": "BATERIA EXVISION 3349C 1D 6S (e mais 20 itens)",
-   "categoria": "ELETRÔNICO/ÁUDIO/VÍDEO",
-   "lance_atual": 119400,
-   "encerramento": "2026-12-21 18:00",
-   "cidade": "Itaguaí",
-   "uf": "RJ",
-   "publico": "Só PJ (CNPJ)",
-   "link": "https://www25.receita.fazenda.gov.br/sle-sociedade/portal/edital/717800/5/2026/lote/8",
-   "valor_avaliacao": 364000,
-   "imagem": "https://storagegw.estaleiro.serpro.gov.br/sle-pro-publico/arquivos/images/2026/717800/5/foto_pq_717800_2026_5_8_557902_7500dd4b2c8330c4c26d6e70c47e5add.jpg",
-   "observacoes": [
-    "Proposta fechada: valor mostrado é o lance mínimo"
-   ],
-   "detalhes": {},
-   "prioridade": false,
-   "destaque": true,
-   "coletor": "Receita Federal",
-   "primeiro_visto": "2026-11-23",
-   "historico_precos": [
-    {
-     "data": "2026-11-23",
-     "preco": 119400
-    }
-   ],
-   "preco_anterior": null,
-   "variacao": null,
-   "variacao_pct": null,
-   "variacao_em": null,
-   "baixou_preco": false,
-   "subiu_preco": false
-  },
-  {
-   "fonte": "Receita Federal",
-   "id": "receita-717800/5/2026-9",
-   "titulo": "CAPA DE CELULAR K10 POWER (e mais 77 itens)",
-   "categoria": "CELULAR/ACESSÓRIO",
-   "lance_atual": 210000,
-   "encerramento": "2026-12-21 18:00",
-   "cidade": "Itaguaí",
-   "uf": "RJ",
-   "publico": "Só PJ (CNPJ)",
-   "link": "https://www25.receita.fazenda.gov.br/sle-sociedade/portal/edital/717800/5/2026/lote/9",
-   "valor_avaliacao": 640000,
-   "imagem": "https://storagegw.estaleiro.serpro.gov.br/sle-pro-publico/arquivos/images/2026/717800/5/foto_pq_717800_2026_5_9_557916_bbdbe3425752116da374eaa09e7917cb.jpg",
-   "observacoes": [
-    "Proposta fechada: valor mostrado é o lance mínimo"
-   ],
-   "detalhes": {},
-   "prioridade": false,
-   "destaque": true,
-   "coletor": "Receita Federal",
-   "primeiro_visto": "2026-11-23",
-   "historico_precos": [
-    {
-     "data": "2026-11-23",
-     "preco": 210000
-    }
-   ],
-   "preco_anterior": null,
-   "variacao": null,
-   "variacao_pct": null,
-   "variacao_em": null,
-   "baixou_preco": false,
-   "subiu_preco": false
-  },
-  {
-   "fonte": "Receita Federal",
-   "id": "receita-717800/5/2026-10",
-   "titulo": "CABO HDMI CABO CONVERSOR HDMI PARA VGA REF 1279 (e mais 9 itens)",
-   "categoria": "ELETRÔNICO/ÁUDIO/VÍDEO",
-   "lance_atual": 91200,
-   "encerramento": "2026-12-21 18:00",
-   "cidade": "Itaguaí",
-   "uf": "RJ",
-   "publico": "Só PJ (CNPJ)",
-   "link": "https://www25.receita.fazenda.gov.br/sle-sociedade/portal/edital/717800/5/2026/lote/10",
-   "valor_avaliacao": 244000,
-   "imagem": "https://storagegw.estaleiro.serpro.gov.br/sle-pro-publico/arquivos/images/2026/717800/5/foto_pq_717800_2026_5_10_557945_b3a049d69685eae106cb2793ac2ae701.jpg",
-   "observacoes": [
-    "Proposta fechada: valor mostrado é o lance mínimo"
-   ],
-   "detalhes": {},
-   "prioridade": false,
-   "destaque": true,
-   "coletor": "Receita Federal",
-   "primeiro_visto": "2026-11-23",
-   "historico_precos": [
-    {
-     "data": "2026-11-23",
-     "preco": 91200
-    }
-   ],
-   "preco_anterior": null,
-   "variacao": null,
-   "variacao_pct": null,
-   "variacao_em": null,
-   "baixou_preco": false,
-   "subiu_preco": false
-  },
-  {
-   "fonte": "Receita Federal",
-   "id": "receita-717800/5/2026-11",
-   "titulo": "ACESS DE COMPUTADOR MICROSOFT TECLADO TC (e mais 9 itens)",
-   "categoria": "ELETRÔNICO/ÁUDIO/VÍDEO",
-   "lance_atual": 27000,
-   "encerramento": "2026-12-21 18:00",
-   "cidade": "Itaguaí",
-   "uf": "RJ",
-   "publico": "Só PJ (CNPJ)",
-   "link": "https://www25.receita.fazenda.gov.br/sle-sociedade/portal/edital/717800/5/2026/lote/11",
-   "valor_avaliacao": 72000,
-   "imagem": "https://storagegw.estaleiro.serpro.gov.br/sle-pro-publico/arquivos/images/2026/717800/5/foto_pq_717800_2026_5_11_557955_e682b97bd6c2dac55ef09c74afee224a.jpg",
-   "observacoes": [
-    "Proposta fechada: valor mostrado é o lance mínimo"
-   ],
-   "detalhes": {},
-   "prioridade": false,
-   "destaque": true,
-   "coletor": "Receita Federal",
-   "primeiro_visto": "2026-11-23",
-   "historico_precos": [
-    {
-     "data": "2026-11-23",
-     "preco": 27000
-    }
-   ],
-   "preco_anterior": null,
-   "variacao": null,
-   "variacao_pct": null,
-   "variacao_em": null,
-   "baixou_preco": false,
-   "subiu_preco": false
-  },
-  {
-   "fonte": "Receita Federal",
-   "id": "receita-717800/5/2026-12",
-   "titulo": "CABO DE AUDIO/VIDEO DVI 1.8M (e mais 24 itens)",
-   "categoria": "ELETRÔNICO/ÁUDIO/VÍDEO",
-   "lance_atual": 84000,
-   "encerramento": "2026-12-21 18:00",
-   "cidade": "Itaguaí",
-   "uf": "RJ",
-   "publico": "Só PJ (CNPJ)",
-   "link": "https://www25.receita.fazenda.gov.br/sle-sociedade/portal/edital/717800/5/2026/lote/12",
-   "valor_avaliacao": 240000,
-   "imagem": "https://storagegw.estaleiro.serpro.gov.br/sle-pro-publico/arquivos/images/2026/717800/5/foto_pq_717800_2026_5_12_557965_abed475cbbdbc70b4f8cb4d76bf3e071.jpg",
-   "observacoes": [
-    "Proposta fechada: valor mostrado é o lance mínimo"
-   ],
-   "detalhes": {},
-   "prioridade": false,
-   "destaque": true,
-   "coletor": "Receita Federal",
-   "primeiro_visto": "2026-11-23",
-   "historico_precos": [
-    {
-     "data": "2026-11-23",
-     "preco": 84000
-    }
-   ],
-   "preco_anterior": null,
-   "variacao": null,
-   "variacao_pct": null,
-   "variacao_em": null,
-   "baixou_preco": false,
-   "subiu_preco": false
-  },
-  {
-   "fonte": "Receita Federal",
-   "id": "receita-717800/5/2026-14",
-   "titulo": "SUPORTE PARA CELULAR REFERENCIA CF-1198 (e mais 4 itens)",
-   "categoria": "ELETRÔNICO/ÁUDIO/VÍDEO",
-   "lance_atual": 144000,
-   "encerramento": "2026-12-21 18:00",
-   "cidade": "Itaguaí",
-   "uf": "RJ",
-   "publico": "Só PJ (CNPJ)",
-   "link": "https://www25.receita.fazenda.gov.br/sle-sociedade/portal/edital/717800/5/2026/lote/14",
-   "valor_avaliacao": 384000,
-   "imagem": "https://storagegw.estaleiro.serpro.gov.br/sle-pro-publico/arquivos/images/2026/717800/5/foto_pq_717800_2026_5_14_560530_baf0499ea3a143c8d6de64ffa7d94734.jpg",
-   "observacoes": [
-    "Proposta fechada: valor mostrado é o lance mínimo"
-   ],
-   "detalhes": {},
-   "prioridade": false,
-   "destaque": true,
-   "coletor": "Receita Federal",
-   "primeiro_visto": "2026-11-23",
-   "historico_precos": [
-    {
-     "data": "2026-11-23",
-     "preco": 144000
-    }
-   ],
-   "preco_anterior": null,
-   "variacao": null,
-   "variacao_pct": null,
-   "variacao_em": null,
-   "baixou_preco": false,
-   "subiu_preco": false
-  },
-  {
-   "fonte": "Receita Federal",
-   "id": "receita-717800/5/2026-15",
-   "titulo": "PROJETOR DE LUZ MINI PROJETOR LASER HOLOGRAFICO HH-8019 (e mais 5 itens)",
-   "categoria": "CELULAR/ACESSÓRIO",
-   "lance_atual": 52800,
-   "encerramento": "2026-12-21 18:00",
-   "cidade": "Itaguaí",
-   "uf": "RJ",
-   "publico": "Só PJ (CNPJ)",
-   "link": "https://www25.receita.fazenda.gov.br/sle-sociedade/portal/edital/717800/5/2026/lote/15",
-   "valor_avaliacao": 141000,
-   "imagem": "https://storagegw.estaleiro.serpro.gov.br/sle-pro-publico/arquivos/images/2026/717800/5/foto_pq_717800_2026_5_15_560531_946a069fc2c66f9efc66bee032f28f51.jpg",
-   "observacoes": [
-    "Proposta fechada: valor mostrado é o lance mínimo"
-   ],
-   "detalhes": {},
-   "prioridade": false,
-   "destaque": true,
-   "coletor": "Receita Federal",
-   "primeiro_visto": "2026-11-23",
-   "historico_precos": [
-    {
-     "data": "2026-11-23",
-     "preco": 52800
-    }
-   ],
-   "preco_anterior": null,
-   "variacao": null,
-   "variacao_pct": null,
-   "variacao_em": null,
-   "baixou_preco": false,
-   "subiu_preco": false
-  },
-  {
-   "fonte": "Receita Federal",
-   "id": "receita-717800/5/2026-16",
-   "titulo": "MINI CANHAO DE LUZ LED - T&Z - S/REF (e mais 7 itens)",
-   "categoria": "ELETRÔNICO/ÁUDIO/VÍDEO",
-   "lance_atual": 170400,
-   "encerramento": "2026-12-21 18:00",
-   "cidade": "Itaguaí",
-   "uf": "RJ",
-   "publico": "Só PJ (CNPJ)",
-   "link": "https://www25.receita.fazenda.gov.br/sle-sociedade/portal/edital/717800/5/2026/lote/16",
-   "valor_avaliacao": 454000,
-   "imagem": null,
-   "observacoes": [
-    "Proposta fechada: valor mostrado é o lance mínimo"
-   ],
-   "detalhes": {},
-   "prioridade": false,
-   "destaque": true,
-   "coletor": "Receita Federal",
-   "primeiro_visto": "2026-11-23",
-   "historico_precos": [
-    {
-     "data": "2026-11-23",
-     "preco": 170400
-    }
-   ],
-   "preco_anterior": null,
-   "variacao": null,
-   "variacao_pct": null,
-   "variacao_em": null,
-   "baixou_preco": false,
-   "subiu_preco": false
-  },
-  {
-   "fonte": "Receita Federal",
-   "id": "receita-717800/5/2026-17",
-   "titulo": "CONTROLE DE VIDEO GAME, REFERENCIA FI 0226 (e mais 25 itens)",
-   "categoria": "ELETRÔNICO/ÁUDIO/VÍDEO",
-   "lance_atual": 240000,
-   "encerramento": "2026-12-21 18:00",
-   "cidade": "Itaguaí",
-   "uf": "RJ",
-   "publico": "Só PJ (CNPJ)",
-   "link": "https://www25.receita.fazenda.gov.br/sle-sociedade/portal/edital/717800/5/2026/lote/17",
-   "valor_avaliacao": 640000,
-   "imagem": "https://storagegw.estaleiro.serpro.gov.br/sle-pro-publico/arquivos/images/2026/717800/5/foto_pq_717800_2026_5_17_560537_2543bcff2645a51c8df535bd5b4ad82f.jpg",
-   "observacoes": [
-    "Proposta fechada: valor mostrado é o lance mínimo"
-   ],
-   "detalhes": {},
-   "prioridade": false,
-   "destaque": true,
-   "coletor": "Receita Federal",
-   "primeiro_visto": "2026-11-23",
-   "historico_precos": [
-    {
-     "data": "2026-11-23",
-     "preco": 240000
-    }
-   ],
-   "preco_anterior": null,
-   "variacao": null,
-   "variacao_pct": null,
-   "variacao_em": null,
-   "baixou_preco": false,
-   "subiu_preco": false
-  },
-  {
-   "fonte": "Receita Federal",
-   "id": "receita-717800/5/2026-18",
-   "titulo": "CABO USB (e mais 5 itens)",
-   "categoria": "ELETRÔNICO/ÁUDIO/VÍDEO",
-   "lance_atual": 102000,
-   "encerramento": "2026-12-21 18:00",
-   "cidade": "Itaguaí",
-   "uf": "RJ",
-   "publico": "Só PJ (CNPJ)",
-   "link": "https://www25.receita.fazenda.gov.br/sle-sociedade/portal/edital/717800/5/2026/lote/18",
-   "valor_avaliacao": 307000,
-   "imagem": "https://storagegw.estaleiro.serpro.gov.br/sle-pro-publico/arquivos/images/2026/717800/5/foto_pq_717800_2026_5_18_560563_57b6d361c5c6db3b61d1ce5520b5f8e5.jpg",
-   "observacoes": [
-    "Proposta fechada: valor mostrado é o lance mínimo"
-   ],
-   "detalhes": {},
-   "prioridade": false,
-   "destaque": true,
-   "coletor": "Receita Federal",
-   "primeiro_visto": "2026-11-23",
-   "historico_precos": [
-    {
-     "data": "2026-11-23",
-     "preco": 102000
-    }
-   ],
-   "preco_anterior": null,
-   "variacao": null,
-   "variacao_pct": null,
-   "variacao_em": null,
-   "baixou_preco": false,
-   "subiu_preco": false
-  },
-  {
-   "fonte": "Receita Federal",
-   "id": "receita-717800/5/2026-19",
-   "titulo": "PARTES E PECAS DE CELULAR DISPLAY (e mais 8 itens)",
-   "categoria": "CELULAR/ACESSÓRIO",
-   "lance_atual": 58800,
-   "encerramento": "2026-12-21 18:00",
-   "cidade": "Itaguaí",
-   "uf": "RJ",
-   "publico": "Só PJ (CNPJ)",
-   "link": "https://www25.receita.fazenda.gov.br/sle-sociedade/portal/edital/717800/5/2026/lote/19",
-   "valor_avaliacao": 175000,
-   "imagem": null,
-   "observacoes": [
-    "Proposta fechada: valor mostrado é o lance mínimo"
-   ],
-   "detalhes": {},
-   "prioridade": false,
-   "destaque": true,
-   "coletor": "Receita Federal",
-   "primeiro_visto": "2026-11-23",
-   "historico_precos": [
-    {
-     "data": "2026-11-23",
-     "preco": 58800
-    }
-   ],
-   "preco_anterior": null,
-   "variacao": null,
-   "variacao_pct": null,
-   "variacao_em": null,
-   "baixou_preco": false,
-   "subiu_preco": false
-  },
-  {
-   "fonte": "Receita Federal",
-   "id": "receita-717800/5/2026-23",
-   "titulo": "FONE DE OUVIDO RJ-L-185 COM FIO (e mais 11 itens)",
-   "categoria": "ELETRÔNICO/ÁUDIO/VÍDEO",
-   "lance_atual": 127000,
-   "encerramento": "2026-12-21 18:00",
-   "cidade": "Itaguaí",
-   "uf": "RJ",
-   "publico": "Só PJ (CNPJ)",
-   "link": "https://www25.receita.fazenda.gov.br/sle-sociedade/portal/edital/717800/5/2026/lote/23",
-   "valor_avaliacao": 319000,
-   "imagem": null,
-   "observacoes": [
-    "Proposta fechada: valor mostrado é o lance mínimo"
-   ],
-   "detalhes": {},
-   "prioridade": false,
-   "destaque": true,
-   "coletor": "Receita Federal",
-   "primeiro_visto": "2026-11-23",
-   "historico_precos": [
-    {
-     "data": "2026-11-23",
-     "preco": 127000
-    }
-   ],
-   "preco_anterior": null,
-   "variacao": null,
-   "variacao_pct": null,
-   "variacao_em": null,
-   "baixou_preco": false,
-   "subiu_preco": false
-  },
-  {
-   "fonte": "Receita Federal",
-   "id": "receita-717800/5/2026-25",
-   "titulo": "CABO USB CAB4 (e mais 23 itens)",
-   "categoria": "ELETRÔNICO/ÁUDIO/VÍDEO",
-   "lance_atual": 206000,
-   "encerramento": "2026-12-21 18:00",
-   "cidade": "Itaguaí",
-   "uf": "RJ",
-   "publico": "Só PJ (CNPJ)",
-   "link": "https://www25.receita.fazenda.gov.br/sle-sociedade/portal/edital/717800/5/2026/lote/25",
-   "valor_avaliacao": 516000,
-   "imagem": null,
-   "observacoes": [
-    "Proposta fechada: valor mostrado é o lance mínimo"
-   ],
-   "detalhes": {},
-   "prioridade": false,
-   "destaque": true,
-   "coletor": "Receita Federal",
-   "primeiro_visto": "2026-11-23",
-   "historico_precos": [
-    {
-     "data": "2026-11-23",
-     "preco": 206000
-    }
-   ],
-   "preco_anterior": null,
-   "variacao": null,
-   "variacao_pct": null,
-   "variacao_em": null,
-   "baixou_preco": false,
-   "subiu_preco": false
+   "subiu_preco": true
   },
   {
    "fonte": "Kwara",
@@ -7207,7 +6562,7 @@
    "id": "kwara-1771698752713655998",
    "titulo": "Cafeteira expresso latte 3 em 1 ECF07EC",
    "categoria": "Eletrônicos e eletrodomésticos",
-   "lance_atual": 325.0,
+   "lance_atual": 345.0,
    "encerramento": "2026-12-22 10:55",
    "cidade": "Embu das Artes",
    "uf": "SP",
@@ -7217,7 +6572,7 @@
    "imagem": "https://cdn.kwara.com.br/lot-images/695404a0-9ee3-4be6-a4b5-93dd647bab93.thumbnail.jpg",
    "observacoes": [],
    "detalhes": {
-    "lances": 3,
+    "lances": 4,
     "vendedor": "Shopee"
    },
    "prioridade": false,
@@ -7236,13 +6591,17 @@
     {
      "data": "2026-12-20",
      "preco": 325.0
+    },
+    {
+     "data": "2026-12-20",
+     "preco": 345.0
     }
    ],
-   "preco_anterior": 305.0,
+   "preco_anterior": 325.0,
    "variacao": 20.0,
-   "variacao_pct": 6.6,
+   "variacao_pct": 6.2,
    "variacao_em": "2026-12-20",
-   "variacao_total_pct": 14.0,
+   "variacao_total_pct": 21.1,
    "baixou_preco": false,
    "subiu_preco": true
   },
@@ -7474,7 +6833,7 @@
    "id": "kwara-1771698752747210444",
    "titulo": "Frigobar PFG95B 127V",
    "categoria": "Eletrônicos e eletrodomésticos",
-   "lance_atual": 417.0,
+   "lance_atual": 437.0,
    "encerramento": "2026-12-22 11:11",
    "cidade": "Embu das Artes",
    "uf": "SP",
@@ -7484,7 +6843,7 @@
    "imagem": "https://cdn.kwara.com.br/lot-images/0453ca18-b354-4532-9519-5de3d8d1b0d2.thumbnail.jpg",
    "observacoes": [],
    "detalhes": {
-    "lances": 6,
+    "lances": 7,
     "vendedor": "Shopee"
    },
    "prioridade": false,
@@ -7507,13 +6866,17 @@
     {
      "data": "2026-12-20",
      "preco": 417.0
+    },
+    {
+     "data": "2026-12-20",
+     "preco": 437.0
     }
    ],
-   "preco_anterior": 397.0,
+   "preco_anterior": 417.0,
    "variacao": 20.0,
-   "variacao_pct": 5.0,
+   "variacao_pct": 4.8,
    "variacao_em": "2026-12-20",
-   "variacao_total_pct": 31.5,
+   "variacao_total_pct": 37.9,
    "baixou_preco": false,
    "subiu_preco": true
   },
@@ -8638,7 +8001,7 @@
    "id": "kwara-1772612780726159033",
    "titulo": "2 Projetores Dell",
    "categoria": "Eletrônicos e eletrodomésticos",
-   "lance_atual": 240.0,
+   "lance_atual": 260.0,
    "encerramento": "2026-12-22 13:14",
    "cidade": "Embu das Artes",
    "uf": "SP",
@@ -8648,7 +8011,7 @@
    "imagem": "https://cdn.kwara.com.br/lot-images/c56a3f81-8109-4fa1-9d95-eac6a7f2f25d.thumbnail.jpg",
    "observacoes": [],
    "detalhes": {
-    "lances": 8,
+    "lances": 9,
     "vendedor": "FAMA RE.CAPITAL"
    },
    "prioridade": false,
@@ -8683,13 +8046,17 @@
     {
      "data": "2026-12-20",
      "preco": 240.0
+    },
+    {
+     "data": "2026-12-20",
+     "preco": 260.0
     }
    ],
-   "preco_anterior": 220.0,
+   "preco_anterior": 240.0,
    "variacao": 20.0,
-   "variacao_pct": 9.1,
+   "variacao_pct": 8.3,
    "variacao_em": "2026-12-20",
-   "variacao_total_pct": 140.0,
+   "variacao_total_pct": 160.0,
    "baixou_preco": false,
    "subiu_preco": true
   },
@@ -10165,7 +9532,7 @@
    "id": "superbid-5141317",
    "titulo": "DOWNY VERÃO TROPICAL AMACIANTE  3L | SABÃO LIQUIDO BRILHANTE LIMPEZA TOTAL 5L | LAVA ROUPAS LÍQUIDO OMO PURO CUIDADO 5 L E OUTROS (80 UN)(REF.:SB0000345)",
    "categoria": "Limpeza",
-   "lance_atual": 725,
+   "lance_atual": 825,
    "encerramento": "2026-12-23 14:33",
    "cidade": "Embu das Artes",
    "uf": "SP",
@@ -10177,7 +9544,7 @@
     "Confirme nas condições do leilão se aceita pessoa física"
    ],
    "detalhes": {
-    "lances": 4,
+    "lances": 5,
     "leiloeiro": "SOLD",
     "leilao": "Total express"
    },
@@ -10193,13 +9560,17 @@
     {
      "data": "2026-12-16",
      "preco": 725
+    },
+    {
+     "data": "2026-12-20",
+     "preco": 825
     }
    ],
-   "preco_anterior": 425,
-   "variacao": 300,
-   "variacao_pct": 70.6,
-   "variacao_em": "2026-12-16",
-   "variacao_total_pct": 70.6,
+   "preco_anterior": 725,
+   "variacao": 100,
+   "variacao_pct": 13.8,
+   "variacao_em": "2026-12-20",
+   "variacao_total_pct": 94.1,
    "baixou_preco": false,
    "subiu_preco": true
   },
@@ -10251,7 +9622,7 @@
    "id": "superbid-5137443",
    "titulo": "WHISKY JACK DANIEL'S TENNESSEE HONEY 1L | BOMBAY GIN LONDON DRY SAPPHIRE 750ML | CERVEJA AMSTEL ULTRA LONG NECK 275ML E OUTROS (APROX.167 UN)(REF.:SB0000381)",
    "categoria": "Informática",
-   "lance_atual": 2172,
+   "lance_atual": 2272,
    "encerramento": "2026-12-23 14:35",
    "cidade": "Embu das Artes",
    "uf": "SP",
@@ -10263,7 +9634,7 @@
     "Confirme nas condições do leilão se aceita pessoa física"
    ],
    "detalhes": {
-    "lances": 3,
+    "lances": 4,
     "leiloeiro": "SOLD",
     "leilao": "Total express"
    },
@@ -10279,13 +9650,17 @@
     {
      "data": "2026-12-16",
      "preco": 2172
+    },
+    {
+     "data": "2026-12-20",
+     "preco": 2272
     }
    ],
-   "preco_anterior": 1972,
-   "variacao": 200,
-   "variacao_pct": 10.1,
-   "variacao_em": "2026-12-16",
-   "variacao_total_pct": 10.1,
+   "preco_anterior": 2172,
+   "variacao": 100,
+   "variacao_pct": 4.6,
+   "variacao_em": "2026-12-20",
+   "variacao_total_pct": 15.2,
    "baixou_preco": false,
    "subiu_preco": true
   },
@@ -11573,7 +10948,7 @@
    "id": "freitas-8233-6",
    "titulo": "LOTE COM 01 SMARTPHONE SAMSUNG GALAXY S24 ULTRA SM-S928B/DS 512GB 12GB...",
    "categoria": "Celulares / Tablets",
-   "lance_atual": 2060.0,
+   "lance_atual": 2140.0,
    "encerramento": "2026-12-28 16:00",
    "cidade": "Santo André",
    "uf": "SP",
@@ -11597,13 +10972,17 @@
     {
      "data": "2026-12-17",
      "preco": 2060.0
+    },
+    {
+     "data": "2026-12-20",
+     "preco": 2140.0
     }
    ],
-   "preco_anterior": 1980.0,
+   "preco_anterior": 2060.0,
    "variacao": 80.0,
-   "variacao_pct": 4.0,
-   "variacao_em": "2026-12-17",
-   "variacao_total_pct": 4.0,
+   "variacao_pct": 3.9,
+   "variacao_em": "2026-12-20",
+   "variacao_total_pct": 8.1,
    "baixou_preco": false,
    "subiu_preco": true
   },
@@ -13753,7 +13132,7 @@
    "id": "freitas-8233-69",
    "titulo": "LOTE COM 01 SMARTPHONE SAMSUNG GALAXY S25 ULTRA SM-S938B/DS 512GB 12GB...",
    "categoria": "Celulares / Tablets",
-   "lance_atual": 2640.0,
+   "lance_atual": 2720.0,
    "encerramento": "2026-12-28 16:00",
    "cidade": "Santo André",
    "uf": "SP",
@@ -13781,13 +13160,17 @@
     {
      "data": "2026-12-17",
      "preco": 2640.0
+    },
+    {
+     "data": "2026-12-20",
+     "preco": 2720.0
     }
    ],
-   "preco_anterior": 2560.0,
+   "preco_anterior": 2640.0,
    "variacao": 80.0,
-   "variacao_pct": 3.1,
-   "variacao_em": "2026-12-17",
-   "variacao_total_pct": 6.5,
+   "variacao_pct": 3.0,
+   "variacao_em": "2026-12-20",
+   "variacao_total_pct": 9.7,
    "baixou_preco": false,
    "subiu_preco": true
   },
@@ -21720,7 +21103,7 @@
    "id": "superbid-5139692",
    "titulo": "07 COOKTOPS DIVERSOS (SALDO B) (Ref.: SB213)",
    "categoria": "Fornos e Fogões",
-   "lance_atual": 650,
+   "lance_atual": 700,
    "encerramento": "2026-12-30 13:23",
    "cidade": "São Paulo",
    "uf": "SP",
@@ -21732,7 +21115,7 @@
     "Confirme nas condições do leilão se aceita pessoa física"
    ],
    "detalhes": {
-    "lances": 8,
+    "lances": 9,
     "leiloeiro": "SOLD",
     "leilao": "Armazém 7"
    },
@@ -21756,13 +21139,17 @@
     {
      "data": "2026-12-20",
      "preco": 650
+    },
+    {
+     "data": "2026-12-20",
+     "preco": 700
     }
    ],
-   "preco_anterior": 550,
-   "variacao": 100,
-   "variacao_pct": 18.2,
+   "preco_anterior": 650,
+   "variacao": 50,
+   "variacao_pct": 7.7,
    "variacao_em": "2026-12-20",
-   "variacao_total_pct": 85.7,
+   "variacao_total_pct": 100.0,
    "baixou_preco": false,
    "subiu_preco": true
   },
@@ -28500,7 +27887,7 @@
     "Confirme nas condições do leilão se aceita pessoa física"
    ],
    "detalhes": {
-    "lances": 0,
+    "lances": 1,
     "leiloeiro": "ECONEXSI",
     "leilao": "Casa Show - Logística Reversa"
    },
@@ -28577,7 +27964,7 @@
    "id": "superbid-5128042",
    "titulo": "LAVA E SECA LG THINQ - 14/8 - CÓDIGO:15205",
    "categoria": "Limpeza",
-   "lance_atual": 1000,
+   "lance_atual": 1100,
    "encerramento": "2027-01-07 14:14",
    "cidade": "São Paulo",
    "uf": "SP",
@@ -28589,7 +27976,7 @@
     "Confirme nas condições do leilão se aceita pessoa física"
    ],
    "detalhes": {
-    "lances": 4,
+    "lances": 5,
     "leiloeiro": "ECONEXSI",
     "leilao": "Casa Show - Logística Reversa"
    },
@@ -28613,13 +28000,17 @@
     {
      "data": "2026-12-20",
      "preco": 1000
+    },
+    {
+     "data": "2026-12-20",
+     "preco": 1100
     }
    ],
-   "preco_anterior": 900,
+   "preco_anterior": 1000,
    "variacao": 100,
-   "variacao_pct": 11.1,
+   "variacao_pct": 10.0,
    "variacao_em": "2026-12-20",
-   "variacao_total_pct": 42.9,
+   "variacao_total_pct": 57.1,
    "baixou_preco": false,
    "subiu_preco": true
   },
@@ -31445,7 +30836,7 @@
    "id": "superbid-5128037",
    "titulo": "LAVA E SECA LG THINQ - 14/8 - CÓDIGO:15204",
    "categoria": "Limpeza",
-   "lance_atual": 700,
+   "lance_atual": 800,
    "encerramento": "2027-01-07 14:37",
    "cidade": "São Paulo",
    "uf": "SP",
@@ -31457,7 +30848,7 @@
     "Confirme nas condições do leilão se aceita pessoa física"
    ],
    "detalhes": {
-    "lances": 1,
+    "lances": 2,
     "leiloeiro": "ECONEXSI",
     "leilao": "Casa Show - Logística Reversa"
    },
@@ -31469,14 +30860,19 @@
     {
      "data": "2026-12-08",
      "preco": 700
+    },
+    {
+     "data": "2026-12-20",
+     "preco": 800
     }
    ],
-   "preco_anterior": null,
-   "variacao": null,
-   "variacao_pct": null,
-   "variacao_em": null,
+   "preco_anterior": 700,
+   "variacao": 100,
+   "variacao_pct": 14.3,
+   "variacao_em": "2026-12-20",
+   "variacao_total_pct": 14.3,
    "baixou_preco": false,
-   "subiu_preco": false
+   "subiu_preco": true
   },
   {
    "fonte": "Superbid",
@@ -34446,7 +33842,7 @@
     "Confirme nas condições do leilão se aceita pessoa física"
    ],
    "detalhes": {
-    "lances": 0,
+    "lances": 1,
     "leiloeiro": "SOLD",
     "leilao": "Whit Fitness"
    },
@@ -34970,7 +34366,7 @@
    "id": "hisa-65708",
    "titulo": "IMPRESSORA 3D BAMBU LAB A2L - HS 934",
    "categoria": "Eletrônicos e eletrodomésticos",
-   "lance_atual": 1549.9,
+   "lance_atual": 1649.9,
    "encerramento": "2027-01-12 11:00",
    "cidade": "Sao Caetano do Sul",
    "uf": "SP",
@@ -35000,13 +34396,17 @@
     {
      "data": "2026-12-19",
      "preco": 1549.9
+    },
+    {
+     "data": "2026-12-20",
+     "preco": 1649.9
     }
    ],
-   "preco_anterior": 1449.9,
+   "preco_anterior": 1549.9,
    "variacao": 100.0,
-   "variacao_pct": 6.9,
-   "variacao_em": "2026-12-19",
-   "variacao_total_pct": 34.8,
+   "variacao_pct": 6.5,
+   "variacao_em": "2026-12-20",
+   "variacao_total_pct": 43.5,
    "baixou_preco": false,
    "subiu_preco": true
   },
@@ -39820,7 +39220,7 @@
     "Confirme nas condições do leilão se aceita pessoa física"
    ],
    "detalhes": {
-    "lances": 0,
+    "lances": 1,
     "leiloeiro": "ECONEXSI",
     "leilao": "Materiais de Limpeza e Escritório"
    },
@@ -47237,7 +46637,7 @@
     "Confirme nas condições do leilão se aceita pessoa física"
    ],
    "detalhes": {
-    "lances": 0,
+    "lances": 1,
     "leiloeiro": "SOLD",
     "leilao": "SBM Offshore"
    },
@@ -47387,7 +46787,7 @@
    "id": "superbid-5149013",
    "titulo": "MINI DESKTOP DELL OPTIPLEX 7070 (10 UN) (REF.:SB0000350)",
    "categoria": "Informática",
-   "lance_atual": 700,
+   "lance_atual": 900,
    "encerramento": "2027-01-14 15:36",
    "cidade": "Embu das Artes",
    "uf": "SP",
@@ -47399,7 +46799,7 @@
     "Confirme nas condições do leilão se aceita pessoa física"
    ],
    "detalhes": {
-    "lances": 3,
+    "lances": 4,
     "leiloeiro": "SOLD",
     "leilao": "SBM Offshore"
    },
@@ -47419,13 +46819,17 @@
     {
      "data": "2026-12-20",
      "preco": 700
+    },
+    {
+     "data": "2026-12-20",
+     "preco": 900
     }
    ],
-   "preco_anterior": 600,
-   "variacao": 100,
-   "variacao_pct": 16.7,
+   "preco_anterior": 700,
+   "variacao": 200,
+   "variacao_pct": 28.6,
    "variacao_em": "2026-12-20",
-   "variacao_total_pct": 40.0,
+   "variacao_total_pct": 80.0,
    "baixou_preco": false,
    "subiu_preco": true
   },
@@ -47434,7 +46838,7 @@
    "id": "superbid-5144916",
    "titulo": "MINI DESKTOP DELL OPTIPLEX 7070 | MINI DESKTOP DELL OPTIPLEX 7080 ( 10 UN) (REF.:SB0000351)",
    "categoria": "Informática",
-   "lance_atual": 500,
+   "lance_atual": 600,
    "encerramento": "2027-01-14 15:37",
    "cidade": "Embu das Artes",
    "uf": "SP",
@@ -47446,7 +46850,7 @@
     "Confirme nas condições do leilão se aceita pessoa física"
    ],
    "detalhes": {
-    "lances": 1,
+    "lances": 2,
     "leiloeiro": "SOLD",
     "leilao": "SBM Offshore"
    },
@@ -47458,21 +46862,26 @@
     {
      "data": "2026-12-17",
      "preco": 500
+    },
+    {
+     "data": "2026-12-20",
+     "preco": 600
     }
    ],
-   "preco_anterior": null,
-   "variacao": null,
-   "variacao_pct": null,
-   "variacao_em": null,
+   "preco_anterior": 500,
+   "variacao": 100,
+   "variacao_pct": 20.0,
+   "variacao_em": "2026-12-20",
+   "variacao_total_pct": 20.0,
    "baixou_preco": false,
-   "subiu_preco": false
+   "subiu_preco": true
   },
   {
    "fonte": "Superbid",
    "id": "superbid-5149012",
    "titulo": "MINI DESKTOP DELL OPTIPLEX 7000 | MINI DESKTOP HP ( 10 UN) (REF.:SB0000352)",
    "categoria": "Informática",
-   "lance_atual": 700,
+   "lance_atual": 800,
    "encerramento": "2027-01-14 15:37",
    "cidade": "Embu das Artes",
    "uf": "SP",
@@ -47484,7 +46893,7 @@
     "Confirme nas condições do leilão se aceita pessoa física"
    ],
    "detalhes": {
-    "lances": 3,
+    "lances": 4,
     "leiloeiro": "SOLD",
     "leilao": "SBM Offshore"
    },
@@ -47500,13 +46909,17 @@
     {
      "data": "2026-12-19",
      "preco": 700
+    },
+    {
+     "data": "2026-12-20",
+     "preco": 800
     }
    ],
-   "preco_anterior": 500,
-   "variacao": 200,
-   "variacao_pct": 40.0,
-   "variacao_em": "2026-12-19",
-   "variacao_total_pct": 40.0,
+   "preco_anterior": 700,
+   "variacao": 100,
+   "variacao_pct": 14.3,
+   "variacao_em": "2026-12-20",
+   "variacao_total_pct": 60.0,
    "baixou_preco": false,
    "subiu_preco": true
   },
@@ -47515,7 +46928,7 @@
    "id": "superbid-5149011",
    "titulo": "MINI DESKTOP DELL OPTIPLEX 7000 | MINI DESKTOP DELL OPTIPLEX 7070 | MINI DESKTOP DELL OPTIPLEX 7090 E OUTROS (15 UN) (REF.:SB0000353)",
    "categoria": "Informática",
-   "lance_atual": 500,
+   "lance_atual": 600,
    "encerramento": "2027-01-14 15:38",
    "cidade": "Embu das Artes",
    "uf": "SP",
@@ -47527,7 +46940,7 @@
     "Confirme nas condições do leilão se aceita pessoa física"
    ],
    "detalhes": {
-    "lances": 3,
+    "lances": 4,
     "leiloeiro": "SOLD",
     "leilao": "SBM Offshore"
    },
@@ -47547,13 +46960,17 @@
     {
      "data": "2026-12-20",
      "preco": 500
+    },
+    {
+     "data": "2026-12-20",
+     "preco": 600
     }
    ],
-   "preco_anterior": 400,
+   "preco_anterior": 500,
    "variacao": 100,
-   "variacao_pct": 25.0,
+   "variacao_pct": 20.0,
    "variacao_em": "2026-12-20",
-   "variacao_total_pct": 66.7,
+   "variacao_total_pct": 100.0,
    "baixou_preco": false,
    "subiu_preco": true
   },
@@ -48255,7 +47672,7 @@
    "id": "superbid-5144908",
    "titulo": "NOTEBOOKS DELL (05 UN) (REF.:SB0000400)",
    "categoria": "Informática",
-   "lance_atual": 700,
+   "lance_atual": 800,
    "encerramento": "2027-01-14 15:47",
    "cidade": "Embu das Artes",
    "uf": "SP",
@@ -48267,7 +47684,7 @@
     "Confirme nas condições do leilão se aceita pessoa física"
    ],
    "detalhes": {
-    "lances": 5,
+    "lances": 6,
     "leiloeiro": "SOLD",
     "leilao": "SBM Offshore"
    },
@@ -48283,13 +47700,17 @@
     {
      "data": "2026-12-20",
      "preco": 700
+    },
+    {
+     "data": "2026-12-20",
+     "preco": 800
     }
    ],
-   "preco_anterior": 300,
-   "variacao": 400,
-   "variacao_pct": 133.3,
+   "preco_anterior": 700,
+   "variacao": 100,
+   "variacao_pct": 14.3,
    "variacao_em": "2026-12-20",
-   "variacao_total_pct": 133.3,
+   "variacao_total_pct": 166.7,
    "baixou_preco": false,
    "subiu_preco": true
   },
@@ -50209,7 +49630,7 @@
    "id": "palacio-1613303",
    "titulo": "LAVADORA DE ROUPAS BWF16AB BR 110V-11 (PO...",
    "categoria": "Eletrônicos e eletrodomésticos",
-   "lance_atual": 850.0,
+   "lance_atual": 950.0,
    "encerramento": "2026-12-21 10:00",
    "cidade": "Juatuba",
    "uf": "MG",
@@ -50254,13 +49675,17 @@
     {
      "data": "2026-12-19",
      "preco": 850.0
+    },
+    {
+     "data": "2026-12-20",
+     "preco": 950.0
     }
    ],
-   "preco_anterior": 800.0,
-   "variacao": 50.0,
-   "variacao_pct": 6.2,
-   "variacao_em": "2026-12-19",
-   "variacao_total_pct": 325.0,
+   "preco_anterior": 850.0,
+   "variacao": 100.0,
+   "variacao_pct": 11.8,
+   "variacao_em": "2026-12-20",
+   "variacao_total_pct": 375.0,
    "baixou_preco": false,
    "subiu_preco": true
   },
@@ -50313,7 +49738,7 @@
    "id": "palacio-1612525",
    "titulo": "LAVADORA DE ALTA PRESSÃO LAV 1300,1300 IB...",
    "categoria": "Eletrônicos e eletrodomésticos",
-   "lance_atual": 700.0,
+   "lance_atual": 800.0,
    "encerramento": "2026-12-21 10:00",
    "cidade": "Juatuba",
    "uf": "MG",
@@ -50354,13 +49779,17 @@
     {
      "data": "2026-12-19",
      "preco": 700.0
+    },
+    {
+     "data": "2026-12-20",
+     "preco": 800.0
     }
    ],
-   "preco_anterior": 650.0,
-   "variacao": 50.0,
-   "variacao_pct": 7.7,
-   "variacao_em": "2026-12-19",
-   "variacao_total_pct": 460.0,
+   "preco_anterior": 700.0,
+   "variacao": 100.0,
+   "variacao_pct": 14.3,
+   "variacao_em": "2026-12-20",
+   "variacao_total_pct": 540.0,
    "baixou_preco": false,
    "subiu_preco": true
   },
@@ -50469,7 +49898,7 @@
    "id": "palacio-1613829",
    "titulo": "1 - DEPURADOR SUGGAR SLIM 80CM 3VEL BR 110V. ...",
    "categoria": "Eletrônicos e eletrodomésticos",
-   "lance_atual": 450.0,
+   "lance_atual": 500.0,
    "encerramento": "2026-12-21 10:00",
    "cidade": "Juatuba",
    "uf": "MG",
@@ -50510,13 +49939,17 @@
     {
      "data": "2026-12-20",
      "preco": 450.0
+    },
+    {
+     "data": "2026-12-20",
+     "preco": 500.0
     }
    ],
-   "preco_anterior": 400.0,
+   "preco_anterior": 450.0,
    "variacao": 50.0,
-   "variacao_pct": 12.5,
+   "variacao_pct": 11.1,
    "variacao_em": "2026-12-20",
-   "variacao_total_pct": 800.0,
+   "variacao_total_pct": 900.0,
    "baixou_preco": false,
    "subiu_preco": true
   },
@@ -50761,7 +50194,7 @@
    "id": "palacio-1613333",
    "titulo": "LAVADORA DE ROUPAS CONSUL 12KG CWH12BB BR ...",
    "categoria": "Eletrônicos e eletrodomésticos",
-   "lance_atual": 600.0,
+   "lance_atual": 650.0,
    "encerramento": "2026-12-21 10:00",
    "cidade": "Juatuba",
    "uf": "MG",
@@ -50806,13 +50239,17 @@
     {
      "data": "2026-12-20",
      "preco": 600.0
+    },
+    {
+     "data": "2026-12-20",
+     "preco": 650.0
     }
    ],
-   "preco_anterior": 550.0,
+   "preco_anterior": 600.0,
    "variacao": 50.0,
-   "variacao_pct": 9.1,
+   "variacao_pct": 8.3,
    "variacao_em": "2026-12-20",
-   "variacao_total_pct": 1100.0,
+   "variacao_total_pct": 1200.0,
    "baixou_preco": false,
    "subiu_preco": true
   },
@@ -50865,7 +50302,7 @@
    "id": "palacio-1613317",
    "titulo": "GELADEIRA FROST FREE 400L IF44S INOX 110V- ...",
    "categoria": "Eletrônicos e eletrodomésticos",
-   "lance_atual": 800.0,
+   "lance_atual": 900.0,
    "encerramento": "2026-12-21 10:00",
    "cidade": "Juatuba",
    "uf": "MG",
@@ -50906,13 +50343,17 @@
     {
      "data": "2026-12-18",
      "preco": 800.0
+    },
+    {
+     "data": "2026-12-20",
+     "preco": 900.0
     }
    ],
-   "preco_anterior": 650.0,
-   "variacao": 150.0,
-   "variacao_pct": 23.1,
-   "variacao_em": "2026-12-18",
-   "variacao_total_pct": 1500.0,
+   "preco_anterior": 800.0,
+   "variacao": 100.0,
+   "variacao_pct": 12.5,
+   "variacao_em": "2026-12-20",
+   "variacao_total_pct": 1700.0,
    "baixou_preco": false,
    "subiu_preco": true
   },
@@ -50921,7 +50362,7 @@
    "id": "palacio-1613328",
    "titulo": "FREEZER HORIZ CONSUL CRM40M 333L BR 220V- ...",
    "categoria": "Eletrônicos e eletrodomésticos",
-   "lance_atual": 1250.0,
+   "lance_atual": 1300.0,
    "encerramento": "2026-12-21 10:00",
    "cidade": "Juatuba",
    "uf": "MG",
@@ -50966,13 +50407,17 @@
     {
      "data": "2026-12-20",
      "preco": 1250.0
+    },
+    {
+     "data": "2026-12-20",
+     "preco": 1300.0
     }
    ],
-   "preco_anterior": 1150.0,
-   "variacao": 100.0,
-   "variacao_pct": 8.7,
+   "preco_anterior": 1250.0,
+   "variacao": 50.0,
+   "variacao_pct": 4.0,
    "variacao_em": "2026-12-20",
-   "variacao_total_pct": 2400.0,
+   "variacao_total_pct": 2500.0,
    "baixou_preco": false,
    "subiu_preco": true
   },
@@ -50981,7 +50426,7 @@
    "id": "palacio-1613832",
    "titulo": "BEBEDOURO ESMALTEC COL COMPR EGC35B P/I 110...",
    "categoria": "Eletrônicos e eletrodomésticos",
-   "lance_atual": 550.0,
+   "lance_atual": 600.0,
    "encerramento": "2026-12-21 10:00",
    "cidade": "Juatuba",
    "uf": "MG",
@@ -51018,13 +50463,17 @@
     {
      "data": "2026-12-20",
      "preco": 550.0
+    },
+    {
+     "data": "2026-12-20",
+     "preco": 600.0
     }
    ],
-   "preco_anterior": 500.0,
+   "preco_anterior": 550.0,
    "variacao": 50.0,
-   "variacao_pct": 10.0,
+   "variacao_pct": 9.1,
    "variacao_em": "2026-12-20",
-   "variacao_total_pct": 1000.0,
+   "variacao_total_pct": 1100.0,
    "baixou_preco": false,
    "subiu_preco": true
   },
@@ -51033,7 +50482,7 @@
    "id": "palacio-1613836",
    "titulo": "1 - MICROONDAS BRASTEMP ATIVE BMJ38AR 38L 110...",
    "categoria": "Eletrônicos e eletrodomésticos",
-   "lance_atual": 200.0,
+   "lance_atual": 250.0,
    "encerramento": "2026-12-21 10:00",
    "cidade": "Juatuba",
    "uf": "MG",
@@ -51062,13 +50511,17 @@
     {
      "data": "2026-12-19",
      "preco": 200.0
+    },
+    {
+     "data": "2026-12-20",
+     "preco": 250.0
     }
    ],
-   "preco_anterior": 150.0,
+   "preco_anterior": 200.0,
    "variacao": 50.0,
-   "variacao_pct": 33.3,
-   "variacao_em": "2026-12-19",
-   "variacao_total_pct": 300.0,
+   "variacao_pct": 25.0,
+   "variacao_em": "2026-12-20",
+   "variacao_total_pct": 400.0,
    "baixou_preco": false,
    "subiu_preco": true
   },
@@ -51077,7 +50530,7 @@
    "id": "palacio-1613332",
    "titulo": "LAVADORA BRASTEMP BWK13AB 13KG BR 110V- (...",
    "categoria": "Eletrônicos e eletrodomésticos",
-   "lance_atual": 650.0,
+   "lance_atual": 700.0,
    "encerramento": "2026-12-21 10:00",
    "cidade": "Juatuba",
    "uf": "MG",
@@ -51122,13 +50575,17 @@
     {
      "data": "2026-12-20",
      "preco": 650.0
+    },
+    {
+     "data": "2026-12-20",
+     "preco": 700.0
     }
    ],
-   "preco_anterior": 600.0,
+   "preco_anterior": 650.0,
    "variacao": 50.0,
-   "variacao_pct": 8.3,
+   "variacao_pct": 7.7,
    "variacao_em": "2026-12-20",
-   "variacao_total_pct": 333.3,
+   "variacao_total_pct": 366.7,
    "baixou_preco": false,
    "subiu_preco": true
   },
@@ -51177,7 +50634,7 @@
    "id": "palacio-1613529",
    "titulo": "REFRIGERADOR ELETROLUX FROSFREE 220V (...",
    "categoria": "Eletrônicos e eletrodomésticos",
-   "lance_atual": 750.0,
+   "lance_atual": 850.0,
    "encerramento": "2026-12-21 10:00",
    "cidade": "Juatuba",
    "uf": "MG",
@@ -51222,13 +50679,17 @@
     {
      "data": "2026-12-20",
      "preco": 750.0
+    },
+    {
+     "data": "2026-12-20",
+     "preco": 850.0
     }
    ],
-   "preco_anterior": 700.0,
-   "variacao": 50.0,
-   "variacao_pct": 7.1,
+   "preco_anterior": 750.0,
+   "variacao": 100.0,
+   "variacao_pct": 13.3,
    "variacao_em": "2026-12-20",
-   "variacao_total_pct": 650.0,
+   "variacao_total_pct": 750.0,
    "baixou_preco": false,
    "subiu_preco": true
   },
@@ -51465,7 +50926,7 @@
    "id": "palacio-1613929",
    "titulo": "-APROXIMADAMENTE 8 VENTILADORES - VENTILADOR ...",
    "categoria": "Eletrônicos e eletrodomésticos",
-   "lance_atual": 300.0,
+   "lance_atual": 350.0,
    "encerramento": "2026-12-21 10:00",
    "cidade": "Juatuba",
    "uf": "MG",
@@ -51494,13 +50955,17 @@
     {
      "data": "2026-12-18",
      "preco": 300.0
+    },
+    {
+     "data": "2026-12-20",
+     "preco": 350.0
     }
    ],
-   "preco_anterior": 150.0,
-   "variacao": 150.0,
-   "variacao_pct": 100.0,
-   "variacao_em": "2026-12-18",
-   "variacao_total_pct": 500.0,
+   "preco_anterior": 300.0,
+   "variacao": 50.0,
+   "variacao_pct": 16.7,
+   "variacao_em": "2026-12-20",
+   "variacao_total_pct": 600.0,
    "baixou_preco": false,
    "subiu_preco": true
   },
@@ -51509,7 +50974,7 @@
    "id": "palacio-1613841",
    "titulo": "1 - COIFA MONDIAL DE PAREDE 60CM 110V. 1 - MI...",
    "categoria": "Eletrônicos e eletrodomésticos",
-   "lance_atual": 550.0,
+   "lance_atual": 700.0,
    "encerramento": "2026-12-21 10:00",
    "cidade": "Juatuba",
    "uf": "MG",
@@ -51554,13 +51019,17 @@
     {
      "data": "2026-12-20",
      "preco": 550.0
+    },
+    {
+     "data": "2026-12-20",
+     "preco": 700.0
     }
    ],
-   "preco_anterior": 500.0,
-   "variacao": 50.0,
-   "variacao_pct": 10.0,
+   "preco_anterior": 550.0,
+   "variacao": 150.0,
+   "variacao_pct": 27.3,
    "variacao_em": "2026-12-20",
-   "variacao_total_pct": 1000.0,
+   "variacao_total_pct": 1300.0,
    "baixou_preco": false,
    "subiu_preco": true
   },
@@ -51569,7 +51038,7 @@
    "id": "palacio-1613315",
    "titulo": "REFRIGERADOR SAMSUNG DUPLEX RT42 411L INO...",
    "categoria": "Eletrônicos e eletrodomésticos",
-   "lance_atual": 700.0,
+   "lance_atual": 850.0,
    "encerramento": "2026-12-21 10:00",
    "cidade": "Juatuba",
    "uf": "MG",
@@ -51614,13 +51083,17 @@
     {
      "data": "2026-12-19",
      "preco": 700.0
+    },
+    {
+     "data": "2026-12-20",
+     "preco": 850.0
     }
    ],
-   "preco_anterior": 450.0,
-   "variacao": 250.0,
-   "variacao_pct": 55.6,
-   "variacao_em": "2026-12-19",
-   "variacao_total_pct": 600.0,
+   "preco_anterior": 700.0,
+   "variacao": 150.0,
+   "variacao_pct": 21.4,
+   "variacao_em": "2026-12-20",
+   "variacao_total_pct": 750.0,
    "baixou_preco": false,
    "subiu_preco": true
   },
@@ -51729,7 +51202,7 @@
    "id": "palacio-1613314",
    "titulo": "REFRIGERADOR RCD34 PRO BR 110V- (PODENDO E...",
    "categoria": "Eletrônicos e eletrodomésticos",
-   "lance_atual": 400.0,
+   "lance_atual": 450.0,
    "encerramento": "2026-12-21 10:00",
    "cidade": "Juatuba",
    "uf": "MG",
@@ -51762,13 +51235,17 @@
     {
      "data": "2026-12-19",
      "preco": 400.0
+    },
+    {
+     "data": "2026-12-20",
+     "preco": 450.0
     }
    ],
-   "preco_anterior": 300.0,
-   "variacao": 100.0,
-   "variacao_pct": 33.3,
-   "variacao_em": "2026-12-19",
-   "variacao_total_pct": 700.0,
+   "preco_anterior": 400.0,
+   "variacao": 50.0,
+   "variacao_pct": 12.5,
+   "variacao_em": "2026-12-20",
+   "variacao_total_pct": 800.0,
    "baixou_preco": false,
    "subiu_preco": true
   },
@@ -51777,7 +51254,7 @@
    "id": "palacio-1613329",
    "titulo": "LAVADORA DE ROUPAS ELECTROLUX LEC15 15KG B...",
    "categoria": "Eletrônicos e eletrodomésticos",
-   "lance_atual": 600.0,
+   "lance_atual": 700.0,
    "encerramento": "2026-12-21 10:00",
    "cidade": "Juatuba",
    "uf": "MG",
@@ -51826,13 +51303,17 @@
     {
      "data": "2026-12-20",
      "preco": 600.0
+    },
+    {
+     "data": "2026-12-20",
+     "preco": 700.0
     }
    ],
-   "preco_anterior": 500.0,
+   "preco_anterior": 600.0,
    "variacao": 100.0,
-   "variacao_pct": 20.0,
+   "variacao_pct": 16.7,
    "variacao_em": "2026-12-20",
-   "variacao_total_pct": 500.0,
+   "variacao_total_pct": 600.0,
    "baixou_preco": false,
    "subiu_preco": true
   },
@@ -51841,7 +51322,7 @@
    "id": "palacio-1613325",
    "titulo": "LAVADORA ELETROLUX LED14 BR 110V- (PODEND...",
    "categoria": "Eletrônicos e eletrodomésticos",
-   "lance_atual": 350.0,
+   "lance_atual": 450.0,
    "encerramento": "2026-12-21 10:00",
    "cidade": "Juatuba",
    "uf": "MG",
@@ -51874,13 +51355,17 @@
     {
      "data": "2026-12-20",
      "preco": 350.0
+    },
+    {
+     "data": "2026-12-20",
+     "preco": 450.0
     }
    ],
-   "preco_anterior": 250.0,
+   "preco_anterior": 350.0,
    "variacao": 100.0,
-   "variacao_pct": 40.0,
+   "variacao_pct": 28.6,
    "variacao_em": "2026-12-20",
-   "variacao_total_pct": 600.0,
+   "variacao_total_pct": 800.0,
    "baixou_preco": false,
    "subiu_preco": true
   },
@@ -52161,7 +51646,7 @@
    "id": "palacio-1613834",
    "titulo": "FRIGOBAR CONSUL CDZ12ATANA 110V- (PODENDO ...",
    "categoria": "Eletrônicos e eletrodomésticos",
-   "lance_atual": 700.0,
+   "lance_atual": 750.0,
    "encerramento": "2026-12-21 10:00",
    "cidade": "Juatuba",
    "uf": "MG",
@@ -52206,13 +51691,17 @@
     {
      "data": "2026-12-20",
      "preco": 700.0
+    },
+    {
+     "data": "2026-12-20",
+     "preco": 750.0
     }
    ],
-   "preco_anterior": 550.0,
-   "variacao": 150.0,
-   "variacao_pct": 27.3,
+   "preco_anterior": 700.0,
+   "variacao": 50.0,
+   "variacao_pct": 7.1,
    "variacao_em": "2026-12-20",
-   "variacao_total_pct": 366.7,
+   "variacao_total_pct": 400.0,
    "baixou_preco": false,
    "subiu_preco": true
   },
@@ -52221,7 +51710,7 @@
    "id": "palacio-1613312",
    "titulo": "REFRIGERADOR BRASTEMP BRM46M 385L BR 100V- ...",
    "categoria": "Eletrônicos e eletrodomésticos",
-   "lance_atual": 500.0,
+   "lance_atual": 650.0,
    "encerramento": "2026-12-21 10:00",
    "cidade": "Juatuba",
    "uf": "MG",
@@ -52258,13 +51747,17 @@
     {
      "data": "2026-12-19",
      "preco": 500.0
+    },
+    {
+     "data": "2026-12-20",
+     "preco": 650.0
     }
    ],
-   "preco_anterior": 300.0,
-   "variacao": 200.0,
-   "variacao_pct": 66.7,
-   "variacao_em": "2026-12-19",
-   "variacao_total_pct": 900.0,
+   "preco_anterior": 500.0,
+   "variacao": 150.0,
+   "variacao_pct": 30.0,
+   "variacao_em": "2026-12-20",
+   "variacao_total_pct": 1200.0,
    "baixou_preco": false,
    "subiu_preco": true
   },
@@ -52313,7 +51806,7 @@
    "id": "palacio-1613326",
    "titulo": "LAVADORA ELETROLUX LDA13 13KG BR 110V- (PO...",
    "categoria": "Eletrônicos e eletrodomésticos",
-   "lance_atual": 300.0,
+   "lance_atual": 350.0,
    "encerramento": "2026-12-21 10:00",
    "cidade": "Juatuba",
    "uf": "MG",
@@ -52346,13 +51839,17 @@
     {
      "data": "2026-12-20",
      "preco": 300.0
+    },
+    {
+     "data": "2026-12-20",
+     "preco": 350.0
     }
    ],
-   "preco_anterior": 250.0,
+   "preco_anterior": 300.0,
    "variacao": 50.0,
-   "variacao_pct": 20.0,
+   "variacao_pct": 16.7,
    "variacao_em": "2026-12-20",
-   "variacao_total_pct": 500.0,
+   "variacao_total_pct": 600.0,
    "baixou_preco": false,
    "subiu_preco": true
   },
@@ -52465,7 +51962,7 @@
    "id": "palacio-1613324",
    "titulo": "LAVADORA ELECTROLUX LDA13 13KG BR 110V- (P...",
    "categoria": "Eletrônicos e eletrodomésticos",
-   "lance_atual": 200.0,
+   "lance_atual": 300.0,
    "encerramento": "2026-12-21 10:00",
    "cidade": "Juatuba",
    "uf": "MG",
@@ -52498,13 +51995,17 @@
     {
      "data": "2026-12-20",
      "preco": 200.0
+    },
+    {
+     "data": "2026-12-20",
+     "preco": 300.0
     }
    ],
-   "preco_anterior": 150.0,
-   "variacao": 50.0,
-   "variacao_pct": 33.3,
+   "preco_anterior": 200.0,
+   "variacao": 100.0,
+   "variacao_pct": 50.0,
    "variacao_em": "2026-12-20",
-   "variacao_total_pct": 300.0,
+   "variacao_total_pct": 500.0,
    "baixou_preco": false,
    "subiu_preco": true
   },
@@ -52513,7 +52014,7 @@
    "id": "palacio-1613840",
    "titulo": "FRIGOBAR BRASTEMP 76L BRA08MB PR 110V- (...",
    "categoria": "Eletrônicos e eletrodomésticos",
-   "lance_atual": 500.0,
+   "lance_atual": 550.0,
    "encerramento": "2026-12-21 10:00",
    "cidade": "Juatuba",
    "uf": "MG",
@@ -52550,13 +52051,17 @@
     {
      "data": "2026-12-20",
      "preco": 500.0
+    },
+    {
+     "data": "2026-12-20",
+     "preco": 550.0
     }
    ],
-   "preco_anterior": 450.0,
+   "preco_anterior": 500.0,
    "variacao": 50.0,
-   "variacao_pct": 11.1,
+   "variacao_pct": 10.0,
    "variacao_em": "2026-12-20",
-   "variacao_total_pct": 233.3,
+   "variacao_total_pct": 266.7,
    "baixou_preco": false,
    "subiu_preco": true
   },
@@ -52565,7 +52070,7 @@
    "id": "palacio-1613311",
    "titulo": "REFRIGERADOR CONSUL FF CRM39A 2P 340L BR 11...",
    "categoria": "Eletrônicos e eletrodomésticos",
-   "lance_atual": 500.0,
+   "lance_atual": 550.0,
    "encerramento": "2026-12-21 10:00",
    "cidade": "Juatuba",
    "uf": "MG",
@@ -52602,13 +52107,17 @@
     {
      "data": "2026-12-19",
      "preco": 500.0
+    },
+    {
+     "data": "2026-12-20",
+     "preco": 550.0
     }
    ],
-   "preco_anterior": 450.0,
+   "preco_anterior": 500.0,
    "variacao": 50.0,
-   "variacao_pct": 11.1,
-   "variacao_em": "2026-12-19",
-   "variacao_total_pct": 900.0,
+   "variacao_pct": 10.0,
+   "variacao_em": "2026-12-20",
+   "variacao_total_pct": 1000.0,
    "baixou_preco": false,
    "subiu_preco": true
   },
@@ -52741,7 +52250,7 @@
    "id": "palacio-1614910",
    "titulo": "04 TELEVISORES VIZZION EM EMBALAGENS, SENDO E...",
    "categoria": "Eletrônicos e eletrodomésticos",
-   "lance_atual": 91.0,
+   "lance_atual": 100.0,
    "encerramento": "2026-12-21 10:00",
    "cidade": "Juatuba",
    "uf": "MG",
@@ -52752,7 +52261,7 @@
    "observacoes": [],
    "detalhes": {
     "comitente": "Aznatac",
-    "tipo_lance": "lance inicial"
+    "tipo_lance": "último lance"
    },
    "prioridade": false,
    "destaque": false,
@@ -52762,21 +52271,26 @@
     {
      "data": "2026-12-18",
      "preco": 91.0
+    },
+    {
+     "data": "2026-12-20",
+     "preco": 100.0
     }
    ],
-   "preco_anterior": null,
-   "variacao": null,
-   "variacao_pct": null,
-   "variacao_em": null,
+   "preco_anterior": 91.0,
+   "variacao": 9.0,
+   "variacao_pct": 9.9,
+   "variacao_em": "2026-12-20",
+   "variacao_total_pct": 9.9,
    "baixou_preco": false,
-   "subiu_preco": false
+   "subiu_preco": true
   },
   {
    "fonte": "Palácio dos Leilões",
    "id": "palacio-1613310",
    "titulo": "REFRIGERADOR CONSUL DUPLEX CRD37 2P 334L BR...",
    "categoria": "Eletrônicos e eletrodomésticos",
-   "lance_atual": 250.0,
+   "lance_atual": 300.0,
    "encerramento": "2026-12-21 10:00",
    "cidade": "Juatuba",
    "uf": "MG",
@@ -52805,13 +52319,17 @@
     {
      "data": "2026-12-19",
      "preco": 250.0
+    },
+    {
+     "data": "2026-12-20",
+     "preco": 300.0
     }
    ],
-   "preco_anterior": 200.0,
+   "preco_anterior": 250.0,
    "variacao": 50.0,
-   "variacao_pct": 25.0,
-   "variacao_em": "2026-12-19",
-   "variacao_total_pct": 400.0,
+   "variacao_pct": 20.0,
+   "variacao_em": "2026-12-20",
+   "variacao_total_pct": 500.0,
    "baixou_preco": false,
    "subiu_preco": true
   },
@@ -52995,7 +52513,7 @@
    "id": "palacio-1613309",
    "titulo": "GELADEIRA ELETROLUX FF IT70 480L BR BIVOLT-...",
    "categoria": "Eletrônicos e eletrodomésticos",
-   "lance_atual": 650.0,
+   "lance_atual": 700.0,
    "encerramento": "2026-12-21 10:00",
    "cidade": "Juatuba",
    "uf": "MG",
@@ -53044,13 +52562,17 @@
     {
      "data": "2026-12-20",
      "preco": 650.0
+    },
+    {
+     "data": "2026-12-20",
+     "preco": 700.0
     }
    ],
-   "preco_anterior": 550.0,
-   "variacao": 100.0,
-   "variacao_pct": 18.2,
+   "preco_anterior": 650.0,
+   "variacao": 50.0,
+   "variacao_pct": 7.7,
    "variacao_em": "2026-12-20",
-   "variacao_total_pct": 1200.0,
+   "variacao_total_pct": 1300.0,
    "baixou_preco": false,
    "subiu_preco": true
   },
@@ -53059,7 +52581,7 @@
    "id": "palacio-1614494",
    "titulo": "- LAVADORA ELETROLUX,127 V, 850W, 18 KL BRAN...",
    "categoria": "Eletrônicos e eletrodomésticos",
-   "lance_atual": 750.0,
+   "lance_atual": 850.0,
    "encerramento": "2026-12-21 10:00",
    "cidade": "Juatuba",
    "uf": "MG",
@@ -53096,13 +52618,17 @@
     {
      "data": "2026-12-20",
      "preco": 750.0
+    },
+    {
+     "data": "2026-12-20",
+     "preco": 850.0
     }
    ],
-   "preco_anterior": 650.0,
+   "preco_anterior": 750.0,
    "variacao": 100.0,
-   "variacao_pct": 15.4,
+   "variacao_pct": 13.3,
    "variacao_em": "2026-12-20",
-   "variacao_total_pct": 1400.0,
+   "variacao_total_pct": 1600.0,
    "baixou_preco": false,
    "subiu_preco": true
   },
@@ -53111,7 +52637,7 @@
    "id": "palacio-1613308",
    "titulo": "GELADEIRA FROST FREE 400L TF44 BR 110V- (P...",
    "categoria": "Eletrônicos e eletrodomésticos",
-   "lance_atual": 600.0,
+   "lance_atual": 700.0,
    "encerramento": "2026-12-21 10:00",
    "cidade": "Juatuba",
    "uf": "MG",
@@ -53144,13 +52670,17 @@
     {
      "data": "2026-12-19",
      "preco": 600.0
+    },
+    {
+     "data": "2026-12-20",
+     "preco": 700.0
     }
    ],
-   "preco_anterior": 550.0,
-   "variacao": 50.0,
-   "variacao_pct": 9.1,
-   "variacao_em": "2026-12-19",
-   "variacao_total_pct": 1100.0,
+   "preco_anterior": 600.0,
+   "variacao": 100.0,
+   "variacao_pct": 16.7,
+   "variacao_em": "2026-12-20",
+   "variacao_total_pct": 1300.0,
    "baixou_preco": false,
    "subiu_preco": true
   },
@@ -53319,7 +52849,7 @@
    "id": "palacio-1614986",
    "titulo": "- 2 MONITORES PORTÁTEIS UPERFECT COM TELA D...",
    "categoria": "Eletrônicos e eletrodomésticos",
-   "lance_atual": 450.0,
+   "lance_atual": 500.0,
    "encerramento": "2026-12-21 10:00",
    "cidade": "Juatuba",
    "uf": "MG",
@@ -53348,13 +52878,17 @@
     {
      "data": "2026-12-20",
      "preco": 450.0
+    },
+    {
+     "data": "2026-12-20",
+     "preco": 500.0
     }
    ],
-   "preco_anterior": 400.0,
+   "preco_anterior": 450.0,
    "variacao": 50.0,
-   "variacao_pct": 12.5,
+   "variacao_pct": 11.1,
    "variacao_em": "2026-12-20",
-   "variacao_total_pct": 28.6,
+   "variacao_total_pct": 42.9,
    "baixou_preco": false,
    "subiu_preco": true
   },
@@ -53455,7 +52989,7 @@
    "id": "palacio-1613321",
    "titulo": "LAVADORA MULLER 13KG 220V- (PODENDO ESTAR...",
    "categoria": "Eletrônicos e eletrodomésticos",
-   "lance_atual": 100.0,
+   "lance_atual": 150.0,
    "encerramento": "2026-12-21 10:00",
    "cidade": "Juatuba",
    "uf": "MG",
@@ -53480,13 +53014,17 @@
     {
      "data": "2026-12-17",
      "preco": 100.0
+    },
+    {
+     "data": "2026-12-20",
+     "preco": 150.0
     }
    ],
-   "preco_anterior": 50.0,
+   "preco_anterior": 100.0,
    "variacao": 50.0,
-   "variacao_pct": 100.0,
-   "variacao_em": "2026-12-17",
-   "variacao_total_pct": 100.0,
+   "variacao_pct": 50.0,
+   "variacao_em": "2026-12-20",
+   "variacao_total_pct": 200.0,
    "baixou_preco": false,
    "subiu_preco": true
   },
@@ -53530,7 +53068,7 @@
    "id": "palacio-1614968",
    "titulo": "- 1 LAVADORA E SECADORA DE ROUPAS ELECTROLUX ...",
    "categoria": "Eletrônicos e eletrodomésticos",
-   "lance_atual": 1500.0,
+   "lance_atual": 1550.0,
    "encerramento": "2026-12-21 10:00",
    "cidade": "Juatuba",
    "uf": "MG",
@@ -53567,13 +53105,17 @@
     {
      "data": "2026-12-20",
      "preco": 1500.0
+    },
+    {
+     "data": "2026-12-20",
+     "preco": 1550.0
     }
    ],
-   "preco_anterior": 1450.0,
+   "preco_anterior": 1500.0,
    "variacao": 50.0,
-   "variacao_pct": 3.4,
+   "variacao_pct": 3.3,
    "variacao_em": "2026-12-20",
-   "variacao_total_pct": 1400.0,
+   "variacao_total_pct": 1450.0,
    "baixou_preco": false,
    "subiu_preco": true
   },
@@ -53582,7 +53124,7 @@
    "id": "palacio-1613306",
    "titulo": "REFRIGERADOR ELECTROLUX IB51S 490L- (PODEN...",
    "categoria": "Eletrônicos e eletrodomésticos",
-   "lance_atual": 550.0,
+   "lance_atual": 750.0,
    "encerramento": "2026-12-21 10:00",
    "cidade": "Juatuba",
    "uf": "MG",
@@ -53627,13 +53169,17 @@
     {
      "data": "2026-12-20",
      "preco": 550.0
+    },
+    {
+     "data": "2026-12-20",
+     "preco": 750.0
     }
    ],
-   "preco_anterior": 450.0,
-   "variacao": 100.0,
-   "variacao_pct": 22.2,
+   "preco_anterior": 550.0,
+   "variacao": 200.0,
+   "variacao_pct": 36.4,
    "variacao_em": "2026-12-20",
-   "variacao_total_pct": 266.7,
+   "variacao_total_pct": 400.0,
    "baixou_preco": false,
    "subiu_preco": true
   },
@@ -53682,7 +53228,7 @@
    "id": "palacio-1614966",
    "titulo": "- 1 FRIGOBAR CONSUL COMPACTO DE 76 L , 220 V,...",
    "categoria": "Eletrônicos e eletrodomésticos",
-   "lance_atual": 400.0,
+   "lance_atual": 450.0,
    "encerramento": "2026-12-21 10:00",
    "cidade": "Juatuba",
    "uf": "MG",
@@ -53715,13 +53261,17 @@
     {
      "data": "2026-12-20",
      "preco": 400.0
+    },
+    {
+     "data": "2026-12-20",
+     "preco": 450.0
     }
    ],
-   "preco_anterior": 350.0,
+   "preco_anterior": 400.0,
    "variacao": 50.0,
-   "variacao_pct": 14.3,
+   "variacao_pct": 12.5,
    "variacao_em": "2026-12-20",
-   "variacao_total_pct": 166.7,
+   "variacao_total_pct": 200.0,
    "baixou_preco": false,
    "subiu_preco": true
   },
@@ -53730,7 +53280,7 @@
    "id": "palacio-1613843",
    "titulo": "1 - MICROONDAS CONTINENTAL MC34B 220V. 1 - PU...",
    "categoria": "Eletrônicos e eletrodomésticos",
-   "lance_atual": 100.0,
+   "lance_atual": 150.0,
    "encerramento": "2026-12-21 10:00",
    "cidade": "Juatuba",
    "uf": "MG",
@@ -53755,13 +53305,17 @@
     {
      "data": "2026-12-19",
      "preco": 100.0
+    },
+    {
+     "data": "2026-12-20",
+     "preco": 150.0
     }
    ],
-   "preco_anterior": 50.0,
+   "preco_anterior": 100.0,
    "variacao": 50.0,
-   "variacao_pct": 100.0,
-   "variacao_em": "2026-12-19",
-   "variacao_total_pct": 100.0,
+   "variacao_pct": 50.0,
+   "variacao_em": "2026-12-20",
+   "variacao_total_pct": 200.0,
    "baixou_preco": false,
    "subiu_preco": true
   },
@@ -53770,7 +53324,7 @@
    "id": "palacio-1613305",
    "titulo": "REFRIGERADOR ELECTROLUX TF38 320L 110V- (P...",
    "categoria": "Eletrônicos e eletrodomésticos",
-   "lance_atual": 650.0,
+   "lance_atual": 750.0,
    "encerramento": "2026-12-21 10:00",
    "cidade": "Juatuba",
    "uf": "MG",
@@ -53819,13 +53373,17 @@
     {
      "data": "2026-12-20",
      "preco": 650.0
+    },
+    {
+     "data": "2026-12-20",
+     "preco": 750.0
     }
    ],
-   "preco_anterior": 500.0,
-   "variacao": 150.0,
-   "variacao_pct": 30.0,
+   "preco_anterior": 650.0,
+   "variacao": 100.0,
+   "variacao_pct": 15.4,
    "variacao_em": "2026-12-20",
-   "variacao_total_pct": 550.0,
+   "variacao_total_pct": 650.0,
    "baixou_preco": false,
    "subiu_preco": true
   },
@@ -53834,7 +53392,7 @@
    "id": "palacio-1613319",
    "titulo": "LAVADORA BRASTEMP BWD16A9 16KG TITA 110V- ...",
    "categoria": "Eletrônicos e eletrodomésticos",
-   "lance_atual": 800.0,
+   "lance_atual": 900.0,
    "encerramento": "2026-12-21 10:00",
    "cidade": "Juatuba",
    "uf": "MG",
@@ -53879,13 +53437,17 @@
     {
      "data": "2026-12-19",
      "preco": 800.0
+    },
+    {
+     "data": "2026-12-20",
+     "preco": 900.0
     }
    ],
-   "preco_anterior": 750.0,
-   "variacao": 50.0,
-   "variacao_pct": 6.7,
-   "variacao_em": "2026-12-19",
-   "variacao_total_pct": 166.7,
+   "preco_anterior": 800.0,
+   "variacao": 100.0,
+   "variacao_pct": 12.5,
+   "variacao_em": "2026-12-20",
+   "variacao_total_pct": 200.0,
    "baixou_preco": false,
    "subiu_preco": true
   },
@@ -53986,7 +53548,7 @@
    "id": "palacio-1614942",
    "titulo": "APROXIMADAMENTE 92 ITENS ELETRÔNICOS E ACESSÓ...",
    "categoria": "Eletrônicos e eletrodomésticos",
-   "lance_atual": 300.0,
+   "lance_atual": 450.0,
    "encerramento": "2026-12-21 10:00",
    "cidade": "Juatuba",
    "uf": "MG",
@@ -54011,13 +53573,17 @@
     {
      "data": "2026-12-20",
      "preco": 300.0
+    },
+    {
+     "data": "2026-12-20",
+     "preco": 450.0
     }
    ],
-   "preco_anterior": 250.0,
-   "variacao": 50.0,
-   "variacao_pct": 20.0,
+   "preco_anterior": 300.0,
+   "variacao": 150.0,
+   "variacao_pct": 50.0,
    "variacao_em": "2026-12-20",
-   "variacao_total_pct": 20.0,
+   "variacao_total_pct": 80.0,
    "baixou_preco": false,
    "subiu_preco": true
   },
@@ -54066,7 +53632,7 @@
    "id": "palacio-1614934",
    "titulo": "1 - COOKTOP 2 BOCAS PRETO DAKO SUPREME BIVOL...",
    "categoria": "Eletrônicos e eletrodomésticos",
-   "lance_atual": 400.0,
+   "lance_atual": 500.0,
    "encerramento": "2026-12-21 10:00",
    "cidade": "Juatuba",
    "uf": "MG",
@@ -54091,13 +53657,17 @@
     {
      "data": "2026-12-18",
      "preco": 400.0
+    },
+    {
+     "data": "2026-12-20",
+     "preco": 500.0
     }
    ],
-   "preco_anterior": 50.0,
-   "variacao": 350.0,
-   "variacao_pct": 700.0,
-   "variacao_em": "2026-12-18",
-   "variacao_total_pct": 700.0,
+   "preco_anterior": 400.0,
+   "variacao": 100.0,
+   "variacao_pct": 25.0,
+   "variacao_em": "2026-12-20",
+   "variacao_total_pct": 900.0,
    "baixou_preco": false,
    "subiu_preco": true
   },
@@ -54106,7 +53676,7 @@
    "id": "palacio-1614935",
    "titulo": "FORNO ELETRICO NARDELLI TOP 60 60L BLACK -...",
    "categoria": "Eletrônicos e eletrodomésticos",
-   "lance_atual": 100.0,
+   "lance_atual": 150.0,
    "encerramento": "2026-12-21 10:00",
    "cidade": "Juatuba",
    "uf": "MG",
@@ -54131,13 +53701,17 @@
     {
      "data": "2026-12-19",
      "preco": 100.0
+    },
+    {
+     "data": "2026-12-20",
+     "preco": 150.0
     }
    ],
-   "preco_anterior": 50.0,
+   "preco_anterior": 100.0,
    "variacao": 50.0,
-   "variacao_pct": 100.0,
-   "variacao_em": "2026-12-19",
-   "variacao_total_pct": 100.0,
+   "variacao_pct": 50.0,
+   "variacao_em": "2026-12-20",
+   "variacao_total_pct": 200.0,
    "baixou_preco": false,
    "subiu_preco": true
   },
@@ -54238,7 +53812,7 @@
    "id": "superbid-5126978",
    "titulo": "01 GELADEIRA ELECTROLUX DM86V C/ 03 PORTAS",
    "categoria": "Refrigeradores",
-   "lance_atual": 2100,
+   "lance_atual": 2300,
    "encerramento": "2026-12-21 15:00",
    "cidade": "Belo Horizonte",
    "uf": "MG",
@@ -54250,7 +53824,7 @@
     "Confirme nas condições do leilão se aceita pessoa física"
    ],
    "detalhes": {
-    "lances": 2,
+    "lances": 4,
     "leiloeiro": "SOLD",
     "leilao": "Gaka"
    },
@@ -54266,13 +53840,17 @@
     {
      "data": "2026-12-19",
      "preco": 2100
+    },
+    {
+     "data": "2026-12-20",
+     "preco": 2300
     }
    ],
-   "preco_anterior": 2000,
-   "variacao": 100,
-   "variacao_pct": 5.0,
-   "variacao_em": "2026-12-19",
-   "variacao_total_pct": 5.0,
+   "preco_anterior": 2100,
+   "variacao": 200,
+   "variacao_pct": 9.5,
+   "variacao_em": "2026-12-20",
+   "variacao_total_pct": 15.0,
    "baixou_preco": false,
    "subiu_preco": true
   },
@@ -54374,7 +53952,7 @@
    "id": "superbid-5126976",
    "titulo": "APROX. 581 ITENS DE LOGÍSTICA REVERSA CONTENDO MONITOR PORTÁTIL, LAVADORA, CAIXA D EFERRAMENTA E OUTROS (Ref.: PALLET 2)",
    "categoria": "Informática",
-   "lance_atual": 4000,
+   "lance_atual": 6500,
    "encerramento": "2026-12-21 15:02",
    "cidade": "Belo Horizonte",
    "uf": "MG",
@@ -54386,7 +53964,7 @@
     "Confirme nas condições do leilão se aceita pessoa física"
    ],
    "detalhes": {
-    "lances": 3,
+    "lances": 13,
     "leiloeiro": "SOLD",
     "leilao": "Gaka"
    },
@@ -54402,13 +53980,17 @@
     {
      "data": "2026-12-19",
      "preco": 4000
+    },
+    {
+     "data": "2026-12-20",
+     "preco": 6500
     }
    ],
-   "preco_anterior": 3500,
-   "variacao": 500,
-   "variacao_pct": 14.3,
-   "variacao_em": "2026-12-19",
-   "variacao_total_pct": 14.3,
+   "preco_anterior": 4000,
+   "variacao": 2500,
+   "variacao_pct": 62.5,
+   "variacao_em": "2026-12-20",
+   "variacao_total_pct": 85.7,
    "baixou_preco": false,
    "subiu_preco": true
   },
@@ -54918,7 +54500,7 @@
    "id": "palacio-1615081",
    "titulo": "APROXIMADAMENTE 150 ITENS ELETRONICOS, COMO: ...",
    "categoria": "Eletrônicos e eletrodomésticos",
-   "lance_atual": 100.0,
+   "lance_atual": 150.0,
    "encerramento": "2026-12-22 10:00",
    "cidade": "Juatuba",
    "uf": "MG",
@@ -54939,14 +54521,19 @@
     {
      "data": "2026-12-18",
      "preco": 100.0
+    },
+    {
+     "data": "2026-12-20",
+     "preco": 150.0
     }
    ],
-   "preco_anterior": null,
-   "variacao": null,
-   "variacao_pct": null,
-   "variacao_em": null,
+   "preco_anterior": 100.0,
+   "variacao": 50.0,
+   "variacao_pct": 50.0,
+   "variacao_em": "2026-12-20",
+   "variacao_total_pct": 50.0,
    "baixou_preco": false,
-   "subiu_preco": false
+   "subiu_preco": true
   },
   {
    "fonte": "Palácio dos Leilões",
@@ -55525,7 +55112,7 @@
    "id": "palacio-1613827",
    "titulo": "- REFRIGERADOR FRIGOBAR PHILCO MODELO PFG85B,...",
    "categoria": "Eletrônicos e eletrodomésticos",
-   "lance_atual": 350.0,
+   "lance_atual": 450.0,
    "encerramento": "2026-12-22 10:00",
    "cidade": "Juatuba",
    "uf": "MG",
@@ -55550,13 +55137,17 @@
     {
      "data": "2026-12-16",
      "preco": 350.0
+    },
+    {
+     "data": "2026-12-20",
+     "preco": 450.0
     }
    ],
-   "preco_anterior": 300.0,
-   "variacao": 50.0,
-   "variacao_pct": 16.7,
-   "variacao_em": "2026-12-16",
-   "variacao_total_pct": 16.7,
+   "preco_anterior": 350.0,
+   "variacao": 100.0,
+   "variacao_pct": 28.6,
+   "variacao_em": "2026-12-20",
+   "variacao_total_pct": 50.0,
    "baixou_preco": false,
    "subiu_preco": true
   },
@@ -55565,7 +55156,7 @@
    "id": "palacio-1614492",
    "titulo": "- TELEVISOR AIWA 43 POLEGADAS ANDROID TV FULL...",
    "categoria": "Eletrônicos e eletrodomésticos",
-   "lance_atual": 500.0,
+   "lance_atual": 900.0,
    "encerramento": "2026-12-22 10:00",
    "cidade": "Juatuba",
    "uf": "MG",
@@ -55606,13 +55197,17 @@
     {
      "data": "2026-12-20",
      "preco": 500.0
+    },
+    {
+     "data": "2026-12-20",
+     "preco": 900.0
     }
    ],
-   "preco_anterior": 400.0,
-   "variacao": 100.0,
-   "variacao_pct": 25.0,
+   "preco_anterior": 500.0,
+   "variacao": 400.0,
+   "variacao_pct": 80.0,
    "variacao_em": "2026-12-20",
-   "variacao_total_pct": 150.0,
+   "variacao_total_pct": 350.0,
    "baixou_preco": false,
    "subiu_preco": true
   },
@@ -56250,7 +55845,7 @@
    "id": "palacio-1613916",
    "titulo": "- 1 CHUVEIRO ELETRÔNICO LORENZETTI ACQUA DUO ...",
    "categoria": "Eletrônicos e eletrodomésticos",
-   "lance_atual": 400.0,
+   "lance_atual": 500.0,
    "encerramento": "2026-12-22 10:00",
    "cidade": "Juatuba",
    "uf": "MG",
@@ -56287,13 +55882,17 @@
     {
      "data": "2026-12-20",
      "preco": 400.0
+    },
+    {
+     "data": "2026-12-20",
+     "preco": 500.0
     }
    ],
-   "preco_anterior": 350.0,
-   "variacao": 50.0,
-   "variacao_pct": 14.3,
+   "preco_anterior": 400.0,
+   "variacao": 100.0,
+   "variacao_pct": 25.0,
    "variacao_em": "2026-12-20",
-   "variacao_total_pct": 100.0,
+   "variacao_total_pct": 150.0,
    "baixou_preco": false,
    "subiu_preco": true
   },
@@ -56565,7 +56164,7 @@
    "id": "palacio-1615494",
    "titulo": "APROXIMADAMENTE 150 ITENS ELETRÔNICOS COMO: ...",
    "categoria": "Eletrônicos e eletrodomésticos",
-   "lance_atual": null,
+   "lance_atual": 50.0,
    "encerramento": "2026-12-22 10:00",
    "cidade": "Juatuba",
    "uf": "MG",
@@ -56582,7 +56181,12 @@
    "destaque": false,
    "coletor": "Palácio dos Leilões",
    "primeiro_visto": "2026-12-18",
-   "historico_precos": [],
+   "historico_precos": [
+    {
+     "data": "2026-12-20",
+     "preco": 50.0
+    }
+   ],
    "preco_anterior": null,
    "variacao": null,
    "variacao_pct": null,
@@ -56941,7 +56545,7 @@
    "id": "superbid-5141871",
    "titulo": "10 CELULARES DIVERSOS: SAMSUNG, LG (Ref.: LOTE 143)",
    "categoria": "Telefonia",
-   "lance_atual": 550,
+   "lance_atual": 600,
    "encerramento": "2026-12-22 10:45",
    "cidade": "Goiânia",
    "uf": "GO",
@@ -56953,7 +56557,7 @@
     "Confirme nas condições do leilão se aceita pessoa física"
    ],
    "detalhes": {
-    "lances": 2,
+    "lances": 3,
     "leiloeiro": "SOLD",
     "leilao": "Gyncell"
    },
@@ -56969,13 +56573,17 @@
     {
      "data": "2026-12-16",
      "preco": 550
+    },
+    {
+     "data": "2026-12-20",
+     "preco": 600
     }
    ],
-   "preco_anterior": 500,
+   "preco_anterior": 550,
    "variacao": 50,
-   "variacao_pct": 10.0,
-   "variacao_em": "2026-12-16",
-   "variacao_total_pct": 10.0,
+   "variacao_pct": 9.1,
+   "variacao_em": "2026-12-20",
+   "variacao_total_pct": 20.0,
    "baixou_preco": false,
    "subiu_preco": true
   },
@@ -62667,7 +62275,7 @@
     "Confirme nas condições do leilão se aceita pessoa física"
    ],
    "detalhes": {
-    "lances": 0,
+    "lances": 1,
     "leiloeiro": "SALA DE LEILÕES",
     "leilao": "Impressoras e eletronicos"
    },
@@ -62781,7 +62389,7 @@
     "Confirme nas condições do leilão se aceita pessoa física"
    ],
    "detalhes": {
-    "lances": 0,
+    "lances": 1,
     "leiloeiro": "SALA DE LEILÕES",
     "leilao": "Impressoras e eletronicos"
    },
@@ -62807,7 +62415,7 @@
    "id": "superbid-5144945",
    "titulo": "IPHONE 16 256GB (BLOQUEADO)",
    "categoria": "Telefonia",
-   "lance_atual": 1000,
+   "lance_atual": 1100,
    "encerramento": "2027-01-20 10:00",
    "cidade": "Belo Horizonte",
    "uf": "MG",
@@ -62819,7 +62427,7 @@
     "Confirme nas condições do leilão se aceita pessoa física"
    ],
    "detalhes": {
-    "lances": 0,
+    "lances": 2,
     "leiloeiro": "SALA DE LEILÕES",
     "leilao": "Impressoras e eletronicos"
    },
@@ -62831,21 +62439,26 @@
     {
      "data": "2026-12-17",
      "preco": 1000
+    },
+    {
+     "data": "2026-12-20",
+     "preco": 1100
     }
    ],
-   "preco_anterior": null,
-   "variacao": null,
-   "variacao_pct": null,
-   "variacao_em": null,
+   "preco_anterior": 1000,
+   "variacao": 100,
+   "variacao_pct": 10.0,
+   "variacao_em": "2026-12-20",
+   "variacao_total_pct": 10.0,
    "baixou_preco": false,
-   "subiu_preco": false
+   "subiu_preco": true
   },
   {
    "fonte": "Superbid",
    "id": "superbid-5144946",
    "titulo": "MacBook m4 pro - 48GB",
    "categoria": "Informática",
-   "lance_atual": 3300,
+   "lance_atual": 3400,
    "encerramento": "2027-01-20 10:00",
    "cidade": "Belo Horizonte",
    "uf": "MG",
@@ -62857,7 +62470,7 @@
     "Confirme nas condições do leilão se aceita pessoa física"
    ],
    "detalhes": {
-    "lances": 9,
+    "lances": 10,
     "leiloeiro": "SALA DE LEILÕES",
     "leilao": "Impressoras e eletronicos"
    },
@@ -62885,13 +62498,17 @@
     {
      "data": "2026-12-19",
      "preco": 3300
+    },
+    {
+     "data": "2026-12-20",
+     "preco": 3400
     }
    ],
-   "preco_anterior": 3200,
+   "preco_anterior": 3300,
    "variacao": 100,
-   "variacao_pct": 3.1,
-   "variacao_em": "2026-12-19",
-   "variacao_total_pct": 26.9,
+   "variacao_pct": 3.0,
+   "variacao_em": "2026-12-20",
+   "variacao_total_pct": 30.8,
    "baixou_preco": false,
    "subiu_preco": true
   },
@@ -63297,7 +62914,7 @@
     "Confirme nas condições do leilão se aceita pessoa física"
    ],
    "detalhes": {
-    "lances": 0,
+    "lances": 1,
     "leiloeiro": "SALA DE LEILÕES",
     "leilao": "Impressoras e eletronicos"
    },
@@ -63525,7 +63142,7 @@
     "Confirme nas condições do leilão se aceita pessoa física"
    ],
    "detalhes": {
-    "lances": 0,
+    "lances": 1,
     "leiloeiro": "SALA DE LEILÕES",
     "leilao": "Impressoras e eletronicos"
    },
@@ -63601,7 +63218,7 @@
     "Confirme nas condições do leilão se aceita pessoa física"
    ],
    "detalhes": {
-    "lances": 0,
+    "lances": 1,
     "leiloeiro": "SALA DE LEILÕES",
     "leilao": "Impressoras e eletronicos"
    },
@@ -63677,7 +63294,7 @@
     "Confirme nas condições do leilão se aceita pessoa física"
    ],
    "detalhes": {
-    "lances": 0,
+    "lances": 1,
     "leiloeiro": "SALA DE LEILÕES",
     "leilao": "Impressoras e eletronicos"
    },
@@ -63703,7 +63320,7 @@
    "id": "superbid-5149064",
    "titulo": "IPHONE 17 PRO - 256GB (BLOQUEADO)",
    "categoria": "Telefonia",
-   "lance_atual": 2000,
+   "lance_atual": 2100,
    "encerramento": "2027-01-20 10:00",
    "cidade": "Belo Horizonte",
    "uf": "MG",
@@ -63715,7 +63332,7 @@
     "Confirme nas condições do leilão se aceita pessoa física"
    ],
    "detalhes": {
-    "lances": 0,
+    "lances": 2,
     "leiloeiro": "SALA DE LEILÕES",
     "leilao": "Impressoras e eletronicos"
    },
@@ -63727,14 +63344,19 @@
     {
      "data": "2026-12-17",
      "preco": 2000
+    },
+    {
+     "data": "2026-12-20",
+     "preco": 2100
     }
    ],
-   "preco_anterior": null,
-   "variacao": null,
-   "variacao_pct": null,
-   "variacao_em": null,
+   "preco_anterior": 2000,
+   "variacao": 100,
+   "variacao_pct": 5.0,
+   "variacao_em": "2026-12-20",
+   "variacao_total_pct": 5.0,
    "baixou_preco": false,
-   "subiu_preco": false
+   "subiu_preco": true
   },
   {
    "fonte": "Superbid",
@@ -63882,7 +63504,7 @@
     "Confirme nas condições do leilão se aceita pessoa física"
    ],
    "detalhes": {
-    "lances": 0,
+    "lances": 1,
     "leiloeiro": "SALA DE LEILÕES",
     "leilao": "Impressoras e eletronicos"
    },
@@ -71601,6 +71223,686 @@
     {
      "data": "2026-12-09",
      "preco": 5826.0
+    }
+   ],
+   "preco_anterior": null,
+   "variacao": null,
+   "variacao_pct": null,
+   "variacao_em": null,
+   "baixou_preco": false,
+   "subiu_preco": false
+  },
+  {
+   "fonte": "Receita Federal",
+   "id": "receita-700100/16/2026-4",
+   "titulo": "RADIO UHF/VHF/FM - WALKY TALKY/BAOFENG/BF-388A (e mais 1 itens)",
+   "categoria": "ELETRÔNICO/ÁUDIO/VÍDEO",
+   "lance_atual": 900,
+   "encerramento": "2026-12-18 18:00",
+   "cidade": "Rio de Janeiro",
+   "uf": "RJ",
+   "publico": "Só PJ (CNPJ)",
+   "link": "https://www25.receita.fazenda.gov.br/sle-sociedade/portal/edital/700100/16/2026/lote/4",
+   "valor_avaliacao": 5283,
+   "imagem": null,
+   "observacoes": [
+    "Proposta fechada: valor mostrado é o lance mínimo"
+   ],
+   "detalhes": {},
+   "prioridade": false,
+   "destaque": true,
+   "coletor": "Receita Federal",
+   "primeiro_visto": "2026-11-25",
+   "historico_precos": [
+    {
+     "data": "2026-11-25",
+     "preco": 900
+    }
+   ],
+   "preco_anterior": null,
+   "variacao": null,
+   "variacao_pct": null,
+   "variacao_em": null,
+   "baixou_preco": false,
+   "subiu_preco": false
+  },
+  {
+   "fonte": "Receita Federal",
+   "id": "receita-700100/16/2026-6",
+   "titulo": "DVR MODELO H-264 NW (COMPONENTE DO KIT DVR2016 - REF. SY603 - 40 PEÇAS (e mais 11 itens)",
+   "categoria": "ELETRÔNICO/ÁUDIO/VÍDEO",
+   "lance_atual": 12000,
+   "encerramento": "2026-12-18 18:00",
+   "cidade": "Rio de Janeiro",
+   "uf": "RJ",
+   "publico": "Só PJ (CNPJ)",
+   "link": "https://www25.receita.fazenda.gov.br/sle-sociedade/portal/edital/700100/16/2026/lote/6",
+   "valor_avaliacao": 75337.43,
+   "imagem": null,
+   "observacoes": [
+    "Proposta fechada: valor mostrado é o lance mínimo"
+   ],
+   "detalhes": {},
+   "prioridade": false,
+   "destaque": true,
+   "coletor": "Receita Federal",
+   "primeiro_visto": "2026-11-25",
+   "historico_precos": [
+    {
+     "data": "2026-11-25",
+     "preco": 12000
+    }
+   ],
+   "preco_anterior": null,
+   "variacao": null,
+   "variacao_pct": null,
+   "variacao_em": null,
+   "baixou_preco": false,
+   "subiu_preco": false
+  },
+  {
+   "fonte": "Receita Federal",
+   "id": "receita-700100/16/2026-14",
+   "titulo": "RADIO AM/FM REF HF-Q3 B-13 SD-610 E9 BS-12 YST-888 B-30 (e mais 2 itens)",
+   "categoria": "ELETRÔNICO/ÁUDIO/VÍDEO",
+   "lance_atual": 24820,
+   "encerramento": "2026-12-18 18:00",
+   "cidade": "Rio de Janeiro",
+   "uf": "RJ",
+   "publico": "Só PJ (CNPJ)",
+   "link": "https://www25.receita.fazenda.gov.br/sle-sociedade/portal/edital/700100/16/2026/lote/14",
+   "valor_avaliacao": 706470.15,
+   "imagem": null,
+   "observacoes": [
+    "Proposta fechada: valor mostrado é o lance mínimo"
+   ],
+   "detalhes": {},
+   "prioridade": false,
+   "destaque": true,
+   "coletor": "Receita Federal",
+   "primeiro_visto": "2026-11-25",
+   "historico_precos": [
+    {
+     "data": "2026-11-25",
+     "preco": 24820
+    }
+   ],
+   "preco_anterior": null,
+   "variacao": null,
+   "variacao_pct": null,
+   "variacao_em": null,
+   "baixou_preco": false,
+   "subiu_preco": false
+  },
+  {
+   "fonte": "Receita Federal",
+   "id": "receita-700100/16/2026-15",
+   "titulo": "CAMERA FOTOGRAFICA DIGIT. NAO INFORMADO NAO INFORMADO DYQ-SJ4000 - CAMERA ESPORTIVA DIGITAL RESOLUCAO 4K (e mais 21 itens)",
+   "categoria": "ELETRÔNICO/ÁUDIO/VÍDEO",
+   "lance_atual": 2670,
+   "encerramento": "2026-12-18 18:00",
+   "cidade": "Rio de Janeiro",
+   "uf": "RJ",
+   "publico": "Só PJ (CNPJ)",
+   "link": "https://www25.receita.fazenda.gov.br/sle-sociedade/portal/edital/700100/16/2026/lote/15",
+   "valor_avaliacao": 75975.29,
+   "imagem": null,
+   "observacoes": [
+    "Proposta fechada: valor mostrado é o lance mínimo"
+   ],
+   "detalhes": {},
+   "prioridade": false,
+   "destaque": true,
+   "coletor": "Receita Federal",
+   "primeiro_visto": "2026-11-25",
+   "historico_precos": [
+    {
+     "data": "2026-11-25",
+     "preco": 2670
+    }
+   ],
+   "preco_anterior": null,
+   "variacao": null,
+   "variacao_pct": null,
+   "variacao_em": null,
+   "baixou_preco": false,
+   "subiu_preco": false
+  },
+  {
+   "fonte": "Receita Federal",
+   "id": "receita-700100/16/2026-16",
+   "titulo": "BABA ELETRONICA REF L-84VB601 (e mais 28 itens)",
+   "categoria": "ELETRÔNICO/ÁUDIO/VÍDEO",
+   "lance_atual": 3530,
+   "encerramento": "2026-12-18 18:00",
+   "cidade": "Rio de Janeiro",
+   "uf": "RJ",
+   "publico": "Só PJ (CNPJ)",
+   "link": "https://www25.receita.fazenda.gov.br/sle-sociedade/portal/edital/700100/16/2026/lote/16",
+   "valor_avaliacao": 100346.15,
+   "imagem": null,
+   "observacoes": [
+    "Proposta fechada: valor mostrado é o lance mínimo"
+   ],
+   "detalhes": {},
+   "prioridade": false,
+   "destaque": true,
+   "coletor": "Receita Federal",
+   "primeiro_visto": "2026-11-25",
+   "historico_precos": [
+    {
+     "data": "2026-11-25",
+     "preco": 3530
+    }
+   ],
+   "preco_anterior": null,
+   "variacao": null,
+   "variacao_pct": null,
+   "variacao_em": null,
+   "baixou_preco": false,
+   "subiu_preco": false
+  },
+  {
+   "fonte": "Receita Federal",
+   "id": "receita-717800/5/2026-2",
+   "titulo": "CAPA PARA TABLET REF. 6302-A (e mais 51 itens)",
+   "categoria": "CELULAR/ACESSÓRIO",
+   "lance_atual": 140000,
+   "encerramento": "2026-12-21 18:00",
+   "cidade": "Itaguaí",
+   "uf": "RJ",
+   "publico": "Só PJ (CNPJ)",
+   "link": "https://www25.receita.fazenda.gov.br/sle-sociedade/portal/edital/717800/5/2026/lote/2",
+   "valor_avaliacao": 400000,
+   "imagem": "https://storagegw.estaleiro.serpro.gov.br/sle-pro-publico/arquivos/images/2026/717800/5/foto_pq_717800_2026_5_2_557781_d7f0b76d18c48876e9ad0b4dbb7941b5.jpg",
+   "observacoes": [
+    "Proposta fechada: valor mostrado é o lance mínimo"
+   ],
+   "detalhes": {},
+   "prioridade": false,
+   "destaque": true,
+   "coletor": "Receita Federal",
+   "primeiro_visto": "2026-11-23",
+   "historico_precos": [
+    {
+     "data": "2026-11-23",
+     "preco": 140000
+    }
+   ],
+   "preco_anterior": null,
+   "variacao": null,
+   "variacao_pct": null,
+   "variacao_em": null,
+   "baixou_preco": false,
+   "subiu_preco": false
+  },
+  {
+   "fonte": "Receita Federal",
+   "id": "receita-717800/5/2026-7",
+   "titulo": "CABO DE CONEXAO GEDAY CABO USB CB-7059-C (e mais 23 itens)",
+   "categoria": "ELETRÔNICO/ÁUDIO/VÍDEO",
+   "lance_atual": 20400,
+   "encerramento": "2026-12-21 18:00",
+   "cidade": "Itaguaí",
+   "uf": "RJ",
+   "publico": "Só PJ (CNPJ)",
+   "link": "https://www25.receita.fazenda.gov.br/sle-sociedade/portal/edital/717800/5/2026/lote/7",
+   "valor_avaliacao": 64000,
+   "imagem": "https://storagegw.estaleiro.serpro.gov.br/sle-pro-publico/arquivos/images/2026/717800/5/foto_pq_717800_2026_5_7_557887_a039ae33ea3c432e6ad5d699d98668e1.jpg",
+   "observacoes": [
+    "Proposta fechada: valor mostrado é o lance mínimo"
+   ],
+   "detalhes": {},
+   "prioridade": false,
+   "destaque": true,
+   "coletor": "Receita Federal",
+   "primeiro_visto": "2026-11-23",
+   "historico_precos": [
+    {
+     "data": "2026-11-23",
+     "preco": 20400
+    }
+   ],
+   "preco_anterior": null,
+   "variacao": null,
+   "variacao_pct": null,
+   "variacao_em": null,
+   "baixou_preco": false,
+   "subiu_preco": false
+  },
+  {
+   "fonte": "Receita Federal",
+   "id": "receita-717800/5/2026-8",
+   "titulo": "BATERIA EXVISION 3349C 1D 6S (e mais 20 itens)",
+   "categoria": "ELETRÔNICO/ÁUDIO/VÍDEO",
+   "lance_atual": 119400,
+   "encerramento": "2026-12-21 18:00",
+   "cidade": "Itaguaí",
+   "uf": "RJ",
+   "publico": "Só PJ (CNPJ)",
+   "link": "https://www25.receita.fazenda.gov.br/sle-sociedade/portal/edital/717800/5/2026/lote/8",
+   "valor_avaliacao": 364000,
+   "imagem": "https://storagegw.estaleiro.serpro.gov.br/sle-pro-publico/arquivos/images/2026/717800/5/foto_pq_717800_2026_5_8_557902_7500dd4b2c8330c4c26d6e70c47e5add.jpg",
+   "observacoes": [
+    "Proposta fechada: valor mostrado é o lance mínimo"
+   ],
+   "detalhes": {},
+   "prioridade": false,
+   "destaque": true,
+   "coletor": "Receita Federal",
+   "primeiro_visto": "2026-11-23",
+   "historico_precos": [
+    {
+     "data": "2026-11-23",
+     "preco": 119400
+    }
+   ],
+   "preco_anterior": null,
+   "variacao": null,
+   "variacao_pct": null,
+   "variacao_em": null,
+   "baixou_preco": false,
+   "subiu_preco": false
+  },
+  {
+   "fonte": "Receita Federal",
+   "id": "receita-717800/5/2026-9",
+   "titulo": "CAPA DE CELULAR K10 POWER (e mais 77 itens)",
+   "categoria": "CELULAR/ACESSÓRIO",
+   "lance_atual": 210000,
+   "encerramento": "2026-12-21 18:00",
+   "cidade": "Itaguaí",
+   "uf": "RJ",
+   "publico": "Só PJ (CNPJ)",
+   "link": "https://www25.receita.fazenda.gov.br/sle-sociedade/portal/edital/717800/5/2026/lote/9",
+   "valor_avaliacao": 640000,
+   "imagem": "https://storagegw.estaleiro.serpro.gov.br/sle-pro-publico/arquivos/images/2026/717800/5/foto_pq_717800_2026_5_9_557916_bbdbe3425752116da374eaa09e7917cb.jpg",
+   "observacoes": [
+    "Proposta fechada: valor mostrado é o lance mínimo"
+   ],
+   "detalhes": {},
+   "prioridade": false,
+   "destaque": true,
+   "coletor": "Receita Federal",
+   "primeiro_visto": "2026-11-23",
+   "historico_precos": [
+    {
+     "data": "2026-11-23",
+     "preco": 210000
+    }
+   ],
+   "preco_anterior": null,
+   "variacao": null,
+   "variacao_pct": null,
+   "variacao_em": null,
+   "baixou_preco": false,
+   "subiu_preco": false
+  },
+  {
+   "fonte": "Receita Federal",
+   "id": "receita-717800/5/2026-10",
+   "titulo": "CABO HDMI CABO CONVERSOR HDMI PARA VGA REF 1279 (e mais 9 itens)",
+   "categoria": "ELETRÔNICO/ÁUDIO/VÍDEO",
+   "lance_atual": 91200,
+   "encerramento": "2026-12-21 18:00",
+   "cidade": "Itaguaí",
+   "uf": "RJ",
+   "publico": "Só PJ (CNPJ)",
+   "link": "https://www25.receita.fazenda.gov.br/sle-sociedade/portal/edital/717800/5/2026/lote/10",
+   "valor_avaliacao": 244000,
+   "imagem": "https://storagegw.estaleiro.serpro.gov.br/sle-pro-publico/arquivos/images/2026/717800/5/foto_pq_717800_2026_5_10_557945_b3a049d69685eae106cb2793ac2ae701.jpg",
+   "observacoes": [
+    "Proposta fechada: valor mostrado é o lance mínimo"
+   ],
+   "detalhes": {},
+   "prioridade": false,
+   "destaque": true,
+   "coletor": "Receita Federal",
+   "primeiro_visto": "2026-11-23",
+   "historico_precos": [
+    {
+     "data": "2026-11-23",
+     "preco": 91200
+    }
+   ],
+   "preco_anterior": null,
+   "variacao": null,
+   "variacao_pct": null,
+   "variacao_em": null,
+   "baixou_preco": false,
+   "subiu_preco": false
+  },
+  {
+   "fonte": "Receita Federal",
+   "id": "receita-717800/5/2026-11",
+   "titulo": "ACESS DE COMPUTADOR MICROSOFT TECLADO TC (e mais 9 itens)",
+   "categoria": "ELETRÔNICO/ÁUDIO/VÍDEO",
+   "lance_atual": 27000,
+   "encerramento": "2026-12-21 18:00",
+   "cidade": "Itaguaí",
+   "uf": "RJ",
+   "publico": "Só PJ (CNPJ)",
+   "link": "https://www25.receita.fazenda.gov.br/sle-sociedade/portal/edital/717800/5/2026/lote/11",
+   "valor_avaliacao": 72000,
+   "imagem": "https://storagegw.estaleiro.serpro.gov.br/sle-pro-publico/arquivos/images/2026/717800/5/foto_pq_717800_2026_5_11_557955_e682b97bd6c2dac55ef09c74afee224a.jpg",
+   "observacoes": [
+    "Proposta fechada: valor mostrado é o lance mínimo"
+   ],
+   "detalhes": {},
+   "prioridade": false,
+   "destaque": true,
+   "coletor": "Receita Federal",
+   "primeiro_visto": "2026-11-23",
+   "historico_precos": [
+    {
+     "data": "2026-11-23",
+     "preco": 27000
+    }
+   ],
+   "preco_anterior": null,
+   "variacao": null,
+   "variacao_pct": null,
+   "variacao_em": null,
+   "baixou_preco": false,
+   "subiu_preco": false
+  },
+  {
+   "fonte": "Receita Federal",
+   "id": "receita-717800/5/2026-12",
+   "titulo": "CABO DE AUDIO/VIDEO DVI 1.8M (e mais 24 itens)",
+   "categoria": "ELETRÔNICO/ÁUDIO/VÍDEO",
+   "lance_atual": 84000,
+   "encerramento": "2026-12-21 18:00",
+   "cidade": "Itaguaí",
+   "uf": "RJ",
+   "publico": "Só PJ (CNPJ)",
+   "link": "https://www25.receita.fazenda.gov.br/sle-sociedade/portal/edital/717800/5/2026/lote/12",
+   "valor_avaliacao": 240000,
+   "imagem": "https://storagegw.estaleiro.serpro.gov.br/sle-pro-publico/arquivos/images/2026/717800/5/foto_pq_717800_2026_5_12_557965_abed475cbbdbc70b4f8cb4d76bf3e071.jpg",
+   "observacoes": [
+    "Proposta fechada: valor mostrado é o lance mínimo"
+   ],
+   "detalhes": {},
+   "prioridade": false,
+   "destaque": true,
+   "coletor": "Receita Federal",
+   "primeiro_visto": "2026-11-23",
+   "historico_precos": [
+    {
+     "data": "2026-11-23",
+     "preco": 84000
+    }
+   ],
+   "preco_anterior": null,
+   "variacao": null,
+   "variacao_pct": null,
+   "variacao_em": null,
+   "baixou_preco": false,
+   "subiu_preco": false
+  },
+  {
+   "fonte": "Receita Federal",
+   "id": "receita-717800/5/2026-14",
+   "titulo": "SUPORTE PARA CELULAR REFERENCIA CF-1198 (e mais 4 itens)",
+   "categoria": "ELETRÔNICO/ÁUDIO/VÍDEO",
+   "lance_atual": 144000,
+   "encerramento": "2026-12-21 18:00",
+   "cidade": "Itaguaí",
+   "uf": "RJ",
+   "publico": "Só PJ (CNPJ)",
+   "link": "https://www25.receita.fazenda.gov.br/sle-sociedade/portal/edital/717800/5/2026/lote/14",
+   "valor_avaliacao": 384000,
+   "imagem": "https://storagegw.estaleiro.serpro.gov.br/sle-pro-publico/arquivos/images/2026/717800/5/foto_pq_717800_2026_5_14_560530_baf0499ea3a143c8d6de64ffa7d94734.jpg",
+   "observacoes": [
+    "Proposta fechada: valor mostrado é o lance mínimo"
+   ],
+   "detalhes": {},
+   "prioridade": false,
+   "destaque": true,
+   "coletor": "Receita Federal",
+   "primeiro_visto": "2026-11-23",
+   "historico_precos": [
+    {
+     "data": "2026-11-23",
+     "preco": 144000
+    }
+   ],
+   "preco_anterior": null,
+   "variacao": null,
+   "variacao_pct": null,
+   "variacao_em": null,
+   "baixou_preco": false,
+   "subiu_preco": false
+  },
+  {
+   "fonte": "Receita Federal",
+   "id": "receita-717800/5/2026-15",
+   "titulo": "PROJETOR DE LUZ MINI PROJETOR LASER HOLOGRAFICO HH-8019 (e mais 5 itens)",
+   "categoria": "CELULAR/ACESSÓRIO",
+   "lance_atual": 52800,
+   "encerramento": "2026-12-21 18:00",
+   "cidade": "Itaguaí",
+   "uf": "RJ",
+   "publico": "Só PJ (CNPJ)",
+   "link": "https://www25.receita.fazenda.gov.br/sle-sociedade/portal/edital/717800/5/2026/lote/15",
+   "valor_avaliacao": 141000,
+   "imagem": "https://storagegw.estaleiro.serpro.gov.br/sle-pro-publico/arquivos/images/2026/717800/5/foto_pq_717800_2026_5_15_560531_946a069fc2c66f9efc66bee032f28f51.jpg",
+   "observacoes": [
+    "Proposta fechada: valor mostrado é o lance mínimo"
+   ],
+   "detalhes": {},
+   "prioridade": false,
+   "destaque": true,
+   "coletor": "Receita Federal",
+   "primeiro_visto": "2026-11-23",
+   "historico_precos": [
+    {
+     "data": "2026-11-23",
+     "preco": 52800
+    }
+   ],
+   "preco_anterior": null,
+   "variacao": null,
+   "variacao_pct": null,
+   "variacao_em": null,
+   "baixou_preco": false,
+   "subiu_preco": false
+  },
+  {
+   "fonte": "Receita Federal",
+   "id": "receita-717800/5/2026-16",
+   "titulo": "MINI CANHAO DE LUZ LED - T&Z - S/REF (e mais 7 itens)",
+   "categoria": "ELETRÔNICO/ÁUDIO/VÍDEO",
+   "lance_atual": 170400,
+   "encerramento": "2026-12-21 18:00",
+   "cidade": "Itaguaí",
+   "uf": "RJ",
+   "publico": "Só PJ (CNPJ)",
+   "link": "https://www25.receita.fazenda.gov.br/sle-sociedade/portal/edital/717800/5/2026/lote/16",
+   "valor_avaliacao": 454000,
+   "imagem": null,
+   "observacoes": [
+    "Proposta fechada: valor mostrado é o lance mínimo"
+   ],
+   "detalhes": {},
+   "prioridade": false,
+   "destaque": true,
+   "coletor": "Receita Federal",
+   "primeiro_visto": "2026-11-23",
+   "historico_precos": [
+    {
+     "data": "2026-11-23",
+     "preco": 170400
+    }
+   ],
+   "preco_anterior": null,
+   "variacao": null,
+   "variacao_pct": null,
+   "variacao_em": null,
+   "baixou_preco": false,
+   "subiu_preco": false
+  },
+  {
+   "fonte": "Receita Federal",
+   "id": "receita-717800/5/2026-17",
+   "titulo": "CONTROLE DE VIDEO GAME, REFERENCIA FI 0226 (e mais 25 itens)",
+   "categoria": "ELETRÔNICO/ÁUDIO/VÍDEO",
+   "lance_atual": 240000,
+   "encerramento": "2026-12-21 18:00",
+   "cidade": "Itaguaí",
+   "uf": "RJ",
+   "publico": "Só PJ (CNPJ)",
+   "link": "https://www25.receita.fazenda.gov.br/sle-sociedade/portal/edital/717800/5/2026/lote/17",
+   "valor_avaliacao": 640000,
+   "imagem": "https://storagegw.estaleiro.serpro.gov.br/sle-pro-publico/arquivos/images/2026/717800/5/foto_pq_717800_2026_5_17_560537_2543bcff2645a51c8df535bd5b4ad82f.jpg",
+   "observacoes": [
+    "Proposta fechada: valor mostrado é o lance mínimo"
+   ],
+   "detalhes": {},
+   "prioridade": false,
+   "destaque": true,
+   "coletor": "Receita Federal",
+   "primeiro_visto": "2026-11-23",
+   "historico_precos": [
+    {
+     "data": "2026-11-23",
+     "preco": 240000
+    }
+   ],
+   "preco_anterior": null,
+   "variacao": null,
+   "variacao_pct": null,
+   "variacao_em": null,
+   "baixou_preco": false,
+   "subiu_preco": false
+  },
+  {
+   "fonte": "Receita Federal",
+   "id": "receita-717800/5/2026-18",
+   "titulo": "CABO USB (e mais 5 itens)",
+   "categoria": "ELETRÔNICO/ÁUDIO/VÍDEO",
+   "lance_atual": 102000,
+   "encerramento": "2026-12-21 18:00",
+   "cidade": "Itaguaí",
+   "uf": "RJ",
+   "publico": "Só PJ (CNPJ)",
+   "link": "https://www25.receita.fazenda.gov.br/sle-sociedade/portal/edital/717800/5/2026/lote/18",
+   "valor_avaliacao": 307000,
+   "imagem": "https://storagegw.estaleiro.serpro.gov.br/sle-pro-publico/arquivos/images/2026/717800/5/foto_pq_717800_2026_5_18_560563_57b6d361c5c6db3b61d1ce5520b5f8e5.jpg",
+   "observacoes": [
+    "Proposta fechada: valor mostrado é o lance mínimo"
+   ],
+   "detalhes": {},
+   "prioridade": false,
+   "destaque": true,
+   "coletor": "Receita Federal",
+   "primeiro_visto": "2026-11-23",
+   "historico_precos": [
+    {
+     "data": "2026-11-23",
+     "preco": 102000
+    }
+   ],
+   "preco_anterior": null,
+   "variacao": null,
+   "variacao_pct": null,
+   "variacao_em": null,
+   "baixou_preco": false,
+   "subiu_preco": false
+  },
+  {
+   "fonte": "Receita Federal",
+   "id": "receita-717800/5/2026-19",
+   "titulo": "PARTES E PECAS DE CELULAR DISPLAY (e mais 8 itens)",
+   "categoria": "CELULAR/ACESSÓRIO",
+   "lance_atual": 58800,
+   "encerramento": "2026-12-21 18:00",
+   "cidade": "Itaguaí",
+   "uf": "RJ",
+   "publico": "Só PJ (CNPJ)",
+   "link": "https://www25.receita.fazenda.gov.br/sle-sociedade/portal/edital/717800/5/2026/lote/19",
+   "valor_avaliacao": 175000,
+   "imagem": null,
+   "observacoes": [
+    "Proposta fechada: valor mostrado é o lance mínimo"
+   ],
+   "detalhes": {},
+   "prioridade": false,
+   "destaque": true,
+   "coletor": "Receita Federal",
+   "primeiro_visto": "2026-11-23",
+   "historico_precos": [
+    {
+     "data": "2026-11-23",
+     "preco": 58800
+    }
+   ],
+   "preco_anterior": null,
+   "variacao": null,
+   "variacao_pct": null,
+   "variacao_em": null,
+   "baixou_preco": false,
+   "subiu_preco": false
+  },
+  {
+   "fonte": "Receita Federal",
+   "id": "receita-717800/5/2026-23",
+   "titulo": "FONE DE OUVIDO RJ-L-185 COM FIO (e mais 11 itens)",
+   "categoria": "ELETRÔNICO/ÁUDIO/VÍDEO",
+   "lance_atual": 127000,
+   "encerramento": "2026-12-21 18:00",
+   "cidade": "Itaguaí",
+   "uf": "RJ",
+   "publico": "Só PJ (CNPJ)",
+   "link": "https://www25.receita.fazenda.gov.br/sle-sociedade/portal/edital/717800/5/2026/lote/23",
+   "valor_avaliacao": 319000,
+   "imagem": null,
+   "observacoes": [
+    "Proposta fechada: valor mostrado é o lance mínimo"
+   ],
+   "detalhes": {},
+   "prioridade": false,
+   "destaque": true,
+   "coletor": "Receita Federal",
+   "primeiro_visto": "2026-11-23",
+   "historico_precos": [
+    {
+     "data": "2026-11-23",
+     "preco": 127000
+    }
+   ],
+   "preco_anterior": null,
+   "variacao": null,
+   "variacao_pct": null,
+   "variacao_em": null,
+   "baixou_preco": false,
+   "subiu_preco": false
+  },
+  {
+   "fonte": "Receita Federal",
+   "id": "receita-717800/5/2026-25",
+   "titulo": "CABO USB CAB4 (e mais 23 itens)",
+   "categoria": "ELETRÔNICO/ÁUDIO/VÍDEO",
+   "lance_atual": 206000,
+   "encerramento": "2026-12-21 18:00",
+   "cidade": "Itaguaí",
+   "uf": "RJ",
+   "publico": "Só PJ (CNPJ)",
+   "link": "https://www25.receita.fazenda.gov.br/sle-sociedade/portal/edital/717800/5/2026/lote/25",
+   "valor_avaliacao": 516000,
+   "imagem": null,
+   "observacoes": [
+    "Proposta fechada: valor mostrado é o lance mínimo"
+   ],
+   "detalhes": {},
+   "prioridade": false,
+   "destaque": true,
+   "coletor": "Receita Federal",
+   "primeiro_visto": "2026-11-23",
+   "historico_precos": [
+    {
+     "data": "2026-11-23",
+     "preco": 206000
     }
    ],
    "preco_anterior": null,
