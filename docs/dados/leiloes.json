@@ -48,7 +48,7 @@
   "João Emílio / Leilão Prime / Tudo Leilão": {
    "ok": true,
    "lotes": 201,
-   "dados_de": "2026-12-21 04:06",
+   "dados_de": "2026-12-21 08:56",
    "local": true,
    "novos_pendentes": [
     "tudoleilao-20471",
@@ -142,7 +142,13 @@
     "tudoleilao-21070",
     "tudoleilao-21080"
    ],
-   "precos_pendentes": {}
+   "precos_pendentes": {
+    "tudoleilao-20533": 814.15,
+    "tudoleilao-20528": 899.02,
+    "tudoleilao-20516": 1240.01,
+    "tudoleilao-20536": 1297.25,
+    "tudoleilao-20970": 3639.03
+   }
   },
   "Bolsa de Leilões / Hisa": {
    "ok": true,
@@ -97592,17 +97598,19 @@
    "titulo": "01 MONITOR DELL SE2216H HDMI N/S DYD8253, NO ESTADO.",
    "categoria": "Eletrônicos e eletrodomésticos",
    "lance_atual": 330.0,
-   "encerramento": null,
-   "cidade": "",
-   "uf": "",
+   "encerramento": "2026-12-30 11:10",
+   "cidade": "Rio de Janeiro",
+   "uf": "RJ",
    "publico": "PF e PJ",
    "link": "https://www.joaoemilio.com.br/item/214374/detalhes",
    "valor_avaliacao": null,
    "imagem": "https://d8ed0d6197eff01b.cdn.gocache.net/bens/0000350211/img-350211-6aee1baf3c41f.jpeg",
-   "observacoes": [],
+   "observacoes": [
+    "Comissão do leiloeiro: 5%"
+   ],
    "detalhes": {},
    "prioridade": false,
-   "destaque": false,
+   "destaque": true,
    "coletor": "João Emílio / Leilão Prime / Tudo Leilão",
    "primeiro_visto": "2026-12-18",
    "historico_precos": [
@@ -99154,17 +99162,19 @@
    "titulo": "01 MONITOR AOC HDMI 42 POLEGADAS, 01 TELEVISOR AOC 42 POLEGADAS, PRODUTO NO ESTADO.",
    "categoria": "Eletrônicos e eletrodomésticos",
    "lance_atual": 560.0,
-   "encerramento": null,
-   "cidade": "",
-   "uf": "",
+   "encerramento": "2026-12-30 13:30",
+   "cidade": "Rio de Janeiro",
+   "uf": "RJ",
    "publico": "PF e PJ",
    "link": "https://www.joaoemilio.com.br/item/214495/detalhes",
    "valor_avaliacao": null,
    "imagem": "https://d8ed0d6197eff01b.cdn.gocache.net/bens/0000345079/img-345079-6b0ee8e952523.jpg",
-   "observacoes": [],
+   "observacoes": [
+    "Comissão do leiloeiro: 5%"
+   ],
    "detalhes": {},
    "prioridade": false,
-   "destaque": false,
+   "destaque": true,
    "coletor": "João Emílio / Leilão Prime / Tudo Leilão",
    "primeiro_visto": "2026-12-18",
    "historico_precos": [
@@ -100985,9 +100995,9 @@
   {
    "fonte": "Tudo Leilão",
    "id": "tudoleilao-20533",
-   "titulo": "Lote 6830 GELADEIRA FF 333L CONSUL CRM40MB 110V BCO. Local de Exposição: Jundiaí - SP Aberto para Lances Maior Lance R$814,15 c******m Detalhes do Lote",
+   "titulo": "Lote 6830 GELADEIRA FF 333L CONSUL CRM40MB 110V BCO. Local de Exposição: Jundiaí - SP Aberto para Lances Maior Lance R$914,15 w********s Detalhes do Lote",
    "categoria": "Eletrônicos e eletrodomésticos",
-   "lance_atual": 814.15,
+   "lance_atual": 914.15,
    "encerramento": "2026-12-21 11:00",
    "cidade": "Jundiaí",
    "uf": "SP",
@@ -101007,14 +101017,19 @@
     {
      "data": "2026-12-21",
      "preco": 814.15
+    },
+    {
+     "data": "2026-12-21",
+     "preco": 914.15
     }
    ],
-   "preco_anterior": null,
-   "variacao": null,
-   "variacao_pct": null,
-   "variacao_em": null,
+   "preco_anterior": 814.15,
+   "variacao": 100.0,
+   "variacao_pct": 12.3,
+   "variacao_em": "2026-12-21",
+   "variacao_total_pct": 12.3,
    "baixou_preco": false,
-   "subiu_preco": false
+   "subiu_preco": true
   },
   {
    "fonte": "Tudo Leilão",
@@ -101087,9 +101102,9 @@
   {
    "fonte": "Tudo Leilão",
    "id": "tudoleilao-20528",
-   "titulo": "Lote 6833 GELADEIRA FF 380L ELECTROLUX INVERTER IF41 110V BRANCO Local de Exposição: Jundiaí - SP Aberto para Lances Maior Lance R$899,02 c******m Detalhes do Lote",
+   "titulo": "Lote 6833 GELADEIRA FF 380L ELECTROLUX INVERTER IF41 110V BRANCO Local de Exposição: Jundiaí - SP Aberto para Lances Maior Lance R$999,02 w********s Detalhes do Lote",
    "categoria": "Eletrônicos e eletrodomésticos",
-   "lance_atual": 899.02,
+   "lance_atual": 999.02,
    "encerramento": "2026-12-21 11:00",
    "cidade": "Jundiaí",
    "uf": "SP",
@@ -101109,14 +101124,19 @@
     {
      "data": "2026-12-21",
      "preco": 899.02
+    },
+    {
+     "data": "2026-12-21",
+     "preco": 999.02
     }
    ],
-   "preco_anterior": null,
-   "variacao": null,
-   "variacao_pct": null,
-   "variacao_em": null,
+   "preco_anterior": 899.02,
+   "variacao": 100.0,
+   "variacao_pct": 11.1,
+   "variacao_em": "2026-12-21",
+   "variacao_total_pct": 11.1,
    "baixou_preco": false,
-   "subiu_preco": false
+   "subiu_preco": true
   },
   {
    "fonte": "Tudo Leilão",
@@ -101223,9 +101243,9 @@
   {
    "fonte": "Tudo Leilão",
    "id": "tudoleilao-20516",
-   "titulo": "Lote 6837 GELADEIRA FF 512L BRASTEMP BRM62AK INOX BIV Local de Exposição: Jundiaí - SP Aberto para Lances Maior Lance R$1.240,01 l***e Detalhes do Lote",
+   "titulo": "Lote 6837 GELADEIRA FF 512L BRASTEMP BRM62AK INOX BIV Local de Exposição: Jundiaí - SP Aberto para Lances Maior Lance R$1.340,01 a************a Detalhes do Lote",
    "categoria": "Eletrônicos e eletrodomésticos",
-   "lance_atual": 1240.01,
+   "lance_atual": 1340.01,
    "encerramento": "2026-12-21 11:00",
    "cidade": "Jundiaí",
    "uf": "SP",
@@ -101245,14 +101265,19 @@
     {
      "data": "2026-12-21",
      "preco": 1240.01
+    },
+    {
+     "data": "2026-12-21",
+     "preco": 1340.01
     }
    ],
-   "preco_anterior": null,
-   "variacao": null,
-   "variacao_pct": null,
-   "variacao_em": null,
+   "preco_anterior": 1240.01,
+   "variacao": 100.0,
+   "variacao_pct": 8.1,
+   "variacao_em": "2026-12-21",
+   "variacao_total_pct": 8.1,
    "baixou_preco": false,
-   "subiu_preco": false
+   "subiu_preco": true
   },
   {
    "fonte": "Tudo Leilão",
@@ -101427,7 +101452,7 @@
   {
    "fonte": "Tudo Leilão",
    "id": "tudoleilao-20524",
-   "titulo": "Lote 6843 GELADEIRA FF 410L CONSUL CRM50FK 220V INOX Local de Exposição: Jundiaí - SP Aberto para Lances Lance Inicial R$1.044,62 Detalhes do Lote",
+   "titulo": "Lote 6843 GELADEIRA FF 410L CONSUL CRM50FK 220V INOX Local de Exposição: Jundiaí - SP Aberto para Lances Maior Lance R$1.044,62 l***e Detalhes do Lote",
    "categoria": "Eletrônicos e eletrodomésticos",
    "lance_atual": 1044.62,
    "encerramento": "2026-12-21 11:00",
@@ -101631,9 +101656,9 @@
   {
    "fonte": "Tudo Leilão",
    "id": "tudoleilao-20536",
-   "titulo": "Lote 6849 GELADEIRA 322L ELECTROLUX IB42G 127V BLACK GLASS Local de Exposição: Jundiaí - SP Aberto para Lances Maior Lance R$1.297,25 r***x Detalhes do Lote",
+   "titulo": "Lote 6849 GELADEIRA 322L ELECTROLUX IB42G 127V BLACK GLASS Local de Exposição: Jundiaí - SP Aberto para Lances Maior Lance R$1.397,25 w********s Detalhes do Lote",
    "categoria": "Eletrônicos e eletrodomésticos",
-   "lance_atual": 1297.25,
+   "lance_atual": 1397.25,
    "encerramento": "2026-12-21 11:00",
    "cidade": "Jundiaí",
    "uf": "SP",
@@ -101653,14 +101678,19 @@
     {
      "data": "2026-12-21",
      "preco": 1297.25
+    },
+    {
+     "data": "2026-12-21",
+     "preco": 1397.25
     }
    ],
-   "preco_anterior": null,
-   "variacao": null,
-   "variacao_pct": null,
-   "variacao_em": null,
+   "preco_anterior": 1297.25,
+   "variacao": 100.0,
+   "variacao_pct": 7.7,
+   "variacao_em": "2026-12-21",
+   "variacao_total_pct": 7.7,
    "baixou_preco": false,
-   "subiu_preco": false
+   "subiu_preco": true
   },
   {
    "fonte": "Tudo Leilão",
@@ -102075,7 +102105,7 @@
    "id": "tudoleilao-20970",
    "titulo": "LOTE 01. 2 Monitor Gamer Samsung Odyssey G5, 27 , Qhd, 165hz Cor Preto 2 Smart Tv 32 Philco Roku Tv Dolby Áudio Hdr10 P32crb 1 Monitor Philips 21.5 - 221v8lw Branco 2 Monitor Gamer Samsung Odyssey G5, 32 ,qhd, 165hz,1ms,hdmi,dp Preto 2 Smart TV Philc",
    "categoria": "Eletrônicos e eletrodomésticos",
-   "lance_atual": 3639.03,
+   "lance_atual": 3739.03,
    "encerramento": "2026-12-22 20:00",
    "cidade": "Cotia",
    "uf": "SP",
@@ -102095,14 +102125,19 @@
     {
      "data": "2026-12-21",
      "preco": 3639.03
+    },
+    {
+     "data": "2026-12-21",
+     "preco": 3739.03
     }
    ],
-   "preco_anterior": null,
-   "variacao": null,
-   "variacao_pct": null,
-   "variacao_em": null,
+   "preco_anterior": 3639.03,
+   "variacao": 100.0,
+   "variacao_pct": 2.7,
+   "variacao_em": "2026-12-21",
+   "variacao_total_pct": 2.7,
    "baixou_preco": false,
-   "subiu_preco": false
+   "subiu_preco": true
   },
   {
    "fonte": "Tudo Leilão",
