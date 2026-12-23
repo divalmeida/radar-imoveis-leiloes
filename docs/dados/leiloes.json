@@ -45,10 +45,25 @@
   },
   "João Emílio / Leilão Prime / Tudo Leilão": {
    "ok": true,
-   "lotes": 168,
-   "dados_de": "2026-12-21 20:01",
+   "lotes": 178,
+   "dados_de": "2026-12-23 19:09",
    "local": true,
-   "segundos": 37
+   "novos_pendentes": [
+    "joaoemilio-214741",
+    "joaoemilio-214742",
+    "joaoemilio-214743",
+    "joaoemilio-214831",
+    "joaoemilio-214832",
+    "tudoleilao-21124",
+    "tudoleilao-21125",
+    "tudoleilao-21126",
+    "tudoleilao-21127",
+    "tudoleilao-21128",
+    "tudoleilao-21129"
+   ],
+   "precos_pendentes": {
+    "tudoleilao-21015": 1049.5
+   }
   },
   "Bolsa de Leilões / Hisa": {
    "ok": true,
@@ -106158,6 +106173,74 @@
   },
   {
    "fonte": "João Emílio",
+   "id": "joaoemilio-214742",
+   "titulo": "01 COOKTOP DE INDUÇÃO 4 BOCAS ELECTROLUX EXPERT (MOD. IE8FB) – 220V, 60HZ, POTÊNCIA NOMINAL: 7,35 KW (7.350 W), DIMENSÕES APROXIMADAS (78CM X 52CM X 6,7CM) (VIDRO QUADRADO), NO ESTADO.",
+   "categoria": "Eletrônicos e eletrodomésticos",
+   "lance_atual": 700.0,
+   "encerramento": "2026-12-30 11:10",
+   "cidade": "Rio de Janeiro",
+   "uf": "RJ",
+   "publico": "PF e PJ",
+   "link": "https://www.joaoemilio.com.br/item/214742/detalhes",
+   "valor_avaliacao": null,
+   "imagem": "https://d8ed0d6197eff01b.cdn.gocache.net/bens/0000351667/img-351667-6b2abc5f5150e.jpg",
+   "observacoes": [
+    "Comissão do leiloeiro: 5%"
+   ],
+   "detalhes": {},
+   "prioridade": false,
+   "destaque": true,
+   "coletor": "João Emílio / Leilão Prime / Tudo Leilão",
+   "primeiro_visto": "2026-12-23",
+   "historico_precos": [
+    {
+     "data": "2026-12-23",
+     "preco": 700.0
+    }
+   ],
+   "preco_anterior": null,
+   "variacao": null,
+   "variacao_pct": null,
+   "variacao_em": null,
+   "baixou_preco": false,
+   "subiu_preco": false
+  },
+  {
+   "fonte": "João Emílio",
+   "id": "joaoemilio-214743",
+   "titulo": "LOTE HOSPITALAR COMPOSTO DE: 01 CARDIOVERSOR ZOOL SEM AS PÁS, 01 CARDIOVERSOR PHILLIPS SEM AS PÁS, 01 MONITOR CARDÍACO EDWARDS, 01 MONITOR CARDÍACO DRAGER, 01 MONITOR CARDÍACO GE DATEX-OHMEDA, NO ESTADO.",
+   "categoria": "Eletrônicos e eletrodomésticos",
+   "lance_atual": 3000.0,
+   "encerramento": "2026-12-30 11:10",
+   "cidade": "Rio de Janeiro",
+   "uf": "RJ",
+   "publico": "PF e PJ",
+   "link": "https://www.joaoemilio.com.br/item/214743/detalhes",
+   "valor_avaliacao": null,
+   "imagem": "https://d8ed0d6197eff01b.cdn.gocache.net/bens/0000351668/img-351668-6b2a9ba8b057e.jpg",
+   "observacoes": [
+    "Comissão do leiloeiro: 5%"
+   ],
+   "detalhes": {},
+   "prioridade": false,
+   "destaque": true,
+   "coletor": "João Emílio / Leilão Prime / Tudo Leilão",
+   "primeiro_visto": "2026-12-23",
+   "historico_precos": [
+    {
+     "data": "2026-12-23",
+     "preco": 3000.0
+    }
+   ],
+   "preco_anterior": null,
+   "variacao": null,
+   "variacao_pct": null,
+   "variacao_em": null,
+   "baixou_preco": false,
+   "subiu_preco": false
+  },
+  {
+   "fonte": "João Emílio",
    "id": "joaoemilio-214457",
    "titulo": "1 UN. IMPRESSORA KYOCERA, COM DEFEITO, VENDA NO ESTADO DE CONSERVAÇÃO.",
    "categoria": "Eletrônicos e eletrodomésticos",
@@ -106226,6 +106309,40 @@
   },
   {
    "fonte": "João Emílio",
+   "id": "joaoemilio-214831",
+   "titulo": "1 UN. SUPORTE EXPOSITOR, 2 UN. CADEIRAS DE BANHO, 1 UN. ESTRUTURA DE CADEIRA DE COLETA, 1 UN. MESA DE REFEIÇÃO, 1 UN. FRIGOBAR E 1 UN. MESA DE ESCRITÓRIO. ITENS OBSOLETOS, VENDA NO ESTADO.",
+   "categoria": "Eletrônicos e eletrodomésticos",
+   "lance_atual": 60.0,
+   "encerramento": "2026-12-30 11:10",
+   "cidade": "Volta Redonda",
+   "uf": "RJ",
+   "publico": "PF e PJ",
+   "link": "https://www.joaoemilio.com.br/item/214831/detalhes",
+   "valor_avaliacao": null,
+   "imagem": "https://d8ed0d6197eff01b.cdn.gocache.net/bens/0000350032/img-350032-6ae388f619b1a.jpg",
+   "observacoes": [
+    "Comissão do leiloeiro: 5%"
+   ],
+   "detalhes": {},
+   "prioridade": false,
+   "destaque": true,
+   "coletor": "João Emílio / Leilão Prime / Tudo Leilão",
+   "primeiro_visto": "2026-12-23",
+   "historico_precos": [
+    {
+     "data": "2026-12-23",
+     "preco": 60.0
+    }
+   ],
+   "preco_anterior": null,
+   "variacao": null,
+   "variacao_pct": null,
+   "variacao_em": null,
+   "baixou_preco": false,
+   "subiu_preco": false
+  },
+  {
+   "fonte": "João Emílio",
    "id": "joaoemilio-214459",
    "titulo": "01 MÓDULO DE EXTENSÃO RF/IR PHILIPS - SEM USO ALCANCE RF - ATÉ 45MTS ALCANCE IR - DE 5 A 7 METROS FREQUÊNCIA COMPATÍVEL - 25 KHZ-100 KHZ INCLUI CABOS; FONTE; ANTENA E CAIXA PRODUTO RARO E COLECIONÁVEL, PERFEITO PARA ENTUSIASTAS DA LINHA PHILIPS PRONT",
    "categoria": "Eletrônicos e eletrodomésticos",
@@ -106249,6 +106366,74 @@
     {
      "data": "2026-12-18",
      "preco": 160.0
+    }
+   ],
+   "preco_anterior": null,
+   "variacao": null,
+   "variacao_pct": null,
+   "variacao_em": null,
+   "baixou_preco": false,
+   "subiu_preco": false
+  },
+  {
+   "fonte": "João Emílio",
+   "id": "joaoemilio-214832",
+   "titulo": "LOTE COMPOSTO DE: 01 BEBEDOURO DE 4 SAÍDAS, 01 BEBEDOURO DE 2 SAÍDAS, NO ESTADO.",
+   "categoria": "Eletrônicos e eletrodomésticos",
+   "lance_atual": 500.0,
+   "encerramento": "2026-12-30 11:10",
+   "cidade": "Volta Redonda",
+   "uf": "RJ",
+   "publico": "PF e PJ",
+   "link": "https://www.joaoemilio.com.br/item/214832/detalhes",
+   "valor_avaliacao": null,
+   "imagem": "https://d8ed0d6197eff01b.cdn.gocache.net/bens/0000348502/img-348502-6a919d67e58bc.jpg",
+   "observacoes": [
+    "Comissão do leiloeiro: 5%"
+   ],
+   "detalhes": {},
+   "prioridade": false,
+   "destaque": true,
+   "coletor": "João Emílio / Leilão Prime / Tudo Leilão",
+   "primeiro_visto": "2026-12-23",
+   "historico_precos": [
+    {
+     "data": "2026-12-23",
+     "preco": 500.0
+    }
+   ],
+   "preco_anterior": null,
+   "variacao": null,
+   "variacao_pct": null,
+   "variacao_em": null,
+   "baixou_preco": false,
+   "subiu_preco": false
+  },
+  {
+   "fonte": "João Emílio",
+   "id": "joaoemilio-214741",
+   "titulo": "LOTE DE 400 ITENS APROXIMADAMENTE, COMPOSTO DE:98 CADEIRAS DE ESCRITÓRIO, 10 MACAS, ARMÁRIOS DE AÇO, ARMÁRIOS DE MADEIRA, PRATELEIRAS DE FERRO, 13 PRATELEIRAS DE INOX COM BLINDEX 8 MM, 10 TELEVISORES, LONGARINAS, MESAS DE JOGOS, CAMA HOSPITALAR, MICR",
+   "categoria": "Eletrônicos e eletrodomésticos",
+   "lance_atual": 3000.0,
+   "encerramento": "2026-12-30 11:10",
+   "cidade": "Volta Redonda",
+   "uf": "RJ",
+   "publico": "PF e PJ",
+   "link": "https://www.joaoemilio.com.br/item/214741/detalhes",
+   "valor_avaliacao": null,
+   "imagem": "https://d8ed0d6197eff01b.cdn.gocache.net/bens/0000351641/img-351641-6b2aa240c288e.jpeg",
+   "observacoes": [
+    "Comissão do leiloeiro: 5%"
+   ],
+   "detalhes": {},
+   "prioridade": false,
+   "destaque": true,
+   "coletor": "João Emílio / Leilão Prime / Tudo Leilão",
+   "primeiro_visto": "2026-12-23",
+   "historico_precos": [
+    {
+     "data": "2026-12-23",
+     "preco": 3000.0
     }
    ],
    "preco_anterior": null,
@@ -107825,7 +108010,7 @@
   {
    "fonte": "João Emílio",
    "id": "joaoemilio-214548",
-   "titulo": "01 AR CONDICIONADO SPRINTER DAIKIN 9000 BTUS, PRODUTO NO ESTADO.",
+   "titulo": "01 AR CONDICIONADO SPRINTER DAIKIN 12.000 BTUS, PRODUTO NO ESTADO.",
    "categoria": "Eletrônicos e eletrodomésticos",
    "lance_atual": 1400.0,
    "encerramento": "2026-12-30 13:30",
@@ -108130,17 +108315,17 @@
   },
   {
    "fonte": "Tudo Leilão",
-   "id": "tudoleilao-20970",
-   "titulo": "LOTE 01. 2 Monitor Gamer Samsung Odyssey G5, 27 , Qhd, 165hz Cor Preto 2 Smart Tv 32 Philco Roku Tv Dolby Áudio Hdr10 P32crb 1 Monitor Philips 21.5 - 221v8lw Branco 2 Monitor Gamer Samsung Odyssey G5, 32 ,qhd, 165hz,1ms,hdmi,dp Preto 2 Smart TV Philc",
+   "id": "tudoleilao-21124",
+   "titulo": "LOTE. 42 1 PALETE LACRADO — Eletrônicos, Eletros e Diversos de Plataforma Digital Líder de Mercado Itens provenientes de logística reversa. Produtos não testados. Leia o edital para mais informações.",
    "categoria": "Eletrônicos e eletrodomésticos",
-   "lance_atual": 3939.03,
-   "encerramento": "2026-12-22 20:00",
+   "lance_atual": 4000.0,
+   "encerramento": "2026-12-26 11:00",
    "cidade": "Cotia",
    "uf": "SP",
    "publico": "PF e PJ",
-   "link": "https://www.tudoleilao.com.br/item/20970/detalhes",
+   "link": "https://www.tudoleilao.com.br/item/21124/detalhes",
    "valor_avaliacao": null,
-   "imagem": "https://d2hmn75ryniytp.cloudfront.net/bens/0000018037/img-18037-6b21c0b7b20fa.jpeg",
+   "imagem": "https://d2hmn75ryniytp.cloudfront.net/bens/0000016998/img-16998-6b04bc28d784e.jpeg",
    "observacoes": [
     "Comissão do leiloeiro: 5%"
    ],
@@ -108148,35 +108333,196 @@
    "prioridade": false,
    "destaque": true,
    "coletor": "João Emílio / Leilão Prime / Tudo Leilão",
-   "primeiro_visto": "2026-12-21",
+   "primeiro_visto": "2026-12-23",
    "historico_precos": [
     {
-     "data": "2026-12-21",
-     "preco": 3639.03
-    },
-    {
-     "data": "2026-12-21",
-     "preco": 3739.03
-    },
-    {
-     "data": "2026-12-21",
-     "preco": 3939.03
+     "data": "2026-12-23",
+     "preco": 4000.0
     }
    ],
-   "preco_anterior": 3739.03,
-   "variacao": 200.0,
-   "variacao_pct": 5.3,
-   "variacao_em": "2026-12-21",
-   "variacao_total_pct": 8.2,
+   "preco_anterior": null,
+   "variacao": null,
+   "variacao_pct": null,
+   "variacao_em": null,
    "baixou_preco": false,
-   "subiu_preco": true
+   "subiu_preco": false
+  },
+  {
+   "fonte": "Tudo Leilão",
+   "id": "tudoleilao-21125",
+   "titulo": "LOTE. 49 1 PALETE LACRADO — Eletrônicos, Eletros e Diversos de Plataforma Digital Líder de Mercado Itens provenientes de logística reversa. Produtos não testados. Leia o edital para mais informações.",
+   "categoria": "Eletrônicos e eletrodomésticos",
+   "lance_atual": 4000.0,
+   "encerramento": "2026-12-26 11:00",
+   "cidade": "Cotia",
+   "uf": "SP",
+   "publico": "PF e PJ",
+   "link": "https://www.tudoleilao.com.br/item/21125/detalhes",
+   "valor_avaliacao": null,
+   "imagem": "https://d2hmn75ryniytp.cloudfront.net/bens/0000017005/img-17005-6b04bcc044e3f.jpeg",
+   "observacoes": [
+    "Comissão do leiloeiro: 5%"
+   ],
+   "detalhes": {},
+   "prioridade": false,
+   "destaque": true,
+   "coletor": "João Emílio / Leilão Prime / Tudo Leilão",
+   "primeiro_visto": "2026-12-23",
+   "historico_precos": [
+    {
+     "data": "2026-12-23",
+     "preco": 4000.0
+    }
+   ],
+   "preco_anterior": null,
+   "variacao": null,
+   "variacao_pct": null,
+   "variacao_em": null,
+   "baixou_preco": false,
+   "subiu_preco": false
+  },
+  {
+   "fonte": "Tudo Leilão",
+   "id": "tudoleilao-21126",
+   "titulo": "LOTE. 51 1 PALETE LACRADO — Eletrônicos, Eletros e Diversos de Plataforma Digital Líder de Mercado . Itens Itens provenientes de logística reversa. Produtos não testados. Leia o edital para mais informações.",
+   "categoria": "Eletrônicos e eletrodomésticos",
+   "lance_atual": 4000.0,
+   "encerramento": "2026-12-26 11:00",
+   "cidade": "Cotia",
+   "uf": "SP",
+   "publico": "PF e PJ",
+   "link": "https://www.tudoleilao.com.br/item/21126/detalhes",
+   "valor_avaliacao": null,
+   "imagem": "https://d2hmn75ryniytp.cloudfront.net/bens/0000017007/img-17007-6b04bd01983aa.jpeg",
+   "observacoes": [
+    "Comissão do leiloeiro: 5%"
+   ],
+   "detalhes": {},
+   "prioridade": false,
+   "destaque": true,
+   "coletor": "João Emílio / Leilão Prime / Tudo Leilão",
+   "primeiro_visto": "2026-12-23",
+   "historico_precos": [
+    {
+     "data": "2026-12-23",
+     "preco": 4000.0
+    }
+   ],
+   "preco_anterior": null,
+   "variacao": null,
+   "variacao_pct": null,
+   "variacao_em": null,
+   "baixou_preco": false,
+   "subiu_preco": false
+  },
+  {
+   "fonte": "Tudo Leilão",
+   "id": "tudoleilao-21127",
+   "titulo": "LOTE. 54 1 PALETE LACRADO — Eletrônicos, Eletros e Diversos de Plataforma Digital Líder de Mercado Itens provenientes de logística reversa. Produtos não testados. Leia o edital para mais informações.",
+   "categoria": "Eletrônicos e eletrodomésticos",
+   "lance_atual": 4000.0,
+   "encerramento": "2026-12-26 11:00",
+   "cidade": "Cotia",
+   "uf": "SP",
+   "publico": "PF e PJ",
+   "link": "https://www.tudoleilao.com.br/item/21127/detalhes",
+   "valor_avaliacao": null,
+   "imagem": "https://d2hmn75ryniytp.cloudfront.net/bens/0000017010/img-17010-6b04bd35aec4e.jpeg",
+   "observacoes": [
+    "Comissão do leiloeiro: 5%"
+   ],
+   "detalhes": {},
+   "prioridade": false,
+   "destaque": true,
+   "coletor": "João Emílio / Leilão Prime / Tudo Leilão",
+   "primeiro_visto": "2026-12-23",
+   "historico_precos": [
+    {
+     "data": "2026-12-23",
+     "preco": 4000.0
+    }
+   ],
+   "preco_anterior": null,
+   "variacao": null,
+   "variacao_pct": null,
+   "variacao_em": null,
+   "baixou_preco": false,
+   "subiu_preco": false
+  },
+  {
+   "fonte": "Tudo Leilão",
+   "id": "tudoleilao-21128",
+   "titulo": "LOTE. 78 1 PALETE LACRADO — Eletrônicos, Eletros e Diversos de Plataforma Digital Líder de Mercado Itens provenientes de logística reversa. Produtos não testados. Leia o edital para mais informações.",
+   "categoria": "Eletrônicos e eletrodomésticos",
+   "lance_atual": 4000.0,
+   "encerramento": "2026-12-26 11:00",
+   "cidade": "Cotia",
+   "uf": "SP",
+   "publico": "PF e PJ",
+   "link": "https://www.tudoleilao.com.br/item/21128/detalhes",
+   "valor_avaliacao": null,
+   "imagem": "https://d2hmn75ryniytp.cloudfront.net/bens/0000017631/img-17631-6b1825d530cbf.jpeg",
+   "observacoes": [
+    "Comissão do leiloeiro: 5%"
+   ],
+   "detalhes": {},
+   "prioridade": false,
+   "destaque": true,
+   "coletor": "João Emílio / Leilão Prime / Tudo Leilão",
+   "primeiro_visto": "2026-12-23",
+   "historico_precos": [
+    {
+     "data": "2026-12-23",
+     "preco": 4000.0
+    }
+   ],
+   "preco_anterior": null,
+   "variacao": null,
+   "variacao_pct": null,
+   "variacao_em": null,
+   "baixou_preco": false,
+   "subiu_preco": false
+  },
+  {
+   "fonte": "Tudo Leilão",
+   "id": "tudoleilao-21129",
+   "titulo": "LOTE. 82 1 PALETE LACRADO — Eletrônicos, Eletros e Diversos de Plataforma Digital Líder de Mercado Itens provenientes de logística reversa. Produtos não testados. Leia o edital para mais informações.",
+   "categoria": "Eletrônicos e eletrodomésticos",
+   "lance_atual": 4000.0,
+   "encerramento": "2026-12-26 11:00",
+   "cidade": "Cotia",
+   "uf": "SP",
+   "publico": "PF e PJ",
+   "link": "https://www.tudoleilao.com.br/item/21129/detalhes",
+   "valor_avaliacao": null,
+   "imagem": "https://d2hmn75ryniytp.cloudfront.net/bens/0000017635/img-17635-6b1825865e7e8.jpeg",
+   "observacoes": [
+    "Comissão do leiloeiro: 5%"
+   ],
+   "detalhes": {},
+   "prioridade": false,
+   "destaque": true,
+   "coletor": "João Emílio / Leilão Prime / Tudo Leilão",
+   "primeiro_visto": "2026-12-23",
+   "historico_precos": [
+    {
+     "data": "2026-12-23",
+     "preco": 4000.0
+    }
+   ],
+   "preco_anterior": null,
+   "variacao": null,
+   "variacao_pct": null,
+   "variacao_em": null,
+   "baixou_preco": false,
+   "subiu_preco": false
   },
   {
    "fonte": "Tudo Leilão",
    "id": "tudoleilao-21015",
    "titulo": "LOTE. 1 1 Freezer Vertical Midea 196L 2 em 1 Inverter Branco Bivolt Itens provenientes de logística reversa. Produtos NÃO TESTADOS e podem apresentar avarias e falta de peças e acessórios. Não fazemos entregas.",
    "categoria": "Eletrônicos e eletrodomésticos",
-   "lance_atual": 1049.5,
+   "lance_atual": 1149.5,
    "encerramento": "2026-12-29 11:00",
    "cidade": "Arujá",
    "uf": "SP",
@@ -108196,14 +108542,19 @@
     {
      "data": "2026-12-21",
      "preco": 1049.5
+    },
+    {
+     "data": "2026-12-23",
+     "preco": 1149.5
     }
    ],
-   "preco_anterior": null,
-   "variacao": null,
-   "variacao_pct": null,
-   "variacao_em": null,
+   "preco_anterior": 1049.5,
+   "variacao": 100.0,
+   "variacao_pct": 9.5,
+   "variacao_em": "2026-12-23",
+   "variacao_total_pct": 9.5,
    "baixou_preco": false,
-   "subiu_preco": false
+   "subiu_preco": true
   },
   {
    "fonte": "Tudo Leilão",
