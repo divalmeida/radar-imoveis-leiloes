@@ -1,37 +1,37 @@
 {
- "atualizado_em": "2026-12-23 22:31",
+ "atualizado_em": "2026-12-24 13:34",
  "fontes": {
   "Receita Federal": {
    "ok": true,
    "lotes": 0,
-   "segundos": 3
+   "segundos": 2
   },
   "Superbid": {
    "ok": true,
-   "lotes": 1608,
-   "segundos": 13
+   "lotes": 1540,
+   "segundos": 11
   },
   "Caixa": {
    "ok": true,
    "lotes": 578,
    "dados_de": "2026-12-15 20:05",
    "local": true,
-   "segundos": 13
+   "segundos": 11
   },
   "Kwara": {
    "ok": true,
    "lotes": 156,
-   "segundos": 17
+   "segundos": 18
   },
   "Mega Leilões": {
    "ok": true,
    "lotes": 22,
-   "segundos": 17
+   "segundos": 18
   },
   "Freitas": {
    "ok": true,
    "lotes": 125,
-   "segundos": 17
+   "segundos": 18
   },
   "Palácio dos Leilões": {
    "ok": true,
@@ -274,41 +274,6 @@
   },
   {
    "fonte": "Frazão",
-   "id": "frazao-44679",
-   "titulo": "Apartamento em Valéria, Salvador BA",
-   "categoria": "Imóvel (Apartamento)",
-   "lance_atual": 81680.0,
-   "encerramento": "2026-12-14 11:00",
-   "cidade": "Salvador",
-   "uf": "BA",
-   "publico": "PF e PJ",
-   "link": "https://www.frazaoleiloes.com.br/lote/44679-apartamento-em-valeria-salvador-ba",
-   "valor_avaliacao": null,
-   "imagem": "https://cdn.frazaoleiloes.com.br/images/lot/21/56/350/215692.jpg",
-   "observacoes": [],
-   "detalhes": {
-    "area": 49.97,
-    "modalidade": "Leilão"
-   },
-   "prioridade": true,
-   "destaque": true,
-   "coletor": "Zuk / Frazão (imóveis BA)",
-   "primeiro_visto": "2026-12-04",
-   "historico_precos": [
-    {
-     "data": "2026-12-04",
-     "preco": 81680.0
-    }
-   ],
-   "preco_anterior": null,
-   "variacao": null,
-   "variacao_pct": null,
-   "variacao_em": null,
-   "baixou_preco": false,
-   "subiu_preco": false
-  },
-  {
-   "fonte": "Frazão",
    "id": "frazao-44560",
    "titulo": "Apartamento no Centro, Lauro de Freitas BA",
    "categoria": "Imóvel (Apartamento)",
@@ -368,6 +333,41 @@
     {
      "data": "2026-12-03",
      "preco": 39120.0
+    }
+   ],
+   "preco_anterior": null,
+   "variacao": null,
+   "variacao_pct": null,
+   "variacao_em": null,
+   "baixou_preco": false,
+   "subiu_preco": false
+  },
+  {
+   "fonte": "Frazão",
+   "id": "frazao-44679",
+   "titulo": "Apartamento em Valéria, Salvador BA",
+   "categoria": "Imóvel (Apartamento)",
+   "lance_atual": 81680.0,
+   "encerramento": "2026-12-14 11:00",
+   "cidade": "Salvador",
+   "uf": "BA",
+   "publico": "PF e PJ",
+   "link": "https://www.frazaoleiloes.com.br/lote/44679-apartamento-em-valeria-salvador-ba",
+   "valor_avaliacao": null,
+   "imagem": "https://cdn.frazaoleiloes.com.br/images/lot/21/56/350/215692.jpg",
+   "observacoes": [],
+   "detalhes": {
+    "area": 49.97,
+    "modalidade": "Leilão"
+   },
+   "prioridade": true,
+   "destaque": true,
+   "coletor": "Zuk / Frazão (imóveis BA)",
+   "primeiro_visto": "2026-12-04",
+   "historico_precos": [
+    {
+     "data": "2026-12-04",
+     "preco": 81680.0
     }
    ],
    "preco_anterior": null,
@@ -1844,7 +1844,7 @@
     "Confirme nas condições do leilão se aceita pessoa física"
    ],
    "detalhes": {
-    "lances": 0,
+    "lances": 1,
     "leiloeiro": "SOLD",
     "leilao": "Logistica Reversa"
    },
@@ -1920,7 +1920,7 @@
     "Confirme nas condições do leilão se aceita pessoa física"
    ],
    "detalhes": {
-    "lances": 0,
+    "lances": 1,
     "leiloeiro": "SOLD",
     "leilao": "Logistica Reversa"
    },
@@ -1946,7 +1946,7 @@
    "id": "superbid-5151547",
    "titulo": "IMPRESSORA 3D ANYCUBIC KOBRA X, (01 UN)      (Ref.: SB0033683)",
    "categoria": "Informática",
-   "lance_atual": 720,
+   "lance_atual": 920,
    "encerramento": "2026-12-28 13:49",
    "cidade": "Embu das Artes",
    "uf": "SP",
@@ -1958,7 +1958,7 @@
     "Confirme nas condições do leilão se aceita pessoa física"
    ],
    "detalhes": {
-    "lances": 1,
+    "lances": 3,
     "leiloeiro": "SOLD",
     "leilao": "Logistica Reversa"
    },
@@ -1970,14 +1970,19 @@
     {
      "data": "2026-12-23",
      "preco": 720
+    },
+    {
+     "data": "2026-12-24",
+     "preco": 920
     }
    ],
-   "preco_anterior": null,
-   "variacao": null,
-   "variacao_pct": null,
-   "variacao_em": null,
+   "preco_anterior": 720,
+   "variacao": 200,
+   "variacao_pct": 27.8,
+   "variacao_em": "2026-12-24",
+   "variacao_total_pct": 27.8,
    "baixou_preco": false,
-   "subiu_preco": false
+   "subiu_preco": true
   },
   {
    "fonte": "Superbid",
@@ -3102,7 +3107,7 @@
    "id": "freitas-8233-6",
    "titulo": "LOTE COM 01 SMARTPHONE SAMSUNG GALAXY S24 ULTRA SM-S928B/DS 512GB 12GB...",
    "categoria": "Celulares / Tablets",
-   "lance_atual": 2300.0,
+   "lance_atual": 2380.0,
    "encerramento": "2026-12-28 16:00",
    "cidade": "Santo André",
    "uf": "SP",
@@ -3138,13 +3143,17 @@
     {
      "data": "2026-12-22",
      "preco": 2300.0
+    },
+    {
+     "data": "2026-12-24",
+     "preco": 2380.0
     }
    ],
-   "preco_anterior": 2220.0,
+   "preco_anterior": 2300.0,
    "variacao": 80.0,
-   "variacao_pct": 3.6,
-   "variacao_em": "2026-12-22",
-   "variacao_total_pct": 16.2,
+   "variacao_pct": 3.5,
+   "variacao_em": "2026-12-24",
+   "variacao_total_pct": 20.2,
    "baixou_preco": false,
    "subiu_preco": true
   },
@@ -3391,7 +3400,7 @@
    "id": "freitas-8233-14",
    "titulo": "LOTE COM 01 SMARTPHONE SAMSUNG GALAXY S21 FE 5G SM-G990E/DS 256GB 8GB ...",
    "categoria": "Celulares / Tablets",
-   "lance_atual": 830.0,
+   "lance_atual": 910.0,
    "encerramento": "2026-12-28 16:00",
    "cidade": "Santo André",
    "uf": "SP",
@@ -3415,13 +3424,17 @@
     {
      "data": "2026-12-19",
      "preco": 830.0
+    },
+    {
+     "data": "2026-12-24",
+     "preco": 910.0
     }
    ],
-   "preco_anterior": 750.0,
+   "preco_anterior": 830.0,
    "variacao": 80.0,
-   "variacao_pct": 10.7,
-   "variacao_em": "2026-12-19",
-   "variacao_total_pct": 10.7,
+   "variacao_pct": 9.6,
+   "variacao_em": "2026-12-24",
+   "variacao_total_pct": 21.3,
    "baixou_preco": false,
    "subiu_preco": true
   },
@@ -3664,7 +3677,7 @@
    "id": "freitas-8233-21",
    "titulo": "LOTE COM 01 APPLE IPHONE 15 PRO MTVA3BE/A 512GB DG4VM4TXXJ5. PRODUTO(S...",
    "categoria": "Celulares / Tablets",
-   "lance_atual": 2760.0,
+   "lance_atual": 2840.0,
    "encerramento": "2026-12-28 16:00",
    "cidade": "Santo André",
    "uf": "SP",
@@ -3712,13 +3725,17 @@
     {
      "data": "2026-12-22",
      "preco": 2760.0
+    },
+    {
+     "data": "2026-12-24",
+     "preco": 2840.0
     }
    ],
-   "preco_anterior": 2680.0,
+   "preco_anterior": 2760.0,
    "variacao": 80.0,
-   "variacao_pct": 3.0,
-   "variacao_em": "2026-12-22",
-   "variacao_total_pct": 46.8,
+   "variacao_pct": 2.9,
+   "variacao_em": "2026-12-24",
+   "variacao_total_pct": 51.1,
    "baixou_preco": false,
    "subiu_preco": true
   },
@@ -6478,7 +6495,7 @@
    "id": "kwara-1776243700477724342",
    "titulo": "Forno fritadeira Oster",
    "categoria": "Eletrônicos e eletrodomésticos",
-   "lance_atual": 242.0,
+   "lance_atual": 262.0,
    "encerramento": "2026-12-29 09:41",
    "cidade": "Embu das Artes",
    "uf": "SP",
@@ -6488,7 +6505,7 @@
    "imagem": "https://cdn.kwara.com.br/lot-images/b6f29644-8754-4ec2-aa91-ed23374e3792.thumbnail.jpg",
    "observacoes": [],
    "detalhes": {
-    "lances": 5,
+    "lances": 6,
     "vendedor": "Total Express"
    },
    "prioridade": false,
@@ -6515,13 +6532,17 @@
     {
      "data": "2026-12-20",
      "preco": 242.0
+    },
+    {
+     "data": "2026-12-24",
+     "preco": 262.0
     }
    ],
-   "preco_anterior": 222.0,
+   "preco_anterior": 242.0,
    "variacao": 20.0,
-   "variacao_pct": 9.0,
-   "variacao_em": "2026-12-20",
-   "variacao_total_pct": 49.4,
+   "variacao_pct": 8.3,
+   "variacao_em": "2026-12-24",
+   "variacao_total_pct": 61.7,
    "baixou_preco": false,
    "subiu_preco": true
   },
@@ -6828,7 +6849,7 @@
    "id": "kwara-1777703412138247245",
    "titulo": "5 itens: Climatizador",
    "categoria": "Eletrônicos e eletrodomésticos",
-   "lance_atual": 465.0,
+   "lance_atual": 485.0,
    "encerramento": "2026-12-29 09:56",
    "cidade": "Embu das Artes",
    "uf": "SP",
@@ -6838,7 +6859,7 @@
    "imagem": "https://cdn.kwara.com.br/lot-images/2743b478-814e-41a2-b3d5-c9c99d7ba254.thumbnail.jpg",
    "observacoes": [],
    "detalhes": {
-    "lances": 14,
+    "lances": 15,
     "vendedor": "Total Express"
    },
    "prioridade": false,
@@ -6853,13 +6874,17 @@
     {
      "data": "2026-12-23",
      "preco": 465.0
+    },
+    {
+     "data": "2026-12-24",
+     "preco": 485.0
     }
    ],
-   "preco_anterior": 265.0,
-   "variacao": 200.0,
-   "variacao_pct": 75.5,
-   "variacao_em": "2026-12-23",
-   "variacao_total_pct": 75.5,
+   "preco_anterior": 465.0,
+   "variacao": 20.0,
+   "variacao_pct": 4.3,
+   "variacao_em": "2026-12-24",
+   "variacao_total_pct": 83.0,
    "baixou_preco": false,
    "subiu_preco": true
   },
@@ -6878,7 +6903,7 @@
    "imagem": "https://cdn.kwara.com.br/lot-images/6fc887f3-05ac-4e9e-b3c5-bdf370bf5867.thumbnail.jpg",
    "observacoes": [],
    "detalhes": {
-    "lances": 0,
+    "lances": 1,
     "vendedor": "Total Express"
    },
    "prioridade": false,
@@ -13612,7 +13637,7 @@
    "titulo": "ELETRODOMÉSTICOS: LIQUIDIFICADOR, FORNO ELÉTRICO, AIR FRY E OUTROS (35 PÇ) (Ref.: BAL)",
    "categoria": "Eletroportáteis",
    "lance_atual": 1000,
-   "encerramento": "2026-12-30 11:32",
+   "encerramento": "2026-12-30 11:33",
    "cidade": "Embu das Artes",
    "uf": "SP",
    "publico": "PF e PJ",
@@ -13688,7 +13713,7 @@
    "titulo": "ELETRODOMÉSTICOS: PANELA ELÉTRICA, CHURRASQUEIRA ELÉTRICA, AIR FRY E OUTROS (APROX. 51 PÇ) (Ref.: BAN)",
    "categoria": "Eletroportáteis",
    "lance_atual": 1000,
-   "encerramento": "2026-12-30 11:33",
+   "encerramento": "2026-12-30 11:34",
    "cidade": "Embu das Artes",
    "uf": "SP",
    "publico": "PF e PJ",
@@ -13764,7 +13789,7 @@
    "titulo": "ELETRODOMÉSTICOS: VENTILADOR, LIQUIDIFICADOR, PIPOQUEIRA ELÉTRICA E OUTROS (21 PÇ) (Ref.: BAR)",
    "categoria": "Eletroportáteis",
    "lance_atual": 1000,
-   "encerramento": "2026-12-30 11:34",
+   "encerramento": "2026-12-30 11:35",
    "cidade": "Embu das Artes",
    "uf": "SP",
    "publico": "PF e PJ",
@@ -13840,7 +13865,7 @@
    "titulo": "ELETRODOMÉSTICOS: AIR FRY, PANELA ELÉTRICA, CHURRASQUEIRA ELÉTRICA E OUTROS (APROX. 41 PÇ) (Ref.: BAT)",
    "categoria": "Eletroportáteis",
    "lance_atual": 1000,
-   "encerramento": "2026-12-30 11:35",
+   "encerramento": "2026-12-30 11:36",
    "cidade": "Embu das Artes",
    "uf": "SP",
    "publico": "PF e PJ",
@@ -13916,7 +13941,7 @@
    "titulo": "ELETRODOMÉSTICOS: VENTILADORES, MÁQUINA DE CAFÉ, CHURRASQUEIRA ELÉTRICA E OUTROS (30 PÇ) (Ref.: BAV)",
    "categoria": "Eletroportáteis",
    "lance_atual": 1000,
-   "encerramento": "2026-12-30 11:36",
+   "encerramento": "2026-12-30 11:37",
    "cidade": "Embu das Artes",
    "uf": "SP",
    "publico": "PF e PJ",
@@ -13992,7 +14017,7 @@
    "titulo": "ELETRODOMÉSTICOS: VENTILADORES, CHURRASQUEIRA ELÉTRICA, PANELA ELÉTRICA E OUTROS (APROX. 45 PÇ) (Ref.: BAZ)",
    "categoria": "Eletroportáteis",
    "lance_atual": 1500,
-   "encerramento": "2026-12-30 11:37",
+   "encerramento": "2026-12-30 11:38",
    "cidade": "Embu das Artes",
    "uf": "SP",
    "publico": "PF e PJ",
@@ -14068,7 +14093,7 @@
    "titulo": "ELETRODOMÉSTICOS: VENTILADORES PHILCO (08 PÇ) (Ref.: BAF)",
    "categoria": "Eletroportáteis",
    "lance_atual": 1000,
-   "encerramento": "2026-12-30 11:38",
+   "encerramento": "2026-12-30 11:39",
    "cidade": "Embu das Artes",
    "uf": "SP",
    "publico": "PF e PJ",
@@ -14144,7 +14169,7 @@
    "titulo": "05 ILHAS DE CONGELADOS SELF-SERVICE (SUCATAS) (Ref.: LOJA 1801)",
    "categoria": "Refrigeradores",
    "lance_atual": 1000,
-   "encerramento": "2026-12-30 11:54",
+   "encerramento": "2026-12-30 11:55",
    "cidade": "Petrópolis",
    "uf": "RJ",
    "publico": "PF e PJ",
@@ -16104,7 +16129,7 @@
     "Confirme nas condições do leilão se aceita pessoa física"
    ],
    "detalhes": {
-    "lances": 0,
+    "lances": 1,
     "leiloeiro": "SOLD",
     "leilao": "Total Express"
    },
@@ -16180,7 +16205,7 @@
     "Confirme nas condições do leilão se aceita pessoa física"
    ],
    "detalhes": {
-    "lances": 0,
+    "lances": 1,
     "leiloeiro": "SOLD",
     "leilao": "Total Express"
    },
@@ -16879,7 +16904,7 @@
    "id": "kwara-1779638931793381153",
    "titulo": "Climatizadores Elettromec",
    "categoria": "Eletrônicos e eletrodomésticos",
-   "lance_atual": 2620.0,
+   "lance_atual": 2660.0,
    "encerramento": "2027-01-04 14:02",
    "cidade": "São Paulo",
    "uf": "SP",
@@ -16889,7 +16914,7 @@
    "imagem": "https://cdn.kwara.com.br/lot-images/5137c036-69e5-48d1-b8a3-518c8a1b5b04.thumbnail.jpg",
    "observacoes": [],
    "detalhes": {
-    "lances": 125,
+    "lances": 127,
     "vendedor": "Lindenberg Canário Moema"
    },
    "prioridade": false,
@@ -16912,13 +16937,17 @@
     {
      "data": "2026-12-23",
      "preco": 2620.0
+    },
+    {
+     "data": "2026-12-24",
+     "preco": 2660.0
     }
    ],
-   "preco_anterior": 2140.0,
-   "variacao": 480.0,
-   "variacao_pct": 22.4,
-   "variacao_em": "2026-12-23",
-   "variacao_total_pct": 773.3,
+   "preco_anterior": 2620.0,
+   "variacao": 40.0,
+   "variacao_pct": 1.5,
+   "variacao_em": "2026-12-24",
+   "variacao_total_pct": 786.7,
    "baixou_preco": false,
    "subiu_preco": true
   },
@@ -16927,7 +16956,7 @@
    "id": "kwara-1779638931784992541",
    "titulo": "Climatizada Elettromec",
    "categoria": "Eletrônicos e eletrodomésticos",
-   "lance_atual": 2200.0,
+   "lance_atual": 2220.0,
    "encerramento": "2027-01-04 14:03",
    "cidade": "São Paulo",
    "uf": "SP",
@@ -16937,7 +16966,7 @@
    "imagem": "https://cdn.kwara.com.br/lot-images/68ea45fd-6609-4e43-a4a4-e79ff64701cc.thumbnail.jpg",
    "observacoes": [],
    "detalhes": {
-    "lances": 105,
+    "lances": 106,
     "vendedor": "Lindenberg Canário Moema"
    },
    "prioridade": false,
@@ -16960,13 +16989,17 @@
     {
      "data": "2026-12-23",
      "preco": 2200.0
+    },
+    {
+     "data": "2026-12-24",
+     "preco": 2220.0
     }
    ],
-   "preco_anterior": 2140.0,
-   "variacao": 60.0,
-   "variacao_pct": 2.8,
-   "variacao_em": "2026-12-23",
-   "variacao_total_pct": 685.7,
+   "preco_anterior": 2200.0,
+   "variacao": 20.0,
+   "variacao_pct": 0.9,
+   "variacao_em": "2026-12-24",
+   "variacao_total_pct": 692.9,
    "baixou_preco": false,
    "subiu_preco": true
   },
@@ -17010,7 +17043,7 @@
    "id": "kwara-1775477803353900385",
    "titulo": "iPad Apple A-1395 - SCO3629",
    "categoria": "Eletrônicos e eletrodomésticos",
-   "lance_atual": 198.0,
+   "lance_atual": 218.0,
    "encerramento": "2027-01-05 11:00",
    "cidade": "São Paulo",
    "uf": "SP",
@@ -17020,7 +17053,7 @@
    "imagem": "https://cdn.kwara.com.br/lot-images/6d9b913e-9810-42a1-bbd4-a546d5850b82.thumbnail.jpg",
    "observacoes": [],
    "detalhes": {
-    "lances": 6,
+    "lances": 7,
     "vendedor": "MC Outlet"
    },
    "prioridade": false,
@@ -17051,13 +17084,17 @@
     {
      "data": "2026-12-23",
      "preco": 198.0
+    },
+    {
+     "data": "2026-12-24",
+     "preco": 218.0
     }
    ],
-   "preco_anterior": 178.0,
+   "preco_anterior": 198.0,
    "variacao": 20.0,
-   "variacao_pct": 11.2,
-   "variacao_em": "2026-12-23",
-   "variacao_total_pct": 102.0,
+   "variacao_pct": 10.1,
+   "variacao_em": "2026-12-24",
+   "variacao_total_pct": 122.4,
    "baixou_preco": false,
    "subiu_preco": true
   },
@@ -17171,7 +17208,7 @@
    "id": "kwara-1775477803337123165",
    "titulo": "iPad Apple A-1395 - SCO3630",
    "categoria": "Eletrônicos e eletrodomésticos",
-   "lance_atual": 118.0,
+   "lance_atual": 138.0,
    "encerramento": "2027-01-05 11:01",
    "cidade": "São Paulo",
    "uf": "SP",
@@ -17181,7 +17218,7 @@
    "imagem": "https://cdn.kwara.com.br/lot-images/76c0f7b8-fc35-4128-a369-0913b5e47601.thumbnail.jpg",
    "observacoes": [],
    "detalhes": {
-    "lances": 2,
+    "lances": 3,
     "vendedor": "MC Outlet"
    },
    "prioridade": false,
@@ -17196,13 +17233,17 @@
     {
      "data": "2026-12-16",
      "preco": 118.0
+    },
+    {
+     "data": "2026-12-24",
+     "preco": 138.0
     }
    ],
-   "preco_anterior": 98.0,
+   "preco_anterior": 118.0,
    "variacao": 20.0,
-   "variacao_pct": 20.4,
-   "variacao_em": "2026-12-16",
-   "variacao_total_pct": 20.4,
+   "variacao_pct": 16.9,
+   "variacao_em": "2026-12-24",
+   "variacao_total_pct": 40.8,
    "baixou_preco": false,
    "subiu_preco": true
   },
@@ -17246,7 +17287,7 @@
    "id": "kwara-1775477803328734553",
    "titulo": "iPad Apple Air A1474 - SCO3611",
    "categoria": "Eletrônicos e eletrodomésticos",
-   "lance_atual": 215.0,
+   "lance_atual": 235.0,
    "encerramento": "2027-01-05 11:02",
    "cidade": "São Paulo",
    "uf": "SP",
@@ -17256,7 +17297,7 @@
    "imagem": "https://cdn.kwara.com.br/lot-images/4def25cb-abdc-4d92-9d4b-69d1313cba3e.thumbnail.jpg",
    "observacoes": [],
    "detalhes": {
-    "lances": 3,
+    "lances": 4,
     "vendedor": "MC Outlet"
    },
    "prioridade": false,
@@ -17275,13 +17316,17 @@
     {
      "data": "2026-12-21",
      "preco": 215.0
+    },
+    {
+     "data": "2026-12-24",
+     "preco": 235.0
     }
    ],
-   "preco_anterior": 195.0,
+   "preco_anterior": 215.0,
    "variacao": 20.0,
-   "variacao_pct": 10.3,
-   "variacao_em": "2026-12-21",
-   "variacao_total_pct": 22.9,
+   "variacao_pct": 9.3,
+   "variacao_em": "2026-12-24",
+   "variacao_total_pct": 34.3,
    "baixou_preco": false,
    "subiu_preco": true
   },
@@ -19063,7 +19108,7 @@
    "publico": "PF e PJ",
    "link": "https://www.superbid.net/oferta/fones-de-ouvido-wiwu-e-jellico-e-carregadores-magneticos-wireless-aprox-123-pc-5146834",
    "valor_avaliacao": null,
-   "imagem": "https://ms.sbwebservices.net/photos/6330065e-2731-4775-ba45-dc702c11f3b7.jpg",
+   "imagem": "https://ms.sbwebservices.net/photos/4485cdb9-493a-402a-a461-e4dd8f85cbf8.jpg",
    "observacoes": [
     "Confirme nas condições do leilão se aceita pessoa física"
    ],
@@ -19101,7 +19146,7 @@
    "publico": "PF e PJ",
    "link": "https://www.superbid.net/oferta/fones-de-ouvido-wiwu-e-jellico-e-carregadores-magneticos-wireless-aprox-123-pc-5146833",
    "valor_avaliacao": null,
-   "imagem": "https://ms.sbwebservices.net/photos/934b6d02-e6ea-4ac5-8199-4c00c8be6457.jpg",
+   "imagem": "https://ms.sbwebservices.net/photos/2a133ebd-7bff-488b-9b0f-1f8007b5eb9c.jpg",
    "observacoes": [
     "Confirme nas condições do leilão se aceita pessoa física"
    ],
@@ -21813,7 +21858,7 @@
    "titulo": "CENTRAIS MULTIMÍDIA VEICULAR FIESTA SEDAN, CAPTIVA E UNIVERSAL (03 PC)",
    "categoria": "Eletrônicos",
    "lance_atual": 400,
-   "encerramento": "2027-01-05 17:02",
+   "encerramento": "2027-01-05 17:03",
    "cidade": "São Paulo",
    "uf": "SP",
    "publico": "PF e PJ",
@@ -21889,7 +21934,7 @@
    "titulo": "CENTRAIS MULTIMÍDIA VEICULAR RENEGADE, VW SERIES E UNIVERSAIS (04 PC)",
    "categoria": "Eletrônicos",
    "lance_atual": 500,
-   "encerramento": "2027-01-05 17:03",
+   "encerramento": "2027-01-05 17:04",
    "cidade": "São Paulo",
    "uf": "SP",
    "publico": "PF e PJ",
@@ -22003,7 +22048,7 @@
    "titulo": "11 ACTION CAMERAS",
    "categoria": "Eletrônicos",
    "lance_atual": 300,
-   "encerramento": "2027-01-05 17:05",
+   "encerramento": "2027-01-05 17:06",
    "cidade": "São Paulo",
    "uf": "SP",
    "publico": "PF e PJ",
@@ -22075,49 +22120,11 @@
   },
   {
    "fonte": "Superbid",
-   "id": "superbid-5150825",
-   "titulo": "01 CONTROLADOR ROSS OPENGEAR DFR-8321 COM ARMAÇÃO MFC-8320-N, 2 PS-8300 E 2 BLANKS",
-   "categoria": "Eletrônicos",
-   "lance_atual": 400,
-   "encerramento": "2027-01-05 17:06",
-   "cidade": "São Paulo",
-   "uf": "SP",
-   "publico": "PF e PJ",
-   "link": "https://www.superbid.net/oferta/01-controlador-ross-opengear-dfr-8321-com-armacao-mfc-8320-n-2-ps-8300-e-2-blank-5150825",
-   "valor_avaliacao": null,
-   "imagem": "https://ms.sbwebservices.net/photos/5e226e28-7f0f-4c70-9b0a-193325204665.jpg",
-   "observacoes": [
-    "Confirme nas condições do leilão se aceita pessoa física"
-   ],
-   "detalhes": {
-    "lances": 0,
-    "leiloeiro": "SOLD",
-    "leilao": "Compartilhado Reversa"
-   },
-   "prioridade": false,
-   "destaque": true,
-   "coletor": "Superbid",
-   "primeiro_visto": "2026-12-22",
-   "historico_precos": [
-    {
-     "data": "2026-12-22",
-     "preco": 400
-    }
-   ],
-   "preco_anterior": null,
-   "variacao": null,
-   "variacao_pct": null,
-   "variacao_em": null,
-   "baixou_preco": false,
-   "subiu_preco": false
-  },
-  {
-   "fonte": "Superbid",
    "id": "superbid-5150820",
    "titulo": "CAPINHAS DE CELULAR E TABLETS, CASES DE DVD E PASTAS PARA NOTEBOOK (150 KG)",
    "categoria": "Telefonia",
    "lance_atual": 150,
-   "encerramento": "2027-01-05 17:12",
+   "encerramento": "2027-01-05 17:13",
    "cidade": "São Paulo",
    "uf": "SP",
    "publico": "PF e PJ",
@@ -23690,7 +23697,7 @@
    "id": "kwara-1775341830812993110",
    "titulo": "Aprox. 10 itens: Ventiladores VL 401 Multi (Saldo D) - M 2268",
    "categoria": "Eletrônicos e eletrodomésticos",
-   "lance_atual": 332.0,
+   "lance_atual": 352.0,
    "encerramento": "2027-01-07 13:24",
    "cidade": "São Paulo",
    "uf": "SP",
@@ -23700,7 +23707,7 @@
    "imagem": "https://cdn.kwara.com.br/lot-images/d9296906-152e-4f8e-94e1-603d6652bec2.thumbnail.jpg",
    "observacoes": [],
    "detalhes": {
-    "lances": 2,
+    "lances": 3,
     "vendedor": "Armazém 7"
    },
    "prioridade": false,
@@ -23715,13 +23722,17 @@
     {
      "data": "2026-12-23",
      "preco": 332.0
+    },
+    {
+     "data": "2026-12-24",
+     "preco": 352.0
     }
    ],
-   "preco_anterior": 312.0,
+   "preco_anterior": 332.0,
    "variacao": 20.0,
-   "variacao_pct": 6.4,
-   "variacao_em": "2026-12-23",
-   "variacao_total_pct": 6.4,
+   "variacao_pct": 6.0,
+   "variacao_em": "2026-12-24",
+   "variacao_total_pct": 12.8,
    "baixou_preco": false,
    "subiu_preco": true
   },
@@ -23730,7 +23741,7 @@
    "id": "kwara-1775341830812993109",
    "titulo": "Aprox. 10 itens: Ventiladores de coluna bvt 450 Britânia (Saldo D) - M 2328",
    "categoria": "Eletrônicos e eletrodomésticos",
-   "lance_atual": 412.0,
+   "lance_atual": 432.0,
    "encerramento": "2027-01-07 13:24",
    "cidade": "São Paulo",
    "uf": "SP",
@@ -23740,7 +23751,7 @@
    "imagem": "https://cdn.kwara.com.br/lot-images/b8118849-f89e-4897-822e-1f11159b0ee8.thumbnail.jpg",
    "observacoes": [],
    "detalhes": {
-    "lances": 5,
+    "lances": 6,
     "vendedor": "Armazém 7"
    },
    "prioridade": false,
@@ -23755,13 +23766,17 @@
     {
      "data": "2026-12-23",
      "preco": 412.0
+    },
+    {
+     "data": "2026-12-24",
+     "preco": 432.0
     }
    ],
-   "preco_anterior": 392.0,
+   "preco_anterior": 412.0,
    "variacao": 20.0,
-   "variacao_pct": 5.1,
-   "variacao_em": "2026-12-23",
-   "variacao_total_pct": 5.1,
+   "variacao_pct": 4.9,
+   "variacao_em": "2026-12-24",
+   "variacao_total_pct": 10.2,
    "baixou_preco": false,
    "subiu_preco": true
   },
@@ -38662,7 +38677,7 @@
    "id": "bolsa-114114",
    "titulo": "Lava e seca - 1 item",
    "categoria": "Eletrônicos e eletrodomésticos",
-   "lance_atual": 1090.0,
+   "lance_atual": 1190.0,
    "encerramento": "2027-01-13 10:00",
    "cidade": "Jundiai",
    "uf": "SP",
@@ -38680,14 +38695,19 @@
     {
      "data": "2026-12-23",
      "preco": 1090.0
+    },
+    {
+     "data": "2026-12-24",
+     "preco": 1190.0
     }
    ],
-   "preco_anterior": null,
-   "variacao": null,
-   "variacao_pct": null,
-   "variacao_em": null,
+   "preco_anterior": 1090.0,
+   "variacao": 100.0,
+   "variacao_pct": 9.2,
+   "variacao_em": "2026-12-24",
+   "variacao_total_pct": 9.2,
    "baixou_preco": false,
-   "subiu_preco": false
+   "subiu_preco": true
   },
   {
    "fonte": "Bolsa de Leilões",
@@ -45011,7 +45031,7 @@
     "Confirme nas condições do leilão se aceita pessoa física"
    ],
    "detalhes": {
-    "lances": 0,
+    "lances": 1,
     "leiloeiro": "NEXT LEILÕES",
     "leilao": "Leilão de Informatica e Paletes fechados"
    },
@@ -48118,7 +48138,7 @@
    "id": "superbid-5144926",
    "titulo": "NOTEBOOKS DELL - MODELOS DIVERSOS (05 UN) (REF.:SB0000318)",
    "categoria": "Informática",
-   "lance_atual": 400,
+   "lance_atual": 500,
    "encerramento": "2027-01-14 15:23",
    "cidade": "Embu das Artes",
    "uf": "SP",
@@ -48130,7 +48150,7 @@
     "Confirme nas condições do leilão se aceita pessoa física"
    ],
    "detalhes": {
-    "lances": 2,
+    "lances": 3,
     "leiloeiro": "SOLD",
     "leilao": "SBM Offshore"
    },
@@ -48146,13 +48166,17 @@
     {
      "data": "2026-12-21",
      "preco": 400
+    },
+    {
+     "data": "2026-12-24",
+     "preco": 500
     }
    ],
-   "preco_anterior": 300,
+   "preco_anterior": 400,
    "variacao": 100,
-   "variacao_pct": 33.3,
-   "variacao_em": "2026-12-21",
-   "variacao_total_pct": 33.3,
+   "variacao_pct": 25.0,
+   "variacao_em": "2026-12-24",
+   "variacao_total_pct": 66.7,
    "baixou_preco": false,
    "subiu_preco": true
   },
@@ -65998,7 +66022,7 @@
    "publico": "PF e PJ",
    "link": "https://www.superbid.net/oferta/10-celulares-e-smartphones-lg-samsung-e-alcatel-g2-mini-k4-galaxy-ace-4-e-one-to-5146869",
    "valor_avaliacao": null,
-   "imagem": "https://ms.sbwebservices.net/photos/7be621f4-57af-45fa-b585-112d8970ceda.jpg",
+   "imagem": "https://ms.sbwebservices.net/photos/6c33844d-9fa1-40bd-b491-ff2f122a1392.jpg",
    "observacoes": [
     "Confirme nas condições do leilão se aceita pessoa física"
    ],
@@ -66292,6 +66316,120 @@
   },
   {
    "fonte": "Superbid",
+   "id": "superbid-5147848",
+   "titulo": "06 Switches de Rede ¿ HP V1410-24, 3Com 2928-SFP Plus Gigabit, 02 D-Link DES-1024D, D-Link DES-1024A e TP-Link TL-SF1024 ¿ 24 Portas",
+   "categoria": "Informática",
+   "lance_atual": 120,
+   "encerramento": "2027-02-11 10:00",
+   "cidade": "Louveira",
+   "uf": "SP",
+   "publico": "PF e PJ",
+   "link": "https://www.superbid.net/oferta/06-switches-de-rede-hp-v1410-24-3com-2928-sfp-plus-gigabit-02-d-link-des-1024d-d-5147848",
+   "valor_avaliacao": null,
+   "imagem": "https://ms.sbwebservices.net/photos/5eac4dd7-0035-47ed-9830-fc7e00a42534.jpg",
+   "observacoes": [
+    "Confirme nas condições do leilão se aceita pessoa física"
+   ],
+   "detalhes": {
+    "lances": 0,
+    "leiloeiro": "SOLVED LEILÕES",
+    "leilao": "Um Presente de Leilão! Informatica, Telefonia..."
+   },
+   "prioridade": false,
+   "destaque": true,
+   "coletor": "Superbid",
+   "primeiro_visto": "2026-12-24",
+   "historico_precos": [
+    {
+     "data": "2026-12-24",
+     "preco": 120
+    }
+   ],
+   "preco_anterior": null,
+   "variacao": null,
+   "variacao_pct": null,
+   "variacao_em": null,
+   "baixou_preco": false,
+   "subiu_preco": false
+  },
+  {
+   "fonte": "Superbid",
+   "id": "superbid-5147849",
+   "titulo": "05 Equipamentos de Rede e Fibra Óptica ¿ Switches 3Com 2016, 2824 Gigabit e 2928-SFP Plus, Huawei SmartAX MA5612 e Distribuidor Interno Óptico (DIO)",
+   "categoria": "Informática",
+   "lance_atual": 120,
+   "encerramento": "2027-02-11 10:00",
+   "cidade": "Louveira",
+   "uf": "SP",
+   "publico": "PF e PJ",
+   "link": "https://www.superbid.net/oferta/05-equipamentos-de-rede-e-fibra-optica-switches-3com-2016-2824-gigabit-e-2928-sf-5147849",
+   "valor_avaliacao": null,
+   "imagem": "https://ms.sbwebservices.net/photos/8f459f71-7781-46c9-9a03-db8c2a5ff649.jpg",
+   "observacoes": [
+    "Confirme nas condições do leilão se aceita pessoa física"
+   ],
+   "detalhes": {
+    "lances": 0,
+    "leiloeiro": "SOLVED LEILÕES",
+    "leilao": "Um Presente de Leilão! Informatica, Telefonia..."
+   },
+   "prioridade": false,
+   "destaque": true,
+   "coletor": "Superbid",
+   "primeiro_visto": "2026-12-24",
+   "historico_precos": [
+    {
+     "data": "2026-12-24",
+     "preco": 120
+    }
+   ],
+   "preco_anterior": null,
+   "variacao": null,
+   "variacao_pct": null,
+   "variacao_em": null,
+   "baixou_preco": false,
+   "subiu_preco": false
+  },
+  {
+   "fonte": "Superbid",
+   "id": "superbid-5147908",
+   "titulo": "Computador Desktop Intel Core i5-10400F 10ª Geração, 8GB DDR4, SSD 240GB, Monitor HP 17¿, Teclado e Mouse",
+   "categoria": "Informática",
+   "lance_atual": 350,
+   "encerramento": "2027-02-11 10:00",
+   "cidade": "Louveira",
+   "uf": "SP",
+   "publico": "PF e PJ",
+   "link": "https://www.superbid.net/oferta/computador-desktop-intel-core-i5-10400f-10-geracao-8gb-ddr4-ssd-240gb-monitor-hp-5147908",
+   "valor_avaliacao": null,
+   "imagem": "https://ms.sbwebservices.net/photos/2e44a1ba-17b8-473b-888b-e5e82dc3da6e.jpg",
+   "observacoes": [
+    "Confirme nas condições do leilão se aceita pessoa física"
+   ],
+   "detalhes": {
+    "lances": 0,
+    "leiloeiro": "SOLVED LEILÕES",
+    "leilao": "Um Presente de Leilão! Informatica, Telefonia..."
+   },
+   "prioridade": false,
+   "destaque": true,
+   "coletor": "Superbid",
+   "primeiro_visto": "2026-12-24",
+   "historico_precos": [
+    {
+     "data": "2026-12-24",
+     "preco": 350
+    }
+   ],
+   "preco_anterior": null,
+   "variacao": null,
+   "variacao_pct": null,
+   "variacao_em": null,
+   "baixou_preco": false,
+   "subiu_preco": false
+  },
+  {
+   "fonte": "Superbid",
    "id": "superbid-5150156",
    "titulo": "Estação de Trabalho HP Compaq Pro 6300 Core i5 3ª Geração, 4GB RAM, SSD 120GB, Monitor Acer LCD widescreen de 15,6 polegadas, Teclado e Mouse",
    "categoria": "Informática",
@@ -66558,44 +66696,6 @@
   },
   {
    "fonte": "Superbid",
-   "id": "superbid-5150447",
-   "titulo": "8 HDs SATA DE 3,5¿ PARA DESKTOP, 500 GB CADA ¿ 5 SAMSUNG E 3 WESTERN DIGITAL",
-   "categoria": "Informática",
-   "lance_atual": 80,
-   "encerramento": "2027-02-11 10:00",
-   "cidade": "Louveira",
-   "uf": "SP",
-   "publico": "PF e PJ",
-   "link": "https://www.superbid.net/oferta/8-hds-sata-de-3-5-para-desktop-500-gb-cada-5-samsung-e-3-western-digital-5150447",
-   "valor_avaliacao": null,
-   "imagem": "https://ms.sbwebservices.net/photos/54964cf4-3c1e-4d06-971f-766523e7358d.jpg",
-   "observacoes": [
-    "Confirme nas condições do leilão se aceita pessoa física"
-   ],
-   "detalhes": {
-    "lances": 0,
-    "leiloeiro": "SOLVED LEILÕES",
-    "leilao": "Um Presente de Leilão! Informatica, Telefonia..."
-   },
-   "prioridade": false,
-   "destaque": true,
-   "coletor": "Superbid",
-   "primeiro_visto": "2026-12-22",
-   "historico_precos": [
-    {
-     "data": "2026-12-22",
-     "preco": 80
-    }
-   ],
-   "preco_anterior": null,
-   "variacao": null,
-   "variacao_pct": null,
-   "variacao_em": null,
-   "baixou_preco": false,
-   "subiu_preco": false
-  },
-  {
-   "fonte": "Superbid",
    "id": "superbid-5150448",
    "titulo": "SUCATA DE 42 CÂMERAS DE SEGURANÇA INTELBRAS, GIGA E DYNNO, COM 9 CAIXAS DE PROTEÇÃO E ACESSÓRIOS",
    "categoria": "Eletrônicos",
@@ -66720,7 +66820,7 @@
    "publico": "PF e PJ",
    "link": "https://www.superbid.net/oferta/10-smartphones-lg-g2-mini-4g-lte-com-caixas-e-baterias-ligando-5150865",
    "valor_avaliacao": null,
-   "imagem": "https://ms.sbwebservices.net/photos/7cf91098-41ac-40e1-bd90-2cdb10a382b4.jpg",
+   "imagem": "https://ms.sbwebservices.net/photos/f9691cd6-ef86-4c63-b9d7-5d67cfc564d4.jpg",
    "observacoes": [
     "Confirme nas condições do leilão se aceita pessoa física"
    ],
@@ -66775,6 +66875,44 @@
     {
      "data": "2026-12-23",
      "preco": 120
+    }
+   ],
+   "preco_anterior": null,
+   "variacao": null,
+   "variacao_pct": null,
+   "variacao_em": null,
+   "baixou_preco": false,
+   "subiu_preco": false
+  },
+  {
+   "fonte": "Superbid",
+   "id": "superbid-5151875",
+   "titulo": "02 Gabinetes Mymax Micro ATX, 1 Baia, com Fontes de Alimentação de 200W e Embalagens Originais",
+   "categoria": "Informática",
+   "lance_atual": 80,
+   "encerramento": "2027-02-11 10:00",
+   "cidade": "Louveira",
+   "uf": "SP",
+   "publico": "PF e PJ",
+   "link": "https://www.superbid.net/oferta/02-gabinetes-mymax-micro-atx-1-baia-com-fontes-de-alimentacao-de-200w-e-embalage-5151875",
+   "valor_avaliacao": null,
+   "imagem": "https://ms.sbwebservices.net/photos/4afd4af7-35bf-400f-b9cf-d80450050065.jpg",
+   "observacoes": [
+    "Confirme nas condições do leilão se aceita pessoa física"
+   ],
+   "detalhes": {
+    "lances": 0,
+    "leiloeiro": "SOLVED LEILÕES",
+    "leilao": "Um Presente de Leilão! Informatica, Telefonia..."
+   },
+   "prioridade": false,
+   "destaque": true,
+   "coletor": "Superbid",
+   "primeiro_visto": "2026-12-24",
+   "historico_precos": [
+    {
+     "data": "2026-12-24",
+     "preco": 80
     }
    ],
    "preco_anterior": null,
@@ -67238,7 +67376,7 @@
    "id": "palacio-1618924",
    "titulo": "TANQUINHO SUGGAR 8KG BR 220V 1- FOGAO MONA...",
    "categoria": "Eletrônicos e eletrodomésticos",
-   "lance_atual": 16.0,
+   "lance_atual": 100.0,
    "encerramento": "2026-12-28 10:00",
    "cidade": "Juatuba",
    "uf": "MG",
@@ -67251,7 +67389,7 @@
    ],
    "detalhes": {
     "comitente": "V10 SOL Serv LTDA",
-    "tipo_lance": "lance inicial"
+    "tipo_lance": "último lance"
    },
    "prioridade": false,
    "destaque": false,
@@ -67261,14 +67399,19 @@
     {
      "data": "2026-12-23",
      "preco": 16.0
+    },
+    {
+     "data": "2026-12-24",
+     "preco": 100.0
     }
    ],
-   "preco_anterior": null,
-   "variacao": null,
-   "variacao_pct": null,
-   "variacao_em": null,
+   "preco_anterior": 16.0,
+   "variacao": 84.0,
+   "variacao_pct": 525.0,
+   "variacao_em": "2026-12-24",
+   "variacao_total_pct": 525.0,
    "baixou_preco": false,
-   "subiu_preco": false
+   "subiu_preco": true
   },
   {
    "fonte": "Palácio dos Leilões",
@@ -67312,7 +67455,7 @@
    "id": "palacio-1618937",
    "titulo": "LAVADORA BRITANIA BLRS120B SEMIAUTO 12KG B...",
    "categoria": "Eletrônicos e eletrodomésticos",
-   "lance_atual": 100.0,
+   "lance_atual": 150.0,
    "encerramento": "2026-12-28 10:00",
    "cidade": "Juatuba",
    "uf": "MG",
@@ -67335,14 +67478,19 @@
     {
      "data": "2026-12-23",
      "preco": 100.0
+    },
+    {
+     "data": "2026-12-24",
+     "preco": 150.0
     }
    ],
-   "preco_anterior": null,
-   "variacao": null,
-   "variacao_pct": null,
-   "variacao_em": null,
+   "preco_anterior": 100.0,
+   "variacao": 50.0,
+   "variacao_pct": 50.0,
+   "variacao_em": "2026-12-24",
+   "variacao_total_pct": 50.0,
    "baixou_preco": false,
-   "subiu_preco": false
+   "subiu_preco": true
   },
   {
    "fonte": "Palácio dos Leilões",
@@ -67356,7 +67504,7 @@
    "publico": "PF e PJ",
    "link": "https://www.palaciodosleiloes.com.br/site/index.php?leilao_pesquisa=9040",
    "valor_avaliacao": null,
-   "imagem": "https://www.palaciodosleiloes.com.br/site/imagens_lote/500375/001_5a992858a1ce8e24eb92abfe28ce2f81.webp",
+   "imagem": "https://www.palaciodosleiloes.com.br/site/imagens_lote/500375/001_05dc4647cc4d71d9ab0db65d23e18f25.webp",
    "observacoes": [
     "Lote 103 do leilão 9040 (horário aproximado; confira no site)"
    ],
@@ -67460,7 +67608,7 @@
    "id": "palacio-1618965",
    "titulo": "- 1 MONITOR VIVIDO COM TELA EXIBINDO A MENSAG...",
    "categoria": "Eletrônicos e eletrodomésticos",
-   "lance_atual": null,
+   "lance_atual": 100.0,
    "encerramento": "2026-12-28 10:00",
    "cidade": "Juatuba",
    "uf": "MG",
@@ -67479,7 +67627,12 @@
    "destaque": false,
    "coletor": "Palácio dos Leilões",
    "primeiro_visto": "2026-12-23",
-   "historico_precos": [],
+   "historico_precos": [
+    {
+     "data": "2026-12-24",
+     "preco": 100.0
+    }
+   ],
    "preco_anterior": null,
    "variacao": null,
    "variacao_pct": null,
@@ -67529,7 +67682,7 @@
    "id": "palacio-1618980",
    "titulo": "- 1 FORNO ELÉTRICO DE EMBUTIR BRASTEMP, TIPO ...",
    "categoria": "Eletrônicos e eletrodomésticos",
-   "lance_atual": 50.0,
+   "lance_atual": 100.0,
    "encerramento": "2026-12-28 10:00",
    "cidade": "Juatuba",
    "uf": "MG",
@@ -67552,21 +67705,26 @@
     {
      "data": "2026-12-23",
      "preco": 50.0
+    },
+    {
+     "data": "2026-12-24",
+     "preco": 100.0
     }
    ],
-   "preco_anterior": null,
-   "variacao": null,
-   "variacao_pct": null,
-   "variacao_em": null,
+   "preco_anterior": 50.0,
+   "variacao": 50.0,
+   "variacao_pct": 100.0,
+   "variacao_em": "2026-12-24",
+   "variacao_total_pct": 100.0,
    "baixou_preco": false,
-   "subiu_preco": false
+   "subiu_preco": true
   },
   {
    "fonte": "Palácio dos Leilões",
    "id": "palacio-1618935",
    "titulo": "BEBEDOURO ESMALTEC COL COMPR EGC35B P/I 11...",
    "categoria": "Eletrônicos e eletrodomésticos",
-   "lance_atual": 100.0,
+   "lance_atual": 250.0,
    "encerramento": "2026-12-28 10:00",
    "cidade": "Juatuba",
    "uf": "MG",
@@ -67589,14 +67747,19 @@
     {
      "data": "2026-12-23",
      "preco": 100.0
+    },
+    {
+     "data": "2026-12-24",
+     "preco": 250.0
     }
    ],
-   "preco_anterior": null,
-   "variacao": null,
-   "variacao_pct": null,
-   "variacao_em": null,
+   "preco_anterior": 100.0,
+   "variacao": 150.0,
+   "variacao_pct": 150.0,
+   "variacao_em": "2026-12-24",
+   "variacao_total_pct": 150.0,
    "baixou_preco": false,
-   "subiu_preco": false
+   "subiu_preco": true
   },
   {
    "fonte": "Palácio dos Leilões",
@@ -67640,7 +67803,7 @@
    "id": "palacio-1618960",
    "titulo": "- 1 CÂMERA EXTERNA INTELIGENTE INTELBRAS IM9M...",
    "categoria": "Eletrônicos e eletrodomésticos",
-   "lance_atual": 350.0,
+   "lance_atual": 800.0,
    "encerramento": "2026-12-28 10:00",
    "cidade": "Juatuba",
    "uf": "MG",
@@ -67663,14 +67826,19 @@
     {
      "data": "2026-12-23",
      "preco": 350.0
+    },
+    {
+     "data": "2026-12-24",
+     "preco": 800.0
     }
    ],
-   "preco_anterior": null,
-   "variacao": null,
-   "variacao_pct": null,
-   "variacao_em": null,
+   "preco_anterior": 350.0,
+   "variacao": 450.0,
+   "variacao_pct": 128.6,
+   "variacao_em": "2026-12-24",
+   "variacao_total_pct": 128.6,
    "baixou_preco": false,
-   "subiu_preco": false
+   "subiu_preco": true
   },
   {
    "fonte": "Palácio dos Leilões",
@@ -67751,7 +67919,7 @@
    "id": "palacio-1618928",
    "titulo": "AR CONDICIONADO PHILCO 12.000 BTUS FRIO BR...",
    "categoria": "Eletrônicos e eletrodomésticos",
-   "lance_atual": 100.0,
+   "lance_atual": 300.0,
    "encerramento": "2026-12-28 10:00",
    "cidade": "Juatuba",
    "uf": "MG",
@@ -67774,21 +67942,26 @@
     {
      "data": "2026-12-23",
      "preco": 100.0
+    },
+    {
+     "data": "2026-12-24",
+     "preco": 300.0
     }
    ],
-   "preco_anterior": null,
-   "variacao": null,
-   "variacao_pct": null,
-   "variacao_em": null,
+   "preco_anterior": 100.0,
+   "variacao": 200.0,
+   "variacao_pct": 200.0,
+   "variacao_em": "2026-12-24",
+   "variacao_total_pct": 200.0,
    "baixou_preco": false,
-   "subiu_preco": false
+   "subiu_preco": true
   },
   {
    "fonte": "Palácio dos Leilões",
    "id": "palacio-1618925",
    "titulo": "FOGAO 4Q 1C FC4IB BR BIVOLT 1- COOKTOP CON...",
    "categoria": "Eletrônicos e eletrodomésticos",
-   "lance_atual": 50.0,
+   "lance_atual": 100.0,
    "encerramento": "2026-12-28 10:00",
    "cidade": "Juatuba",
    "uf": "MG",
@@ -67811,21 +67984,26 @@
     {
      "data": "2026-12-23",
      "preco": 50.0
+    },
+    {
+     "data": "2026-12-24",
+     "preco": 100.0
     }
    ],
-   "preco_anterior": null,
-   "variacao": null,
-   "variacao_pct": null,
-   "variacao_em": null,
+   "preco_anterior": 50.0,
+   "variacao": 50.0,
+   "variacao_pct": 100.0,
+   "variacao_em": "2026-12-24",
+   "variacao_total_pct": 100.0,
    "baixou_preco": false,
-   "subiu_preco": false
+   "subiu_preco": true
   },
   {
    "fonte": "Palácio dos Leilões",
    "id": "palacio-1618923",
    "titulo": "1 - FOGAO GAS 4Q MONACO PLUS PRETO ATLAS - 1...",
    "categoria": "Eletrônicos e eletrodomésticos",
-   "lance_atual": 250.0,
+   "lance_atual": 300.0,
    "encerramento": "2026-12-28 10:00",
    "cidade": "Juatuba",
    "uf": "MG",
@@ -67848,21 +68026,26 @@
     {
      "data": "2026-12-23",
      "preco": 250.0
+    },
+    {
+     "data": "2026-12-24",
+     "preco": 300.0
     }
    ],
-   "preco_anterior": null,
-   "variacao": null,
-   "variacao_pct": null,
-   "variacao_em": null,
+   "preco_anterior": 250.0,
+   "variacao": 50.0,
+   "variacao_pct": 20.0,
+   "variacao_em": "2026-12-24",
+   "variacao_total_pct": 20.0,
    "baixou_preco": false,
-   "subiu_preco": false
+   "subiu_preco": true
   },
   {
    "fonte": "Palácio dos Leilões",
    "id": "palacio-1618950",
    "titulo": "LAVA E SECA SMART MIDEA 11KG MF200D110WB T...",
    "categoria": "Eletrônicos e eletrodomésticos",
-   "lance_atual": 300.0,
+   "lance_atual": 450.0,
    "encerramento": "2026-12-28 10:00",
    "cidade": "Juatuba",
    "uf": "MG",
@@ -67885,14 +68068,19 @@
     {
      "data": "2026-12-23",
      "preco": 300.0
+    },
+    {
+     "data": "2026-12-24",
+     "preco": 450.0
     }
    ],
-   "preco_anterior": null,
-   "variacao": null,
-   "variacao_pct": null,
-   "variacao_em": null,
+   "preco_anterior": 300.0,
+   "variacao": 150.0,
+   "variacao_pct": 50.0,
+   "variacao_em": "2026-12-24",
+   "variacao_total_pct": 50.0,
    "baixou_preco": false,
-   "subiu_preco": false
+   "subiu_preco": true
   },
   {
    "fonte": "Palácio dos Leilões",
@@ -67936,14 +68124,14 @@
    "id": "palacio-1618944",
    "titulo": "APROXIMADAMENTE 16 ELETRODOMÉSTICOS, CONTENDO...",
    "categoria": "Eletrônicos e eletrodomésticos",
-   "lance_atual": 150.0,
+   "lance_atual": 250.0,
    "encerramento": "2026-12-28 10:00",
    "cidade": "Juatuba",
    "uf": "MG",
    "publico": "PF e PJ",
    "link": "https://www.palaciodosleiloes.com.br/site/index.php?leilao_pesquisa=9040",
    "valor_avaliacao": null,
-   "imagem": null,
+   "imagem": "https://www.palaciodosleiloes.com.br/site/imagens_lote/500375/3PyU9vlZQT4vKgnA.webp",
    "observacoes": [
     "Lote 51 do leilão 9040 (horário aproximado; confira no site)"
    ],
@@ -67959,28 +68147,33 @@
     {
      "data": "2026-12-23",
      "preco": 150.0
+    },
+    {
+     "data": "2026-12-24",
+     "preco": 250.0
     }
    ],
-   "preco_anterior": null,
-   "variacao": null,
-   "variacao_pct": null,
-   "variacao_em": null,
+   "preco_anterior": 150.0,
+   "variacao": 100.0,
+   "variacao_pct": 66.7,
+   "variacao_em": "2026-12-24",
+   "variacao_total_pct": 66.7,
    "baixou_preco": false,
-   "subiu_preco": false
+   "subiu_preco": true
   },
   {
    "fonte": "Palácio dos Leilões",
    "id": "palacio-1618942",
    "titulo": "FORNO AIR FRYER FOGATTI PRETO 22 LITROS 1...",
    "categoria": "Eletrônicos e eletrodomésticos",
-   "lance_atual": 100.0,
+   "lance_atual": 150.0,
    "encerramento": "2026-12-28 10:00",
    "cidade": "Juatuba",
    "uf": "MG",
    "publico": "PF e PJ",
    "link": "https://www.palaciodosleiloes.com.br/site/index.php?leilao_pesquisa=9040",
    "valor_avaliacao": null,
-   "imagem": null,
+   "imagem": "https://www.palaciodosleiloes.com.br/site/imagens_lote/500375/XHLSUzAXM3flqiOl.webp",
    "observacoes": [
     "Lote 53 do leilão 9040 (horário aproximado; confira no site)"
    ],
@@ -67996,21 +68189,26 @@
     {
      "data": "2026-12-23",
      "preco": 100.0
+    },
+    {
+     "data": "2026-12-24",
+     "preco": 150.0
     }
    ],
-   "preco_anterior": null,
-   "variacao": null,
-   "variacao_pct": null,
-   "variacao_em": null,
+   "preco_anterior": 100.0,
+   "variacao": 50.0,
+   "variacao_pct": 50.0,
+   "variacao_em": "2026-12-24",
+   "variacao_total_pct": 50.0,
    "baixou_preco": false,
-   "subiu_preco": false
+   "subiu_preco": true
   },
   {
    "fonte": "Palácio dos Leilões",
    "id": "palacio-1618941",
    "titulo": "4 - LAVADORAS LIBELL 20,5 KG VOLTAGENS DIVER...",
    "categoria": "Eletrônicos e eletrodomésticos",
-   "lance_atual": 50.0,
+   "lance_atual": 100.0,
    "encerramento": "2026-12-28 10:00",
    "cidade": "Juatuba",
    "uf": "MG",
@@ -68033,28 +68231,33 @@
     {
      "data": "2026-12-23",
      "preco": 50.0
+    },
+    {
+     "data": "2026-12-24",
+     "preco": 100.0
     }
    ],
-   "preco_anterior": null,
-   "variacao": null,
-   "variacao_pct": null,
-   "variacao_em": null,
+   "preco_anterior": 50.0,
+   "variacao": 50.0,
+   "variacao_pct": 100.0,
+   "variacao_em": "2026-12-24",
+   "variacao_total_pct": 100.0,
    "baixou_preco": false,
-   "subiu_preco": false
+   "subiu_preco": true
   },
   {
    "fonte": "Palácio dos Leilões",
    "id": "palacio-1618940",
    "titulo": "APROXIMADAMENTE 45 ITENS DE ELETRODOMÉSTICOS,...",
    "categoria": "Eletrônicos e eletrodomésticos",
-   "lance_atual": 50.0,
+   "lance_atual": 200.0,
    "encerramento": "2026-12-28 10:00",
    "cidade": "Juatuba",
    "uf": "MG",
    "publico": "PF e PJ",
    "link": "https://www.palaciodosleiloes.com.br/site/index.php?leilao_pesquisa=9040",
    "valor_avaliacao": null,
-   "imagem": null,
+   "imagem": "https://www.palaciodosleiloes.com.br/site/imagens_lote/500375/yXbmuMXDKfW26Wzs.webp",
    "observacoes": [
     "Lote 55 do leilão 9040 (horário aproximado; confira no site)"
    ],
@@ -68070,14 +68273,19 @@
     {
      "data": "2026-12-23",
      "preco": 50.0
+    },
+    {
+     "data": "2026-12-24",
+     "preco": 200.0
     }
    ],
-   "preco_anterior": null,
-   "variacao": null,
-   "variacao_pct": null,
-   "variacao_em": null,
+   "preco_anterior": 50.0,
+   "variacao": 150.0,
+   "variacao_pct": 300.0,
+   "variacao_em": "2026-12-24",
+   "variacao_total_pct": 300.0,
    "baixou_preco": false,
-   "subiu_preco": false
+   "subiu_preco": true
   },
   {
    "fonte": "Palácio dos Leilões",
@@ -68091,7 +68299,7 @@
    "publico": "PF e PJ",
    "link": "https://www.palaciodosleiloes.com.br/site/index.php?leilao_pesquisa=9040",
    "valor_avaliacao": null,
-   "imagem": null,
+   "imagem": "https://www.palaciodosleiloes.com.br/site/imagens_lote/500375/wDrKFFPytAs77pnf.webp",
    "observacoes": [
     "Lote 56 do leilão 9040 (horário aproximado; confira no site)"
    ],
@@ -68405,7 +68613,7 @@
    "id": "palacio-1617815",
    "titulo": "- 9 LIQUIDIFICADOR TURBO POWER,MONDIAL, COPO ...",
    "categoria": "Eletrônicos e eletrodomésticos",
-   "lance_atual": 250.0,
+   "lance_atual": 300.0,
    "encerramento": "2026-12-29 10:00",
    "cidade": "Juatuba",
    "uf": "MG",
@@ -68434,13 +68642,17 @@
     {
      "data": "2026-12-23",
      "preco": 250.0
+    },
+    {
+     "data": "2026-12-24",
+     "preco": 300.0
     }
    ],
-   "preco_anterior": 200.0,
+   "preco_anterior": 250.0,
    "variacao": 50.0,
-   "variacao_pct": 25.0,
-   "variacao_em": "2026-12-23",
-   "variacao_total_pct": 66.7,
+   "variacao_pct": 20.0,
+   "variacao_em": "2026-12-24",
+   "variacao_total_pct": 100.0,
    "baixou_preco": false,
    "subiu_preco": true
   },
@@ -68449,7 +68661,7 @@
    "id": "palacio-1619296",
    "titulo": "APPLE WATCH SE 3 GPS CAIXA ESTELAR DE ALUMÍN...",
    "categoria": "Eletrônicos e eletrodomésticos",
-   "lance_atual": 150.0,
+   "lance_atual": 400.0,
    "encerramento": "2026-12-29 10:00",
    "cidade": "Juatuba",
    "uf": "MG",
@@ -68470,14 +68682,19 @@
     {
      "data": "2026-12-23",
      "preco": 150.0
+    },
+    {
+     "data": "2026-12-24",
+     "preco": 400.0
     }
    ],
-   "preco_anterior": null,
-   "variacao": null,
-   "variacao_pct": null,
-   "variacao_em": null,
+   "preco_anterior": 150.0,
+   "variacao": 250.0,
+   "variacao_pct": 166.7,
+   "variacao_em": "2026-12-24",
+   "variacao_total_pct": 166.7,
    "baixou_preco": false,
-   "subiu_preco": false
+   "subiu_preco": true
   },
   {
    "fonte": "Palácio dos Leilões",
@@ -68519,7 +68736,7 @@
    "id": "palacio-1618152",
    "titulo": "2 - LAVADORAS DE ALTA PRESSÃO WAP, WL1800 (12...",
    "categoria": "Eletrônicos e eletrodomésticos",
-   "lance_atual": 100.0,
+   "lance_atual": 150.0,
    "encerramento": "2026-12-29 10:00",
    "cidade": "Juatuba",
    "uf": "MG",
@@ -68544,13 +68761,17 @@
     {
      "data": "2026-12-23",
      "preco": 100.0
+    },
+    {
+     "data": "2026-12-24",
+     "preco": 150.0
     }
    ],
-   "preco_anterior": 50.0,
+   "preco_anterior": 100.0,
    "variacao": 50.0,
-   "variacao_pct": 100.0,
-   "variacao_em": "2026-12-23",
-   "variacao_total_pct": 100.0,
+   "variacao_pct": 50.0,
+   "variacao_em": "2026-12-24",
+   "variacao_total_pct": 200.0,
    "baixou_preco": false,
    "subiu_preco": true
   },
@@ -68559,7 +68780,7 @@
    "id": "palacio-1618256",
    "titulo": "- NOBREAK INTELBRAS XNB 600 VA MONOVOLT, 120 ...",
    "categoria": "Eletrônicos e eletrodomésticos",
-   "lance_atual": 100.0,
+   "lance_atual": 150.0,
    "encerramento": "2026-12-29 10:00",
    "cidade": "Juatuba",
    "uf": "MG",
@@ -68584,13 +68805,17 @@
     {
      "data": "2026-12-23",
      "preco": 100.0
+    },
+    {
+     "data": "2026-12-24",
+     "preco": 150.0
     }
    ],
-   "preco_anterior": 50.0,
+   "preco_anterior": 100.0,
    "variacao": 50.0,
-   "variacao_pct": 100.0,
-   "variacao_em": "2026-12-23",
-   "variacao_total_pct": 100.0,
+   "variacao_pct": 50.0,
+   "variacao_em": "2026-12-24",
+   "variacao_total_pct": 200.0,
    "baixou_preco": false,
    "subiu_preco": true
   },
@@ -68599,7 +68824,7 @@
    "id": "palacio-1618479",
    "titulo": "- LAVADORA DE ALTA PRESSÃO WAP WL 4500, SUPOR...",
    "categoria": "Eletrônicos e eletrodomésticos",
-   "lance_atual": 150.0,
+   "lance_atual": 600.0,
    "encerramento": "2026-12-29 10:00",
    "cidade": "Juatuba",
    "uf": "MG",
@@ -68620,28 +68845,33 @@
     {
      "data": "2026-12-23",
      "preco": 150.0
+    },
+    {
+     "data": "2026-12-24",
+     "preco": 600.0
     }
    ],
-   "preco_anterior": null,
-   "variacao": null,
-   "variacao_pct": null,
-   "variacao_em": null,
+   "preco_anterior": 150.0,
+   "variacao": 450.0,
+   "variacao_pct": 300.0,
+   "variacao_em": "2026-12-24",
+   "variacao_total_pct": 300.0,
    "baixou_preco": false,
-   "subiu_preco": false
+   "subiu_preco": true
   },
   {
    "fonte": "Palácio dos Leilões",
    "id": "palacio-1619159",
    "titulo": "APROXIMADAMENTE 60 ITENS ELETRÔNICOS COMO: -...",
    "categoria": "Eletrônicos e eletrodomésticos",
-   "lance_atual": 50.0,
+   "lance_atual": 100.0,
    "encerramento": "2026-12-29 10:00",
    "cidade": "Juatuba",
    "uf": "MG",
    "publico": "PF e PJ",
    "link": "https://www.palaciodosleiloes.com.br/site/index.php?leilao_pesquisa=9032",
    "valor_avaliacao": null,
-   "imagem": null,
+   "imagem": "https://www.palaciodosleiloes.com.br/site/imagens_lote/500375/bd107a4f967563ccf842c303f28a98c2.webp",
    "observacoes": [],
    "detalhes": {
     "comitente": "Outlet MIX",
@@ -68655,21 +68885,26 @@
     {
      "data": "2026-12-23",
      "preco": 50.0
+    },
+    {
+     "data": "2026-12-24",
+     "preco": 100.0
     }
    ],
-   "preco_anterior": null,
-   "variacao": null,
-   "variacao_pct": null,
-   "variacao_em": null,
+   "preco_anterior": 50.0,
+   "variacao": 50.0,
+   "variacao_pct": 100.0,
+   "variacao_em": "2026-12-24",
+   "variacao_total_pct": 100.0,
    "baixou_preco": false,
-   "subiu_preco": false
+   "subiu_preco": true
   },
   {
    "fonte": "Palácio dos Leilões",
    "id": "palacio-1617816",
    "titulo": "4 ITENS: -2 SAMSUNG GALAXY TAB E- -1 SANSUN...",
    "categoria": "Eletrônicos e eletrodomésticos",
-   "lance_atual": 50.0,
+   "lance_atual": 250.0,
    "encerramento": "2026-12-29 10:00",
    "cidade": "Juatuba",
    "uf": "MG",
@@ -68690,14 +68925,19 @@
     {
      "data": "2026-12-22",
      "preco": 50.0
+    },
+    {
+     "data": "2026-12-24",
+     "preco": 250.0
     }
    ],
-   "preco_anterior": null,
-   "variacao": null,
-   "variacao_pct": null,
-   "variacao_em": null,
+   "preco_anterior": 50.0,
+   "variacao": 200.0,
+   "variacao_pct": 400.0,
+   "variacao_em": "2026-12-24",
+   "variacao_total_pct": 400.0,
    "baixou_preco": false,
-   "subiu_preco": false
+   "subiu_preco": true
   },
   {
    "fonte": "Palácio dos Leilões",
@@ -68734,7 +68974,7 @@
    "id": "palacio-1617827",
    "titulo": "4 ITENS: 2 SAMSUNG GALAXY TAB E- 1 SANSUNG G...",
    "categoria": "Eletrônicos e eletrodomésticos",
-   "lance_atual": 50.0,
+   "lance_atual": 100.0,
    "encerramento": "2026-12-29 10:00",
    "cidade": "Juatuba",
    "uf": "MG",
@@ -68755,14 +68995,19 @@
     {
      "data": "2026-12-23",
      "preco": 50.0
+    },
+    {
+     "data": "2026-12-24",
+     "preco": 100.0
     }
    ],
-   "preco_anterior": null,
-   "variacao": null,
-   "variacao_pct": null,
-   "variacao_em": null,
+   "preco_anterior": 50.0,
+   "variacao": 50.0,
+   "variacao_pct": 100.0,
+   "variacao_em": "2026-12-24",
+   "variacao_total_pct": 100.0,
    "baixou_preco": false,
-   "subiu_preco": false
+   "subiu_preco": true
   },
   {
    "fonte": "Palácio dos Leilões",
@@ -68813,7 +69058,7 @@
    "id": "palacio-1618254",
    "titulo": "4 ITENS: 2 SAMSUNG GALAXY TAB E- 1 SANSUNG ...",
    "categoria": "Eletrônicos e eletrodomésticos",
-   "lance_atual": null,
+   "lance_atual": 50.0,
    "encerramento": "2026-12-29 10:00",
    "cidade": "Juatuba",
    "uf": "MG",
@@ -68830,7 +69075,12 @@
    "destaque": false,
    "coletor": "Palácio dos Leilões",
    "primeiro_visto": "2026-12-23",
-   "historico_precos": [],
+   "historico_precos": [
+    {
+     "data": "2026-12-24",
+     "preco": 50.0
+    }
+   ],
    "preco_anterior": null,
    "variacao": null,
    "variacao_pct": null,
@@ -68918,7 +69168,7 @@
    "id": "palacio-1618702",
    "titulo": "4 TABLET SAMSUNG: 2 TABLET SAMSUNG GALAXY TA...",
    "categoria": "Eletrônicos e eletrodomésticos",
-   "lance_atual": null,
+   "lance_atual": 50.0,
    "encerramento": "2026-12-29 10:00",
    "cidade": "Juatuba",
    "uf": "MG",
@@ -68935,7 +69185,12 @@
    "destaque": false,
    "coletor": "Palácio dos Leilões",
    "primeiro_visto": "2026-12-23",
-   "historico_precos": [],
+   "historico_precos": [
+    {
+     "data": "2026-12-24",
+     "preco": 50.0
+    }
+   ],
    "preco_anterior": null,
    "variacao": null,
    "variacao_pct": null,
@@ -68948,7 +69203,7 @@
    "id": "palacio-1618707",
    "titulo": "4 TABLET SAMSUNG: 2 SAMSUNG GALAXY TAB E- 1 ...",
    "categoria": "Eletrônicos e eletrodomésticos",
-   "lance_atual": null,
+   "lance_atual": 100.0,
    "encerramento": "2026-12-29 10:00",
    "cidade": "Juatuba",
    "uf": "MG",
@@ -68965,7 +69220,12 @@
    "destaque": false,
    "coletor": "Palácio dos Leilões",
    "primeiro_visto": "2026-12-23",
-   "historico_precos": [],
+   "historico_precos": [
+    {
+     "data": "2026-12-24",
+     "preco": 100.0
+    }
+   ],
    "preco_anterior": null,
    "variacao": null,
    "variacao_pct": null,
@@ -69043,7 +69303,7 @@
    "id": "palacio-1618996",
    "titulo": "4 ITENS: 2 SAMSUNG GALAXY TAB E- 1 SAMSUNG G...",
    "categoria": "Eletrônicos e eletrodomésticos",
-   "lance_atual": null,
+   "lance_atual": 50.0,
    "encerramento": "2026-12-29 10:00",
    "cidade": "Juatuba",
    "uf": "MG",
@@ -69060,7 +69320,12 @@
    "destaque": false,
    "coletor": "Palácio dos Leilões",
    "primeiro_visto": "2026-12-23",
-   "historico_precos": [],
+   "historico_precos": [
+    {
+     "data": "2026-12-24",
+     "preco": 50.0
+    }
+   ],
    "preco_anterior": null,
    "variacao": null,
    "variacao_pct": null,
@@ -69073,7 +69338,7 @@
    "id": "palacio-1619114",
    "titulo": "4 TABLET SAMSUNG: 1 SAMSUNG GALAXY SM-P601- 2...",
    "categoria": "Eletrônicos e eletrodomésticos",
-   "lance_atual": null,
+   "lance_atual": 50.0,
    "encerramento": "2026-12-29 10:00",
    "cidade": "Juatuba",
    "uf": "MG",
@@ -69090,7 +69355,12 @@
    "destaque": false,
    "coletor": "Palácio dos Leilões",
    "primeiro_visto": "2026-12-23",
-   "historico_precos": [],
+   "historico_precos": [
+    {
+     "data": "2026-12-24",
+     "preco": 50.0
+    }
+   ],
    "preco_anterior": null,
    "variacao": null,
    "variacao_pct": null,
@@ -69203,7 +69473,7 @@
    "id": "palacio-1619155",
    "titulo": "4 ITENS: 2 SAMSUNG GALAXY TAB E- 1 SANSUNG G...",
    "categoria": "Eletrônicos e eletrodomésticos",
-   "lance_atual": null,
+   "lance_atual": 50.0,
    "encerramento": "2026-12-29 10:00",
    "cidade": "Juatuba",
    "uf": "MG",
@@ -69220,7 +69490,12 @@
    "destaque": false,
    "coletor": "Palácio dos Leilões",
    "primeiro_visto": "2026-12-23",
-   "historico_precos": [],
+   "historico_precos": [
+    {
+     "data": "2026-12-24",
+     "preco": 50.0
+    }
+   ],
    "preco_anterior": null,
    "variacao": null,
    "variacao_pct": null,
@@ -69233,7 +69508,7 @@
    "id": "palacio-1619156",
    "titulo": "4 ITENS: 2 SAMSUNG GALAXY TAB E- 1 SANSUNG G...",
    "categoria": "Eletrônicos e eletrodomésticos",
-   "lance_atual": null,
+   "lance_atual": 100.0,
    "encerramento": "2026-12-29 10:00",
    "cidade": "Juatuba",
    "uf": "MG",
@@ -69250,7 +69525,12 @@
    "destaque": false,
    "coletor": "Palácio dos Leilões",
    "primeiro_visto": "2026-12-23",
-   "historico_precos": [],
+   "historico_precos": [
+    {
+     "data": "2026-12-24",
+     "preco": 100.0
+    }
+   ],
    "preco_anterior": null,
    "variacao": null,
    "variacao_pct": null,
@@ -69403,7 +69683,7 @@
    "id": "palacio-1618276",
    "titulo": "- APROXIMADAMENTE 30 ITENS; - VENTILADORES DE...",
    "categoria": "Eletrônicos e eletrodomésticos",
-   "lance_atual": 100.0,
+   "lance_atual": 200.0,
    "encerramento": "2026-12-29 10:00",
    "cidade": "Juatuba",
    "uf": "MG",
@@ -69428,13 +69708,17 @@
     {
      "data": "2026-12-23",
      "preco": 100.0
+    },
+    {
+     "data": "2026-12-24",
+     "preco": 200.0
     }
    ],
-   "preco_anterior": 50.0,
-   "variacao": 50.0,
+   "preco_anterior": 100.0,
+   "variacao": 100.0,
    "variacao_pct": 100.0,
-   "variacao_em": "2026-12-23",
-   "variacao_total_pct": 100.0,
+   "variacao_em": "2026-12-24",
+   "variacao_total_pct": 300.0,
    "baixou_preco": false,
    "subiu_preco": true
   },
@@ -69698,7 +69982,7 @@
    "id": "palacio-1618314",
    "titulo": "APROXIMADAMENTE 100 ITENS ELETRÔNICOS COMO: -...",
    "categoria": "Eletrônicos e eletrodomésticos",
-   "lance_atual": null,
+   "lance_atual": 50.0,
    "encerramento": "2026-12-29 10:00",
    "cidade": "Juatuba",
    "uf": "MG",
@@ -69715,7 +69999,12 @@
    "destaque": false,
    "coletor": "Palácio dos Leilões",
    "primeiro_visto": "2026-12-23",
-   "historico_precos": [],
+   "historico_precos": [
+    {
+     "data": "2026-12-24",
+     "preco": 50.0
+    }
+   ],
    "preco_anterior": null,
    "variacao": null,
    "variacao_pct": null,
@@ -69763,7 +70052,7 @@
    "id": "palacio-1618316",
    "titulo": "APROXIMADAMENTE 100 ITENS ELETRÔNICOS COMO: -...",
    "categoria": "Eletrônicos e eletrodomésticos",
-   "lance_atual": null,
+   "lance_atual": 50.0,
    "encerramento": "2026-12-29 10:00",
    "cidade": "Juatuba",
    "uf": "MG",
@@ -69780,7 +70069,12 @@
    "destaque": false,
    "coletor": "Palácio dos Leilões",
    "primeiro_visto": "2026-12-23",
-   "historico_precos": [],
+   "historico_precos": [
+    {
+     "data": "2026-12-24",
+     "preco": 50.0
+    }
+   ],
    "preco_anterior": null,
    "variacao": null,
    "variacao_pct": null,
@@ -69793,7 +70087,7 @@
    "id": "palacio-1618322",
    "titulo": "- LAVADORA DE ALTA PRESSÃO WAP 5100 TURBO, 22...",
    "categoria": "Eletrônicos e eletrodomésticos",
-   "lance_atual": 100.0,
+   "lance_atual": 200.0,
    "encerramento": "2026-12-29 10:00",
    "cidade": "Juatuba",
    "uf": "MG",
@@ -69818,13 +70112,17 @@
     {
      "data": "2026-12-23",
      "preco": 100.0
+    },
+    {
+     "data": "2026-12-24",
+     "preco": 200.0
     }
    ],
-   "preco_anterior": 50.0,
-   "variacao": 50.0,
+   "preco_anterior": 100.0,
+   "variacao": 100.0,
    "variacao_pct": 100.0,
-   "variacao_em": "2026-12-23",
-   "variacao_total_pct": 100.0,
+   "variacao_em": "2026-12-24",
+   "variacao_total_pct": 300.0,
    "baixou_preco": false,
    "subiu_preco": true
   },
@@ -69868,7 +70166,7 @@
    "id": "palacio-1618324",
    "titulo": "APROXIMADAMENTE 8 ITENS DE SOM: - MIXER DE ÁU...",
    "categoria": "Eletrônicos e eletrodomésticos",
-   "lance_atual": 50.0,
+   "lance_atual": 100.0,
    "encerramento": "2026-12-29 10:00",
    "cidade": "Juatuba",
    "uf": "MG",
@@ -69889,14 +70187,19 @@
     {
      "data": "2026-12-23",
      "preco": 50.0
+    },
+    {
+     "data": "2026-12-24",
+     "preco": 100.0
     }
    ],
-   "preco_anterior": null,
-   "variacao": null,
-   "variacao_pct": null,
-   "variacao_em": null,
+   "preco_anterior": 50.0,
+   "variacao": 50.0,
+   "variacao_pct": 100.0,
+   "variacao_em": "2026-12-24",
+   "variacao_total_pct": 100.0,
    "baixou_preco": false,
-   "subiu_preco": false
+   "subiu_preco": true
   },
   {
    "fonte": "Palácio dos Leilões",
@@ -69998,14 +70301,14 @@
    "id": "palacio-1619109",
    "titulo": "- COMPUTADOR MONTADO EM GABINETE, COM PLACA D...",
    "categoria": "Eletrônicos e eletrodomésticos",
-   "lance_atual": 100.0,
+   "lance_atual": 450.0,
    "encerramento": "2026-12-29 10:00",
    "cidade": "Juatuba",
    "uf": "MG",
    "publico": "PF e PJ",
    "link": "https://www.palaciodosleiloes.com.br/site/index.php?leilao_pesquisa=9032",
    "valor_avaliacao": null,
-   "imagem": null,
+   "imagem": "https://www.palaciodosleiloes.com.br/site/imagens_lote/500375/5634c65d4e31186a59ae0b9dc5d34ce3.webp",
    "observacoes": [],
    "detalhes": {
     "comitente": "MDL",
@@ -70019,14 +70322,19 @@
     {
      "data": "2026-12-23",
      "preco": 100.0
+    },
+    {
+     "data": "2026-12-24",
+     "preco": 450.0
     }
    ],
-   "preco_anterior": null,
-   "variacao": null,
-   "variacao_pct": null,
-   "variacao_em": null,
+   "preco_anterior": 100.0,
+   "variacao": 350.0,
+   "variacao_pct": 350.0,
+   "variacao_em": "2026-12-24",
+   "variacao_total_pct": 350.0,
    "baixou_preco": false,
-   "subiu_preco": false
+   "subiu_preco": true
   },
   {
    "fonte": "Superbid",
@@ -71121,2666 +71429,6 @@
     {
      "data": "2026-12-15",
      "preco": 816.9
-    }
-   ],
-   "preco_anterior": null,
-   "variacao": null,
-   "variacao_pct": null,
-   "variacao_em": null,
-   "baixou_preco": false,
-   "subiu_preco": false
-  },
-  {
-   "fonte": "Superbid",
-   "id": "superbid-5137455",
-   "titulo": "LOTE CONTENDO APROXIMADAMENTE 10 CPUS HP - ESTADO DE FUNCIONAMENTO DESCONHECIDO - NO ESTADO - SEM GARANTIA",
-   "categoria": "Informática",
-   "lance_atual": 400,
-   "encerramento": "2027-01-23 10:30",
-   "cidade": "Canoas",
-   "uf": "RS",
-   "publico": "PF e PJ",
-   "link": "https://www.superbid.net/oferta/lote-contendo-aproximadamente-10-cpus-hp-estado-de-funcionamento-desconhecido-no-5137455",
-   "valor_avaliacao": null,
-   "imagem": "https://ms.sbwebservices.net/photos/255d5184-5f7d-49ad-b92b-d108da77f99e.jpg",
-   "observacoes": [
-    "Confirme nas condições do leilão se aceita pessoa física"
-   ],
-   "detalhes": {
-    "lances": 0,
-    "leiloeiro": "NP LEILÕES",
-    "leilao": "LEILAO DE PRODUTOS DIVERSOS"
-   },
-   "prioridade": false,
-   "destaque": false,
-   "coletor": "Superbid",
-   "primeiro_visto": "2026-12-15",
-   "historico_precos": [
-    {
-     "data": "2026-12-15",
-     "preco": 400
-    }
-   ],
-   "preco_anterior": null,
-   "variacao": null,
-   "variacao_pct": null,
-   "variacao_em": null,
-   "baixou_preco": false,
-   "subiu_preco": false
-  },
-  {
-   "fonte": "Superbid",
-   "id": "superbid-5137456",
-   "titulo": "LOTE CONTENDO APROXIMADAMENTE 3 EQUIPAMENTO DE SOM  - NÃO TESTADO - NO ESTADO - SEM GARANTIA",
-   "categoria": "Informática",
-   "lance_atual": 400,
-   "encerramento": "2027-01-23 10:30",
-   "cidade": "Canoas",
-   "uf": "RS",
-   "publico": "PF e PJ",
-   "link": "https://www.superbid.net/oferta/lote-contendo-aproximadamente-3-equipamento-de-som-nao-testado-no-estado-sem-gar-5137456",
-   "valor_avaliacao": null,
-   "imagem": "https://ms.sbwebservices.net/photos/541c82f3-298e-4a73-9ec3-f706b0233610.jpg",
-   "observacoes": [
-    "Confirme nas condições do leilão se aceita pessoa física"
-   ],
-   "detalhes": {
-    "lances": 0,
-    "leiloeiro": "NP LEILÕES",
-    "leilao": "LEILAO DE PRODUTOS DIVERSOS"
-   },
-   "prioridade": false,
-   "destaque": false,
-   "coletor": "Superbid",
-   "primeiro_visto": "2026-12-15",
-   "historico_precos": [
-    {
-     "data": "2026-12-15",
-     "preco": 400
-    }
-   ],
-   "preco_anterior": null,
-   "variacao": null,
-   "variacao_pct": null,
-   "variacao_em": null,
-   "baixou_preco": false,
-   "subiu_preco": false
-  },
-  {
-   "fonte": "Superbid",
-   "id": "superbid-5137457",
-   "titulo": "01 SCANNER DE MESA PROFISSIONAL DE GRANDE FORMATO MICROTEK SCANMAKER 9800XL  - NÃO TESTADO - NO ESTADO - SEM GARANTIA",
-   "categoria": "Informática",
-   "lance_atual": 1000,
-   "encerramento": "2027-01-23 10:30",
-   "cidade": "Canoas",
-   "uf": "RS",
-   "publico": "PF e PJ",
-   "link": "https://www.superbid.net/oferta/01-scanner-de-mesa-profissional-de-grande-formato-microtek-scanmaker-9800xl-nao--5137457",
-   "valor_avaliacao": null,
-   "imagem": "https://ms.sbwebservices.net/photos/fe140189-6871-4fd4-88dd-1e5ca229a131.jpg",
-   "observacoes": [
-    "Confirme nas condições do leilão se aceita pessoa física"
-   ],
-   "detalhes": {
-    "lances": 0,
-    "leiloeiro": "NP LEILÕES",
-    "leilao": "LEILAO DE PRODUTOS DIVERSOS"
-   },
-   "prioridade": false,
-   "destaque": false,
-   "coletor": "Superbid",
-   "primeiro_visto": "2026-12-15",
-   "historico_precos": [
-    {
-     "data": "2026-12-15",
-     "preco": 1000
-    }
-   ],
-   "preco_anterior": null,
-   "variacao": null,
-   "variacao_pct": null,
-   "variacao_em": null,
-   "baixou_preco": false,
-   "subiu_preco": false
-  },
-  {
-   "fonte": "Superbid",
-   "id": "superbid-5137458",
-   "titulo": "01 CENTRAL TELEFONICA SIEMENS HIPATH 115  - NÃO TESTADO - NO ESTADO - SEM GARANTIA",
-   "categoria": "Informática",
-   "lance_atual": 250,
-   "encerramento": "2027-01-23 10:30",
-   "cidade": "Canoas",
-   "uf": "RS",
-   "publico": "PF e PJ",
-   "link": "https://www.superbid.net/oferta/01-central-telefonica-siemens-hipath-115-nao-testado-no-estado-sem-garantia-5137458",
-   "valor_avaliacao": null,
-   "imagem": "https://ms.sbwebservices.net/photos/a948e0ca-efb0-4b27-bff6-d054407b5c45.jpg",
-   "observacoes": [
-    "Confirme nas condições do leilão se aceita pessoa física"
-   ],
-   "detalhes": {
-    "lances": 0,
-    "leiloeiro": "NP LEILÕES",
-    "leilao": "LEILAO DE PRODUTOS DIVERSOS"
-   },
-   "prioridade": false,
-   "destaque": false,
-   "coletor": "Superbid",
-   "primeiro_visto": "2026-12-15",
-   "historico_precos": [
-    {
-     "data": "2026-12-15",
-     "preco": 250
-    }
-   ],
-   "preco_anterior": null,
-   "variacao": null,
-   "variacao_pct": null,
-   "variacao_em": null,
-   "baixou_preco": false,
-   "subiu_preco": false
-  },
-  {
-   "fonte": "Superbid",
-   "id": "superbid-5137459",
-   "titulo": "LOTE CONTENDO APROXIMADAMENTE 8 GRAVADORES DE VÍDEO DIGITAL DVR DIVERSOS  - NÃO TESTADO - NO ESTADO - SEM GARANTIA",
-   "categoria": "Informática",
-   "lance_atual": 250,
-   "encerramento": "2027-01-23 10:30",
-   "cidade": "Canoas",
-   "uf": "RS",
-   "publico": "PF e PJ",
-   "link": "https://www.superbid.net/oferta/lote-contendo-aproximadamente-8-gravadores-de-video-digital-dvr-diversos-nao-tes-5137459",
-   "valor_avaliacao": null,
-   "imagem": "https://ms.sbwebservices.net/photos/90e5cb79-43ed-4651-a252-a4a5590fe6c6.jpg",
-   "observacoes": [
-    "Confirme nas condições do leilão se aceita pessoa física"
-   ],
-   "detalhes": {
-    "lances": 0,
-    "leiloeiro": "NP LEILÕES",
-    "leilao": "LEILAO DE PRODUTOS DIVERSOS"
-   },
-   "prioridade": false,
-   "destaque": false,
-   "coletor": "Superbid",
-   "primeiro_visto": "2026-12-15",
-   "historico_precos": [
-    {
-     "data": "2026-12-15",
-     "preco": 250
-    }
-   ],
-   "preco_anterior": null,
-   "variacao": null,
-   "variacao_pct": null,
-   "variacao_em": null,
-   "baixou_preco": false,
-   "subiu_preco": false
-  },
-  {
-   "fonte": "Superbid",
-   "id": "superbid-5137460",
-   "titulo": "01 CENTRAL TELEFONICA INTELBRAS CORP 16000  - NÃO TESTADO - NO ESTADO - SEM GARANTIA",
-   "categoria": "Telefonia",
-   "lance_atual": 250,
-   "encerramento": "2027-01-23 10:30",
-   "cidade": "Canoas",
-   "uf": "RS",
-   "publico": "PF e PJ",
-   "link": "https://www.superbid.net/oferta/01-central-telefonica-intelbras-corp-16000-nao-testado-no-estado-sem-garantia-5137460",
-   "valor_avaliacao": null,
-   "imagem": "https://ms.sbwebservices.net/photos/3c59d921-1e45-4889-ac26-87f9f7a7b519.jpg",
-   "observacoes": [
-    "Confirme nas condições do leilão se aceita pessoa física"
-   ],
-   "detalhes": {
-    "lances": 0,
-    "leiloeiro": "NP LEILÕES",
-    "leilao": "LEILAO DE PRODUTOS DIVERSOS"
-   },
-   "prioridade": false,
-   "destaque": false,
-   "coletor": "Superbid",
-   "primeiro_visto": "2026-12-15",
-   "historico_precos": [
-    {
-     "data": "2026-12-15",
-     "preco": 250
-    }
-   ],
-   "preco_anterior": null,
-   "variacao": null,
-   "variacao_pct": null,
-   "variacao_em": null,
-   "baixou_preco": false,
-   "subiu_preco": false
-  },
-  {
-   "fonte": "Superbid",
-   "id": "superbid-5137461",
-   "titulo": "LOTE CONTENDO APROXIMADAMENTE 3 ACCESS POINT HP - NÃO TESTADO - NO ESTADO - SEM GARANTIA",
-   "categoria": "Informática",
-   "lance_atual": 450,
-   "encerramento": "2027-01-23 10:30",
-   "cidade": "Canoas",
-   "uf": "RS",
-   "publico": "PF e PJ",
-   "link": "https://www.superbid.net/oferta/lote-contendo-aproximadamente-3-access-point-hp-nao-testado-no-estado-sem-garant-5137461",
-   "valor_avaliacao": null,
-   "imagem": "https://ms.sbwebservices.net/photos/27c2ebd0-bc84-4b31-84af-3b448d52252d.jpg",
-   "observacoes": [
-    "Confirme nas condições do leilão se aceita pessoa física"
-   ],
-   "detalhes": {
-    "lances": 0,
-    "leiloeiro": "NP LEILÕES",
-    "leilao": "LEILAO DE PRODUTOS DIVERSOS"
-   },
-   "prioridade": false,
-   "destaque": false,
-   "coletor": "Superbid",
-   "primeiro_visto": "2026-12-15",
-   "historico_precos": [
-    {
-     "data": "2026-12-15",
-     "preco": 450
-    }
-   ],
-   "preco_anterior": null,
-   "variacao": null,
-   "variacao_pct": null,
-   "variacao_em": null,
-   "baixou_preco": false,
-   "subiu_preco": false
-  },
-  {
-   "fonte": "Superbid",
-   "id": "superbid-5137462",
-   "titulo": "LOTE CONTENDO APROXIMADAMENTE 6 PINACULO - NO ESTADO - SEM GARANTIA",
-   "categoria": "Informática",
-   "lance_atual": 900,
-   "encerramento": "2027-01-23 10:30",
-   "cidade": "Canoas",
-   "uf": "RS",
-   "publico": "PF e PJ",
-   "link": "https://www.superbid.net/oferta/lote-contendo-aproximadamente-6-pinaculo-no-estado-sem-garantia-5137462",
-   "valor_avaliacao": null,
-   "imagem": "https://ms.sbwebservices.net/photos/73289413-0644-4082-a522-10c7b514cc52.jpg",
-   "observacoes": [
-    "Confirme nas condições do leilão se aceita pessoa física"
-   ],
-   "detalhes": {
-    "lances": 0,
-    "leiloeiro": "NP LEILÕES",
-    "leilao": "LEILAO DE PRODUTOS DIVERSOS"
-   },
-   "prioridade": false,
-   "destaque": false,
-   "coletor": "Superbid",
-   "primeiro_visto": "2026-12-15",
-   "historico_precos": [
-    {
-     "data": "2026-12-15",
-     "preco": 900
-    }
-   ],
-   "preco_anterior": null,
-   "variacao": null,
-   "variacao_pct": null,
-   "variacao_em": null,
-   "baixou_preco": false,
-   "subiu_preco": false
-  },
-  {
-   "fonte": "Superbid",
-   "id": "superbid-5137463",
-   "titulo": "01 TV LG 32 - NO ESTADO - SEM GARANTIA",
-   "categoria": "Eletrônicos",
-   "lance_atual": 250,
-   "encerramento": "2027-01-23 10:30",
-   "cidade": "Canoas",
-   "uf": "RS",
-   "publico": "PF e PJ",
-   "link": "https://www.superbid.net/oferta/01-tv-lg-32-no-estado-sem-garantia-5137463",
-   "valor_avaliacao": null,
-   "imagem": "https://ms.sbwebservices.net/photos/b88b232e-c195-49e3-ab96-2f2c4f4253f8.jpg",
-   "observacoes": [
-    "Confirme nas condições do leilão se aceita pessoa física"
-   ],
-   "detalhes": {
-    "lances": 0,
-    "leiloeiro": "NP LEILÕES",
-    "leilao": "LEILAO DE PRODUTOS DIVERSOS"
-   },
-   "prioridade": false,
-   "destaque": false,
-   "coletor": "Superbid",
-   "primeiro_visto": "2026-12-15",
-   "historico_precos": [
-    {
-     "data": "2026-12-15",
-     "preco": 250
-    }
-   ],
-   "preco_anterior": null,
-   "variacao": null,
-   "variacao_pct": null,
-   "variacao_em": null,
-   "baixou_preco": false,
-   "subiu_preco": false
-  },
-  {
-   "fonte": "Superbid",
-   "id": "superbid-5137464",
-   "titulo": "01 TV AOC 32 - NO ESTADO - SEM GARANTIA",
-   "categoria": "Eletrônicos",
-   "lance_atual": 350,
-   "encerramento": "2027-01-23 10:30",
-   "cidade": "Canoas",
-   "uf": "RS",
-   "publico": "PF e PJ",
-   "link": "https://www.superbid.net/oferta/01-tv-aoc-32-no-estado-sem-garantia-5137464",
-   "valor_avaliacao": null,
-   "imagem": "https://ms.sbwebservices.net/photos/c7807426-c81e-4b6b-b0ac-035b590af1b3.jpg",
-   "observacoes": [
-    "Confirme nas condições do leilão se aceita pessoa física"
-   ],
-   "detalhes": {
-    "lances": 0,
-    "leiloeiro": "NP LEILÕES",
-    "leilao": "LEILAO DE PRODUTOS DIVERSOS"
-   },
-   "prioridade": false,
-   "destaque": false,
-   "coletor": "Superbid",
-   "primeiro_visto": "2026-12-15",
-   "historico_precos": [
-    {
-     "data": "2026-12-15",
-     "preco": 350
-    }
-   ],
-   "preco_anterior": null,
-   "variacao": null,
-   "variacao_pct": null,
-   "variacao_em": null,
-   "baixou_preco": false,
-   "subiu_preco": false
-  },
-  {
-   "fonte": "Superbid",
-   "id": "superbid-5137465",
-   "titulo": "01 TV LG 42 - NO ESTADO - SEM GARANTIA",
-   "categoria": "Eletrônicos",
-   "lance_atual": 450,
-   "encerramento": "2027-01-23 10:30",
-   "cidade": "Canoas",
-   "uf": "RS",
-   "publico": "PF e PJ",
-   "link": "https://www.superbid.net/oferta/01-tv-lg-42-no-estado-sem-garantia-5137465",
-   "valor_avaliacao": null,
-   "imagem": "https://ms.sbwebservices.net/photos/0be3be38-ed82-4c17-a4e1-a10a5e5a1eff.jpg",
-   "observacoes": [
-    "Confirme nas condições do leilão se aceita pessoa física"
-   ],
-   "detalhes": {
-    "lances": 0,
-    "leiloeiro": "NP LEILÕES",
-    "leilao": "LEILAO DE PRODUTOS DIVERSOS"
-   },
-   "prioridade": false,
-   "destaque": false,
-   "coletor": "Superbid",
-   "primeiro_visto": "2026-12-15",
-   "historico_precos": [
-    {
-     "data": "2026-12-15",
-     "preco": 450
-    }
-   ],
-   "preco_anterior": null,
-   "variacao": null,
-   "variacao_pct": null,
-   "variacao_em": null,
-   "baixou_preco": false,
-   "subiu_preco": false
-  },
-  {
-   "fonte": "Superbid",
-   "id": "superbid-5137466",
-   "titulo": "01 NOTEBOOK ASUS PENTIUM 512MB - NO ESTADO - SEM GARANTIA",
-   "categoria": "Informática",
-   "lance_atual": 150,
-   "encerramento": "2027-01-23 10:30",
-   "cidade": "Canoas",
-   "uf": "RS",
-   "publico": "PF e PJ",
-   "link": "https://www.superbid.net/oferta/01-notebook-asus-pentium-512mb-no-estado-sem-garantia-5137466",
-   "valor_avaliacao": null,
-   "imagem": "https://ms.sbwebservices.net/photos/4659bbab-f705-458c-aec4-79732ce6642f.jpg",
-   "observacoes": [
-    "Confirme nas condições do leilão se aceita pessoa física"
-   ],
-   "detalhes": {
-    "lances": 0,
-    "leiloeiro": "NP LEILÕES",
-    "leilao": "LEILAO DE PRODUTOS DIVERSOS"
-   },
-   "prioridade": false,
-   "destaque": false,
-   "coletor": "Superbid",
-   "primeiro_visto": "2026-12-15",
-   "historico_precos": [
-    {
-     "data": "2026-12-15",
-     "preco": 150
-    }
-   ],
-   "preco_anterior": null,
-   "variacao": null,
-   "variacao_pct": null,
-   "variacao_em": null,
-   "baixou_preco": false,
-   "subiu_preco": false
-  },
-  {
-   "fonte": "Superbid",
-   "id": "superbid-5137467",
-   "titulo": "01 NOTEBOOK POSITIVO CORE 2 DUO 2GB HD60 - NO ESTADO - SEM GARANTIA",
-   "categoria": "Informática",
-   "lance_atual": 200,
-   "encerramento": "2027-01-23 10:30",
-   "cidade": "Canoas",
-   "uf": "RS",
-   "publico": "PF e PJ",
-   "link": "https://www.superbid.net/oferta/01-notebook-positivo-core-2-duo-2gb-hd60-no-estado-sem-garantia-5137467",
-   "valor_avaliacao": null,
-   "imagem": "https://ms.sbwebservices.net/photos/a01ee74f-9b80-4668-8439-26511e4ee9a3.jpg",
-   "observacoes": [
-    "Confirme nas condições do leilão se aceita pessoa física"
-   ],
-   "detalhes": {
-    "lances": 0,
-    "leiloeiro": "NP LEILÕES",
-    "leilao": "LEILAO DE PRODUTOS DIVERSOS"
-   },
-   "prioridade": false,
-   "destaque": false,
-   "coletor": "Superbid",
-   "primeiro_visto": "2026-12-15",
-   "historico_precos": [
-    {
-     "data": "2026-12-15",
-     "preco": 200
-    }
-   ],
-   "preco_anterior": null,
-   "variacao": null,
-   "variacao_pct": null,
-   "variacao_em": null,
-   "baixou_preco": false,
-   "subiu_preco": false
-  },
-  {
-   "fonte": "Superbid",
-   "id": "superbid-5137468",
-   "titulo": "01 NOTEBOOK ACER CORE 2 DUO 4GB - NO ESTADO - SEM GARANTIA",
-   "categoria": "Informática",
-   "lance_atual": 150,
-   "encerramento": "2027-01-23 10:30",
-   "cidade": "Canoas",
-   "uf": "RS",
-   "publico": "PF e PJ",
-   "link": "https://www.superbid.net/oferta/01-notebook-acer-core-2-duo-4gb-no-estado-sem-garantia-5137468",
-   "valor_avaliacao": null,
-   "imagem": "https://ms.sbwebservices.net/photos/216e1658-6c09-4f89-9755-7744601e0b97.jpg",
-   "observacoes": [
-    "Confirme nas condições do leilão se aceita pessoa física"
-   ],
-   "detalhes": {
-    "lances": 0,
-    "leiloeiro": "NP LEILÕES",
-    "leilao": "LEILAO DE PRODUTOS DIVERSOS"
-   },
-   "prioridade": false,
-   "destaque": false,
-   "coletor": "Superbid",
-   "primeiro_visto": "2026-12-15",
-   "historico_precos": [
-    {
-     "data": "2026-12-15",
-     "preco": 150
-    }
-   ],
-   "preco_anterior": null,
-   "variacao": null,
-   "variacao_pct": null,
-   "variacao_em": null,
-   "baixou_preco": false,
-   "subiu_preco": false
-  },
-  {
-   "fonte": "Superbid",
-   "id": "superbid-5137469",
-   "titulo": "01 NOTEBOOK HP I3 4GB - NO ESTADO - SEM GARANTIA",
-   "categoria": "Informática",
-   "lance_atual": 300,
-   "encerramento": "2027-01-23 10:30",
-   "cidade": "Canoas",
-   "uf": "RS",
-   "publico": "PF e PJ",
-   "link": "https://www.superbid.net/oferta/01-notebook-hp-i3-4gb-no-estado-sem-garantia-5137469",
-   "valor_avaliacao": null,
-   "imagem": "https://ms.sbwebservices.net/photos/bb2b288e-7f31-4021-a6d5-40aa007c9f82.jpg",
-   "observacoes": [
-    "Confirme nas condições do leilão se aceita pessoa física"
-   ],
-   "detalhes": {
-    "lances": 0,
-    "leiloeiro": "NP LEILÕES",
-    "leilao": "LEILAO DE PRODUTOS DIVERSOS"
-   },
-   "prioridade": false,
-   "destaque": false,
-   "coletor": "Superbid",
-   "primeiro_visto": "2026-12-15",
-   "historico_precos": [
-    {
-     "data": "2026-12-15",
-     "preco": 300
-    }
-   ],
-   "preco_anterior": null,
-   "variacao": null,
-   "variacao_pct": null,
-   "variacao_em": null,
-   "baixou_preco": false,
-   "subiu_preco": false
-  },
-  {
-   "fonte": "Superbid",
-   "id": "superbid-5137470",
-   "titulo": "01 NOTEBOOK ACER I3 2GB - NO ESTADO - SEM GARANTIA",
-   "categoria": "Informática",
-   "lance_atual": 300,
-   "encerramento": "2027-01-23 10:30",
-   "cidade": "Canoas",
-   "uf": "RS",
-   "publico": "PF e PJ",
-   "link": "https://www.superbid.net/oferta/01-notebook-acer-i3-2gb-no-estado-sem-garantia-5137470",
-   "valor_avaliacao": null,
-   "imagem": "https://ms.sbwebservices.net/photos/05ceba73-b188-431a-99d6-2e9ad7bc775b.jpg",
-   "observacoes": [
-    "Confirme nas condições do leilão se aceita pessoa física"
-   ],
-   "detalhes": {
-    "lances": 0,
-    "leiloeiro": "NP LEILÕES",
-    "leilao": "LEILAO DE PRODUTOS DIVERSOS"
-   },
-   "prioridade": false,
-   "destaque": false,
-   "coletor": "Superbid",
-   "primeiro_visto": "2026-12-15",
-   "historico_precos": [
-    {
-     "data": "2026-12-15",
-     "preco": 300
-    }
-   ],
-   "preco_anterior": null,
-   "variacao": null,
-   "variacao_pct": null,
-   "variacao_em": null,
-   "baixou_preco": false,
-   "subiu_preco": false
-  },
-  {
-   "fonte": "Superbid",
-   "id": "superbid-5137471",
-   "titulo": "01 NOTEBOOK POSITIVO I3 2GB - NO ESTADO - SEM GARANTIA",
-   "categoria": "Informática",
-   "lance_atual": 300,
-   "encerramento": "2027-01-23 10:30",
-   "cidade": "Canoas",
-   "uf": "RS",
-   "publico": "PF e PJ",
-   "link": "https://www.superbid.net/oferta/01-notebook-positivo-i3-2gb-no-estado-sem-garantia-5137471",
-   "valor_avaliacao": null,
-   "imagem": "https://ms.sbwebservices.net/photos/8afbe6b8-03c8-43a1-96c7-4e16003c7867.jpg",
-   "observacoes": [
-    "Confirme nas condições do leilão se aceita pessoa física"
-   ],
-   "detalhes": {
-    "lances": 0,
-    "leiloeiro": "NP LEILÕES",
-    "leilao": "LEILAO DE PRODUTOS DIVERSOS"
-   },
-   "prioridade": false,
-   "destaque": false,
-   "coletor": "Superbid",
-   "primeiro_visto": "2026-12-15",
-   "historico_precos": [
-    {
-     "data": "2026-12-15",
-     "preco": 300
-    }
-   ],
-   "preco_anterior": null,
-   "variacao": null,
-   "variacao_pct": null,
-   "variacao_em": null,
-   "baixou_preco": false,
-   "subiu_preco": false
-  },
-  {
-   "fonte": "Superbid",
-   "id": "superbid-5137472",
-   "titulo": "01 NOTEBOOK AVELL CORE 2 DUO 4GB - NO ESTADO - SEM GARANTIA",
-   "categoria": "Informática",
-   "lance_atual": 200,
-   "encerramento": "2027-01-23 10:30",
-   "cidade": "Canoas",
-   "uf": "RS",
-   "publico": "PF e PJ",
-   "link": "https://www.superbid.net/oferta/01-notebook-avell-core-2-duo-4gb-no-estado-sem-garantia-5137472",
-   "valor_avaliacao": null,
-   "imagem": "https://ms.sbwebservices.net/photos/3750a00e-f496-4656-b2d7-d4b7edf93421.jpg",
-   "observacoes": [
-    "Confirme nas condições do leilão se aceita pessoa física"
-   ],
-   "detalhes": {
-    "lances": 0,
-    "leiloeiro": "NP LEILÕES",
-    "leilao": "LEILAO DE PRODUTOS DIVERSOS"
-   },
-   "prioridade": false,
-   "destaque": false,
-   "coletor": "Superbid",
-   "primeiro_visto": "2026-12-15",
-   "historico_precos": [
-    {
-     "data": "2026-12-15",
-     "preco": 200
-    }
-   ],
-   "preco_anterior": null,
-   "variacao": null,
-   "variacao_pct": null,
-   "variacao_em": null,
-   "baixou_preco": false,
-   "subiu_preco": false
-  },
-  {
-   "fonte": "Superbid",
-   "id": "superbid-5137473",
-   "titulo": "01 NOTEBOOK DATEN I5 2GB - NO ESTADO - SEM GARANTIA",
-   "categoria": "Informática",
-   "lance_atual": 400,
-   "encerramento": "2027-01-23 10:30",
-   "cidade": "Canoas",
-   "uf": "RS",
-   "publico": "PF e PJ",
-   "link": "https://www.superbid.net/oferta/01-notebook-daten-i5-2gb-no-estado-sem-garantia-5137473",
-   "valor_avaliacao": null,
-   "imagem": "https://ms.sbwebservices.net/photos/c96394ce-dd55-48a3-b6c5-9b3cba5acafc.jpg",
-   "observacoes": [
-    "Confirme nas condições do leilão se aceita pessoa física"
-   ],
-   "detalhes": {
-    "lances": 0,
-    "leiloeiro": "NP LEILÕES",
-    "leilao": "LEILAO DE PRODUTOS DIVERSOS"
-   },
-   "prioridade": false,
-   "destaque": false,
-   "coletor": "Superbid",
-   "primeiro_visto": "2026-12-15",
-   "historico_precos": [
-    {
-     "data": "2026-12-15",
-     "preco": 400
-    }
-   ],
-   "preco_anterior": null,
-   "variacao": null,
-   "variacao_pct": null,
-   "variacao_em": null,
-   "baixou_preco": false,
-   "subiu_preco": false
-  },
-  {
-   "fonte": "Superbid",
-   "id": "superbid-5137474",
-   "titulo": "01 NOTEBOOK DATEN I3 2GB - NO ESTADO - SEM GARANTIA",
-   "categoria": "Informática",
-   "lance_atual": 350,
-   "encerramento": "2027-01-23 10:30",
-   "cidade": "Canoas",
-   "uf": "RS",
-   "publico": "PF e PJ",
-   "link": "https://www.superbid.net/oferta/01-notebook-daten-i3-2gb-no-estado-sem-garantia-5137474",
-   "valor_avaliacao": null,
-   "imagem": "https://ms.sbwebservices.net/photos/7b8d8d10-36dd-4921-a832-94999f08bc86.jpg",
-   "observacoes": [
-    "Confirme nas condições do leilão se aceita pessoa física"
-   ],
-   "detalhes": {
-    "lances": 0,
-    "leiloeiro": "NP LEILÕES",
-    "leilao": "LEILAO DE PRODUTOS DIVERSOS"
-   },
-   "prioridade": false,
-   "destaque": false,
-   "coletor": "Superbid",
-   "primeiro_visto": "2026-12-15",
-   "historico_precos": [
-    {
-     "data": "2026-12-15",
-     "preco": 350
-    }
-   ],
-   "preco_anterior": null,
-   "variacao": null,
-   "variacao_pct": null,
-   "variacao_em": null,
-   "baixou_preco": false,
-   "subiu_preco": false
-  },
-  {
-   "fonte": "Superbid",
-   "id": "superbid-5137475",
-   "titulo": "01 NOTEBOOK DATEN I5 2GB - NO ESTADO - SEM GARANTIA",
-   "categoria": "Informática",
-   "lance_atual": 350,
-   "encerramento": "2027-01-23 10:30",
-   "cidade": "Canoas",
-   "uf": "RS",
-   "publico": "PF e PJ",
-   "link": "https://www.superbid.net/oferta/01-notebook-daten-i5-2gb-no-estado-sem-garantia-5137475",
-   "valor_avaliacao": null,
-   "imagem": "https://ms.sbwebservices.net/photos/1cbdeae4-3549-4d28-b1ef-d79948dc734f.jpg",
-   "observacoes": [
-    "Confirme nas condições do leilão se aceita pessoa física"
-   ],
-   "detalhes": {
-    "lances": 0,
-    "leiloeiro": "NP LEILÕES",
-    "leilao": "LEILAO DE PRODUTOS DIVERSOS"
-   },
-   "prioridade": false,
-   "destaque": false,
-   "coletor": "Superbid",
-   "primeiro_visto": "2026-12-15",
-   "historico_precos": [
-    {
-     "data": "2026-12-15",
-     "preco": 350
-    }
-   ],
-   "preco_anterior": null,
-   "variacao": null,
-   "variacao_pct": null,
-   "variacao_em": null,
-   "baixou_preco": false,
-   "subiu_preco": false
-  },
-  {
-   "fonte": "Superbid",
-   "id": "superbid-5137476",
-   "titulo": "01 NOTEBOOK GIGABYTE CORE 2 DUO 2GB - NO ESTADO - SEM GARANTIA",
-   "categoria": "Informática",
-   "lance_atual": 150,
-   "encerramento": "2027-01-23 10:30",
-   "cidade": "Canoas",
-   "uf": "RS",
-   "publico": "PF e PJ",
-   "link": "https://www.superbid.net/oferta/01-notebook-gigabyte-core-2-duo-2gb-no-estado-sem-garantia-5137476",
-   "valor_avaliacao": null,
-   "imagem": "https://ms.sbwebservices.net/photos/2eeaa7f1-5ff0-4130-9272-a903a6e3663a.jpg",
-   "observacoes": [
-    "Confirme nas condições do leilão se aceita pessoa física"
-   ],
-   "detalhes": {
-    "lances": 0,
-    "leiloeiro": "NP LEILÕES",
-    "leilao": "LEILAO DE PRODUTOS DIVERSOS"
-   },
-   "prioridade": false,
-   "destaque": false,
-   "coletor": "Superbid",
-   "primeiro_visto": "2026-12-15",
-   "historico_precos": [
-    {
-     "data": "2026-12-15",
-     "preco": 150
-    }
-   ],
-   "preco_anterior": null,
-   "variacao": null,
-   "variacao_pct": null,
-   "variacao_em": null,
-   "baixou_preco": false,
-   "subiu_preco": false
-  },
-  {
-   "fonte": "Superbid",
-   "id": "superbid-5137477",
-   "titulo": "01 NOTEBOOK ACER PENTIUM 2GB - NO ESTADO - SEM GARANTIA",
-   "categoria": "Informática",
-   "lance_atual": 150,
-   "encerramento": "2027-01-23 10:30",
-   "cidade": "Canoas",
-   "uf": "RS",
-   "publico": "PF e PJ",
-   "link": "https://www.superbid.net/oferta/01-notebook-acer-pentium-2gb-no-estado-sem-garantia-5137477",
-   "valor_avaliacao": null,
-   "imagem": "https://ms.sbwebservices.net/photos/e253cb5d-e4cc-4e7f-8b2e-554541268604.jpg",
-   "observacoes": [
-    "Confirme nas condições do leilão se aceita pessoa física"
-   ],
-   "detalhes": {
-    "lances": 0,
-    "leiloeiro": "NP LEILÕES",
-    "leilao": "LEILAO DE PRODUTOS DIVERSOS"
-   },
-   "prioridade": false,
-   "destaque": false,
-   "coletor": "Superbid",
-   "primeiro_visto": "2026-12-15",
-   "historico_precos": [
-    {
-     "data": "2026-12-15",
-     "preco": 150
-    }
-   ],
-   "preco_anterior": null,
-   "variacao": null,
-   "variacao_pct": null,
-   "variacao_em": null,
-   "baixou_preco": false,
-   "subiu_preco": false
-  },
-  {
-   "fonte": "Superbid",
-   "id": "superbid-5137478",
-   "titulo": "01 NOTEBOOK INFOWAY CORE 2 DUO 2GB - NO ESTADO - SEM GARANTIA",
-   "categoria": "Informática",
-   "lance_atual": 150,
-   "encerramento": "2027-01-23 10:30",
-   "cidade": "Canoas",
-   "uf": "RS",
-   "publico": "PF e PJ",
-   "link": "https://www.superbid.net/oferta/01-notebook-infoway-core-2-duo-2gb-no-estado-sem-garantia-5137478",
-   "valor_avaliacao": null,
-   "imagem": "https://ms.sbwebservices.net/photos/dcb2d31b-7d5f-4dfb-8821-ae8c232d39f1.jpg",
-   "observacoes": [
-    "Confirme nas condições do leilão se aceita pessoa física"
-   ],
-   "detalhes": {
-    "lances": 0,
-    "leiloeiro": "NP LEILÕES",
-    "leilao": "LEILAO DE PRODUTOS DIVERSOS"
-   },
-   "prioridade": false,
-   "destaque": false,
-   "coletor": "Superbid",
-   "primeiro_visto": "2026-12-15",
-   "historico_precos": [
-    {
-     "data": "2026-12-15",
-     "preco": 150
-    }
-   ],
-   "preco_anterior": null,
-   "variacao": null,
-   "variacao_pct": null,
-   "variacao_em": null,
-   "baixou_preco": false,
-   "subiu_preco": false
-  },
-  {
-   "fonte": "Superbid",
-   "id": "superbid-5137479",
-   "titulo": "01 NOTEBOOK LENOVO CORE 2 DUO 4GB - NO ESTADO - SEM GARANTIA",
-   "categoria": "Informática",
-   "lance_atual": 200,
-   "encerramento": "2027-01-23 10:30",
-   "cidade": "Canoas",
-   "uf": "RS",
-   "publico": "PF e PJ",
-   "link": "https://www.superbid.net/oferta/01-notebook-lenovo-core-2-duo-4gb-no-estado-sem-garantia-5137479",
-   "valor_avaliacao": null,
-   "imagem": "https://ms.sbwebservices.net/photos/138bbc21-6c9e-430a-bfab-b58f183b3a2b.jpg",
-   "observacoes": [
-    "Confirme nas condições do leilão se aceita pessoa física"
-   ],
-   "detalhes": {
-    "lances": 0,
-    "leiloeiro": "NP LEILÕES",
-    "leilao": "LEILAO DE PRODUTOS DIVERSOS"
-   },
-   "prioridade": false,
-   "destaque": false,
-   "coletor": "Superbid",
-   "primeiro_visto": "2026-12-15",
-   "historico_precos": [
-    {
-     "data": "2026-12-15",
-     "preco": 200
-    }
-   ],
-   "preco_anterior": null,
-   "variacao": null,
-   "variacao_pct": null,
-   "variacao_em": null,
-   "baixou_preco": false,
-   "subiu_preco": false
-  },
-  {
-   "fonte": "Superbid",
-   "id": "superbid-5137480",
-   "titulo": "LOTE CONTENDO APROXIMADAMENTE 12 TABLETS DIVERSOS - NO ESTADO - SEM GARANTIA",
-   "categoria": "Informática",
-   "lance_atual": 500,
-   "encerramento": "2027-01-23 10:30",
-   "cidade": "Canoas",
-   "uf": "RS",
-   "publico": "PF e PJ",
-   "link": "https://www.superbid.net/oferta/lote-contendo-aproximadamente-12-tablets-diversos-no-estado-sem-garantia-5137480",
-   "valor_avaliacao": null,
-   "imagem": "https://ms.sbwebservices.net/photos/c1d3d9d0-c4d2-4134-b601-0f339c3048c0.jpg",
-   "observacoes": [
-    "Confirme nas condições do leilão se aceita pessoa física"
-   ],
-   "detalhes": {
-    "lances": 0,
-    "leiloeiro": "NP LEILÕES",
-    "leilao": "LEILAO DE PRODUTOS DIVERSOS"
-   },
-   "prioridade": false,
-   "destaque": false,
-   "coletor": "Superbid",
-   "primeiro_visto": "2026-12-15",
-   "historico_precos": [
-    {
-     "data": "2026-12-15",
-     "preco": 500
-    }
-   ],
-   "preco_anterior": null,
-   "variacao": null,
-   "variacao_pct": null,
-   "variacao_em": null,
-   "baixou_preco": false,
-   "subiu_preco": false
-  },
-  {
-   "fonte": "Superbid",
-   "id": "superbid-5137481",
-   "titulo": "LOTE CONTENDO APROXIMADAMENTE 25 UNIDADES PINPAD SP30 - NO ESTADO - SEM GARANTIAS",
-   "categoria": "Informática",
-   "lance_atual": 250,
-   "encerramento": "2027-01-23 10:30",
-   "cidade": "Canoas",
-   "uf": "RS",
-   "publico": "PF e PJ",
-   "link": "https://www.superbid.net/oferta/lote-contendo-aproximadamente-25-unidades-pinpad-sp30-no-estado-sem-garantias-5137481",
-   "valor_avaliacao": null,
-   "imagem": "https://ms.sbwebservices.net/photos/02f7e569-90c5-49ff-aaf6-b377ce4d56f8.jpg",
-   "observacoes": [
-    "Confirme nas condições do leilão se aceita pessoa física"
-   ],
-   "detalhes": {
-    "lances": 0,
-    "leiloeiro": "NP LEILÕES",
-    "leilao": "LEILAO DE PRODUTOS DIVERSOS"
-   },
-   "prioridade": false,
-   "destaque": false,
-   "coletor": "Superbid",
-   "primeiro_visto": "2026-12-15",
-   "historico_precos": [
-    {
-     "data": "2026-12-15",
-     "preco": 250
-    }
-   ],
-   "preco_anterior": null,
-   "variacao": null,
-   "variacao_pct": null,
-   "variacao_em": null,
-   "baixou_preco": false,
-   "subiu_preco": false
-  },
-  {
-   "fonte": "Superbid",
-   "id": "superbid-5137482",
-   "titulo": "LOTE CONTENDO APROXIMADAMENTE 25 UNIDADES PINPAD SP30 - NO ESTADO - SEM GARANTIAS",
-   "categoria": "Informática",
-   "lance_atual": 250,
-   "encerramento": "2027-01-23 10:30",
-   "cidade": "Canoas",
-   "uf": "RS",
-   "publico": "PF e PJ",
-   "link": "https://www.superbid.net/oferta/lote-contendo-aproximadamente-25-unidades-pinpad-sp30-no-estado-sem-garantias-5137482",
-   "valor_avaliacao": null,
-   "imagem": "https://ms.sbwebservices.net/photos/5751a589-e021-4f9e-9286-65f0b2e32fba.jpg",
-   "observacoes": [
-    "Confirme nas condições do leilão se aceita pessoa física"
-   ],
-   "detalhes": {
-    "lances": 0,
-    "leiloeiro": "NP LEILÕES",
-    "leilao": "LEILAO DE PRODUTOS DIVERSOS"
-   },
-   "prioridade": false,
-   "destaque": false,
-   "coletor": "Superbid",
-   "primeiro_visto": "2026-12-15",
-   "historico_precos": [
-    {
-     "data": "2026-12-15",
-     "preco": 250
-    }
-   ],
-   "preco_anterior": null,
-   "variacao": null,
-   "variacao_pct": null,
-   "variacao_em": null,
-   "baixou_preco": false,
-   "subiu_preco": false
-  },
-  {
-   "fonte": "Superbid",
-   "id": "superbid-5137483",
-   "titulo": "01 NOTEBOOK INFOWAY I3 2GB - NO ESTADO - SEM GARANTIAS",
-   "categoria": "Informática",
-   "lance_atual": 300,
-   "encerramento": "2027-01-23 10:30",
-   "cidade": "Canoas",
-   "uf": "RS",
-   "publico": "PF e PJ",
-   "link": "https://www.superbid.net/oferta/01-notebook-infoway-i3-2gb-no-estado-sem-garantias-5137483",
-   "valor_avaliacao": null,
-   "imagem": "https://ms.sbwebservices.net/photos/0552de9a-de1f-478a-a3d8-0375cb52e9bc.jpg",
-   "observacoes": [
-    "Confirme nas condições do leilão se aceita pessoa física"
-   ],
-   "detalhes": {
-    "lances": 0,
-    "leiloeiro": "NP LEILÕES",
-    "leilao": "LEILAO DE PRODUTOS DIVERSOS"
-   },
-   "prioridade": false,
-   "destaque": false,
-   "coletor": "Superbid",
-   "primeiro_visto": "2026-12-15",
-   "historico_precos": [
-    {
-     "data": "2026-12-15",
-     "preco": 300
-    }
-   ],
-   "preco_anterior": null,
-   "variacao": null,
-   "variacao_pct": null,
-   "variacao_em": null,
-   "baixou_preco": false,
-   "subiu_preco": false
-  },
-  {
-   "fonte": "Superbid",
-   "id": "superbid-5137484",
-   "titulo": "01 NOTEBOOK POSITIVO I3 2GB HD 500 - NO ESTADO - SEM GARANTIAS",
-   "categoria": "Informática",
-   "lance_atual": 350,
-   "encerramento": "2027-01-23 10:30",
-   "cidade": "Canoas",
-   "uf": "RS",
-   "publico": "PF e PJ",
-   "link": "https://www.superbid.net/oferta/01-notebook-positivo-i3-2gb-hd-500-no-estado-sem-garantias-5137484",
-   "valor_avaliacao": null,
-   "imagem": "https://ms.sbwebservices.net/photos/54f576fe-9b6a-4777-97ed-7d647ed42682.jpg",
-   "observacoes": [
-    "Confirme nas condições do leilão se aceita pessoa física"
-   ],
-   "detalhes": {
-    "lances": 0,
-    "leiloeiro": "NP LEILÕES",
-    "leilao": "LEILAO DE PRODUTOS DIVERSOS"
-   },
-   "prioridade": false,
-   "destaque": false,
-   "coletor": "Superbid",
-   "primeiro_visto": "2026-12-15",
-   "historico_precos": [
-    {
-     "data": "2026-12-15",
-     "preco": 350
-    }
-   ],
-   "preco_anterior": null,
-   "variacao": null,
-   "variacao_pct": null,
-   "variacao_em": null,
-   "baixou_preco": false,
-   "subiu_preco": false
-  },
-  {
-   "fonte": "Superbid",
-   "id": "superbid-5137485",
-   "titulo": "01 APPLE POWER MAC G5 (MODELO A1047)  (NÃO ACOMPANHA MONITOR) - NO ESTADO - SEM GARANTIAS",
-   "categoria": "Informática",
-   "lance_atual": 500,
-   "encerramento": "2027-01-23 10:30",
-   "cidade": "Canoas",
-   "uf": "RS",
-   "publico": "PF e PJ",
-   "link": "https://www.superbid.net/oferta/01-apple-power-mac-g5-modelo-a1047-nao-acompanha-monitor-no-estado-sem-garantias-5137485",
-   "valor_avaliacao": null,
-   "imagem": "https://ms.sbwebservices.net/photos/8dd8a5da-4140-467b-b00b-3fe07b205dcc.jpg",
-   "observacoes": [
-    "Confirme nas condições do leilão se aceita pessoa física"
-   ],
-   "detalhes": {
-    "lances": 0,
-    "leiloeiro": "NP LEILÕES",
-    "leilao": "LEILAO DE PRODUTOS DIVERSOS"
-   },
-   "prioridade": false,
-   "destaque": false,
-   "coletor": "Superbid",
-   "primeiro_visto": "2026-12-15",
-   "historico_precos": [
-    {
-     "data": "2026-12-15",
-     "preco": 500
-    }
-   ],
-   "preco_anterior": null,
-   "variacao": null,
-   "variacao_pct": null,
-   "variacao_em": null,
-   "baixou_preco": false,
-   "subiu_preco": false
-  },
-  {
-   "fonte": "Superbid",
-   "id": "superbid-5137486",
-   "titulo": "01 APPLE POWER MAC G5 (MODELO A1047) (NÃO ACOMPANHA MONITOR) - NO ESTADO - SEM GARANTIAS",
-   "categoria": "Informática",
-   "lance_atual": 500,
-   "encerramento": "2027-01-23 10:30",
-   "cidade": "Canoas",
-   "uf": "RS",
-   "publico": "PF e PJ",
-   "link": "https://www.superbid.net/oferta/01-apple-power-mac-g5-modelo-a1047-nao-acompanha-monitor-no-estado-sem-garantias-5137486",
-   "valor_avaliacao": null,
-   "imagem": "https://ms.sbwebservices.net/photos/fb500e6b-0027-4549-9eaf-0738eecb74d7.jpg",
-   "observacoes": [
-    "Confirme nas condições do leilão se aceita pessoa física"
-   ],
-   "detalhes": {
-    "lances": 0,
-    "leiloeiro": "NP LEILÕES",
-    "leilao": "LEILAO DE PRODUTOS DIVERSOS"
-   },
-   "prioridade": false,
-   "destaque": false,
-   "coletor": "Superbid",
-   "primeiro_visto": "2026-12-15",
-   "historico_precos": [
-    {
-     "data": "2026-12-15",
-     "preco": 500
-    }
-   ],
-   "preco_anterior": null,
-   "variacao": null,
-   "variacao_pct": null,
-   "variacao_em": null,
-   "baixou_preco": false,
-   "subiu_preco": false
-  },
-  {
-   "fonte": "Superbid",
-   "id": "superbid-5137487",
-   "titulo": "01 NOTEBOOK LENOVO CENTRINO 2GB - NO ESTADO - SEM GARANTIAS",
-   "categoria": "Informática",
-   "lance_atual": 100,
-   "encerramento": "2027-01-23 10:30",
-   "cidade": "Canoas",
-   "uf": "RS",
-   "publico": "PF e PJ",
-   "link": "https://www.superbid.net/oferta/01-notebook-lenovo-centrino-2gb-no-estado-sem-garantias-5137487",
-   "valor_avaliacao": null,
-   "imagem": "https://ms.sbwebservices.net/photos/8cb1309d-3de4-46b4-b812-3a4651edb79f.jpg",
-   "observacoes": [
-    "Confirme nas condições do leilão se aceita pessoa física"
-   ],
-   "detalhes": {
-    "lances": 0,
-    "leiloeiro": "NP LEILÕES",
-    "leilao": "LEILAO DE PRODUTOS DIVERSOS"
-   },
-   "prioridade": false,
-   "destaque": false,
-   "coletor": "Superbid",
-   "primeiro_visto": "2026-12-15",
-   "historico_precos": [
-    {
-     "data": "2026-12-15",
-     "preco": 100
-    }
-   ],
-   "preco_anterior": null,
-   "variacao": null,
-   "variacao_pct": null,
-   "variacao_em": null,
-   "baixou_preco": false,
-   "subiu_preco": false
-  },
-  {
-   "fonte": "Superbid",
-   "id": "superbid-5137488",
-   "titulo": "LOTE CONTENDO APROXIMADAMENTE 02 APPLE MAC G3 - NO ESTADO - SEM GARANTIAS",
-   "categoria": "Informática",
-   "lance_atual": 500,
-   "encerramento": "2027-01-23 10:30",
-   "cidade": "Canoas",
-   "uf": "RS",
-   "publico": "PF e PJ",
-   "link": "https://www.superbid.net/oferta/lote-contendo-aproximadamente-02-apple-mac-g3-no-estado-sem-garantias-5137488",
-   "valor_avaliacao": null,
-   "imagem": "https://ms.sbwebservices.net/photos/7a905325-dee9-4a0d-b076-87e859f1d980.jpg",
-   "observacoes": [
-    "Confirme nas condições do leilão se aceita pessoa física"
-   ],
-   "detalhes": {
-    "lances": 0,
-    "leiloeiro": "NP LEILÕES",
-    "leilao": "LEILAO DE PRODUTOS DIVERSOS"
-   },
-   "prioridade": false,
-   "destaque": false,
-   "coletor": "Superbid",
-   "primeiro_visto": "2026-12-15",
-   "historico_precos": [
-    {
-     "data": "2026-12-15",
-     "preco": 500
-    }
-   ],
-   "preco_anterior": null,
-   "variacao": null,
-   "variacao_pct": null,
-   "variacao_em": null,
-   "baixou_preco": false,
-   "subiu_preco": false
-  },
-  {
-   "fonte": "Superbid",
-   "id": "superbid-5137489",
-   "titulo": "01 NOTEBOOK LENOVO I3 2GB - NO ESTADO - SEM GARANTIAS",
-   "categoria": "Informática",
-   "lance_atual": 150,
-   "encerramento": "2027-01-23 10:30",
-   "cidade": "Canoas",
-   "uf": "RS",
-   "publico": "PF e PJ",
-   "link": "https://www.superbid.net/oferta/01-notebook-lenovo-i3-2gb-no-estado-sem-garantias-5137489",
-   "valor_avaliacao": null,
-   "imagem": "https://ms.sbwebservices.net/photos/84bb6da9-b7f1-407b-83d1-2512b852ab08.jpg",
-   "observacoes": [
-    "Confirme nas condições do leilão se aceita pessoa física"
-   ],
-   "detalhes": {
-    "lances": 0,
-    "leiloeiro": "NP LEILÕES",
-    "leilao": "LEILAO DE PRODUTOS DIVERSOS"
-   },
-   "prioridade": false,
-   "destaque": false,
-   "coletor": "Superbid",
-   "primeiro_visto": "2026-12-15",
-   "historico_precos": [
-    {
-     "data": "2026-12-15",
-     "preco": 150
-    }
-   ],
-   "preco_anterior": null,
-   "variacao": null,
-   "variacao_pct": null,
-   "variacao_em": null,
-   "baixou_preco": false,
-   "subiu_preco": false
-  },
-  {
-   "fonte": "Superbid",
-   "id": "superbid-5137490",
-   "titulo": "01 MONITOR LG 42 - NO ESTADO - SEM GARANTIAS",
-   "categoria": "Informática",
-   "lance_atual": 300,
-   "encerramento": "2027-01-23 10:30",
-   "cidade": "Canoas",
-   "uf": "RS",
-   "publico": "PF e PJ",
-   "link": "https://www.superbid.net/oferta/01-monitor-lg-42-no-estado-sem-garantias-5137490",
-   "valor_avaliacao": null,
-   "imagem": "https://ms.sbwebservices.net/photos/a6b01b2c-61af-492f-8dab-71989a37e57b.jpg",
-   "observacoes": [
-    "Confirme nas condições do leilão se aceita pessoa física"
-   ],
-   "detalhes": {
-    "lances": 0,
-    "leiloeiro": "NP LEILÕES",
-    "leilao": "LEILAO DE PRODUTOS DIVERSOS"
-   },
-   "prioridade": false,
-   "destaque": false,
-   "coletor": "Superbid",
-   "primeiro_visto": "2026-12-15",
-   "historico_precos": [
-    {
-     "data": "2026-12-15",
-     "preco": 300
-    }
-   ],
-   "preco_anterior": null,
-   "variacao": null,
-   "variacao_pct": null,
-   "variacao_em": null,
-   "baixou_preco": false,
-   "subiu_preco": false
-  },
-  {
-   "fonte": "Superbid",
-   "id": "superbid-5137491",
-   "titulo": "01 NOTEBOOK HP CORE 2 DUO 2GB - NO ESTADO - SEM GARANTIAS",
-   "categoria": "Informática",
-   "lance_atual": 150,
-   "encerramento": "2027-01-23 10:30",
-   "cidade": "Canoas",
-   "uf": "RS",
-   "publico": "PF e PJ",
-   "link": "https://www.superbid.net/oferta/01-notebook-hp-core-2-duo-2gb-no-estado-sem-garantias-5137491",
-   "valor_avaliacao": null,
-   "imagem": "https://ms.sbwebservices.net/photos/50e81526-6f83-402f-84af-194163f4d2b7.jpg",
-   "observacoes": [
-    "Confirme nas condições do leilão se aceita pessoa física"
-   ],
-   "detalhes": {
-    "lances": 0,
-    "leiloeiro": "NP LEILÕES",
-    "leilao": "LEILAO DE PRODUTOS DIVERSOS"
-   },
-   "prioridade": false,
-   "destaque": false,
-   "coletor": "Superbid",
-   "primeiro_visto": "2026-12-15",
-   "historico_precos": [
-    {
-     "data": "2026-12-15",
-     "preco": 150
-    }
-   ],
-   "preco_anterior": null,
-   "variacao": null,
-   "variacao_pct": null,
-   "variacao_em": null,
-   "baixou_preco": false,
-   "subiu_preco": false
-  },
-  {
-   "fonte": "Superbid",
-   "id": "superbid-5137492",
-   "titulo": "01 MONITOR LG 42 - NO ESTADO - SEM GARANTIAS",
-   "categoria": "Informática",
-   "lance_atual": 300,
-   "encerramento": "2027-01-23 10:30",
-   "cidade": "Canoas",
-   "uf": "RS",
-   "publico": "PF e PJ",
-   "link": "https://www.superbid.net/oferta/01-monitor-lg-42-no-estado-sem-garantias-5137492",
-   "valor_avaliacao": null,
-   "imagem": "https://ms.sbwebservices.net/photos/00402f2d-8850-46ea-afb8-838c98c114cf.jpg",
-   "observacoes": [
-    "Confirme nas condições do leilão se aceita pessoa física"
-   ],
-   "detalhes": {
-    "lances": 0,
-    "leiloeiro": "NP LEILÕES",
-    "leilao": "LEILAO DE PRODUTOS DIVERSOS"
-   },
-   "prioridade": false,
-   "destaque": false,
-   "coletor": "Superbid",
-   "primeiro_visto": "2026-12-15",
-   "historico_precos": [
-    {
-     "data": "2026-12-15",
-     "preco": 300
-    }
-   ],
-   "preco_anterior": null,
-   "variacao": null,
-   "variacao_pct": null,
-   "variacao_em": null,
-   "baixou_preco": false,
-   "subiu_preco": false
-  },
-  {
-   "fonte": "Superbid",
-   "id": "superbid-5137493",
-   "titulo": "01 NOTEBOOK HP I3 2GB - NO ESTADO - SEM GARANTIAS",
-   "categoria": "Informática",
-   "lance_atual": 300,
-   "encerramento": "2027-01-23 10:30",
-   "cidade": "Canoas",
-   "uf": "RS",
-   "publico": "PF e PJ",
-   "link": "https://www.superbid.net/oferta/01-notebook-hp-i3-2gb-no-estado-sem-garantias-5137493",
-   "valor_avaliacao": null,
-   "imagem": "https://ms.sbwebservices.net/photos/854d46d6-58f4-47d9-85ba-57dfd6b26b07.jpg",
-   "observacoes": [
-    "Confirme nas condições do leilão se aceita pessoa física"
-   ],
-   "detalhes": {
-    "lances": 0,
-    "leiloeiro": "NP LEILÕES",
-    "leilao": "LEILAO DE PRODUTOS DIVERSOS"
-   },
-   "prioridade": false,
-   "destaque": false,
-   "coletor": "Superbid",
-   "primeiro_visto": "2026-12-15",
-   "historico_precos": [
-    {
-     "data": "2026-12-15",
-     "preco": 300
-    }
-   ],
-   "preco_anterior": null,
-   "variacao": null,
-   "variacao_pct": null,
-   "variacao_em": null,
-   "baixou_preco": false,
-   "subiu_preco": false
-  },
-  {
-   "fonte": "Superbid",
-   "id": "superbid-5137494",
-   "titulo": "01 NOTEBOOK HP I3 2GB - NO ESTADO - SEM GARANTIAS",
-   "categoria": "Informática",
-   "lance_atual": 300,
-   "encerramento": "2027-01-23 10:30",
-   "cidade": "Canoas",
-   "uf": "RS",
-   "publico": "PF e PJ",
-   "link": "https://www.superbid.net/oferta/01-notebook-hp-i3-2gb-no-estado-sem-garantias-5137494",
-   "valor_avaliacao": null,
-   "imagem": "https://ms.sbwebservices.net/photos/2b3e6eba-301c-47f1-ae9b-a7e6828a3814.jpg",
-   "observacoes": [
-    "Confirme nas condições do leilão se aceita pessoa física"
-   ],
-   "detalhes": {
-    "lances": 0,
-    "leiloeiro": "NP LEILÕES",
-    "leilao": "LEILAO DE PRODUTOS DIVERSOS"
-   },
-   "prioridade": false,
-   "destaque": false,
-   "coletor": "Superbid",
-   "primeiro_visto": "2026-12-15",
-   "historico_precos": [
-    {
-     "data": "2026-12-15",
-     "preco": 300
-    }
-   ],
-   "preco_anterior": null,
-   "variacao": null,
-   "variacao_pct": null,
-   "variacao_em": null,
-   "baixou_preco": false,
-   "subiu_preco": false
-  },
-  {
-   "fonte": "Superbid",
-   "id": "superbid-5137495",
-   "titulo": "01 NOTEBOOK EMACHINES I3 2GB - NO ESTADO - SEM GARANTIAS",
-   "categoria": "Informática",
-   "lance_atual": 300,
-   "encerramento": "2027-01-23 10:30",
-   "cidade": "Canoas",
-   "uf": "RS",
-   "publico": "PF e PJ",
-   "link": "https://www.superbid.net/oferta/01-notebook-emachines-i3-2gb-no-estado-sem-garantias-5137495",
-   "valor_avaliacao": null,
-   "imagem": "https://ms.sbwebservices.net/photos/65aeaddc-b994-44d6-a9d8-70c0d5c2b478.jpg",
-   "observacoes": [
-    "Confirme nas condições do leilão se aceita pessoa física"
-   ],
-   "detalhes": {
-    "lances": 0,
-    "leiloeiro": "NP LEILÕES",
-    "leilao": "LEILAO DE PRODUTOS DIVERSOS"
-   },
-   "prioridade": false,
-   "destaque": false,
-   "coletor": "Superbid",
-   "primeiro_visto": "2026-12-15",
-   "historico_precos": [
-    {
-     "data": "2026-12-15",
-     "preco": 300
-    }
-   ],
-   "preco_anterior": null,
-   "variacao": null,
-   "variacao_pct": null,
-   "variacao_em": null,
-   "baixou_preco": false,
-   "subiu_preco": false
-  },
-  {
-   "fonte": "Superbid",
-   "id": "superbid-5137496",
-   "titulo": "01 PROJETOR EPSON - NO ESTADO - SEM GARANTIAS",
-   "categoria": "Informática",
-   "lance_atual": 250,
-   "encerramento": "2027-01-23 10:30",
-   "cidade": "Canoas",
-   "uf": "RS",
-   "publico": "PF e PJ",
-   "link": "https://www.superbid.net/oferta/01-projetor-epson-no-estado-sem-garantias-5137496",
-   "valor_avaliacao": null,
-   "imagem": "https://ms.sbwebservices.net/photos/7c68f0c3-e6a4-4088-9a22-b69d70405589.jpg",
-   "observacoes": [
-    "Confirme nas condições do leilão se aceita pessoa física"
-   ],
-   "detalhes": {
-    "lances": 0,
-    "leiloeiro": "NP LEILÕES",
-    "leilao": "LEILAO DE PRODUTOS DIVERSOS"
-   },
-   "prioridade": false,
-   "destaque": false,
-   "coletor": "Superbid",
-   "primeiro_visto": "2026-12-15",
-   "historico_precos": [
-    {
-     "data": "2026-12-15",
-     "preco": 250
-    }
-   ],
-   "preco_anterior": null,
-   "variacao": null,
-   "variacao_pct": null,
-   "variacao_em": null,
-   "baixou_preco": false,
-   "subiu_preco": false
-  },
-  {
-   "fonte": "Superbid",
-   "id": "superbid-5137497",
-   "titulo": "01 PROJETOR EPSON - NO ESTADO - SEM GARANTIAS",
-   "categoria": "Informática",
-   "lance_atual": 250,
-   "encerramento": "2027-01-23 10:30",
-   "cidade": "Canoas",
-   "uf": "RS",
-   "publico": "PF e PJ",
-   "link": "https://www.superbid.net/oferta/01-projetor-epson-no-estado-sem-garantias-5137497",
-   "valor_avaliacao": null,
-   "imagem": "https://ms.sbwebservices.net/photos/6c4214cf-46df-457e-9b0a-2ab2d9f56aea.jpg",
-   "observacoes": [
-    "Confirme nas condições do leilão se aceita pessoa física"
-   ],
-   "detalhes": {
-    "lances": 1,
-    "leiloeiro": "NP LEILÕES",
-    "leilao": "LEILAO DE PRODUTOS DIVERSOS"
-   },
-   "prioridade": false,
-   "destaque": false,
-   "coletor": "Superbid",
-   "primeiro_visto": "2026-12-15",
-   "historico_precos": [
-    {
-     "data": "2026-12-15",
-     "preco": 250
-    }
-   ],
-   "preco_anterior": null,
-   "variacao": null,
-   "variacao_pct": null,
-   "variacao_em": null,
-   "baixou_preco": false,
-   "subiu_preco": false
-  },
-  {
-   "fonte": "Superbid",
-   "id": "superbid-5137498",
-   "titulo": "LOTE CONTENDO APROXIMADAMENTE 02 SCANNERS COLETOR DE DADOS BIP-1300 - NO ESTADO - SEM GARANTIAS",
-   "categoria": "Informática",
-   "lance_atual": 200,
-   "encerramento": "2027-01-23 10:30",
-   "cidade": "Canoas",
-   "uf": "RS",
-   "publico": "PF e PJ",
-   "link": "https://www.superbid.net/oferta/lote-contendo-aproximadamente-02-scanners-coletor-de-dados-bip-1300-no-estado-se-5137498",
-   "valor_avaliacao": null,
-   "imagem": "https://ms.sbwebservices.net/photos/a71d0a64-531a-4341-b7fd-da914e0ba052.jpg",
-   "observacoes": [
-    "Confirme nas condições do leilão se aceita pessoa física"
-   ],
-   "detalhes": {
-    "lances": 0,
-    "leiloeiro": "NP LEILÕES",
-    "leilao": "LEILAO DE PRODUTOS DIVERSOS"
-   },
-   "prioridade": false,
-   "destaque": false,
-   "coletor": "Superbid",
-   "primeiro_visto": "2026-12-15",
-   "historico_precos": [
-    {
-     "data": "2026-12-15",
-     "preco": 200
-    }
-   ],
-   "preco_anterior": null,
-   "variacao": null,
-   "variacao_pct": null,
-   "variacao_em": null,
-   "baixou_preco": false,
-   "subiu_preco": false
-  },
-  {
-   "fonte": "Superbid",
-   "id": "superbid-5137499",
-   "titulo": "LOTE CONTENDO APROXIMADAMENTE 50 MONITORES DIVERSOS - MARCAS, TAMANHOS E CORES DIVERSAS - NO ESTADO - SEM GARANTIAS",
-   "categoria": "Informática",
-   "lance_atual": 400,
-   "encerramento": "2027-01-23 10:30",
-   "cidade": "Canoas",
-   "uf": "RS",
-   "publico": "PF e PJ",
-   "link": "https://www.superbid.net/oferta/lote-contendo-aproximadamente-50-monitores-diversos-marcas-tamanhos-e-cores-dive-5137499",
-   "valor_avaliacao": null,
-   "imagem": "https://ms.sbwebservices.net/photos/586a878d-74f3-401b-8f98-02dbaeb9a444.jpg",
-   "observacoes": [
-    "Confirme nas condições do leilão se aceita pessoa física"
-   ],
-   "detalhes": {
-    "lances": 1,
-    "leiloeiro": "NP LEILÕES",
-    "leilao": "LEILAO DE PRODUTOS DIVERSOS"
-   },
-   "prioridade": false,
-   "destaque": false,
-   "coletor": "Superbid",
-   "primeiro_visto": "2026-12-15",
-   "historico_precos": [
-    {
-     "data": "2026-12-15",
-     "preco": 400
-    }
-   ],
-   "preco_anterior": null,
-   "variacao": null,
-   "variacao_pct": null,
-   "variacao_em": null,
-   "baixou_preco": false,
-   "subiu_preco": false
-  },
-  {
-   "fonte": "Superbid",
-   "id": "superbid-5137500",
-   "titulo": "LOTE CONTENDO APROXIMADAMENTE 50 PROCESSADORES 1155 - NÃO TESTADOS - NO ESTADO - SEM GARANTIAS",
-   "categoria": "Eletrônicos",
-   "lance_atual": 500,
-   "encerramento": "2027-01-23 10:30",
-   "cidade": "Canoas",
-   "uf": "RS",
-   "publico": "PF e PJ",
-   "link": "https://www.superbid.net/oferta/lote-contendo-aproximadamente-50-processadores-1155-nao-testados-no-estado-sem-g-5137500",
-   "valor_avaliacao": null,
-   "imagem": "https://ms.sbwebservices.net/photos/b8533211-073e-4fa8-a963-cc389a7009b1.jpg",
-   "observacoes": [
-    "Confirme nas condições do leilão se aceita pessoa física"
-   ],
-   "detalhes": {
-    "lances": 0,
-    "leiloeiro": "NP LEILÕES",
-    "leilao": "LEILAO DE PRODUTOS DIVERSOS"
-   },
-   "prioridade": false,
-   "destaque": false,
-   "coletor": "Superbid",
-   "primeiro_visto": "2026-12-15",
-   "historico_precos": [
-    {
-     "data": "2026-12-15",
-     "preco": 500
-    }
-   ],
-   "preco_anterior": null,
-   "variacao": null,
-   "variacao_pct": null,
-   "variacao_em": null,
-   "baixou_preco": false,
-   "subiu_preco": false
-  },
-  {
-   "fonte": "Superbid",
-   "id": "superbid-5137501",
-   "titulo": "LOTE CONTENDO APROXIMADAMENTE 50 PROCESSADORES 1155 - NÃO TESTADOS - NO ESTADO - SEM GARANTIAS",
-   "categoria": "Eletrônicos",
-   "lance_atual": 500,
-   "encerramento": "2027-01-23 10:30",
-   "cidade": "Canoas",
-   "uf": "RS",
-   "publico": "PF e PJ",
-   "link": "https://www.superbid.net/oferta/lote-contendo-aproximadamente-50-processadores-1155-nao-testados-no-estado-sem-g-5137501",
-   "valor_avaliacao": null,
-   "imagem": "https://ms.sbwebservices.net/photos/fb10122e-8982-4aba-be3c-82eeb6386be9.jpg",
-   "observacoes": [
-    "Confirme nas condições do leilão se aceita pessoa física"
-   ],
-   "detalhes": {
-    "lances": 0,
-    "leiloeiro": "NP LEILÕES",
-    "leilao": "LEILAO DE PRODUTOS DIVERSOS"
-   },
-   "prioridade": false,
-   "destaque": false,
-   "coletor": "Superbid",
-   "primeiro_visto": "2026-12-15",
-   "historico_precos": [
-    {
-     "data": "2026-12-15",
-     "preco": 500
-    }
-   ],
-   "preco_anterior": null,
-   "variacao": null,
-   "variacao_pct": null,
-   "variacao_em": null,
-   "baixou_preco": false,
-   "subiu_preco": false
-  },
-  {
-   "fonte": "Superbid",
-   "id": "superbid-5137502",
-   "titulo": "LOTE CONTENDO APROXIMADAMENTE 50 PROCESSADORES 1155 - NÃO TESTADOS - NO ESTADO - SEM GARANTIAS",
-   "categoria": "Eletrônicos",
-   "lance_atual": 500,
-   "encerramento": "2027-01-23 10:30",
-   "cidade": "Canoas",
-   "uf": "RS",
-   "publico": "PF e PJ",
-   "link": "https://www.superbid.net/oferta/lote-contendo-aproximadamente-50-processadores-1155-nao-testados-no-estado-sem-g-5137502",
-   "valor_avaliacao": null,
-   "imagem": "https://ms.sbwebservices.net/photos/2793aa47-4a81-4d6e-b9dd-eb7df67ecdd4.jpg",
-   "observacoes": [
-    "Confirme nas condições do leilão se aceita pessoa física"
-   ],
-   "detalhes": {
-    "lances": 0,
-    "leiloeiro": "NP LEILÕES",
-    "leilao": "LEILAO DE PRODUTOS DIVERSOS"
-   },
-   "prioridade": false,
-   "destaque": false,
-   "coletor": "Superbid",
-   "primeiro_visto": "2026-12-15",
-   "historico_precos": [
-    {
-     "data": "2026-12-15",
-     "preco": 500
-    }
-   ],
-   "preco_anterior": null,
-   "variacao": null,
-   "variacao_pct": null,
-   "variacao_em": null,
-   "baixou_preco": false,
-   "subiu_preco": false
-  },
-  {
-   "fonte": "Superbid",
-   "id": "superbid-5137503",
-   "titulo": "01 NOTEBOOK ITAUTEC I5 2GB HD500 - NO ESTADO - SEM GARANTIAS",
-   "categoria": "Eletrônicos",
-   "lance_atual": 250,
-   "encerramento": "2027-01-23 10:30",
-   "cidade": "Canoas",
-   "uf": "RS",
-   "publico": "PF e PJ",
-   "link": "https://www.superbid.net/oferta/01-notebook-itautec-i5-2gb-hd500-no-estado-sem-garantias-5137503",
-   "valor_avaliacao": null,
-   "imagem": "https://ms.sbwebservices.net/photos/16e004c3-459a-41ea-9442-a340213df782.jpg",
-   "observacoes": [
-    "Confirme nas condições do leilão se aceita pessoa física"
-   ],
-   "detalhes": {
-    "lances": 0,
-    "leiloeiro": "NP LEILÕES",
-    "leilao": "LEILAO DE PRODUTOS DIVERSOS"
-   },
-   "prioridade": false,
-   "destaque": false,
-   "coletor": "Superbid",
-   "primeiro_visto": "2026-12-15",
-   "historico_precos": [
-    {
-     "data": "2026-12-15",
-     "preco": 250
-    }
-   ],
-   "preco_anterior": null,
-   "variacao": null,
-   "variacao_pct": null,
-   "variacao_em": null,
-   "baixou_preco": false,
-   "subiu_preco": false
-  },
-  {
-   "fonte": "Superbid",
-   "id": "superbid-5141322",
-   "titulo": "01 SERVIDOR DELL POWEREDGE 1900 - NÃO TESTADO - NO ESTADO - SEM GARANTIA",
-   "categoria": "Informática",
-   "lance_atual": 400,
-   "encerramento": "2027-01-23 10:30",
-   "cidade": "Canoas",
-   "uf": "RS",
-   "publico": "PF e PJ",
-   "link": "https://www.superbid.net/oferta/01-servidor-dell-poweredge-1900-nao-testado-no-estado-sem-garantia-5141322",
-   "valor_avaliacao": null,
-   "imagem": "https://ms.sbwebservices.net/photos/561b2014-ddc5-4929-b507-7e0eedb4164c.jpg",
-   "observacoes": [
-    "Confirme nas condições do leilão se aceita pessoa física"
-   ],
-   "detalhes": {
-    "lances": 0,
-    "leiloeiro": "NP LEILÕES",
-    "leilao": "LEILAO DE PRODUTOS DIVERSOS"
-   },
-   "prioridade": false,
-   "destaque": false,
-   "coletor": "Superbid",
-   "primeiro_visto": "2026-12-15",
-   "historico_precos": [
-    {
-     "data": "2026-12-15",
-     "preco": 400
-    }
-   ],
-   "preco_anterior": null,
-   "variacao": null,
-   "variacao_pct": null,
-   "variacao_em": null,
-   "baixou_preco": false,
-   "subiu_preco": false
-  },
-  {
-   "fonte": "Superbid",
-   "id": "superbid-5141323",
-   "titulo": "01 SERVIDOR HP PROLIANT DL380 G5 - NÃO TESTADO - NO ESTADO - SEM GARANTIA",
-   "categoria": "Informática",
-   "lance_atual": 250,
-   "encerramento": "2027-01-23 10:30",
-   "cidade": "Canoas",
-   "uf": "RS",
-   "publico": "PF e PJ",
-   "link": "https://www.superbid.net/oferta/01-servidor-hp-proliant-dl380-g5-nao-testado-no-estado-sem-garantia-5141323",
-   "valor_avaliacao": null,
-   "imagem": "https://ms.sbwebservices.net/photos/377ee3cf-0f6d-4cc1-8cf0-696ee523c50a.jpg",
-   "observacoes": [
-    "Confirme nas condições do leilão se aceita pessoa física"
-   ],
-   "detalhes": {
-    "lances": 0,
-    "leiloeiro": "NP LEILÕES",
-    "leilao": "LEILAO DE PRODUTOS DIVERSOS"
-   },
-   "prioridade": false,
-   "destaque": false,
-   "coletor": "Superbid",
-   "primeiro_visto": "2026-12-15",
-   "historico_precos": [
-    {
-     "data": "2026-12-15",
-     "preco": 250
-    }
-   ],
-   "preco_anterior": null,
-   "variacao": null,
-   "variacao_pct": null,
-   "variacao_em": null,
-   "baixou_preco": false,
-   "subiu_preco": false
-  },
-  {
-   "fonte": "Superbid",
-   "id": "superbid-5141324",
-   "titulo": "LOTE CONTENDO 10 TABLETS GENESIS  - NÃO TESTADO - NO ESTADO - SEM GARANTIA",
-   "categoria": "Informática",
-   "lance_atual": 300,
-   "encerramento": "2027-01-23 10:30",
-   "cidade": "Canoas",
-   "uf": "RS",
-   "publico": "PF e PJ",
-   "link": "https://www.superbid.net/oferta/lote-contendo-10-tablets-genesis-nao-testado-no-estado-sem-garantia-5141324",
-   "valor_avaliacao": null,
-   "imagem": "https://ms.sbwebservices.net/photos/ee69e5bc-fc1d-4340-9203-79cd895b71c4.jpg",
-   "observacoes": [
-    "Confirme nas condições do leilão se aceita pessoa física"
-   ],
-   "detalhes": {
-    "lances": 0,
-    "leiloeiro": "NP LEILÕES",
-    "leilao": "LEILAO DE PRODUTOS DIVERSOS"
-   },
-   "prioridade": false,
-   "destaque": false,
-   "coletor": "Superbid",
-   "primeiro_visto": "2026-12-15",
-   "historico_precos": [
-    {
-     "data": "2026-12-15",
-     "preco": 300
-    }
-   ],
-   "preco_anterior": null,
-   "variacao": null,
-   "variacao_pct": null,
-   "variacao_em": null,
-   "baixou_preco": false,
-   "subiu_preco": false
-  },
-  {
-   "fonte": "Superbid",
-   "id": "superbid-5141325",
-   "titulo": "01 SERVIDOR HP COMPAQ PROLIANT ML370 - NÃO TESTADO - NO ESTADO - SEM GARANTIA",
-   "categoria": "Informática",
-   "lance_atual": 250,
-   "encerramento": "2027-01-23 10:30",
-   "cidade": "Canoas",
-   "uf": "RS",
-   "publico": "PF e PJ",
-   "link": "https://www.superbid.net/oferta/01-servidor-hp-compaq-proliant-ml370-nao-testado-no-estado-sem-garantia-5141325",
-   "valor_avaliacao": null,
-   "imagem": "https://ms.sbwebservices.net/photos/46594670-08b5-4c29-ad97-dfde0b1b0ee3.jpg",
-   "observacoes": [
-    "Confirme nas condições do leilão se aceita pessoa física"
-   ],
-   "detalhes": {
-    "lances": 0,
-    "leiloeiro": "NP LEILÕES",
-    "leilao": "LEILAO DE PRODUTOS DIVERSOS"
-   },
-   "prioridade": false,
-   "destaque": false,
-   "coletor": "Superbid",
-   "primeiro_visto": "2026-12-15",
-   "historico_precos": [
-    {
-     "data": "2026-12-15",
-     "preco": 250
-    }
-   ],
-   "preco_anterior": null,
-   "variacao": null,
-   "variacao_pct": null,
-   "variacao_em": null,
-   "baixou_preco": false,
-   "subiu_preco": false
-  },
-  {
-   "fonte": "Superbid",
-   "id": "superbid-5141326",
-   "titulo": "LOTE CONTENDO APROXIMADAMENTE 17 IMPRESSORAS DIVERSAS - NÃO TESTADO - NO ESTADO - SEM GARANTIA",
-   "categoria": "Informática",
-   "lance_atual": 500,
-   "encerramento": "2027-01-23 10:30",
-   "cidade": "Canoas",
-   "uf": "RS",
-   "publico": "PF e PJ",
-   "link": "https://www.superbid.net/oferta/lote-contendo-aproximadamente-17-impressoras-diversas-nao-testado-no-estado-sem--5141326",
-   "valor_avaliacao": null,
-   "imagem": "https://ms.sbwebservices.net/photos/a28c772e-4331-4100-a540-a22d1fd2c84f.jpg",
-   "observacoes": [
-    "Confirme nas condições do leilão se aceita pessoa física"
-   ],
-   "detalhes": {
-    "lances": 0,
-    "leiloeiro": "NP LEILÕES",
-    "leilao": "LEILAO DE PRODUTOS DIVERSOS"
-   },
-   "prioridade": false,
-   "destaque": false,
-   "coletor": "Superbid",
-   "primeiro_visto": "2026-12-15",
-   "historico_precos": [
-    {
-     "data": "2026-12-15",
-     "preco": 500
-    }
-   ],
-   "preco_anterior": null,
-   "variacao": null,
-   "variacao_pct": null,
-   "variacao_em": null,
-   "baixou_preco": false,
-   "subiu_preco": false
-  },
-  {
-   "fonte": "Superbid",
-   "id": "superbid-5141327",
-   "titulo": "01 NOTEBOOK DELL VOSTRO CORE 2 DUO 2GB HD500 - NO ESTADO - SEM GARANTIA",
-   "categoria": "Informática",
-   "lance_atual": 250,
-   "encerramento": "2027-01-23 10:30",
-   "cidade": "Canoas",
-   "uf": "RS",
-   "publico": "PF e PJ",
-   "link": "https://www.superbid.net/oferta/01-notebook-dell-vostro-core-2-duo-2gb-hd500-no-estado-sem-garantia-5141327",
-   "valor_avaliacao": null,
-   "imagem": "https://ms.sbwebservices.net/photos/1c0a4de9-0599-426f-a2d6-7a2373c544b3.jpg",
-   "observacoes": [
-    "Confirme nas condições do leilão se aceita pessoa física"
-   ],
-   "detalhes": {
-    "lances": 0,
-    "leiloeiro": "NP LEILÕES",
-    "leilao": "LEILAO DE PRODUTOS DIVERSOS"
-   },
-   "prioridade": false,
-   "destaque": false,
-   "coletor": "Superbid",
-   "primeiro_visto": "2026-12-15",
-   "historico_precos": [
-    {
-     "data": "2026-12-15",
-     "preco": 250
-    }
-   ],
-   "preco_anterior": null,
-   "variacao": null,
-   "variacao_pct": null,
-   "variacao_em": null,
-   "baixou_preco": false,
-   "subiu_preco": false
-  },
-  {
-   "fonte": "Superbid",
-   "id": "superbid-5141328",
-   "titulo": "01 NOTEBOOK ACER CORE 2 DUO 2GB - NO ESTADO - SEM GARANTIA",
-   "categoria": "Informática",
-   "lance_atual": 150,
-   "encerramento": "2027-01-23 10:30",
-   "cidade": "Canoas",
-   "uf": "RS",
-   "publico": "PF e PJ",
-   "link": "https://www.superbid.net/oferta/01-notebook-acer-core-2-duo-2gb-no-estado-sem-garantia-5141328",
-   "valor_avaliacao": null,
-   "imagem": "https://ms.sbwebservices.net/photos/28ca0f3a-c55d-4fc1-8ec6-8d2f12f290e2.jpg",
-   "observacoes": [
-    "Confirme nas condições do leilão se aceita pessoa física"
-   ],
-   "detalhes": {
-    "lances": 0,
-    "leiloeiro": "NP LEILÕES",
-    "leilao": "LEILAO DE PRODUTOS DIVERSOS"
-   },
-   "prioridade": false,
-   "destaque": false,
-   "coletor": "Superbid",
-   "primeiro_visto": "2026-12-15",
-   "historico_precos": [
-    {
-     "data": "2026-12-15",
-     "preco": 150
-    }
-   ],
-   "preco_anterior": null,
-   "variacao": null,
-   "variacao_pct": null,
-   "variacao_em": null,
-   "baixou_preco": false,
-   "subiu_preco": false
-  },
-  {
-   "fonte": "Superbid",
-   "id": "superbid-5141329",
-   "titulo": "01 NOTEBOOK DATEN I5 2GB - NO ESTADO - SEM GARANTIA",
-   "categoria": "Informática",
-   "lance_atual": 400,
-   "encerramento": "2027-01-23 10:30",
-   "cidade": "Canoas",
-   "uf": "RS",
-   "publico": "PF e PJ",
-   "link": "https://www.superbid.net/oferta/01-notebook-daten-i5-2gb-no-estado-sem-garantia-5141329",
-   "valor_avaliacao": null,
-   "imagem": "https://ms.sbwebservices.net/photos/e25da80e-9ecc-47c5-8701-c9d1a0cc52c7.jpg",
-   "observacoes": [
-    "Confirme nas condições do leilão se aceita pessoa física"
-   ],
-   "detalhes": {
-    "lances": 0,
-    "leiloeiro": "NP LEILÕES",
-    "leilao": "LEILAO DE PRODUTOS DIVERSOS"
-   },
-   "prioridade": false,
-   "destaque": false,
-   "coletor": "Superbid",
-   "primeiro_visto": "2026-12-15",
-   "historico_precos": [
-    {
-     "data": "2026-12-15",
-     "preco": 400
-    }
-   ],
-   "preco_anterior": null,
-   "variacao": null,
-   "variacao_pct": null,
-   "variacao_em": null,
-   "baixou_preco": false,
-   "subiu_preco": false
-  },
-  {
-   "fonte": "Superbid",
-   "id": "superbid-5141330",
-   "titulo": "01 NOTEBOOK POSITIVO I3 2GB - NO ESTADO - SEM GARANTIA",
-   "categoria": "Informática",
-   "lance_atual": 300,
-   "encerramento": "2027-01-23 10:30",
-   "cidade": "Canoas",
-   "uf": "RS",
-   "publico": "PF e PJ",
-   "link": "https://www.superbid.net/oferta/01-notebook-positivo-i3-2gb-no-estado-sem-garantia-5141330",
-   "valor_avaliacao": null,
-   "imagem": "https://ms.sbwebservices.net/photos/c4154bfc-f36f-4ac3-a9c4-eff8b2cfe84d.jpg",
-   "observacoes": [
-    "Confirme nas condições do leilão se aceita pessoa física"
-   ],
-   "detalhes": {
-    "lances": 0,
-    "leiloeiro": "NP LEILÕES",
-    "leilao": "LEILAO DE PRODUTOS DIVERSOS"
-   },
-   "prioridade": false,
-   "destaque": false,
-   "coletor": "Superbid",
-   "primeiro_visto": "2026-12-15",
-   "historico_precos": [
-    {
-     "data": "2026-12-15",
-     "preco": 300
-    }
-   ],
-   "preco_anterior": null,
-   "variacao": null,
-   "variacao_pct": null,
-   "variacao_em": null,
-   "baixou_preco": false,
-   "subiu_preco": false
-  },
-  {
-   "fonte": "Superbid",
-   "id": "superbid-5141331",
-   "titulo": "01 NOTEBOOK POSITIVO DUAL CORE 3GB - NO ESTADO - SEM GARANTIA",
-   "categoria": "Informática",
-   "lance_atual": 200,
-   "encerramento": "2027-01-23 10:30",
-   "cidade": "Canoas",
-   "uf": "RS",
-   "publico": "PF e PJ",
-   "link": "https://www.superbid.net/oferta/01-notebook-positivo-dual-core-3gb-no-estado-sem-garantia-5141331",
-   "valor_avaliacao": null,
-   "imagem": "https://ms.sbwebservices.net/photos/d1069cf8-629d-414a-b47c-fb069527cec8.jpg",
-   "observacoes": [
-    "Confirme nas condições do leilão se aceita pessoa física"
-   ],
-   "detalhes": {
-    "lances": 0,
-    "leiloeiro": "NP LEILÕES",
-    "leilao": "LEILAO DE PRODUTOS DIVERSOS"
-   },
-   "prioridade": false,
-   "destaque": false,
-   "coletor": "Superbid",
-   "primeiro_visto": "2026-12-15",
-   "historico_precos": [
-    {
-     "data": "2026-12-15",
-     "preco": 200
-    }
-   ],
-   "preco_anterior": null,
-   "variacao": null,
-   "variacao_pct": null,
-   "variacao_em": null,
-   "baixou_preco": false,
-   "subiu_preco": false
-  },
-  {
-   "fonte": "Superbid",
-   "id": "superbid-5141332",
-   "titulo": "01 NOTEBOOK ACER CELERON 1GB - NO ESTADO - SEM GARANTIA",
-   "categoria": "Informática",
-   "lance_atual": 100,
-   "encerramento": "2027-01-23 10:30",
-   "cidade": "Canoas",
-   "uf": "RS",
-   "publico": "PF e PJ",
-   "link": "https://www.superbid.net/oferta/01-notebook-acer-celeron-1gb-no-estado-sem-garantia-5141332",
-   "valor_avaliacao": null,
-   "imagem": "https://ms.sbwebservices.net/photos/1497c174-3591-4559-a7f5-133cd80ee80d.jpg",
-   "observacoes": [
-    "Confirme nas condições do leilão se aceita pessoa física"
-   ],
-   "detalhes": {
-    "lances": 0,
-    "leiloeiro": "NP LEILÕES",
-    "leilao": "LEILAO DE PRODUTOS DIVERSOS"
-   },
-   "prioridade": false,
-   "destaque": false,
-   "coletor": "Superbid",
-   "primeiro_visto": "2026-12-15",
-   "historico_precos": [
-    {
-     "data": "2026-12-15",
-     "preco": 100
-    }
-   ],
-   "preco_anterior": null,
-   "variacao": null,
-   "variacao_pct": null,
-   "variacao_em": null,
-   "baixou_preco": false,
-   "subiu_preco": false
-  },
-  {
-   "fonte": "Superbid",
-   "id": "superbid-5141333",
-   "titulo": "01 NOTEBOOK LG PENTIUM 3GB - NO ESTADO - SEM GARANTIA",
-   "categoria": "Informática",
-   "lance_atual": 150,
-   "encerramento": "2027-01-23 10:30",
-   "cidade": "Canoas",
-   "uf": "RS",
-   "publico": "PF e PJ",
-   "link": "https://www.superbid.net/oferta/01-notebook-lg-pentium-3gb-no-estado-sem-garantia-5141333",
-   "valor_avaliacao": null,
-   "imagem": "https://ms.sbwebservices.net/photos/9af97651-7a20-4b59-927c-1c37eaa6d188.jpg",
-   "observacoes": [
-    "Confirme nas condições do leilão se aceita pessoa física"
-   ],
-   "detalhes": {
-    "lances": 0,
-    "leiloeiro": "NP LEILÕES",
-    "leilao": "LEILAO DE PRODUTOS DIVERSOS"
-   },
-   "prioridade": false,
-   "destaque": false,
-   "coletor": "Superbid",
-   "primeiro_visto": "2026-12-15",
-   "historico_precos": [
-    {
-     "data": "2026-12-15",
-     "preco": 150
-    }
-   ],
-   "preco_anterior": null,
-   "variacao": null,
-   "variacao_pct": null,
-   "variacao_em": null,
-   "baixou_preco": false,
-   "subiu_preco": false
-  },
-  {
-   "fonte": "Superbid",
-   "id": "superbid-5141334",
-   "titulo": "LOTE CONTENDO APROXIMADAMENTE 25 UNIDADES PINPAD SP30 - NO ESTADO - SEM GARANTIAS",
-   "categoria": "Informática",
-   "lance_atual": 250,
-   "encerramento": "2027-01-23 10:30",
-   "cidade": "Canoas",
-   "uf": "RS",
-   "publico": "PF e PJ",
-   "link": "https://www.superbid.net/oferta/lote-contendo-aproximadamente-25-unidades-pinpad-sp30-no-estado-sem-garantias-5141334",
-   "valor_avaliacao": null,
-   "imagem": "https://ms.sbwebservices.net/photos/2f730d7c-88eb-4dfd-876b-b57d80cf73d0.jpg",
-   "observacoes": [
-    "Confirme nas condições do leilão se aceita pessoa física"
-   ],
-   "detalhes": {
-    "lances": 0,
-    "leiloeiro": "NP LEILÕES",
-    "leilao": "LEILAO DE PRODUTOS DIVERSOS"
-   },
-   "prioridade": false,
-   "destaque": false,
-   "coletor": "Superbid",
-   "primeiro_visto": "2026-12-15",
-   "historico_precos": [
-    {
-     "data": "2026-12-15",
-     "preco": 250
-    }
-   ],
-   "preco_anterior": null,
-   "variacao": null,
-   "variacao_pct": null,
-   "variacao_em": null,
-   "baixou_preco": false,
-   "subiu_preco": false
-  },
-  {
-   "fonte": "Superbid",
-   "id": "superbid-5141335",
-   "titulo": "LOTE CONTENDO APROXIMADAMENTE 50 NETBOOKS MOBO S7 - NO ESTADO - SEM GARANTIAS",
-   "categoria": "Informática",
-   "lance_atual": 1000,
-   "encerramento": "2027-01-23 10:30",
-   "cidade": "Canoas",
-   "uf": "RS",
-   "publico": "PF e PJ",
-   "link": "https://www.superbid.net/oferta/lote-contendo-aproximadamente-50-netbooks-mobo-s7-no-estado-sem-garantias-5141335",
-   "valor_avaliacao": null,
-   "imagem": "https://ms.sbwebservices.net/photos/0188ab9a-5247-4510-b530-e2d048b30d84.jpg",
-   "observacoes": [
-    "Confirme nas condições do leilão se aceita pessoa física"
-   ],
-   "detalhes": {
-    "lances": 0,
-    "leiloeiro": "NP LEILÕES",
-    "leilao": "LEILAO DE PRODUTOS DIVERSOS"
-   },
-   "prioridade": false,
-   "destaque": false,
-   "coletor": "Superbid",
-   "primeiro_visto": "2026-12-15",
-   "historico_precos": [
-    {
-     "data": "2026-12-15",
-     "preco": 1000
-    }
-   ],
-   "preco_anterior": null,
-   "variacao": null,
-   "variacao_pct": null,
-   "variacao_em": null,
-   "baixou_preco": false,
-   "subiu_preco": false
-  },
-  {
-   "fonte": "Superbid",
-   "id": "superbid-5141336",
-   "titulo": "01 MACINTOSH VINTAGE - NO ESTADO - SEM GARANTIAS",
-   "categoria": "Informática",
-   "lance_atual": 750,
-   "encerramento": "2027-01-23 10:30",
-   "cidade": "Canoas",
-   "uf": "RS",
-   "publico": "PF e PJ",
-   "link": "https://www.superbid.net/oferta/01-macintosh-vintage-no-estado-sem-garantias-5141336",
-   "valor_avaliacao": null,
-   "imagem": "https://ms.sbwebservices.net/photos/126b3302-5618-4c9e-9c60-d919d38160f2.jpg",
-   "observacoes": [
-    "Confirme nas condições do leilão se aceita pessoa física"
-   ],
-   "detalhes": {
-    "lances": 0,
-    "leiloeiro": "NP LEILÕES",
-    "leilao": "LEILAO DE PRODUTOS DIVERSOS"
-   },
-   "prioridade": false,
-   "destaque": false,
-   "coletor": "Superbid",
-   "primeiro_visto": "2026-12-15",
-   "historico_precos": [
-    {
-     "data": "2026-12-15",
-     "preco": 750
-    }
-   ],
-   "preco_anterior": null,
-   "variacao": null,
-   "variacao_pct": null,
-   "variacao_em": null,
-   "baixou_preco": false,
-   "subiu_preco": false
-  },
-  {
-   "fonte": "Superbid",
-   "id": "superbid-5141337",
-   "titulo": "01 NOTEBOOK SONY VAIO I3 4GB - NO ESTADO - SEM GARANTIAS",
-   "categoria": "Informática",
-   "lance_atual": 300,
-   "encerramento": "2027-01-23 10:30",
-   "cidade": "Canoas",
-   "uf": "RS",
-   "publico": "PF e PJ",
-   "link": "https://www.superbid.net/oferta/01-notebook-sony-vaio-i3-4gb-no-estado-sem-garantias-5141337",
-   "valor_avaliacao": null,
-   "imagem": "https://ms.sbwebservices.net/photos/bdef6678-8630-4d1f-82fe-1595bbf32151.jpg",
-   "observacoes": [
-    "Confirme nas condições do leilão se aceita pessoa física"
-   ],
-   "detalhes": {
-    "lances": 0,
-    "leiloeiro": "NP LEILÕES",
-    "leilao": "LEILAO DE PRODUTOS DIVERSOS"
-   },
-   "prioridade": false,
-   "destaque": false,
-   "coletor": "Superbid",
-   "primeiro_visto": "2026-12-15",
-   "historico_precos": [
-    {
-     "data": "2026-12-15",
-     "preco": 300
-    }
-   ],
-   "preco_anterior": null,
-   "variacao": null,
-   "variacao_pct": null,
-   "variacao_em": null,
-   "baixou_preco": false,
-   "subiu_preco": false
-  },
-  {
-   "fonte": "Superbid",
-   "id": "superbid-5141338",
-   "titulo": "01 NOTEBOOK COMPAQ CORE DUO 2GB - NO ESTADO - SEM GARANTIAS",
-   "categoria": "Informática",
-   "lance_atual": 150,
-   "encerramento": "2027-01-23 10:30",
-   "cidade": "Canoas",
-   "uf": "RS",
-   "publico": "PF e PJ",
-   "link": "https://www.superbid.net/oferta/01-notebook-compaq-core-duo-2gb-no-estado-sem-garantias-5141338",
-   "valor_avaliacao": null,
-   "imagem": "https://ms.sbwebservices.net/photos/d957445b-e583-4816-a218-fe2311943d9b.jpg",
-   "observacoes": [
-    "Confirme nas condições do leilão se aceita pessoa física"
-   ],
-   "detalhes": {
-    "lances": 0,
-    "leiloeiro": "NP LEILÕES",
-    "leilao": "LEILAO DE PRODUTOS DIVERSOS"
-   },
-   "prioridade": false,
-   "destaque": false,
-   "coletor": "Superbid",
-   "primeiro_visto": "2026-12-15",
-   "historico_precos": [
-    {
-     "data": "2026-12-15",
-     "preco": 150
-    }
-   ],
-   "preco_anterior": null,
-   "variacao": null,
-   "variacao_pct": null,
-   "variacao_em": null,
-   "baixou_preco": false,
-   "subiu_preco": false
-  },
-  {
-   "fonte": "Superbid",
-   "id": "superbid-5141339",
-   "titulo": "LOTE CONTENDO APROXIMADAMENTE 17 DVRS - ALGUNS POSSUI HD OUTROS NÃO - NO ESTADO - SEM GARANTIA",
-   "categoria": "Informática",
-   "lance_atual": 750,
-   "encerramento": "2027-01-23 10:30",
-   "cidade": "Canoas",
-   "uf": "RS",
-   "publico": "PF e PJ",
-   "link": "https://www.superbid.net/oferta/lote-contendo-aproximadamente-17-dvrs-alguns-possui-hd-outros-nao-no-estado-sem--5141339",
-   "valor_avaliacao": null,
-   "imagem": "https://ms.sbwebservices.net/photos/9fc1bb17-6fc1-493b-9d46-1f593f261ed4.jpg",
-   "observacoes": [
-    "Confirme nas condições do leilão se aceita pessoa física"
-   ],
-   "detalhes": {
-    "lances": 0,
-    "leiloeiro": "NP LEILÕES",
-    "leilao": "LEILAO DE PRODUTOS DIVERSOS"
-   },
-   "prioridade": false,
-   "destaque": false,
-   "coletor": "Superbid",
-   "primeiro_visto": "2026-12-15",
-   "historico_precos": [
-    {
-     "data": "2026-12-15",
-     "preco": 750
-    }
-   ],
-   "preco_anterior": null,
-   "variacao": null,
-   "variacao_pct": null,
-   "variacao_em": null,
-   "baixou_preco": false,
-   "subiu_preco": false
-  },
-  {
-   "fonte": "Superbid",
-   "id": "superbid-5141343",
-   "titulo": "01 CAJUN P333R - NÃO TESTADO - NO ESTADO - SEM GARANTIAS",
-   "categoria": "Informática",
-   "lance_atual": 350,
-   "encerramento": "2027-01-23 10:30",
-   "cidade": "Canoas",
-   "uf": "RS",
-   "publico": "PF e PJ",
-   "link": "https://www.superbid.net/oferta/01-cajun-p333r-nao-testado-no-estado-sem-garantias-5141343",
-   "valor_avaliacao": null,
-   "imagem": "https://ms.sbwebservices.net/photos/e4f19a11-0d8b-47b0-a9a6-8e5065541df1.jpg",
-   "observacoes": [
-    "Confirme nas condições do leilão se aceita pessoa física"
-   ],
-   "detalhes": {
-    "lances": 0,
-    "leiloeiro": "NP LEILÕES",
-    "leilao": "LEILAO DE PRODUTOS DIVERSOS"
-   },
-   "prioridade": false,
-   "destaque": false,
-   "coletor": "Superbid",
-   "primeiro_visto": "2026-12-15",
-   "historico_precos": [
-    {
-     "data": "2026-12-15",
-     "preco": 350
-    }
-   ],
-   "preco_anterior": null,
-   "variacao": null,
-   "variacao_pct": null,
-   "variacao_em": null,
-   "baixou_preco": false,
-   "subiu_preco": false
-  },
-  {
-   "fonte": "Superbid",
-   "id": "superbid-5141344",
-   "titulo": "LOTE CONTENDO 2 MONITORES TOUCH SCREEN - PODENDO OU NÃO APRESENTAR MANCHAS NA TELA E OU PEQUENOS RISCOS - ESTADO DE FUNCIONAMENTO DESCONHECIDO - NO ESTADO - SEM GARANTIAS- NO ESTADO - SEM GARANTIAS",
-   "categoria": "Eletrônicos",
-   "lance_atual": 500,
-   "encerramento": "2027-01-23 10:30",
-   "cidade": "Canoas",
-   "uf": "RS",
-   "publico": "PF e PJ",
-   "link": "https://www.superbid.net/oferta/lote-contendo-2-monitores-touch-screen-podendo-ou-nao-apresentar-manchas-na-tela-5141344",
-   "valor_avaliacao": null,
-   "imagem": "https://ms.sbwebservices.net/photos/973b7f7a-c4ae-467a-83ce-503d2f16029c.jpg",
-   "observacoes": [
-    "Confirme nas condições do leilão se aceita pessoa física"
-   ],
-   "detalhes": {
-    "lances": 0,
-    "leiloeiro": "NP LEILÕES",
-    "leilao": "LEILAO DE PRODUTOS DIVERSOS"
-   },
-   "prioridade": false,
-   "destaque": false,
-   "coletor": "Superbid",
-   "primeiro_visto": "2026-12-15",
-   "historico_precos": [
-    {
-     "data": "2026-12-15",
-     "preco": 500
-    }
-   ],
-   "preco_anterior": null,
-   "variacao": null,
-   "variacao_pct": null,
-   "variacao_em": null,
-   "baixou_preco": false,
-   "subiu_preco": false
-  },
-  {
-   "fonte": "Superbid",
-   "id": "superbid-5141345",
-   "titulo": "01 TV AOC 32 LED - NO ESTADO - SEM GARANTIAS",
-   "categoria": "Eletrônicos",
-   "lance_atual": 250,
-   "encerramento": "2027-01-23 10:30",
-   "cidade": "Canoas",
-   "uf": "RS",
-   "publico": "PF e PJ",
-   "link": "https://www.superbid.net/oferta/01-tv-aoc-32-led-no-estado-sem-garantias-5141345",
-   "valor_avaliacao": null,
-   "imagem": "https://ms.sbwebservices.net/photos/216799e9-6d9d-49a7-ada5-85aedb563c8a.jpg",
-   "observacoes": [
-    "Confirme nas condições do leilão se aceita pessoa física"
-   ],
-   "detalhes": {
-    "lances": 0,
-    "leiloeiro": "NP LEILÕES",
-    "leilao": "LEILAO DE PRODUTOS DIVERSOS"
-   },
-   "prioridade": false,
-   "destaque": false,
-   "coletor": "Superbid",
-   "primeiro_visto": "2026-12-15",
-   "historico_precos": [
-    {
-     "data": "2026-12-15",
-     "preco": 250
     }
    ],
    "preco_anterior": null,
