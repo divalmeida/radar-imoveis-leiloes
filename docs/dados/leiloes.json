@@ -1,22 +1,22 @@
 {
- "atualizado_em": "2026-12-23 13:41",
+ "atualizado_em": "2026-12-23 22:31",
  "fontes": {
   "Receita Federal": {
    "ok": true,
    "lotes": 0,
-   "segundos": 2
+   "segundos": 3
   },
   "Superbid": {
    "ok": true,
-   "lotes": 1593,
-   "segundos": 14
+   "lotes": 1608,
+   "segundos": 13
   },
   "Caixa": {
    "ok": true,
    "lotes": 578,
    "dados_de": "2026-12-15 20:05",
    "local": true,
-   "segundos": 14
+   "segundos": 13
   },
   "Kwara": {
    "ok": true,
@@ -35,45 +35,30 @@
   },
   "Palácio dos Leilões": {
    "ok": true,
-   "lotes": 32,
-   "segundos": 20
+   "lotes": 83,
+   "segundos": 44
   },
   "Parque dos Leilões": {
    "ok": true,
    "lotes": 1,
-   "segundos": 20
+   "segundos": 44
   },
   "João Emílio / Leilão Prime / Tudo Leilão": {
    "ok": true,
    "lotes": 178,
    "dados_de": "2026-12-23 19:09",
    "local": true,
-   "novos_pendentes": [
-    "joaoemilio-214741",
-    "joaoemilio-214742",
-    "joaoemilio-214743",
-    "joaoemilio-214831",
-    "joaoemilio-214832",
-    "tudoleilao-21124",
-    "tudoleilao-21125",
-    "tudoleilao-21126",
-    "tudoleilao-21127",
-    "tudoleilao-21128",
-    "tudoleilao-21129"
-   ],
-   "precos_pendentes": {
-    "tudoleilao-21015": 1049.5
-   }
+   "segundos": 44
   },
   "Bolsa de Leilões / Hisa": {
    "ok": true,
    "lotes": 91,
-   "segundos": 37
+   "segundos": 44
   },
   "Zuk / Frazão (imóveis BA)": {
    "ok": true,
-   "lotes": 31,
-   "segundos": 37
+   "lotes": 32,
+   "segundos": 44
   }
  },
  "lotes": [
@@ -394,35 +379,115 @@
   },
   {
    "fonte": "Zuk",
-   "id": "zuk-38173-240945",
-   "titulo": "Casa - Amaralina, Salvador",
-   "categoria": "Imóvel (Casa)",
-   "lance_atual": 466802.13,
-   "encerramento": "2026-12-23 14:02",
+   "id": "zuk-38662-243618",
+   "titulo": "Apartamento - Caminho das Árvores, Salvador",
+   "categoria": "Imóvel (Apartamento)",
+   "lance_atual": 414320.4,
+   "encerramento": "2027-01-12 10:28",
    "cidade": "Salvador",
    "uf": "BA",
    "publico": "PF e PJ",
-   "link": "https://www.portalzuk.com.br/imovel/ba/salvador/amaralina/rua-rodrigues-dorea-60/38173-240945",
+   "link": "https://www.portalzuk.com.br/imovel/ba/salvador/caminho-das-arvores/avenida-tancredo-neves-2227/38662-243618",
    "valor_avaliacao": null,
-   "imagem": "https://imagens.portalzuk.com.br/mini/2026/12/eac5c30369fbeb0a009ef675c85be5e7.jpg",
+   "imagem": "https://imagens.portalzuk.com.br/mini/2026/12/8c2c0efe20048bda1e159788849755d9.jpg",
    "observacoes": [
-    "Vendedor: Itaú Unibanco S/A"
+    "Vendedor: Banco Santander Brasil S/A"
    ],
    "detalhes": {
-    "bairro": "Amaralina",
-    "area": 194.0,
-    "quartos": null,
-    "desconto_pct": 50.0,
+    "bairro": "Caminho das Árvores",
+    "area": null,
+    "quartos": 1,
+    "desconto_pct": 39.0,
     "modalidade": "Leilão"
    },
    "prioridade": true,
    "destaque": true,
    "coletor": "Zuk / Frazão (imóveis BA)",
-   "primeiro_visto": "2026-12-06",
+   "primeiro_visto": "2026-12-23",
    "historico_precos": [
     {
-     "data": "2026-12-06",
-     "preco": 466802.13
+     "data": "2026-12-23",
+     "preco": 414320.4
+    }
+   ],
+   "preco_anterior": null,
+   "variacao": null,
+   "variacao_pct": null,
+   "variacao_em": null,
+   "baixou_preco": false,
+   "subiu_preco": false
+  },
+  {
+   "fonte": "Zuk",
+   "id": "zuk-38662-243675",
+   "titulo": "Casa - Piaçaveira, Camaçari",
+   "categoria": "Imóvel (Casa)",
+   "lance_atual": 317973.94,
+   "encerramento": "2027-01-12 10:56",
+   "cidade": "Camaçari",
+   "uf": "BA",
+   "publico": "PF e PJ",
+   "link": "https://www.portalzuk.com.br/imovel/ba/camacari/piacaveira/caminho-piraja-3/38662-243675",
+   "valor_avaliacao": null,
+   "imagem": "https://imagens.portalzuk.com.br/mini/2026/11/89cf5e0ef3ebe9aa0759e4ab8ad6f490.jpg",
+   "observacoes": [
+    "Vendedor: Banco Santander Brasil S/A"
+   ],
+   "detalhes": {
+    "bairro": "Piaçaveira",
+    "area": 208.6,
+    "quartos": 3,
+    "desconto_pct": 61.0,
+    "modalidade": "Leilão"
+   },
+   "prioridade": true,
+   "destaque": true,
+   "coletor": "Zuk / Frazão (imóveis BA)",
+   "primeiro_visto": "2026-12-23",
+   "historico_precos": [
+    {
+     "data": "2026-12-23",
+     "preco": 317973.94
+    }
+   ],
+   "preco_anterior": null,
+   "variacao": null,
+   "variacao_pct": null,
+   "variacao_em": null,
+   "baixou_preco": false,
+   "subiu_preco": false
+  },
+  {
+   "fonte": "Zuk",
+   "id": "zuk-38662-243737",
+   "titulo": "Apartamento - Luiz Anselmo, Salvador",
+   "categoria": "Imóvel (Apartamento)",
+   "lance_atual": 398112.0,
+   "encerramento": "2027-01-12 11:27",
+   "cidade": "Salvador",
+   "uf": "BA",
+   "publico": "PF e PJ",
+   "link": "https://www.portalzuk.com.br/imovel/ba/salvador/luiz-anselmo/rua-parambu-431/38662-243737",
+   "valor_avaliacao": null,
+   "imagem": "https://imagens.portalzuk.com.br/mini/2026/12/b1ca6e27724f31486543fcf173c35d3f.jpg",
+   "observacoes": [
+    "Vendedor: Banco Santander Brasil S/A"
+   ],
+   "detalhes": {
+    "bairro": "Luiz Anselmo",
+    "area": null,
+    "quartos": 1,
+    "desconto_pct": 38.0,
+    "modalidade": "Leilão"
+   },
+   "prioridade": true,
+   "destaque": true,
+   "coletor": "Zuk / Frazão (imóveis BA)",
+   "primeiro_visto": "2026-12-23",
+   "historico_precos": [
+    {
+     "data": "2026-12-23",
+     "preco": 398112.0
     }
    ],
    "preco_anterior": null,
@@ -620,445 +685,6 @@
    "subiu_preco": false
   },
   {
-   "fonte": "Superbid",
-   "id": "superbid-5137447",
-   "titulo": "DOWNY AMACIANTE CONCENTRADO BRISA DE VERÃO 3L | DESINFETANTE LÍQUIDO LYSOFORM ORIGINAL 5L | SABÃO LÍQUIDO OMO LAVAGEM PERFEITA 5L E OUTROS (89 UN)(REF.:SB0000343)",
-   "categoria": "Limpeza",
-   "lance_atual": 376,
-   "encerramento": "2026-12-23 14:32",
-   "cidade": "Embu das Artes",
-   "uf": "SP",
-   "publico": "PF e PJ",
-   "link": "https://www.superbid.net/oferta/downy-amaciante-concentrado-brisa-de-verao-3l-desinfetante-liquido-lysoform-orig-5137447",
-   "valor_avaliacao": null,
-   "imagem": "https://ms.sbwebservices.net/photos/0486f3bb-bb5d-48e0-9076-ed0343d8c340.jpg",
-   "observacoes": [
-    "Confirme nas condições do leilão se aceita pessoa física"
-   ],
-   "detalhes": {
-    "lances": 1,
-    "leiloeiro": "SOLD",
-    "leilao": "Total express"
-   },
-   "prioridade": false,
-   "destaque": true,
-   "coletor": "Superbid",
-   "primeiro_visto": "2026-12-15",
-   "historico_precos": [
-    {
-     "data": "2026-12-15",
-     "preco": 376
-    }
-   ],
-   "preco_anterior": null,
-   "variacao": null,
-   "variacao_pct": null,
-   "variacao_em": null,
-   "baixou_preco": false,
-   "subiu_preco": false
-  },
-  {
-   "fonte": "Superbid",
-   "id": "superbid-5141317",
-   "titulo": "DOWNY VERÃO TROPICAL AMACIANTE  3L | SABÃO LIQUIDO BRILHANTE LIMPEZA TOTAL 5L | LAVA ROUPAS LÍQUIDO OMO PURO CUIDADO 5 L E OUTROS (80 UN)(REF.:SB0000345)",
-   "categoria": "Limpeza",
-   "lance_atual": 825,
-   "encerramento": "2026-12-23 14:33",
-   "cidade": "Embu das Artes",
-   "uf": "SP",
-   "publico": "PF e PJ",
-   "link": "https://www.superbid.net/oferta/downy-verao-tropical-amaciante-3l-sabao-liquido-brilhante-limpeza-total-5l-lava--5141317",
-   "valor_avaliacao": null,
-   "imagem": "https://ms.sbwebservices.net/photos/642a8784-fa25-4575-a975-dde299f9fa6f.jpg",
-   "observacoes": [
-    "Confirme nas condições do leilão se aceita pessoa física"
-   ],
-   "detalhes": {
-    "lances": 5,
-    "leiloeiro": "SOLD",
-    "leilao": "Total express"
-   },
-   "prioridade": false,
-   "destaque": true,
-   "coletor": "Superbid",
-   "primeiro_visto": "2026-12-15",
-   "historico_precos": [
-    {
-     "data": "2026-12-15",
-     "preco": 425
-    },
-    {
-     "data": "2026-12-16",
-     "preco": 725
-    },
-    {
-     "data": "2026-12-20",
-     "preco": 825
-    }
-   ],
-   "preco_anterior": 725,
-   "variacao": 100,
-   "variacao_pct": 13.8,
-   "variacao_em": "2026-12-20",
-   "variacao_total_pct": 94.1,
-   "baixou_preco": false,
-   "subiu_preco": true
-  },
-  {
-   "fonte": "Superbid",
-   "id": "superbid-5141316",
-   "titulo": "AMACIANTE CONCENTRADO DOWNY  3L | LAVA ROUPAS LÍQUIDO BRILHANTE LIMPEZA TOTAL 3L | LAVA ROUPAS 3,8L - OLA BEBÊ E OUTROS (75 UN)(REF.:SB0000370)",
-   "categoria": "Eletroportáteis",
-   "lance_atual": 861,
-   "encerramento": "2026-12-23 14:34",
-   "cidade": "Embu das Artes",
-   "uf": "SP",
-   "publico": "PF e PJ",
-   "link": "https://www.superbid.net/oferta/amaciante-concentrado-downy-3l-lava-roupas-liquido-brilhante-limpeza-total-3l-la-5141316",
-   "valor_avaliacao": null,
-   "imagem": "https://ms.sbwebservices.net/photos/822c0c99-384d-4ddd-befb-b6b4e884362c.jpg",
-   "observacoes": [
-    "Confirme nas condições do leilão se aceita pessoa física"
-   ],
-   "detalhes": {
-    "lances": 5,
-    "leiloeiro": "SOLD",
-    "leilao": "Total express"
-   },
-   "prioridade": false,
-   "destaque": true,
-   "coletor": "Superbid",
-   "primeiro_visto": "2026-12-15",
-   "historico_precos": [
-    {
-     "data": "2026-12-15",
-     "preco": 461
-    },
-    {
-     "data": "2026-12-16",
-     "preco": 761
-    },
-    {
-     "data": "2026-12-21",
-     "preco": 861
-    }
-   ],
-   "preco_anterior": 761,
-   "variacao": 100,
-   "variacao_pct": 13.1,
-   "variacao_em": "2026-12-21",
-   "variacao_total_pct": 86.8,
-   "baixou_preco": false,
-   "subiu_preco": true
-  },
-  {
-   "fonte": "Superbid",
-   "id": "superbid-5137443",
-   "titulo": "WHISKY JACK DANIEL'S TENNESSEE HONEY 1L | BOMBAY GIN LONDON DRY SAPPHIRE 750ML | CERVEJA AMSTEL ULTRA LONG NECK 275ML E OUTROS (APROX.167 UN)(REF.:SB0000381)",
-   "categoria": "Informática",
-   "lance_atual": 2572,
-   "encerramento": "2026-12-23 14:35",
-   "cidade": "Embu das Artes",
-   "uf": "SP",
-   "publico": "PF e PJ",
-   "link": "https://www.superbid.net/oferta/whisky-jack-daniel-s-tennessee-honey-1l-bombay-gin-london-dry-sapphire-750ml-cer-5137443",
-   "valor_avaliacao": null,
-   "imagem": "https://ms.sbwebservices.net/photos/44add7dd-df09-4802-8a55-3cf5b49b0226.jpg",
-   "observacoes": [
-    "Confirme nas condições do leilão se aceita pessoa física"
-   ],
-   "detalhes": {
-    "lances": 7,
-    "leiloeiro": "SOLD",
-    "leilao": "Total express"
-   },
-   "prioridade": false,
-   "destaque": true,
-   "coletor": "Superbid",
-   "primeiro_visto": "2026-12-15",
-   "historico_precos": [
-    {
-     "data": "2026-12-15",
-     "preco": 1972
-    },
-    {
-     "data": "2026-12-16",
-     "preco": 2172
-    },
-    {
-     "data": "2026-12-20",
-     "preco": 2272
-    },
-    {
-     "data": "2026-12-21",
-     "preco": 2372
-    },
-    {
-     "data": "2026-12-21",
-     "preco": 2472
-    },
-    {
-     "data": "2026-12-22",
-     "preco": 2572
-    }
-   ],
-   "preco_anterior": 2472,
-   "variacao": 100,
-   "variacao_pct": 4.0,
-   "variacao_em": "2026-12-22",
-   "variacao_total_pct": 30.4,
-   "baixou_preco": false,
-   "subiu_preco": true
-  },
-  {
-   "fonte": "Superbid",
-   "id": "superbid-5137442",
-   "titulo": "SABÃO LÍQUIDO OMO  5L | LAVA ROUPAS LÍQUIDO BRILHANTE 3L | COMFORT AMACIANTE CONCENTRADO 3L | ÁGUA SANITÁRIA YPÊ 5L  E OUTROS (97 UN) (REF.:SB0000382)",
-   "categoria": "Limpeza",
-   "lance_atual": 502,
-   "encerramento": "2026-12-23 14:35",
-   "cidade": "Embu das Artes",
-   "uf": "SP",
-   "publico": "PF e PJ",
-   "link": "https://www.superbid.net/oferta/sabao-liquido-omo-5l-lava-roupas-liquido-brilhante-3l-comfort-amaciante-concentr-5137442",
-   "valor_avaliacao": null,
-   "imagem": "https://ms.sbwebservices.net/photos/f75300d4-7cba-4333-9690-ebd6328ead72.jpg",
-   "observacoes": [
-    "Confirme nas condições do leilão se aceita pessoa física"
-   ],
-   "detalhes": {
-    "lances": 1,
-    "leiloeiro": "SOLD",
-    "leilao": "Total express"
-   },
-   "prioridade": false,
-   "destaque": true,
-   "coletor": "Superbid",
-   "primeiro_visto": "2026-12-15",
-   "historico_precos": [
-    {
-     "data": "2026-12-15",
-     "preco": 502
-    }
-   ],
-   "preco_anterior": null,
-   "variacao": null,
-   "variacao_pct": null,
-   "variacao_em": null,
-   "baixou_preco": false,
-   "subiu_preco": false
-  },
-  {
-   "fonte": "Superbid",
-   "id": "superbid-5141315",
-   "titulo": "YPÊ DETERGENTE NEUTRO 5L | AMACIANTE  DOWNY PERFUME  3L | LAVA ROUPAS OMO 5L | VEJA LIMPEZA PESADA ORIGINAL 1L E OUTROS (APROX.105 UN)(REF.:SB0000383)",
-   "categoria": "Limpeza",
-   "lance_atual": 1009,
-   "encerramento": "2026-12-23 14:36",
-   "cidade": "Embu das Artes",
-   "uf": "SP",
-   "publico": "PF e PJ",
-   "link": "https://www.superbid.net/oferta/ype-detergente-neutro-5l-amaciante-downy-perfume-3l-lava-roupas-omo-5l-veja-limp-5141315",
-   "valor_avaliacao": null,
-   "imagem": "https://ms.sbwebservices.net/photos/481fae5b-3149-4a49-bdbc-9c90da1b1507.jpg",
-   "observacoes": [
-    "Confirme nas condições do leilão se aceita pessoa física"
-   ],
-   "detalhes": {
-    "lances": 5,
-    "leiloeiro": "SOLD",
-    "leilao": "Total express"
-   },
-   "prioridade": false,
-   "destaque": true,
-   "coletor": "Superbid",
-   "primeiro_visto": "2026-12-15",
-   "historico_precos": [
-    {
-     "data": "2026-12-15",
-     "preco": 609
-    },
-    {
-     "data": "2026-12-16",
-     "preco": 909
-    },
-    {
-     "data": "2026-12-21",
-     "preco": 1009
-    }
-   ],
-   "preco_anterior": 909,
-   "variacao": 100,
-   "variacao_pct": 11.0,
-   "variacao_em": "2026-12-21",
-   "variacao_total_pct": 65.7,
-   "baixou_preco": false,
-   "subiu_preco": true
-  },
-  {
-   "fonte": "Superbid",
-   "id": "superbid-5141314",
-   "titulo": "LAVA-ROUPAS EM PÓ OMO TODO CICLO | SABÃO EM PÓ TIXAN YPÊ | LAVA-ROUPAS EM PÓ BRILHANTE | LIMPA ESTOFADOS MUNDIAL PRIME  E OUTROS (APROX. 240 UN)(REF.:SB0000394)",
-   "categoria": "Limpeza",
-   "lance_atual": 1048,
-   "encerramento": "2026-12-23 14:36",
-   "cidade": "Embu das Artes",
-   "uf": "SP",
-   "publico": "PF e PJ",
-   "link": "https://www.superbid.net/oferta/lava-roupas-em-po-omo-todo-ciclo-sabao-em-po-tixan-ype-lava-roupas-em-po-brilhan-5141314",
-   "valor_avaliacao": null,
-   "imagem": "https://ms.sbwebservices.net/photos/0d91db9b-3287-46d5-a6de-5204a445ee82.jpg",
-   "observacoes": [
-    "Confirme nas condições do leilão se aceita pessoa física"
-   ],
-   "detalhes": {
-    "lances": 3,
-    "leiloeiro": "SOLD",
-    "leilao": "Total express"
-   },
-   "prioridade": false,
-   "destaque": true,
-   "coletor": "Superbid",
-   "primeiro_visto": "2026-12-15",
-   "historico_precos": [
-    {
-     "data": "2026-12-15",
-     "preco": 848
-    },
-    {
-     "data": "2026-12-20",
-     "preco": 948
-    },
-    {
-     "data": "2026-12-21",
-     "preco": 1048
-    }
-   ],
-   "preco_anterior": 948,
-   "variacao": 100,
-   "variacao_pct": 10.5,
-   "variacao_em": "2026-12-21",
-   "variacao_total_pct": 23.6,
-   "baixou_preco": false,
-   "subiu_preco": true
-  },
-  {
-   "fonte": "Zuk",
-   "id": "zuk-38601-243099",
-   "titulo": "Área Rural - Interior, São Desidério",
-   "categoria": "Imóvel (Área Rural)",
-   "lance_atual": 11246488.74,
-   "encerramento": "2026-12-23 15:30",
-   "cidade": "São Desidério",
-   "uf": "BA",
-   "publico": "PF e PJ",
-   "link": "https://www.portalzuk.com.br/imovel/ba/sao-desiderio/interior/fazenda-santa-maria-s-n/38601-243099",
-   "valor_avaliacao": null,
-   "imagem": "https://imagens.portalzuk.com.br/mini/2026/12/0e9766c90e5be339b39b5a1e380b1657.jpg",
-   "observacoes": [
-    "Vendedor: SICREDI SUDOESTE MT PA"
-   ],
-   "detalhes": {
-    "bairro": "Interior",
-    "area": null,
-    "quartos": null,
-    "desconto_pct": null,
-    "modalidade": "Leilão"
-   },
-   "prioridade": false,
-   "destaque": true,
-   "coletor": "Zuk / Frazão (imóveis BA)",
-   "primeiro_visto": "2026-12-17",
-   "historico_precos": [
-    {
-     "data": "2026-12-17",
-     "preco": 11246488.74
-    }
-   ],
-   "preco_anterior": null,
-   "variacao": null,
-   "variacao_pct": null,
-   "variacao_em": null,
-   "baixou_preco": false,
-   "subiu_preco": false
-  },
-  {
-   "fonte": "Superbid",
-   "id": "superbid-5138055",
-   "titulo": "EQPTOS DE TI: CABOS, CONVERSORES DE MÍDIA, FILTROS DE LINHA, IMPRESSORAS E OUTROS (APROX. 2.158 PÇS)",
-   "categoria": "Informática",
-   "lance_atual": 4000,
-   "encerramento": "2026-12-23 16:12",
-   "cidade": "Assis",
-   "uf": "SP",
-   "publico": "PF e PJ",
-   "link": "https://www.superbid.net/oferta/eqptos-de-ti-cabos-conversores-de-midia-filtros-de-linha-impressoras-e-outros-ap-5138055",
-   "valor_avaliacao": null,
-   "imagem": "https://ms.sbwebservices.net/photos/dd4d522b-3838-43e0-a737-94bb20fc8c08.jpg",
-   "observacoes": [
-    "Confirme nas condições do leilão se aceita pessoa física"
-   ],
-   "detalhes": {
-    "lances": 0,
-    "leiloeiro": "SOLD",
-    "leilao": "Compartilhado Industrial & Bens de Consumo"
-   },
-   "prioridade": false,
-   "destaque": true,
-   "coletor": "Superbid",
-   "primeiro_visto": "2026-12-16",
-   "historico_precos": [
-    {
-     "data": "2026-12-16",
-     "preco": 4000
-    }
-   ],
-   "preco_anterior": null,
-   "variacao": null,
-   "variacao_pct": null,
-   "variacao_em": null,
-   "baixou_preco": false,
-   "subiu_preco": false
-  },
-  {
-   "fonte": "Superbid",
-   "id": "superbid-5142436",
-   "titulo": "KIT DE EQUIPAMENTOS DE REDES, ASSOCIADOS E TELEFONIA",
-   "categoria": "Informática",
-   "lance_atual": 450,
-   "encerramento": "2026-12-23 16:22",
-   "cidade": "São Paulo",
-   "uf": "SP",
-   "publico": "PF e PJ",
-   "link": "https://www.superbid.net/oferta/kit-de-equipamentos-de-redes-associados-e-telefonia-5142436",
-   "valor_avaliacao": null,
-   "imagem": "https://ms.sbwebservices.net/photos/431498c6-e082-4d2e-89a2-2de072151cc7.jpg",
-   "observacoes": [
-    "Confirme nas condições do leilão se aceita pessoa física"
-   ],
-   "detalhes": {
-    "lances": 0,
-    "leiloeiro": "SOLD",
-    "leilao": "Compartilhado Industrial & Bens de Consumo"
-   },
-   "prioridade": false,
-   "destaque": true,
-   "coletor": "Superbid",
-   "primeiro_visto": "2026-12-16",
-   "historico_precos": [
-    {
-     "data": "2026-12-16",
-     "preco": 450
-    }
-   ],
-   "preco_anterior": null,
-   "variacao": null,
-   "variacao_pct": null,
-   "variacao_em": null,
-   "baixou_preco": false,
-   "subiu_preco": false
-  },
-  {
    "fonte": "Kwara",
    "id": "kwara-1779723052385306378",
    "titulo": "2 Smartphones - Samsung Galaxy S9 128GB e Moto G7 Play 32GB",
@@ -1073,7 +699,7 @@
    "imagem": "https://cdn.kwara.com.br/lot-images/2c130a0d-7c92-4f58-9852-be5100cd411f.thumbnail.jpg",
    "observacoes": [],
    "detalhes": {
-    "lances": 0,
+    "lances": 1,
     "vendedor": "VOKE"
    },
    "prioridade": false,
@@ -1178,7 +804,7 @@
    "imagem": "https://cdn.kwara.com.br/lot-images/2430b166-8888-4340-8d52-929240f5b2a1.thumbnail.jpg",
    "observacoes": [],
    "detalhes": {
-    "lances": 0,
+    "lances": 1,
     "vendedor": "VOKE"
    },
    "prioridade": false,
@@ -1970,11 +1596,125 @@
   },
   {
    "fonte": "Superbid",
+   "id": "superbid-5151544",
+   "titulo": "MACBOOK PRO APPLE (USADO COM RISCOS) (02 UN) (Ref.: SB0033926)",
+   "categoria": "Informática",
+   "lance_atual": 1530,
+   "encerramento": "2026-12-28 13:30",
+   "cidade": "Embu das Artes",
+   "uf": "SP",
+   "publico": "PF e PJ",
+   "link": "https://www.superbid.net/oferta/macbook-pro-apple-usado-com-riscos-02-un-ref-sb0033926-5151544",
+   "valor_avaliacao": null,
+   "imagem": "https://ms.sbwebservices.net/photos/199216f9-848e-4086-9b8a-615dac0a7850.jpg",
+   "observacoes": [
+    "Confirme nas condições do leilão se aceita pessoa física"
+   ],
+   "detalhes": {
+    "lances": 0,
+    "leiloeiro": "SOLD",
+    "leilao": "Logistica Reversa"
+   },
+   "prioridade": false,
+   "destaque": true,
+   "coletor": "Superbid",
+   "primeiro_visto": "2026-12-23",
+   "historico_precos": [
+    {
+     "data": "2026-12-23",
+     "preco": 1530
+    }
+   ],
+   "preco_anterior": null,
+   "variacao": null,
+   "variacao_pct": null,
+   "variacao_em": null,
+   "baixou_preco": false,
+   "subiu_preco": false
+  },
+  {
+   "fonte": "Superbid",
+   "id": "superbid-5151549",
+   "titulo": "ASPIRADOR DE PÓ E ÁGUA WAP COMFORT, EXTRATORA DE PÓ 3M (02 UN) (Ref.: SB0027708) (P)",
+   "categoria": "Limpeza",
+   "lance_atual": 1230,
+   "encerramento": "2026-12-28 13:33",
+   "cidade": "Embu das Artes",
+   "uf": "SP",
+   "publico": "PF e PJ",
+   "link": "https://www.superbid.net/oferta/aspirador-de-po-e-agua-wap-comfort-extratora-de-po-3m-02-un-ref-sb0027708-p-5151549",
+   "valor_avaliacao": null,
+   "imagem": "https://ms.sbwebservices.net/photos/a7144a71-ac4d-4721-a71f-2221fec11429.jpg",
+   "observacoes": [
+    "Confirme nas condições do leilão se aceita pessoa física"
+   ],
+   "detalhes": {
+    "lances": 0,
+    "leiloeiro": "SOLD",
+    "leilao": "Logistica Reversa"
+   },
+   "prioridade": false,
+   "destaque": true,
+   "coletor": "Superbid",
+   "primeiro_visto": "2026-12-23",
+   "historico_precos": [
+    {
+     "data": "2026-12-23",
+     "preco": 1230
+    }
+   ],
+   "preco_anterior": null,
+   "variacao": null,
+   "variacao_pct": null,
+   "variacao_em": null,
+   "baixou_preco": false,
+   "subiu_preco": false
+  },
+  {
+   "fonte": "Superbid",
+   "id": "superbid-5147563",
+   "titulo": "AR CONDICIONADO PORTÁTIL MIDEA TANGO USADO, UNIDADE EVAPORADORA INVERTER MIDEA R32 PARA AR CONDICIONADO, AR-CONDICIONADO DE JANELA CONSUL CCB10GB 10000 BTUS FRIO 127V BRANCO (03 UN)  (Ref.: SB0034057)",
+   "categoria": "Refrigeradores",
+   "lance_atual": 710,
+   "encerramento": "2026-12-28 13:34",
+   "cidade": "Embu das Artes",
+   "uf": "SP",
+   "publico": "PF e PJ",
+   "link": "https://www.superbid.net/oferta/ar-condicionado-portatil-midea-tango-usado-unidade-evaporadora-inverter-midea-r3-5147563",
+   "valor_avaliacao": null,
+   "imagem": "https://ms.sbwebservices.net/photos/c844b7b4-ad05-43c7-b7d5-27b6fd56571f.jpg",
+   "observacoes": [
+    "Confirme nas condições do leilão se aceita pessoa física"
+   ],
+   "detalhes": {
+    "lances": 0,
+    "leiloeiro": "SOLD",
+    "leilao": "Logistica Reversa"
+   },
+   "prioridade": false,
+   "destaque": true,
+   "coletor": "Superbid",
+   "primeiro_visto": "2026-12-23",
+   "historico_precos": [
+    {
+     "data": "2026-12-23",
+     "preco": 710
+    }
+   ],
+   "preco_anterior": null,
+   "variacao": null,
+   "variacao_pct": null,
+   "variacao_em": null,
+   "baixou_preco": false,
+   "subiu_preco": false
+  },
+  {
+   "fonte": "Superbid",
    "id": "superbid-5150594",
    "titulo": "DOWNY AMACIANTE CONCENTRADO | LAVA ROUPAS OLA ORIGINAL 3,8L | SABÃO LIQUIDO BRILHANTE 3L | DETERGENTE LÍQUIDO YPÊ E OUTROS (APROX.131 UN) (REF.:SB0000476)",
    "categoria": "Limpeza",
    "lance_atual": 670,
-   "encerramento": "2026-12-28 13:30",
+   "encerramento": "2026-12-28 13:35",
    "cidade": "Embu das Artes",
    "uf": "SP",
    "publico": "PF e PJ",
@@ -2012,7 +1752,7 @@
    "titulo": "AMACIANTE DOWNY PERFUME 3L | LAVA ROUPAS LÍQUIDO BRILHANTE 3L | DETERGENTE YPÊ CLEAR 5L|LYSOFORM LAVANDA 5L  E OUTROS (APROX.102 UN) (REF.:SB0000477)",
    "categoria": "Limpeza",
    "lance_atual": 641,
-   "encerramento": "2026-12-28 13:30",
+   "encerramento": "2026-12-28 13:36",
    "cidade": "Embu das Artes",
    "uf": "SP",
    "publico": "PF e PJ",
@@ -2050,7 +1790,7 @@
    "titulo": "LAVA ROUPAS EM PÓ BRILHANTE LIMPEZA | LAVA ROUPA LÍQUIDO OMO | SUPREMA ÁGUA SANITÁRIA |ODORIZANTE COALA CHÁ BRANCO|AMACIANTE COMFORT BRISA ELEGANTE 1.5 L (APROX.202 UN) (REF.:SB0000484)",
    "categoria": "Limpeza",
    "lance_atual": 867,
-   "encerramento": "2026-12-28 13:31",
+   "encerramento": "2026-12-28 13:36",
    "cidade": "Embu das Artes",
    "uf": "SP",
    "publico": "PF e PJ",
@@ -2093,7 +1833,7 @@
    "titulo": "LAVA ROUPAS OMO 1,4L | COMFORT AMACIANTE CONCENTRADO | MULTIUSO CONCENTRADO ONDA ECO 5L| GOTAS DE PERFUME VEJA 100ML  E OUTROS (APROX.214 UN) (REF.:SB0000489)",
    "categoria": "Eletroportáteis",
    "lance_atual": 1109,
-   "encerramento": "2026-12-28 13:33",
+   "encerramento": "2026-12-28 13:39",
    "cidade": "Embu das Artes",
    "uf": "SP",
    "publico": "PF e PJ",
@@ -2116,6 +1856,120 @@
     {
      "data": "2026-12-22",
      "preco": 1109
+    }
+   ],
+   "preco_anterior": null,
+   "variacao": null,
+   "variacao_pct": null,
+   "variacao_em": null,
+   "baixou_preco": false,
+   "subiu_preco": false
+  },
+  {
+   "fonte": "Superbid",
+   "id": "superbid-5151543",
+   "titulo": "SMARTPHONE SAMSUNG GALAXY Z FLIP 5 (01 UN) (Ref.: SB0033914)",
+   "categoria": "Telefonia",
+   "lance_atual": 890,
+   "encerramento": "2026-12-28 13:46",
+   "cidade": "Embu das Artes",
+   "uf": "SP",
+   "publico": "PF e PJ",
+   "link": "https://www.superbid.net/oferta/smartphone-samsung-galaxy-z-flip-5-01-un-ref-sb0033914-5151543",
+   "valor_avaliacao": null,
+   "imagem": "https://ms.sbwebservices.net/photos/29751fd0-2098-4f38-af6f-187c1f39f7e4.jpg",
+   "observacoes": [
+    "Confirme nas condições do leilão se aceita pessoa física"
+   ],
+   "detalhes": {
+    "lances": 1,
+    "leiloeiro": "SOLD",
+    "leilao": "Logistica Reversa"
+   },
+   "prioridade": false,
+   "destaque": true,
+   "coletor": "Superbid",
+   "primeiro_visto": "2026-12-23",
+   "historico_precos": [
+    {
+     "data": "2026-12-23",
+     "preco": 890
+    }
+   ],
+   "preco_anterior": null,
+   "variacao": null,
+   "variacao_pct": null,
+   "variacao_em": null,
+   "baixou_preco": false,
+   "subiu_preco": false
+  },
+  {
+   "fonte": "Superbid",
+   "id": "superbid-5151545",
+   "titulo": "CREME BEIGE, KAYALI EDEN, PERFUME CAROLINA HERRERA E OUTROS (07 UN) (Ref.: SB0033758)",
+   "categoria": "Eletroportáteis",
+   "lance_atual": 790,
+   "encerramento": "2026-12-28 13:47",
+   "cidade": "Embu das Artes",
+   "uf": "SP",
+   "publico": "PF e PJ",
+   "link": "https://www.superbid.net/oferta/creme-beige-kayali-eden-perfume-carolina-herrera-e-outros-07-un-ref-sb0033758-5151545",
+   "valor_avaliacao": null,
+   "imagem": "https://ms.sbwebservices.net/photos/c54b91ac-5ef7-48ee-8852-261c873cb061.jpg",
+   "observacoes": [
+    "Confirme nas condições do leilão se aceita pessoa física"
+   ],
+   "detalhes": {
+    "lances": 0,
+    "leiloeiro": "SOLD",
+    "leilao": "Logistica Reversa"
+   },
+   "prioridade": false,
+   "destaque": true,
+   "coletor": "Superbid",
+   "primeiro_visto": "2026-12-23",
+   "historico_precos": [
+    {
+     "data": "2026-12-23",
+     "preco": 790
+    }
+   ],
+   "preco_anterior": null,
+   "variacao": null,
+   "variacao_pct": null,
+   "variacao_em": null,
+   "baixou_preco": false,
+   "subiu_preco": false
+  },
+  {
+   "fonte": "Superbid",
+   "id": "superbid-5151547",
+   "titulo": "IMPRESSORA 3D ANYCUBIC KOBRA X, (01 UN)      (Ref.: SB0033683)",
+   "categoria": "Informática",
+   "lance_atual": 720,
+   "encerramento": "2026-12-28 13:49",
+   "cidade": "Embu das Artes",
+   "uf": "SP",
+   "publico": "PF e PJ",
+   "link": "https://www.superbid.net/oferta/impressora-3d-anycubic-kobra-x-01-un-ref-sb0033683-5151547",
+   "valor_avaliacao": null,
+   "imagem": "https://ms.sbwebservices.net/photos/0f537a69-0c4b-487c-8cf0-20ed5b1881dd.jpg",
+   "observacoes": [
+    "Confirme nas condições do leilão se aceita pessoa física"
+   ],
+   "detalhes": {
+    "lances": 1,
+    "leiloeiro": "SOLD",
+    "leilao": "Logistica Reversa"
+   },
+   "prioridade": false,
+   "destaque": true,
+   "coletor": "Superbid",
+   "primeiro_visto": "2026-12-23",
+   "historico_precos": [
+    {
+     "data": "2026-12-23",
+     "preco": 720
     }
    ],
    "preco_anterior": null,
@@ -3001,7 +2855,7 @@
    "id": "freitas-8233-1",
    "titulo": "LOTE COM 01 APPLE IPHONE 15 PRO MAX MU7K3BE/A 1TB L3X4MDY7DN. PRODUTO(...",
    "categoria": "Celulares / Tablets",
-   "lance_atual": 3460.0,
+   "lance_atual": 3620.0,
    "encerramento": "2026-12-28 16:00",
    "cidade": "Santo André",
    "uf": "SP",
@@ -3033,13 +2887,17 @@
     {
      "data": "2026-12-17",
      "preco": 3460.0
+    },
+    {
+     "data": "2026-12-23",
+     "preco": 3620.0
     }
    ],
-   "preco_anterior": 3380.0,
-   "variacao": 80.0,
-   "variacao_pct": 2.4,
-   "variacao_em": "2026-12-17",
-   "variacao_total_pct": 10.2,
+   "preco_anterior": 3460.0,
+   "variacao": 160.0,
+   "variacao_pct": 4.6,
+   "variacao_em": "2026-12-23",
+   "variacao_total_pct": 15.3,
    "baixou_preco": false,
    "subiu_preco": true
   },
@@ -3099,7 +2957,7 @@
    "id": "freitas-8233-3",
    "titulo": "LOTE COM 01 APPLE IPHONE 15 PRO MTV93BE/A 512GB D0XVJM7FK6. PRODUTO(S)...",
    "categoria": "Celulares / Tablets",
-   "lance_atual": 2780.0,
+   "lance_atual": 2860.0,
    "encerramento": "2026-12-28 16:00",
    "cidade": "Santo André",
    "uf": "SP",
@@ -3139,13 +2997,17 @@
     {
      "data": "2026-12-23",
      "preco": 2780.0
+    },
+    {
+     "data": "2026-12-23",
+     "preco": 2860.0
     }
    ],
-   "preco_anterior": 2700.0,
+   "preco_anterior": 2780.0,
    "variacao": 80.0,
-   "variacao_pct": 3.0,
+   "variacao_pct": 2.9,
    "variacao_em": "2026-12-23",
-   "variacao_total_pct": 35.0,
+   "variacao_total_pct": 38.8,
    "baixou_preco": false,
    "subiu_preco": true
   },
@@ -6966,7 +6828,7 @@
    "id": "kwara-1777703412138247245",
    "titulo": "5 itens: Climatizador",
    "categoria": "Eletrônicos e eletrodomésticos",
-   "lance_atual": 265.0,
+   "lance_atual": 465.0,
    "encerramento": "2026-12-29 09:56",
    "cidade": "Embu das Artes",
    "uf": "SP",
@@ -6976,7 +6838,7 @@
    "imagem": "https://cdn.kwara.com.br/lot-images/2743b478-814e-41a2-b3d5-c9c99d7ba254.thumbnail.jpg",
    "observacoes": [],
    "detalhes": {
-    "lances": 3,
+    "lances": 14,
     "vendedor": "Total Express"
    },
    "prioridade": false,
@@ -6987,14 +6849,19 @@
     {
      "data": "2026-12-21",
      "preco": 265.0
+    },
+    {
+     "data": "2026-12-23",
+     "preco": 465.0
     }
    ],
-   "preco_anterior": null,
-   "variacao": null,
-   "variacao_pct": null,
-   "variacao_em": null,
+   "preco_anterior": 265.0,
+   "variacao": 200.0,
+   "variacao_pct": 75.5,
+   "variacao_em": "2026-12-23",
+   "variacao_total_pct": 75.5,
    "baixou_preco": false,
-   "subiu_preco": false
+   "subiu_preco": true
   },
   {
    "fonte": "Kwara",
@@ -7106,7 +6973,7 @@
    "id": "kwara-1781115046152111515",
    "titulo": "Ventilador de teto",
    "categoria": "Eletrônicos e eletrodomésticos",
-   "lance_atual": 67.0,
+   "lance_atual": 87.0,
    "encerramento": "2026-12-29 10:13",
    "cidade": "Embu das Artes",
    "uf": "SP",
@@ -7116,7 +6983,7 @@
    "imagem": "https://cdn.kwara.com.br/lot-images/42abfda5-8f45-420e-bdcb-535e744b52db.thumbnail.jpg",
    "observacoes": [],
    "detalhes": {
-    "lances": 1,
+    "lances": 2,
     "vendedor": "Shopee"
    },
    "prioridade": false,
@@ -7127,14 +6994,19 @@
     {
      "data": "2026-12-23",
      "preco": 67.0
+    },
+    {
+     "data": "2026-12-23",
+     "preco": 87.0
     }
    ],
-   "preco_anterior": null,
-   "variacao": null,
-   "variacao_pct": null,
-   "variacao_em": null,
+   "preco_anterior": 67.0,
+   "variacao": 20.0,
+   "variacao_pct": 29.9,
+   "variacao_em": "2026-12-23",
+   "variacao_total_pct": 29.9,
    "baixou_preco": false,
-   "subiu_preco": false
+   "subiu_preco": true
   },
   {
    "fonte": "Kwara",
@@ -14268,6 +14140,82 @@
   },
   {
    "fonte": "Superbid",
+   "id": "superbid-5147555",
+   "titulo": "05 ILHAS DE CONGELADOS SELF-SERVICE (SUCATAS) (Ref.: LOJA 1801)",
+   "categoria": "Refrigeradores",
+   "lance_atual": 1000,
+   "encerramento": "2026-12-30 11:54",
+   "cidade": "Petrópolis",
+   "uf": "RJ",
+   "publico": "PF e PJ",
+   "link": "https://www.superbid.net/oferta/05-ilhas-de-congelados-self-service-sucatas-ref-loja-1801-5147555",
+   "valor_avaliacao": null,
+   "imagem": "https://ms.sbwebservices.net/photos/70844b1c-f67d-4b12-984a-ea64955d00d3.jpg",
+   "observacoes": [
+    "Confirme nas condições do leilão se aceita pessoa física"
+   ],
+   "detalhes": {
+    "lances": 0,
+    "leiloeiro": "SOLD",
+    "leilao": "GPA"
+   },
+   "prioridade": false,
+   "destaque": true,
+   "coletor": "Superbid",
+   "primeiro_visto": "2026-12-23",
+   "historico_precos": [
+    {
+     "data": "2026-12-23",
+     "preco": 1000
+    }
+   ],
+   "preco_anterior": null,
+   "variacao": null,
+   "variacao_pct": null,
+   "variacao_em": null,
+   "baixou_preco": false,
+   "subiu_preco": false
+  },
+  {
+   "fonte": "Superbid",
+   "id": "superbid-5147557",
+   "titulo": "02 FORNOS VIPÃO, ANO: 2008 (Ref.: Loja 1877)",
+   "categoria": "Fornos e Fogões",
+   "lance_atual": 900,
+   "encerramento": "2026-12-30 11:55",
+   "cidade": "São Paulo",
+   "uf": "SP",
+   "publico": "PF e PJ",
+   "link": "https://www.superbid.net/oferta/02-fornos-vipao-ano-2008-ref-loja-1877-5147557",
+   "valor_avaliacao": null,
+   "imagem": "https://ms.sbwebservices.net/photos/6343c5ea-540c-41f8-92e3-a9f7b0dd586f.jpg",
+   "observacoes": [
+    "Confirme nas condições do leilão se aceita pessoa física"
+   ],
+   "detalhes": {
+    "lances": 0,
+    "leiloeiro": "SOLD",
+    "leilao": "GPA"
+   },
+   "prioridade": false,
+   "destaque": true,
+   "coletor": "Superbid",
+   "primeiro_visto": "2026-12-23",
+   "historico_precos": [
+    {
+     "data": "2026-12-23",
+     "preco": 900
+    }
+   ],
+   "preco_anterior": null,
+   "variacao": null,
+   "variacao_pct": null,
+   "variacao_em": null,
+   "baixou_preco": false,
+   "subiu_preco": false
+  },
+  {
+   "fonte": "Superbid",
    "id": "superbid-5136014",
    "titulo": "08 IMPRESSORAS HP (DANIFICADAS) (Ref.: M1341)",
    "categoria": "Informática",
@@ -14561,7 +14509,7 @@
    "id": "superbid-5139705",
    "titulo": "20 UMIDIFICADORES FREESTYLE AUP4 BLACK&DECKER (SALDO B) (Ref.: SL192)",
    "categoria": "Eletroportáteis",
-   "lance_atual": 600,
+   "lance_atual": 700,
    "encerramento": "2026-12-30 13:12",
    "cidade": "São Paulo",
    "uf": "SP",
@@ -14573,7 +14521,7 @@
     "Confirme nas condições do leilão se aceita pessoa física"
    ],
    "detalhes": {
-    "lances": 1,
+    "lances": 2,
     "leiloeiro": "SOLD",
     "leilao": "Armazém 7"
    },
@@ -14585,14 +14533,19 @@
     {
      "data": "2026-12-11",
      "preco": 600
+    },
+    {
+     "data": "2026-12-23",
+     "preco": 700
     }
    ],
-   "preco_anterior": null,
-   "variacao": null,
-   "variacao_pct": null,
-   "variacao_em": null,
+   "preco_anterior": 600,
+   "variacao": 100,
+   "variacao_pct": 16.7,
+   "variacao_em": "2026-12-23",
+   "variacao_total_pct": 16.7,
    "baixou_preco": false,
-   "subiu_preco": false
+   "subiu_preco": true
   },
   {
    "fonte": "Superbid",
@@ -14689,7 +14642,7 @@
    "id": "superbid-5139704",
    "titulo": "04 LAVADORAS K5 KARCHER (SALDO B) (Ref.: SL195)",
    "categoria": "Limpeza",
-   "lance_atual": 1500,
+   "lance_atual": 1600,
    "encerramento": "2026-12-30 13:14",
    "cidade": "São Paulo",
    "uf": "SP",
@@ -14701,7 +14654,7 @@
     "Confirme nas condições do leilão se aceita pessoa física"
    ],
    "detalhes": {
-    "lances": 8,
+    "lances": 9,
     "leiloeiro": "SOLD",
     "leilao": "Armazém 7"
    },
@@ -14729,13 +14682,17 @@
     {
      "data": "2026-12-21",
      "preco": 1500
+    },
+    {
+     "data": "2026-12-23",
+     "preco": 1600
     }
    ],
-   "preco_anterior": 1400,
+   "preco_anterior": 1500,
    "variacao": 100,
-   "variacao_pct": 7.1,
-   "variacao_em": "2026-12-21",
-   "variacao_total_pct": 87.5,
+   "variacao_pct": 6.7,
+   "variacao_em": "2026-12-23",
+   "variacao_total_pct": 100.0,
    "baixou_preco": false,
    "subiu_preco": true
   },
@@ -14961,7 +14918,7 @@
    "id": "superbid-5139700",
    "titulo": "50 ASPIRADORES MONDIAL DIVERSOS (SALDO D) (Ref.: SL203)",
    "categoria": "Limpeza",
-   "lance_atual": 700,
+   "lance_atual": 800,
    "encerramento": "2026-12-30 13:18",
    "cidade": "São Paulo",
    "uf": "SP",
@@ -14973,7 +14930,7 @@
     "Confirme nas condições do leilão se aceita pessoa física"
    ],
    "detalhes": {
-    "lances": 1,
+    "lances": 2,
     "leiloeiro": "SOLD",
     "leilao": "Armazém 7"
    },
@@ -14989,13 +14946,17 @@
     {
      "data": "2026-12-21",
      "preco": 700
+    },
+    {
+     "data": "2026-12-23",
+     "preco": 800
     }
    ],
-   "preco_anterior": 600,
+   "preco_anterior": 700,
    "variacao": 100,
-   "variacao_pct": 16.7,
-   "variacao_em": "2026-12-21",
-   "variacao_total_pct": 16.7,
+   "variacao_pct": 14.3,
+   "variacao_em": "2026-12-23",
+   "variacao_total_pct": 33.3,
    "baixou_preco": false,
    "subiu_preco": true
   },
@@ -15788,7 +15749,7 @@
     "Confirme nas condições do leilão se aceita pessoa física"
    ],
    "detalhes": {
-    "lances": 0,
+    "lances": 1,
     "leiloeiro": "SOLD",
     "leilao": "Armazém 7"
    },
@@ -15897,6 +15858,348 @@
    "variacao_total_pct": 50.0,
    "baixou_preco": false,
    "subiu_preco": true
+  },
+  {
+   "fonte": "Superbid",
+   "id": "superbid-5151687",
+   "titulo": "DOWNY AMACIANTE CONCENTRADO|SABÃO LÍQUIDO ARIEL TOQUE DE DOWNY 2L | LAVA ROUPAS LÍQUIDO BRILHANTE 3L  E OUTROS |ÁGUA SANITÁRIA YPÊ 5L (82 UN) (REF.:SB0000498)",
+   "categoria": "Eletroportáteis",
+   "lance_atual": 400,
+   "encerramento": "2026-12-30 15:00",
+   "cidade": "Embu das Artes",
+   "uf": "SP",
+   "publico": "PF e PJ",
+   "link": "https://www.superbid.net/oferta/downy-amaciante-concentrado-sabao-liquido-ariel-toque-de-downy-2l-lava-roupas-li-5151687",
+   "valor_avaliacao": null,
+   "imagem": "https://ms.sbwebservices.net/photos/28dd041a-dcda-41a7-bc6c-a5abfb09b3f8.jpg",
+   "observacoes": [
+    "Confirme nas condições do leilão se aceita pessoa física"
+   ],
+   "detalhes": {
+    "lances": 0,
+    "leiloeiro": "SOLD",
+    "leilao": "Total Express"
+   },
+   "prioridade": false,
+   "destaque": true,
+   "coletor": "Superbid",
+   "primeiro_visto": "2026-12-23",
+   "historico_precos": [
+    {
+     "data": "2026-12-23",
+     "preco": 400
+    }
+   ],
+   "preco_anterior": null,
+   "variacao": null,
+   "variacao_pct": null,
+   "variacao_em": null,
+   "baixou_preco": false,
+   "subiu_preco": false
+  },
+  {
+   "fonte": "Superbid",
+   "id": "superbid-5151686",
+   "titulo": "DOWNY AMACIANTE CONCENTRADO | LYSOFORM LAVANDA 5L| YPÊ DETERGENTE NEUTRO 5L E OUTROS (73 UN)(REF.:SB0000499)",
+   "categoria": "Limpeza",
+   "lance_atual": 530,
+   "encerramento": "2026-12-30 15:01",
+   "cidade": "Embu das Artes",
+   "uf": "SP",
+   "publico": "PF e PJ",
+   "link": "https://www.superbid.net/oferta/downy-amaciante-concentrado-lysoform-lavanda-5l-ype-detergente-neutro-5l-e-outro-5151686",
+   "valor_avaliacao": null,
+   "imagem": "https://ms.sbwebservices.net/photos/18a381b5-7c06-470b-95fc-5991feb048f1.jpg",
+   "observacoes": [
+    "Confirme nas condições do leilão se aceita pessoa física"
+   ],
+   "detalhes": {
+    "lances": 0,
+    "leiloeiro": "SOLD",
+    "leilao": "Total Express"
+   },
+   "prioridade": false,
+   "destaque": true,
+   "coletor": "Superbid",
+   "primeiro_visto": "2026-12-23",
+   "historico_precos": [
+    {
+     "data": "2026-12-23",
+     "preco": 530
+    }
+   ],
+   "preco_anterior": null,
+   "variacao": null,
+   "variacao_pct": null,
+   "variacao_em": null,
+   "baixou_preco": false,
+   "subiu_preco": false
+  },
+  {
+   "fonte": "Superbid",
+   "id": "superbid-5151684",
+   "titulo": "AMACIANTE CONCENTRADO DOWNY|LAVA ROUPAS OLA|SABÃO LÍQUIDO OMO| VEJA PERFUMES LIRIO DO NILO |LYSOFORM LAVANDA 5L E OUTROS (69 UN)(REF.:SB0000501)",
+   "categoria": "Limpeza",
+   "lance_atual": 380,
+   "encerramento": "2026-12-30 15:02",
+   "cidade": "Embu das Artes",
+   "uf": "SP",
+   "publico": "PF e PJ",
+   "link": "https://www.superbid.net/oferta/amaciante-concentrado-downy-lava-roupas-ola-sabao-liquido-omo-veja-perfumes-liri-5151684",
+   "valor_avaliacao": null,
+   "imagem": "https://ms.sbwebservices.net/photos/d42ec8a1-c4ec-4ff5-84e5-1d227c878f94.jpg",
+   "observacoes": [
+    "Confirme nas condições do leilão se aceita pessoa física"
+   ],
+   "detalhes": {
+    "lances": 0,
+    "leiloeiro": "SOLD",
+    "leilao": "Total Express"
+   },
+   "prioridade": false,
+   "destaque": true,
+   "coletor": "Superbid",
+   "primeiro_visto": "2026-12-23",
+   "historico_precos": [
+    {
+     "data": "2026-12-23",
+     "preco": 380
+    }
+   ],
+   "preco_anterior": null,
+   "variacao": null,
+   "variacao_pct": null,
+   "variacao_em": null,
+   "baixou_preco": false,
+   "subiu_preco": false
+  },
+  {
+   "fonte": "Superbid",
+   "id": "superbid-5151683",
+   "titulo": "DOWNY AMACIANTE CONCENTRADO BRISA DE VERÃO 3L | LYSOFORM LAVANDA 5L | LAVA ROUPAS LÍQUIDO BRILHANTE| LAVA ROUPAS 3,8L OLA BEBÊ E OUTROS (APROX.128 UN) (REF.:SB0000502)",
+   "categoria": "Eletroportáteis",
+   "lance_atual": 550,
+   "encerramento": "2026-12-30 15:02",
+   "cidade": "Embu das Artes",
+   "uf": "SP",
+   "publico": "PF e PJ",
+   "link": "https://www.superbid.net/oferta/downy-amaciante-concentrado-brisa-de-verao-3l-lysoform-lavanda-5l-lava-roupas-li-5151683",
+   "valor_avaliacao": null,
+   "imagem": "https://ms.sbwebservices.net/photos/004bfd7f-2af9-4b48-844a-11d5ca0ffb12.jpg",
+   "observacoes": [
+    "Confirme nas condições do leilão se aceita pessoa física"
+   ],
+   "detalhes": {
+    "lances": 0,
+    "leiloeiro": "SOLD",
+    "leilao": "Total Express"
+   },
+   "prioridade": false,
+   "destaque": true,
+   "coletor": "Superbid",
+   "primeiro_visto": "2026-12-23",
+   "historico_precos": [
+    {
+     "data": "2026-12-23",
+     "preco": 550
+    }
+   ],
+   "preco_anterior": null,
+   "variacao": null,
+   "variacao_pct": null,
+   "variacao_em": null,
+   "baixou_preco": false,
+   "subiu_preco": false
+  },
+  {
+   "fonte": "Superbid",
+   "id": "superbid-5151682",
+   "titulo": "LAVA ROUPAS LÍQUIDO BRILHANTE | LAVA ROUPA LÍQUIDO OMO | DESINFETANTE LÍQUIDO LYSOFORM ORIGINAL 5L| AMACIANTE ROUPAS YPÊ INTENSO  E OUTROS (68 UN)(REF.:SB0000503)",
+   "categoria": "Limpeza",
+   "lance_atual": 400,
+   "encerramento": "2026-12-30 15:03",
+   "cidade": "Embu das Artes",
+   "uf": "SP",
+   "publico": "PF e PJ",
+   "link": "https://www.superbid.net/oferta/lava-roupas-liquido-brilhante-lava-roupa-liquido-omo-desinfetante-liquido-lysofo-5151682",
+   "valor_avaliacao": null,
+   "imagem": "https://ms.sbwebservices.net/photos/a2a5545f-97d3-4819-9ec6-7d1cb67a87d9.jpg",
+   "observacoes": [
+    "Confirme nas condições do leilão se aceita pessoa física"
+   ],
+   "detalhes": {
+    "lances": 0,
+    "leiloeiro": "SOLD",
+    "leilao": "Total Express"
+   },
+   "prioridade": false,
+   "destaque": true,
+   "coletor": "Superbid",
+   "primeiro_visto": "2026-12-23",
+   "historico_precos": [
+    {
+     "data": "2026-12-23",
+     "preco": 400
+    }
+   ],
+   "preco_anterior": null,
+   "variacao": null,
+   "variacao_pct": null,
+   "variacao_em": null,
+   "baixou_preco": false,
+   "subiu_preco": false
+  },
+  {
+   "fonte": "Superbid",
+   "id": "superbid-5151678",
+   "titulo": "COSMÉTICOS DIVERSOS: JOHNSONS|NIVEA|DOVE|LOREAL|ELSEVE|PRINCIPIA|COLGATE|PERFUMES ARABE|BOTICÁRIO E OUTROS (APROX.570 UN) (REF.:SB0000507)",
+   "categoria": "Eletroportáteis",
+   "lance_atual": 2280,
+   "encerramento": "2026-12-30 15:05",
+   "cidade": "Embu das Artes",
+   "uf": "SP",
+   "publico": "PF e PJ",
+   "link": "https://www.superbid.net/oferta/cosmeticos-diversos-johnsons-nivea-dove-loreal-elseve-principia-colgate-perfumes-5151678",
+   "valor_avaliacao": null,
+   "imagem": "https://ms.sbwebservices.net/photos/b56b72d3-a8b1-4781-8676-75ef77f3bb49.jpg",
+   "observacoes": [
+    "Confirme nas condições do leilão se aceita pessoa física"
+   ],
+   "detalhes": {
+    "lances": 0,
+    "leiloeiro": "SOLD",
+    "leilao": "Total Express"
+   },
+   "prioridade": false,
+   "destaque": true,
+   "coletor": "Superbid",
+   "primeiro_visto": "2026-12-23",
+   "historico_precos": [
+    {
+     "data": "2026-12-23",
+     "preco": 2280
+    }
+   ],
+   "preco_anterior": null,
+   "variacao": null,
+   "variacao_pct": null,
+   "variacao_em": null,
+   "baixou_preco": false,
+   "subiu_preco": false
+  },
+  {
+   "fonte": "Superbid",
+   "id": "superbid-5151677",
+   "titulo": "COMÉTICOS DIVERSOS: NEUTROGENA| PANTENE|WEPINK|ELSEVE|COLGATE|DOVE|TANIA BULHÕES E OUTROS (APROX.1000) (REF.:SB0000508)",
+   "categoria": "Eletroportáteis",
+   "lance_atual": 4000,
+   "encerramento": "2026-12-30 15:05",
+   "cidade": "Embu das Artes",
+   "uf": "SP",
+   "publico": "PF e PJ",
+   "link": "https://www.superbid.net/oferta/cometicos-diversos-neutrogena-pantene-wepink-elseve-colgate-dove-tania-bulhoes-e-5151677",
+   "valor_avaliacao": null,
+   "imagem": "https://ms.sbwebservices.net/photos/8357e2c3-0176-4cd4-bd7f-0548e6cc5cc2.jpg",
+   "observacoes": [
+    "Confirme nas condições do leilão se aceita pessoa física"
+   ],
+   "detalhes": {
+    "lances": 0,
+    "leiloeiro": "SOLD",
+    "leilao": "Total Express"
+   },
+   "prioridade": false,
+   "destaque": true,
+   "coletor": "Superbid",
+   "primeiro_visto": "2026-12-23",
+   "historico_precos": [
+    {
+     "data": "2026-12-23",
+     "preco": 4000
+    }
+   ],
+   "preco_anterior": null,
+   "variacao": null,
+   "variacao_pct": null,
+   "variacao_em": null,
+   "baixou_preco": false,
+   "subiu_preco": false
+  },
+  {
+   "fonte": "Superbid",
+   "id": "superbid-5147697",
+   "titulo": "PANELA DE PRESSÃO ELÉTRICA ELGIN 4 LITROS | LIQUIDIFICADOR ELECTROLUX 1000W 2,7L | SANDUICHEIRA ELÉTRICA CLICK PRETO| FERRO ELECTROLUX EFFICIENT ESI1  E OUTROS (31 UN)(REF.:SB0000714)",
+   "categoria": "Eletroportáteis",
+   "lance_atual": 1980,
+   "encerramento": "2026-12-30 15:07",
+   "cidade": "Embu das Artes",
+   "uf": "SP",
+   "publico": "PF e PJ",
+   "link": "https://www.superbid.net/oferta/panela-de-pressao-eletrica-elgin-4-litros-liquidificador-electrolux-1000w-2-7l-s-5147697",
+   "valor_avaliacao": null,
+   "imagem": "https://ms.sbwebservices.net/photos/3e218f70-a8ef-49f5-9e02-fa5e1cc5f5ce.jpg",
+   "observacoes": [
+    "Confirme nas condições do leilão se aceita pessoa física"
+   ],
+   "detalhes": {
+    "lances": 0,
+    "leiloeiro": "SOLD",
+    "leilao": "Total Express"
+   },
+   "prioridade": false,
+   "destaque": true,
+   "coletor": "Superbid",
+   "primeiro_visto": "2026-12-23",
+   "historico_precos": [
+    {
+     "data": "2026-12-23",
+     "preco": 1980
+    }
+   ],
+   "preco_anterior": null,
+   "variacao": null,
+   "variacao_pct": null,
+   "variacao_em": null,
+   "baixou_preco": false,
+   "subiu_preco": false
+  },
+  {
+   "fonte": "Superbid",
+   "id": "superbid-5147696",
+   "titulo": "SMART TV 32\" SEMP 32S42R | SMART TV AOC 43\" FHD LED 43S5155 | SMART TV 40 HISENSE 40A4NV FULL HD DLED (07 UN) (REF.:SB0000716)",
+   "categoria": "Eletrônicos",
+   "lance_atual": 1240,
+   "encerramento": "2026-12-30 15:08",
+   "cidade": "Embu das Artes",
+   "uf": "SP",
+   "publico": "PF e PJ",
+   "link": "https://www.superbid.net/oferta/smart-tv-32-semp-32s42r-smart-tv-aoc-43-fhd-led-43s5155-smart-tv-40-hisense-40a4-5147696",
+   "valor_avaliacao": null,
+   "imagem": "https://ms.sbwebservices.net/photos/46ad14bd-cf57-4518-b89c-087cdf8f4e91.jpg",
+   "observacoes": [
+    "Confirme nas condições do leilão se aceita pessoa física"
+   ],
+   "detalhes": {
+    "lances": 0,
+    "leiloeiro": "SOLD",
+    "leilao": "Total Express"
+   },
+   "prioridade": false,
+   "destaque": true,
+   "coletor": "Superbid",
+   "primeiro_visto": "2026-12-23",
+   "historico_precos": [
+    {
+     "data": "2026-12-23",
+     "preco": 1240
+    }
+   ],
+   "preco_anterior": null,
+   "variacao": null,
+   "variacao_pct": null,
+   "variacao_em": null,
+   "baixou_preco": false,
+   "subiu_preco": false
   },
   {
    "fonte": "Superbid",
@@ -16576,7 +16879,7 @@
    "id": "kwara-1779638931793381153",
    "titulo": "Climatizadores Elettromec",
    "categoria": "Eletrônicos e eletrodomésticos",
-   "lance_atual": 2140.0,
+   "lance_atual": 2620.0,
    "encerramento": "2027-01-04 14:02",
    "cidade": "São Paulo",
    "uf": "SP",
@@ -16586,7 +16889,7 @@
    "imagem": "https://cdn.kwara.com.br/lot-images/5137c036-69e5-48d1-b8a3-518c8a1b5b04.thumbnail.jpg",
    "observacoes": [],
    "detalhes": {
-    "lances": 105,
+    "lances": 125,
     "vendedor": "Lindenberg Canário Moema"
    },
    "prioridade": false,
@@ -16605,13 +16908,17 @@
     {
      "data": "2026-12-22",
      "preco": 2140.0
+    },
+    {
+     "data": "2026-12-23",
+     "preco": 2620.0
     }
    ],
-   "preco_anterior": 420.0,
-   "variacao": 1720.0,
-   "variacao_pct": 409.5,
-   "variacao_em": "2026-12-22",
-   "variacao_total_pct": 613.3,
+   "preco_anterior": 2140.0,
+   "variacao": 480.0,
+   "variacao_pct": 22.4,
+   "variacao_em": "2026-12-23",
+   "variacao_total_pct": 773.3,
    "baixou_preco": false,
    "subiu_preco": true
   },
@@ -16620,7 +16927,7 @@
    "id": "kwara-1779638931784992541",
    "titulo": "Climatizada Elettromec",
    "categoria": "Eletrônicos e eletrodomésticos",
-   "lance_atual": 2140.0,
+   "lance_atual": 2200.0,
    "encerramento": "2027-01-04 14:03",
    "cidade": "São Paulo",
    "uf": "SP",
@@ -16630,7 +16937,7 @@
    "imagem": "https://cdn.kwara.com.br/lot-images/68ea45fd-6609-4e43-a4a4-e79ff64701cc.thumbnail.jpg",
    "observacoes": [],
    "detalhes": {
-    "lances": 103,
+    "lances": 105,
     "vendedor": "Lindenberg Canário Moema"
    },
    "prioridade": false,
@@ -16649,13 +16956,17 @@
     {
      "data": "2026-12-22",
      "preco": 2140.0
+    },
+    {
+     "data": "2026-12-23",
+     "preco": 2200.0
     }
    ],
-   "preco_anterior": 360.0,
-   "variacao": 1780.0,
-   "variacao_pct": 494.4,
-   "variacao_em": "2026-12-22",
-   "variacao_total_pct": 664.3,
+   "preco_anterior": 2140.0,
+   "variacao": 60.0,
+   "variacao_pct": 2.8,
+   "variacao_em": "2026-12-23",
+   "variacao_total_pct": 685.7,
    "baixou_preco": false,
    "subiu_preco": true
   },
@@ -16699,7 +17010,7 @@
    "id": "kwara-1775477803353900385",
    "titulo": "iPad Apple A-1395 - SCO3629",
    "categoria": "Eletrônicos e eletrodomésticos",
-   "lance_atual": 178.0,
+   "lance_atual": 198.0,
    "encerramento": "2027-01-05 11:00",
    "cidade": "São Paulo",
    "uf": "SP",
@@ -16709,7 +17020,7 @@
    "imagem": "https://cdn.kwara.com.br/lot-images/6d9b913e-9810-42a1-bbd4-a546d5850b82.thumbnail.jpg",
    "observacoes": [],
    "detalhes": {
-    "lances": 5,
+    "lances": 6,
     "vendedor": "MC Outlet"
    },
    "prioridade": false,
@@ -16736,13 +17047,17 @@
     {
      "data": "2026-12-22",
      "preco": 178.0
+    },
+    {
+     "data": "2026-12-23",
+     "preco": 198.0
     }
    ],
-   "preco_anterior": 158.0,
+   "preco_anterior": 178.0,
    "variacao": 20.0,
-   "variacao_pct": 12.7,
-   "variacao_em": "2026-12-22",
-   "variacao_total_pct": 81.6,
+   "variacao_pct": 11.2,
+   "variacao_em": "2026-12-23",
+   "variacao_total_pct": 102.0,
    "baixou_preco": false,
    "subiu_preco": true
   },
@@ -18895,7 +19210,7 @@
   },
   {
    "fonte": "Superbid",
-   "id": "superbid-5150817",
+   "id": "superbid-5147744",
    "titulo": "PAUS DE SELFIE DE TAMANHOS VARIADOS (22 PC)",
    "categoria": "Telefonia",
    "lance_atual": 100,
@@ -18903,7 +19218,7 @@
    "cidade": "São Paulo",
    "uf": "SP",
    "publico": "PF e PJ",
-   "link": "https://www.superbid.net/oferta/paus-de-selfie-de-tamanhos-variados-22-pc-5150817",
+   "link": "https://www.superbid.net/oferta/paus-de-selfie-de-tamanhos-variados-22-pc-5147744",
    "valor_avaliacao": null,
    "imagem": "https://ms.sbwebservices.net/photos/55829aab-e748-4005-a236-44c34f9abf70.jpg",
    "observacoes": [
@@ -18917,10 +19232,10 @@
    "prioridade": false,
    "destaque": true,
    "coletor": "Superbid",
-   "primeiro_visto": "2026-12-22",
+   "primeiro_visto": "2026-12-23",
    "historico_precos": [
     {
-     "data": "2026-12-22",
+     "data": "2026-12-23",
      "preco": 100
     }
    ],
@@ -18933,7 +19248,7 @@
   },
   {
    "fonte": "Superbid",
-   "id": "superbid-5146802",
+   "id": "superbid-5151735",
    "titulo": "CENTRAIS MULTIMÍDIA VEICULAR HONDA FIT, DUSTER E RENEGADE (03 PC)",
    "categoria": "Eletrônicos",
    "lance_atual": 500,
@@ -18941,7 +19256,7 @@
    "cidade": "São Paulo",
    "uf": "SP",
    "publico": "PF e PJ",
-   "link": "https://www.superbid.net/oferta/centrais-multimidia-veicular-honda-fit-duster-e-renegade-03-pc-5146802",
+   "link": "https://www.superbid.net/oferta/centrais-multimidia-veicular-honda-fit-duster-e-renegade-03-pc-5151735",
    "valor_avaliacao": null,
    "imagem": "https://ms.sbwebservices.net/photos/7f88eab8-fa6b-4df8-8e53-8c0a87f90086.jpg",
    "observacoes": [
@@ -18955,10 +19270,10 @@
    "prioridade": false,
    "destaque": true,
    "coletor": "Superbid",
-   "primeiro_visto": "2026-12-22",
+   "primeiro_visto": "2026-12-23",
    "historico_precos": [
     {
-     "data": "2026-12-22",
+     "data": "2026-12-23",
      "preco": 500
     }
    ],
@@ -19047,7 +19362,7 @@
   },
   {
    "fonte": "Superbid",
-   "id": "superbid-5150816",
+   "id": "superbid-5147743",
    "titulo": "CENTRAIS MULTIMÍDIA VEICULAR KICKS, SPORTAGE E RENEGADE (03 PC)",
    "categoria": "Eletrônicos",
    "lance_atual": 300,
@@ -19055,7 +19370,7 @@
    "cidade": "São Paulo",
    "uf": "SP",
    "publico": "PF e PJ",
-   "link": "https://www.superbid.net/oferta/centrais-multimidia-veicular-kicks-sportage-e-renegade-03-pc-5150816",
+   "link": "https://www.superbid.net/oferta/centrais-multimidia-veicular-kicks-sportage-e-renegade-03-pc-5147743",
    "valor_avaliacao": null,
    "imagem": "https://ms.sbwebservices.net/photos/aca7eb69-d4f4-4e37-a3eb-54320ba326d4.jpg",
    "observacoes": [
@@ -19069,10 +19384,10 @@
    "prioridade": false,
    "destaque": true,
    "coletor": "Superbid",
-   "primeiro_visto": "2026-12-22",
+   "primeiro_visto": "2026-12-23",
    "historico_precos": [
     {
-     "data": "2026-12-22",
+     "data": "2026-12-23",
      "preco": 300
     }
    ],
@@ -19088,7 +19403,7 @@
    "id": "superbid-5146828",
    "titulo": "EQUIPAMENTOS DE ÁUDIO SENNHEISER E APARELHOS BLU-RAY SONY (05 PC)",
    "categoria": "Eletrônicos",
-   "lance_atual": 700,
+   "lance_atual": 800,
    "encerramento": "2027-01-05 16:06",
    "cidade": "São Paulo",
    "uf": "SP",
@@ -19100,7 +19415,7 @@
     "Confirme nas condições do leilão se aceita pessoa física"
    ],
    "detalhes": {
-    "lances": 1,
+    "lances": 2,
     "leiloeiro": "SOLD",
     "leilao": "Compartilhado Reversa"
    },
@@ -19112,18 +19427,23 @@
     {
      "data": "2026-12-22",
      "preco": 700
+    },
+    {
+     "data": "2026-12-23",
+     "preco": 800
     }
    ],
-   "preco_anterior": null,
-   "variacao": null,
-   "variacao_pct": null,
-   "variacao_em": null,
+   "preco_anterior": 700,
+   "variacao": 100,
+   "variacao_pct": 14.3,
+   "variacao_em": "2026-12-23",
+   "variacao_total_pct": 14.3,
    "baixou_preco": false,
-   "subiu_preco": false
+   "subiu_preco": true
   },
   {
    "fonte": "Superbid",
-   "id": "superbid-5150809",
+   "id": "superbid-5151733",
    "titulo": "01 ILUMINADOR FRESNEL LED LIGHT MODELO NF-5FS-56",
    "categoria": "Eletrônicos",
    "lance_atual": 550,
@@ -19131,7 +19451,7 @@
    "cidade": "São Paulo",
    "uf": "SP",
    "publico": "PF e PJ",
-   "link": "https://www.superbid.net/oferta/01-iluminador-fresnel-led-light-modelo-nf-5fs-56-5150809",
+   "link": "https://www.superbid.net/oferta/01-iluminador-fresnel-led-light-modelo-nf-5fs-56-5151733",
    "valor_avaliacao": null,
    "imagem": "https://ms.sbwebservices.net/photos/d887fc8e-6d9d-463b-ade7-eb9470d4853f.jpg",
    "observacoes": [
@@ -19145,10 +19465,10 @@
    "prioridade": false,
    "destaque": true,
    "coletor": "Superbid",
-   "primeiro_visto": "2026-12-22",
+   "primeiro_visto": "2026-12-23",
    "historico_precos": [
     {
-     "data": "2026-12-22",
+     "data": "2026-12-23",
      "preco": 550
     }
    ],
@@ -19161,7 +19481,7 @@
   },
   {
    "fonte": "Superbid",
-   "id": "superbid-5150805",
+   "id": "superbid-5151731",
    "titulo": "01 ILUMINADOR FRESNEL NF-75000FS-DX-MC (NF200) ENERGIA TV",
    "categoria": "Eletrônicos",
    "lance_atual": 600,
@@ -19169,7 +19489,7 @@
    "cidade": "São Paulo",
    "uf": "SP",
    "publico": "PF e PJ",
-   "link": "https://www.superbid.net/oferta/01-iluminador-fresnel-nf-75000fs-dx-mc-nf200-energia-tv-5150805",
+   "link": "https://www.superbid.net/oferta/01-iluminador-fresnel-nf-75000fs-dx-mc-nf200-energia-tv-5151731",
    "valor_avaliacao": null,
    "imagem": "https://ms.sbwebservices.net/photos/4fa9255b-8773-4cb7-be2a-fe709571bf99.jpg",
    "observacoes": [
@@ -19183,10 +19503,10 @@
    "prioridade": false,
    "destaque": true,
    "coletor": "Superbid",
-   "primeiro_visto": "2026-12-22",
+   "primeiro_visto": "2026-12-23",
    "historico_precos": [
     {
-     "data": "2026-12-22",
+     "data": "2026-12-23",
      "preco": 600
     }
    ],
@@ -19275,7 +19595,7 @@
   },
   {
    "fonte": "Superbid",
-   "id": "superbid-5146800",
+   "id": "superbid-5151730",
    "titulo": "01 ILUMINADOR FRESNEL LED LIGHT MODELO NF-5FS-56",
    "categoria": "Eletrônicos",
    "lance_atual": 550,
@@ -19283,7 +19603,7 @@
    "cidade": "São Paulo",
    "uf": "SP",
    "publico": "PF e PJ",
-   "link": "https://www.superbid.net/oferta/01-iluminador-fresnel-led-light-modelo-nf-5fs-56-5146800",
+   "link": "https://www.superbid.net/oferta/01-iluminador-fresnel-led-light-modelo-nf-5fs-56-5151730",
    "valor_avaliacao": null,
    "imagem": "https://ms.sbwebservices.net/photos/e3e63ebe-09b5-431a-9ebb-e281effe4d31.jpg",
    "observacoes": [
@@ -19297,10 +19617,10 @@
    "prioridade": false,
    "destaque": true,
    "coletor": "Superbid",
-   "primeiro_visto": "2026-12-22",
+   "primeiro_visto": "2026-12-23",
    "historico_precos": [
     {
-     "data": "2026-12-22",
+     "data": "2026-12-23",
      "preco": 550
     }
    ],
@@ -19404,7 +19724,7 @@
     "Confirme nas condições do leilão se aceita pessoa física"
    ],
    "detalhes": {
-    "lances": 0,
+    "lances": 1,
     "leiloeiro": "SOLD",
     "leilao": "Compartilhado Reversa"
    },
@@ -19442,7 +19762,7 @@
     "Confirme nas condições do leilão se aceita pessoa física"
    ],
    "detalhes": {
-    "lances": 0,
+    "lances": 1,
     "leiloeiro": "SOLD",
     "leilao": "Compartilhado Reversa"
    },
@@ -19480,7 +19800,7 @@
     "Confirme nas condições do leilão se aceita pessoa física"
    ],
    "detalhes": {
-    "lances": 0,
+    "lances": 1,
     "leiloeiro": "SOLD",
     "leilao": "Compartilhado Reversa"
    },
@@ -19541,7 +19861,7 @@
   },
   {
    "fonte": "Superbid",
-   "id": "superbid-5150804",
+   "id": "superbid-5147735",
    "titulo": "01 ILUMINADOR FRESNEL LED LIGHT MODELO NF-5FS-56",
    "categoria": "Eletrônicos",
    "lance_atual": 550,
@@ -19549,7 +19869,7 @@
    "cidade": "São Paulo",
    "uf": "SP",
    "publico": "PF e PJ",
-   "link": "https://www.superbid.net/oferta/01-iluminador-fresnel-led-light-modelo-nf-5fs-56-5150804",
+   "link": "https://www.superbid.net/oferta/01-iluminador-fresnel-led-light-modelo-nf-5fs-56-5147735",
    "valor_avaliacao": null,
    "imagem": "https://ms.sbwebservices.net/photos/3bd5826d-1452-4997-a7a2-1c1131896bd0.jpg",
    "observacoes": [
@@ -19563,10 +19883,10 @@
    "prioridade": false,
    "destaque": true,
    "coletor": "Superbid",
-   "primeiro_visto": "2026-12-22",
+   "primeiro_visto": "2026-12-23",
    "historico_precos": [
     {
-     "data": "2026-12-22",
+     "data": "2026-12-23",
      "preco": 550
     }
    ],
@@ -19579,7 +19899,7 @@
   },
   {
    "fonte": "Superbid",
-   "id": "superbid-5146797",
+   "id": "superbid-5147734",
    "titulo": "BABÁS ELETRÔNICAS MOTOROLA E CÂMERAS WI-FI Y-CAM (06 PC)",
    "categoria": "Eletrônicos",
    "lance_atual": 600,
@@ -19587,7 +19907,7 @@
    "cidade": "São Paulo",
    "uf": "SP",
    "publico": "PF e PJ",
-   "link": "https://www.superbid.net/oferta/babas-eletronicas-motorola-e-cameras-wi-fi-y-cam-06-pc-5146797",
+   "link": "https://www.superbid.net/oferta/babas-eletronicas-motorola-e-cameras-wi-fi-y-cam-06-pc-5147734",
    "valor_avaliacao": null,
    "imagem": "https://ms.sbwebservices.net/photos/ee879af3-2171-43a8-9e4b-af76e9aa5a82.jpg",
    "observacoes": [
@@ -19601,10 +19921,10 @@
    "prioridade": false,
    "destaque": true,
    "coletor": "Superbid",
-   "primeiro_visto": "2026-12-22",
+   "primeiro_visto": "2026-12-23",
    "historico_precos": [
     {
-     "data": "2026-12-22",
+     "data": "2026-12-23",
      "preco": 600
     }
    ],
@@ -19617,7 +19937,7 @@
   },
   {
    "fonte": "Superbid",
-   "id": "superbid-5146796",
+   "id": "superbid-5147732",
    "titulo": "01 ILUMINADOR FRESNEL NF-75000FS-DX-MC (NF200) ENERGIA TV",
    "categoria": "Eletrônicos",
    "lance_atual": 600,
@@ -19625,7 +19945,7 @@
    "cidade": "São Paulo",
    "uf": "SP",
    "publico": "PF e PJ",
-   "link": "https://www.superbid.net/oferta/01-iluminador-fresnel-nf-75000fs-dx-mc-nf200-energia-tv-5146796",
+   "link": "https://www.superbid.net/oferta/01-iluminador-fresnel-nf-75000fs-dx-mc-nf200-energia-tv-5147732",
    "valor_avaliacao": null,
    "imagem": "https://ms.sbwebservices.net/photos/dae9a399-570e-45b3-b854-9809eca8e04f.jpg",
    "observacoes": [
@@ -19639,10 +19959,10 @@
    "prioridade": false,
    "destaque": true,
    "coletor": "Superbid",
-   "primeiro_visto": "2026-12-22",
+   "primeiro_visto": "2026-12-23",
    "historico_precos": [
     {
-     "data": "2026-12-22",
+     "data": "2026-12-23",
      "preco": 600
     }
    ],
@@ -19655,7 +19975,7 @@
   },
   {
    "fonte": "Superbid",
-   "id": "superbid-5150802",
+   "id": "superbid-5147731",
    "titulo": "CENTRAIS MULTIMÍDIA VEICULAR RENEGADE, KICKS E HB20 (03 PC)",
    "categoria": "Eletrônicos",
    "lance_atual": 400,
@@ -19663,7 +19983,7 @@
    "cidade": "São Paulo",
    "uf": "SP",
    "publico": "PF e PJ",
-   "link": "https://www.superbid.net/oferta/centrais-multimidia-veicular-renegade-kicks-e-hb20-03-pc-5150802",
+   "link": "https://www.superbid.net/oferta/centrais-multimidia-veicular-renegade-kicks-e-hb20-03-pc-5147731",
    "valor_avaliacao": null,
    "imagem": "https://ms.sbwebservices.net/photos/0337f783-b932-446a-8411-ac3e0da164e3.jpg",
    "observacoes": [
@@ -19677,10 +19997,10 @@
    "prioridade": false,
    "destaque": true,
    "coletor": "Superbid",
-   "primeiro_visto": "2026-12-22",
+   "primeiro_visto": "2026-12-23",
    "historico_precos": [
     {
-     "data": "2026-12-22",
+     "data": "2026-12-23",
      "preco": 400
     }
    ],
@@ -19693,7 +20013,7 @@
   },
   {
    "fonte": "Superbid",
-   "id": "superbid-5150801",
+   "id": "superbid-5147730",
    "titulo": "CENTRAIS MULTIMÍDIA VEICULAR RENEGADE, COROLLA E RAV 4 (03 PC)",
    "categoria": "Eletrônicos",
    "lance_atual": 500,
@@ -19701,7 +20021,7 @@
    "cidade": "São Paulo",
    "uf": "SP",
    "publico": "PF e PJ",
-   "link": "https://www.superbid.net/oferta/centrais-multimidia-veicular-renegade-corolla-e-rav-4-03-pc-5150801",
+   "link": "https://www.superbid.net/oferta/centrais-multimidia-veicular-renegade-corolla-e-rav-4-03-pc-5147730",
    "valor_avaliacao": null,
    "imagem": "https://ms.sbwebservices.net/photos/f971e42c-5cb2-47cc-beb9-d8b0ce865616.jpg",
    "observacoes": [
@@ -19715,10 +20035,10 @@
    "prioridade": false,
    "destaque": true,
    "coletor": "Superbid",
-   "primeiro_visto": "2026-12-22",
+   "primeiro_visto": "2026-12-23",
    "historico_precos": [
     {
-     "data": "2026-12-22",
+     "data": "2026-12-23",
      "preco": 500
     }
    ],
@@ -19731,7 +20051,7 @@
   },
   {
    "fonte": "Superbid",
-   "id": "superbid-5146795",
+   "id": "superbid-5147729",
    "titulo": "01 ILUMINADOR FRESNEL LED LIGHT MODELO NF-5FS-56",
    "categoria": "Eletrônicos",
    "lance_atual": 550,
@@ -19739,7 +20059,7 @@
    "cidade": "São Paulo",
    "uf": "SP",
    "publico": "PF e PJ",
-   "link": "https://www.superbid.net/oferta/01-iluminador-fresnel-led-light-modelo-nf-5fs-56-5146795",
+   "link": "https://www.superbid.net/oferta/01-iluminador-fresnel-led-light-modelo-nf-5fs-56-5147729",
    "valor_avaliacao": null,
    "imagem": "https://ms.sbwebservices.net/photos/f135c44b-a7c4-402f-94e7-7c9243451761.jpg",
    "observacoes": [
@@ -19753,10 +20073,10 @@
    "prioridade": false,
    "destaque": true,
    "coletor": "Superbid",
-   "primeiro_visto": "2026-12-22",
+   "primeiro_visto": "2026-12-23",
    "historico_precos": [
     {
-     "data": "2026-12-22",
+     "data": "2026-12-23",
      "preco": 550
     }
    ],
@@ -19769,7 +20089,7 @@
   },
   {
    "fonte": "Superbid",
-   "id": "superbid-5150800",
+   "id": "superbid-5151747",
    "titulo": "CENTRAIS MULTIMÍDIA VEICULAR RANGER, FIAT BRAVO E DUSTER (03 PC)",
    "categoria": "Eletrônicos",
    "lance_atual": 500,
@@ -19777,7 +20097,7 @@
    "cidade": "São Paulo",
    "uf": "SP",
    "publico": "PF e PJ",
-   "link": "https://www.superbid.net/oferta/centrais-multimidia-veicular-ranger-fiat-bravo-e-duster-03-pc-5150800",
+   "link": "https://www.superbid.net/oferta/centrais-multimidia-veicular-ranger-fiat-bravo-e-duster-03-pc-5151747",
    "valor_avaliacao": null,
    "imagem": "https://ms.sbwebservices.net/photos/4412572c-c886-46e7-ade1-a8d7c64af53a.jpg",
    "observacoes": [
@@ -19791,10 +20111,10 @@
    "prioridade": false,
    "destaque": true,
    "coletor": "Superbid",
-   "primeiro_visto": "2026-12-22",
+   "primeiro_visto": "2026-12-23",
    "historico_precos": [
     {
-     "data": "2026-12-22",
+     "data": "2026-12-23",
      "preco": 500
     }
    ],
@@ -19822,7 +20142,7 @@
     "Confirme nas condições do leilão se aceita pessoa física"
    ],
    "detalhes": {
-    "lances": 0,
+    "lances": 1,
     "leiloeiro": "SOLD",
     "leilao": "Compartilhado Reversa"
    },
@@ -19845,7 +20165,7 @@
   },
   {
    "fonte": "Superbid",
-   "id": "superbid-5146794",
+   "id": "superbid-5147773",
    "titulo": "PEÇAS DE COMPUTADOR: PLACAS DE VÍDEO, PLACAS-MÃE E PROCESSADORES (11 PC)",
    "categoria": "Informática",
    "lance_atual": 200,
@@ -19853,7 +20173,7 @@
    "cidade": "São Paulo",
    "uf": "SP",
    "publico": "PF e PJ",
-   "link": "https://www.superbid.net/oferta/pecas-de-computador-placas-de-video-placas-mae-e-processadores-11-pc-5146794",
+   "link": "https://www.superbid.net/oferta/pecas-de-computador-placas-de-video-placas-mae-e-processadores-11-pc-5147773",
    "valor_avaliacao": null,
    "imagem": "https://ms.sbwebservices.net/photos/d7f33c16-fe4f-40d1-9cba-f3040bacfd09.jpg",
    "observacoes": [
@@ -19867,10 +20187,10 @@
    "prioridade": false,
    "destaque": true,
    "coletor": "Superbid",
-   "primeiro_visto": "2026-12-22",
+   "primeiro_visto": "2026-12-23",
    "historico_precos": [
     {
-     "data": "2026-12-22",
+     "data": "2026-12-23",
      "preco": 200
     }
    ],
@@ -19883,7 +20203,7 @@
   },
   {
    "fonte": "Superbid",
-   "id": "superbid-5150798",
+   "id": "superbid-5147772",
    "titulo": "01 MÁQUINA DUPLICADORA DE CD/DVD RIMAGE RAS16 - 2000I",
    "categoria": "Informática",
    "lance_atual": 600,
@@ -19891,7 +20211,7 @@
    "cidade": "São Paulo",
    "uf": "SP",
    "publico": "PF e PJ",
-   "link": "https://www.superbid.net/oferta/01-maquina-duplicadora-de-cd-dvd-rimage-ras16-2000i-5150798",
+   "link": "https://www.superbid.net/oferta/01-maquina-duplicadora-de-cd-dvd-rimage-ras16-2000i-5147772",
    "valor_avaliacao": null,
    "imagem": "https://ms.sbwebservices.net/photos/96aec4b9-4d4b-4560-b3c9-a22e3a627361.jpg",
    "observacoes": [
@@ -19905,10 +20225,10 @@
    "prioridade": false,
    "destaque": true,
    "coletor": "Superbid",
-   "primeiro_visto": "2026-12-22",
+   "primeiro_visto": "2026-12-23",
    "historico_precos": [
     {
-     "data": "2026-12-22",
+     "data": "2026-12-23",
      "preco": 600
     }
    ],
@@ -19921,7 +20241,7 @@
   },
   {
    "fonte": "Superbid",
-   "id": "superbid-5150796",
+   "id": "superbid-5147771",
    "titulo": "BABÁS ELETRÔNICAS MOTOROLA E CÂMERAS WI-FI LÂMPADA (08 PC)",
    "categoria": "Eletrônicos",
    "lance_atual": 300,
@@ -19929,7 +20249,7 @@
    "cidade": "São Paulo",
    "uf": "SP",
    "publico": "PF e PJ",
-   "link": "https://www.superbid.net/oferta/babas-eletronicas-motorola-e-cameras-wi-fi-lampada-08-pc-5150796",
+   "link": "https://www.superbid.net/oferta/babas-eletronicas-motorola-e-cameras-wi-fi-lampada-08-pc-5147771",
    "valor_avaliacao": null,
    "imagem": "https://ms.sbwebservices.net/photos/8ff6a11c-5147-4ac9-b741-650af17e4358.jpg",
    "observacoes": [
@@ -19943,10 +20263,10 @@
    "prioridade": false,
    "destaque": true,
    "coletor": "Superbid",
-   "primeiro_visto": "2026-12-22",
+   "primeiro_visto": "2026-12-23",
    "historico_precos": [
     {
-     "data": "2026-12-22",
+     "data": "2026-12-23",
      "preco": 300
     }
    ],
@@ -19959,7 +20279,7 @@
   },
   {
    "fonte": "Superbid",
-   "id": "superbid-5150795",
+   "id": "superbid-5147770",
    "titulo": "01 ILUMINADOR FRESNEL LED LIGHT MODELO NF-5FS-56",
    "categoria": "Eletrônicos",
    "lance_atual": 550,
@@ -19967,7 +20287,7 @@
    "cidade": "São Paulo",
    "uf": "SP",
    "publico": "PF e PJ",
-   "link": "https://www.superbid.net/oferta/01-iluminador-fresnel-led-light-modelo-nf-5fs-56-5150795",
+   "link": "https://www.superbid.net/oferta/01-iluminador-fresnel-led-light-modelo-nf-5fs-56-5147770",
    "valor_avaliacao": null,
    "imagem": "https://ms.sbwebservices.net/photos/14540deb-8b29-4d75-bef6-1fc40aa3dd6f.jpg",
    "observacoes": [
@@ -19981,10 +20301,10 @@
    "prioridade": false,
    "destaque": true,
    "coletor": "Superbid",
-   "primeiro_visto": "2026-12-22",
+   "primeiro_visto": "2026-12-23",
    "historico_precos": [
     {
-     "data": "2026-12-22",
+     "data": "2026-12-23",
      "preco": 550
     }
    ],
@@ -20035,7 +20355,7 @@
   },
   {
    "fonte": "Superbid",
-   "id": "superbid-5150794",
+   "id": "superbid-5147769",
    "titulo": "01 MÁQUINA SEPARADORA DE TELAS DE CELULAR POR CONGELAMENTO AIDA A-948",
    "categoria": "Telefonia",
    "lance_atual": 4000,
@@ -20043,7 +20363,7 @@
    "cidade": "São Paulo",
    "uf": "SP",
    "publico": "PF e PJ",
-   "link": "https://www.superbid.net/oferta/01-maquina-separadora-de-telas-de-celular-por-congelamento-aida-a-948-5150794",
+   "link": "https://www.superbid.net/oferta/01-maquina-separadora-de-telas-de-celular-por-congelamento-aida-a-948-5147769",
    "valor_avaliacao": null,
    "imagem": "https://ms.sbwebservices.net/photos/d6c00796-4126-456a-a87c-3582947f8384.jpg",
    "observacoes": [
@@ -20057,10 +20377,10 @@
    "prioridade": false,
    "destaque": true,
    "coletor": "Superbid",
-   "primeiro_visto": "2026-12-22",
+   "primeiro_visto": "2026-12-23",
    "historico_precos": [
     {
-     "data": "2026-12-22",
+     "data": "2026-12-23",
      "preco": 4000
     }
    ],
@@ -20073,7 +20393,7 @@
   },
   {
    "fonte": "Superbid",
-   "id": "superbid-5146793",
+   "id": "superbid-5147768",
    "titulo": "01 ILUMINADOR FRESNEL NF-75000FS-DX-MC (NF200) ENERGIA TV",
    "categoria": "Eletrônicos",
    "lance_atual": 600,
@@ -20081,7 +20401,7 @@
    "cidade": "São Paulo",
    "uf": "SP",
    "publico": "PF e PJ",
-   "link": "https://www.superbid.net/oferta/01-iluminador-fresnel-nf-75000fs-dx-mc-nf200-energia-tv-5146793",
+   "link": "https://www.superbid.net/oferta/01-iluminador-fresnel-nf-75000fs-dx-mc-nf200-energia-tv-5147768",
    "valor_avaliacao": null,
    "imagem": "https://ms.sbwebservices.net/photos/6016b75e-9b81-4a37-8548-19f4e6a2ec6f.jpg",
    "observacoes": [
@@ -20095,10 +20415,10 @@
    "prioridade": false,
    "destaque": true,
    "coletor": "Superbid",
-   "primeiro_visto": "2026-12-22",
+   "primeiro_visto": "2026-12-23",
    "historico_precos": [
     {
-     "data": "2026-12-22",
+     "data": "2026-12-23",
      "preco": 600
     }
    ],
@@ -20187,7 +20507,7 @@
   },
   {
    "fonte": "Superbid",
-   "id": "superbid-5150793",
+   "id": "superbid-5147767",
    "titulo": "01 ILUMINADOR FRESNEL LED LIGHT MODELO NF-5FS-56",
    "categoria": "Eletrônicos",
    "lance_atual": 550,
@@ -20195,7 +20515,7 @@
    "cidade": "São Paulo",
    "uf": "SP",
    "publico": "PF e PJ",
-   "link": "https://www.superbid.net/oferta/01-iluminador-fresnel-led-light-modelo-nf-5fs-56-5150793",
+   "link": "https://www.superbid.net/oferta/01-iluminador-fresnel-led-light-modelo-nf-5fs-56-5147767",
    "valor_avaliacao": null,
    "imagem": "https://ms.sbwebservices.net/photos/316ce7ee-528f-427c-a9eb-bdff741474e7.jpg",
    "observacoes": [
@@ -20209,10 +20529,10 @@
    "prioridade": false,
    "destaque": true,
    "coletor": "Superbid",
-   "primeiro_visto": "2026-12-22",
+   "primeiro_visto": "2026-12-23",
    "historico_precos": [
     {
-     "data": "2026-12-22",
+     "data": "2026-12-23",
      "preco": 550
     }
    ],
@@ -20240,7 +20560,7 @@
     "Confirme nas condições do leilão se aceita pessoa física"
    ],
    "detalhes": {
-    "lances": 0,
+    "lances": 1,
     "leiloeiro": "SOLD",
     "leilao": "Compartilhado Reversa"
    },
@@ -20263,7 +20583,7 @@
   },
   {
    "fonte": "Superbid",
-   "id": "superbid-5150792",
+   "id": "superbid-5147765",
    "titulo": "TONERS E PEÇAS PARA IMPRESSORAS CANON, SHARP E XEROX (15 PC)",
    "categoria": "Informática",
    "lance_atual": 1800,
@@ -20271,7 +20591,7 @@
    "cidade": "São Paulo",
    "uf": "SP",
    "publico": "PF e PJ",
-   "link": "https://www.superbid.net/oferta/toners-e-pecas-para-impressoras-canon-sharp-e-xerox-15-pc-5150792",
+   "link": "https://www.superbid.net/oferta/toners-e-pecas-para-impressoras-canon-sharp-e-xerox-15-pc-5147765",
    "valor_avaliacao": null,
    "imagem": "https://ms.sbwebservices.net/photos/6eb44c05-36fe-41bd-911d-76ead885b5b7.jpg",
    "observacoes": [
@@ -20285,10 +20605,10 @@
    "prioridade": false,
    "destaque": true,
    "coletor": "Superbid",
-   "primeiro_visto": "2026-12-22",
+   "primeiro_visto": "2026-12-23",
    "historico_precos": [
     {
-     "data": "2026-12-22",
+     "data": "2026-12-23",
      "preco": 1800
     }
    ],
@@ -20339,7 +20659,7 @@
   },
   {
    "fonte": "Superbid",
-   "id": "superbid-5146790",
+   "id": "superbid-5147764",
    "titulo": "MÁQUINAS DE CORTAR CABELO WAHL, BABYLISS E ANDIS E CHAPINHA (05 PC)",
    "categoria": "Eletroportáteis",
    "lance_atual": 500,
@@ -20347,7 +20667,7 @@
    "cidade": "São Paulo",
    "uf": "SP",
    "publico": "PF e PJ",
-   "link": "https://www.superbid.net/oferta/maquinas-de-cortar-cabelo-wahl-babyliss-e-andis-e-chapinha-05-pc-5146790",
+   "link": "https://www.superbid.net/oferta/maquinas-de-cortar-cabelo-wahl-babyliss-e-andis-e-chapinha-05-pc-5147764",
    "valor_avaliacao": null,
    "imagem": "https://ms.sbwebservices.net/photos/17736aa8-b190-4ae7-b5d4-bd052d9d040c.jpg",
    "observacoes": [
@@ -20361,10 +20681,10 @@
    "prioridade": false,
    "destaque": true,
    "coletor": "Superbid",
-   "primeiro_visto": "2026-12-22",
+   "primeiro_visto": "2026-12-23",
    "historico_precos": [
     {
-     "data": "2026-12-22",
+     "data": "2026-12-23",
      "preco": 500
     }
    ],
@@ -20453,7 +20773,7 @@
   },
   {
    "fonte": "Superbid",
-   "id": "superbid-5150789",
+   "id": "superbid-5147762",
    "titulo": "MÁQUINAS DE CORTAR CABELO WAHL (03 PC)",
    "categoria": "Eletroportáteis",
    "lance_atual": 200,
@@ -20461,7 +20781,7 @@
    "cidade": "São Paulo",
    "uf": "SP",
    "publico": "PF e PJ",
-   "link": "https://www.superbid.net/oferta/maquinas-de-cortar-cabelo-wahl-03-pc-5150789",
+   "link": "https://www.superbid.net/oferta/maquinas-de-cortar-cabelo-wahl-03-pc-5147762",
    "valor_avaliacao": null,
    "imagem": "https://ms.sbwebservices.net/photos/fc5f8854-0f41-4002-9da4-8c6fab62f817.jpg",
    "observacoes": [
@@ -20475,10 +20795,10 @@
    "prioridade": false,
    "destaque": true,
    "coletor": "Superbid",
-   "primeiro_visto": "2026-12-22",
+   "primeiro_visto": "2026-12-23",
    "historico_precos": [
     {
-     "data": "2026-12-22",
+     "data": "2026-12-23",
      "preco": 200
     }
    ],
@@ -20491,7 +20811,7 @@
   },
   {
    "fonte": "Superbid",
-   "id": "superbid-5150788",
+   "id": "superbid-5151745",
    "titulo": "CENTRAIS MULTIMÍDIA VEICULAR RENEGADE E FIESTA HAT PC)",
    "categoria": "Eletrônicos",
    "lance_atual": 300,
@@ -20499,7 +20819,7 @@
    "cidade": "São Paulo",
    "uf": "SP",
    "publico": "PF e PJ",
-   "link": "https://www.superbid.net/oferta/centrais-multimidia-veicular-renegade-e-fiesta-hat-pc-5150788",
+   "link": "https://www.superbid.net/oferta/centrais-multimidia-veicular-renegade-e-fiesta-hat-pc-5151745",
    "valor_avaliacao": null,
    "imagem": "https://ms.sbwebservices.net/photos/ca185044-92c0-4282-b47e-05af4384f95a.jpg",
    "observacoes": [
@@ -20513,10 +20833,10 @@
    "prioridade": false,
    "destaque": true,
    "coletor": "Superbid",
-   "primeiro_visto": "2026-12-22",
+   "primeiro_visto": "2026-12-23",
    "historico_precos": [
     {
-     "data": "2026-12-22",
+     "data": "2026-12-23",
      "preco": 300
     }
    ],
@@ -20529,7 +20849,7 @@
   },
   {
    "fonte": "Superbid",
-   "id": "superbid-5150787",
+   "id": "superbid-5147761",
    "titulo": "05 CENTRAIS MULTIMÍDIA UNIVERSAIS S170",
    "categoria": "Eletrônicos",
    "lance_atual": 300,
@@ -20537,24 +20857,24 @@
    "cidade": "São Paulo",
    "uf": "SP",
    "publico": "PF e PJ",
-   "link": "https://www.superbid.net/oferta/05-centrais-multimidia-universais-s170-5150787",
+   "link": "https://www.superbid.net/oferta/05-centrais-multimidia-universais-s170-5147761",
    "valor_avaliacao": null,
    "imagem": "https://ms.sbwebservices.net/photos/026c559a-3ccf-4ae7-8cd9-047dc96dac3c.jpg",
    "observacoes": [
     "Confirme nas condições do leilão se aceita pessoa física"
    ],
    "detalhes": {
-    "lances": 0,
+    "lances": 1,
     "leiloeiro": "SOLD",
     "leilao": "Compartilhado Reversa"
    },
    "prioridade": false,
    "destaque": true,
    "coletor": "Superbid",
-   "primeiro_visto": "2026-12-22",
+   "primeiro_visto": "2026-12-23",
    "historico_precos": [
     {
-     "data": "2026-12-22",
+     "data": "2026-12-23",
      "preco": 300
     }
    ],
@@ -20567,7 +20887,7 @@
   },
   {
    "fonte": "Superbid",
-   "id": "superbid-5150785",
+   "id": "superbid-5151744",
    "titulo": "MÁQUINAS DE CORTAR CABELO WAHL, BABYLISS E ANDIS E CHAPINHA (05 PC)",
    "categoria": "Eletroportáteis",
    "lance_atual": 200,
@@ -20575,7 +20895,7 @@
    "cidade": "São Paulo",
    "uf": "SP",
    "publico": "PF e PJ",
-   "link": "https://www.superbid.net/oferta/maquinas-de-cortar-cabelo-wahl-babyliss-e-andis-e-chapinha-05-pc-5150785",
+   "link": "https://www.superbid.net/oferta/maquinas-de-cortar-cabelo-wahl-babyliss-e-andis-e-chapinha-05-pc-5151744",
    "valor_avaliacao": null,
    "imagem": "https://ms.sbwebservices.net/photos/25905e06-7f38-41ae-94a9-7658ce4ebf6e.jpg",
    "observacoes": [
@@ -20589,10 +20909,10 @@
    "prioridade": false,
    "destaque": true,
    "coletor": "Superbid",
-   "primeiro_visto": "2026-12-22",
+   "primeiro_visto": "2026-12-23",
    "historico_precos": [
     {
-     "data": "2026-12-22",
+     "data": "2026-12-23",
      "preco": 200
     }
    ],
@@ -20605,7 +20925,7 @@
   },
   {
    "fonte": "Superbid",
-   "id": "superbid-5150784",
+   "id": "superbid-5151743",
    "titulo": "CENTRAIS MULTIMÍDIA VEICULAR UNIVERSAIS S170, VW SERIES E RENEGADE (04 PC)",
    "categoria": "Eletrônicos",
    "lance_atual": 500,
@@ -20613,7 +20933,7 @@
    "cidade": "São Paulo",
    "uf": "SP",
    "publico": "PF e PJ",
-   "link": "https://www.superbid.net/oferta/centrais-multimidia-veicular-universais-s170-vw-series-e-renegade-04-pc-5150784",
+   "link": "https://www.superbid.net/oferta/centrais-multimidia-veicular-universais-s170-vw-series-e-renegade-04-pc-5151743",
    "valor_avaliacao": null,
    "imagem": "https://ms.sbwebservices.net/photos/bc9e94e6-5127-4cfd-8f9a-c840085ec53d.jpg",
    "observacoes": [
@@ -20627,10 +20947,10 @@
    "prioridade": false,
    "destaque": true,
    "coletor": "Superbid",
-   "primeiro_visto": "2026-12-22",
+   "primeiro_visto": "2026-12-23",
    "historico_precos": [
     {
-     "data": "2026-12-22",
+     "data": "2026-12-23",
      "preco": 500
     }
    ],
@@ -20643,7 +20963,7 @@
   },
   {
    "fonte": "Superbid",
-   "id": "superbid-5150783",
+   "id": "superbid-5147759",
    "titulo": "VÍDEO GAMES FIRE CORE, HYPERKIN RETRON 3, WII U, YOBO HAND HELD E CABOS CARREGADORES XBOX 360 (14 PC)",
    "categoria": "Eletrônicos",
    "lance_atual": 300,
@@ -20651,7 +20971,7 @@
    "cidade": "São Paulo",
    "uf": "SP",
    "publico": "PF e PJ",
-   "link": "https://www.superbid.net/oferta/video-games-fire-core-hyperkin-retron-3-wii-u-yobo-hand-held-e-cabos-carregadore-5150783",
+   "link": "https://www.superbid.net/oferta/video-games-fire-core-hyperkin-retron-3-wii-u-yobo-hand-held-e-cabos-carregadore-5147759",
    "valor_avaliacao": null,
    "imagem": "https://ms.sbwebservices.net/photos/145950c1-ea73-4a3a-9e64-97b7333519c8.jpg",
    "observacoes": [
@@ -20665,10 +20985,10 @@
    "prioridade": false,
    "destaque": true,
    "coletor": "Superbid",
-   "primeiro_visto": "2026-12-22",
+   "primeiro_visto": "2026-12-23",
    "historico_precos": [
     {
-     "data": "2026-12-22",
+     "data": "2026-12-23",
      "preco": 300
     }
    ],
@@ -20719,7 +21039,7 @@
   },
   {
    "fonte": "Superbid",
-   "id": "superbid-5150782",
+   "id": "superbid-5151742",
    "titulo": "IMPRESSORA HP OFFICEJET PRO 8720 E CARTUCHOS EXTRAS (03 PC)",
    "categoria": "Informática",
    "lance_atual": 100,
@@ -20727,7 +21047,7 @@
    "cidade": "São Paulo",
    "uf": "SP",
    "publico": "PF e PJ",
-   "link": "https://www.superbid.net/oferta/impressora-hp-officejet-pro-8720-e-cartuchos-extras-03-pc-5150782",
+   "link": "https://www.superbid.net/oferta/impressora-hp-officejet-pro-8720-e-cartuchos-extras-03-pc-5151742",
    "valor_avaliacao": null,
    "imagem": "https://ms.sbwebservices.net/photos/39d39563-7874-422d-aeec-15844d00ff71.jpg",
    "observacoes": [
@@ -20741,10 +21061,10 @@
    "prioridade": false,
    "destaque": true,
    "coletor": "Superbid",
-   "primeiro_visto": "2026-12-22",
+   "primeiro_visto": "2026-12-23",
    "historico_precos": [
     {
-     "data": "2026-12-22",
+     "data": "2026-12-23",
      "preco": 100
     }
    ],
@@ -20757,7 +21077,7 @@
   },
   {
    "fonte": "Superbid",
-   "id": "superbid-5150780",
+   "id": "superbid-5147758",
    "titulo": "MÁQUINAS DE CORTAR CABELO WAHL E ANDIS E CHAPINHA (04 PC)",
    "categoria": "Eletroportáteis",
    "lance_atual": 300,
@@ -20765,7 +21085,7 @@
    "cidade": "São Paulo",
    "uf": "SP",
    "publico": "PF e PJ",
-   "link": "https://www.superbid.net/oferta/maquinas-de-cortar-cabelo-wahl-e-andis-e-chapinha-04-pc-5150780",
+   "link": "https://www.superbid.net/oferta/maquinas-de-cortar-cabelo-wahl-e-andis-e-chapinha-04-pc-5147758",
    "valor_avaliacao": null,
    "imagem": "https://ms.sbwebservices.net/photos/a81eeed3-7f09-4d64-8183-6b7756481769.jpg",
    "observacoes": [
@@ -20779,10 +21099,10 @@
    "prioridade": false,
    "destaque": true,
    "coletor": "Superbid",
-   "primeiro_visto": "2026-12-22",
+   "primeiro_visto": "2026-12-23",
    "historico_precos": [
     {
-     "data": "2026-12-22",
+     "data": "2026-12-23",
      "preco": 300
     }
    ],
@@ -20795,7 +21115,7 @@
   },
   {
    "fonte": "Superbid",
-   "id": "superbid-5150779",
+   "id": "superbid-5147757",
    "titulo": "MICRO FRESNEL LED NF-13000, LENTES FRESNEL, BANDOORS, TRIPÉS SARGENTO E CABOS DMX (15 PC)",
    "categoria": "Eletrônicos",
    "lance_atual": 400,
@@ -20803,7 +21123,7 @@
    "cidade": "São Paulo",
    "uf": "SP",
    "publico": "PF e PJ",
-   "link": "https://www.superbid.net/oferta/micro-fresnel-led-nf-13000-lentes-fresnel-bandoors-tripes-sargento-e-cabos-dmx-1-5150779",
+   "link": "https://www.superbid.net/oferta/micro-fresnel-led-nf-13000-lentes-fresnel-bandoors-tripes-sargento-e-cabos-dmx-1-5147757",
    "valor_avaliacao": null,
    "imagem": "https://ms.sbwebservices.net/photos/ce1e1c35-5632-4b0d-ae3c-e1352d38b4aa.jpg",
    "observacoes": [
@@ -20817,10 +21137,10 @@
    "prioridade": false,
    "destaque": true,
    "coletor": "Superbid",
-   "primeiro_visto": "2026-12-22",
+   "primeiro_visto": "2026-12-23",
    "historico_precos": [
     {
-     "data": "2026-12-22",
+     "data": "2026-12-23",
      "preco": 400
     }
    ],
@@ -20836,7 +21156,7 @@
    "id": "superbid-5150838",
    "titulo": "CAIXAS ACÚSTICAS, MICROFONES E APARELHO DJ (26 PC)",
    "categoria": "Eletrônicos",
-   "lance_atual": 150,
+   "lance_atual": 200,
    "encerramento": "2027-01-05 16:48",
    "cidade": "São Paulo",
    "uf": "SP",
@@ -20848,7 +21168,7 @@
     "Confirme nas condições do leilão se aceita pessoa física"
    ],
    "detalhes": {
-    "lances": 1,
+    "lances": 2,
     "leiloeiro": "SOLD",
     "leilao": "Compartilhado Reversa"
    },
@@ -20860,18 +21180,23 @@
     {
      "data": "2026-12-22",
      "preco": 150
+    },
+    {
+     "data": "2026-12-23",
+     "preco": 200
     }
    ],
-   "preco_anterior": null,
-   "variacao": null,
-   "variacao_pct": null,
-   "variacao_em": null,
+   "preco_anterior": 150,
+   "variacao": 50,
+   "variacao_pct": 33.3,
+   "variacao_em": "2026-12-23",
+   "variacao_total_pct": 33.3,
    "baixou_preco": false,
-   "subiu_preco": false
+   "subiu_preco": true
   },
   {
    "fonte": "Superbid",
-   "id": "superbid-5150777",
+   "id": "superbid-5147756",
    "titulo": "MÁQUINAS DE CORTAR CABELO WAHL E ANDIS (03 PC)",
    "categoria": "Eletroportáteis",
    "lance_atual": 300,
@@ -20879,7 +21204,7 @@
    "cidade": "São Paulo",
    "uf": "SP",
    "publico": "PF e PJ",
-   "link": "https://www.superbid.net/oferta/maquinas-de-cortar-cabelo-wahl-e-andis-03-pc-5150777",
+   "link": "https://www.superbid.net/oferta/maquinas-de-cortar-cabelo-wahl-e-andis-03-pc-5147756",
    "valor_avaliacao": null,
    "imagem": "https://ms.sbwebservices.net/photos/fe4e8748-f440-4952-8d0a-14e2a0561a23.jpg",
    "observacoes": [
@@ -20893,10 +21218,10 @@
    "prioridade": false,
    "destaque": true,
    "coletor": "Superbid",
-   "primeiro_visto": "2026-12-22",
+   "primeiro_visto": "2026-12-23",
    "historico_precos": [
     {
-     "data": "2026-12-22",
+     "data": "2026-12-23",
      "preco": 300
     }
    ],
@@ -20909,7 +21234,7 @@
   },
   {
    "fonte": "Superbid",
-   "id": "superbid-5146787",
+   "id": "superbid-5147752",
    "titulo": "01 FRESNEL NF-3000D-FS-DX-56 (NF5)",
    "categoria": "Eletrônicos",
    "lance_atual": 400,
@@ -20917,7 +21242,7 @@
    "cidade": "São Paulo",
    "uf": "SP",
    "publico": "PF e PJ",
-   "link": "https://www.superbid.net/oferta/01-fresnel-nf-3000d-fs-dx-56-nf5-5146787",
+   "link": "https://www.superbid.net/oferta/01-fresnel-nf-3000d-fs-dx-56-nf5-5147752",
    "valor_avaliacao": null,
    "imagem": "https://ms.sbwebservices.net/photos/a4ae8151-df15-4362-839b-0a7117faea9b.jpg",
    "observacoes": [
@@ -20931,10 +21256,10 @@
    "prioridade": false,
    "destaque": true,
    "coletor": "Superbid",
-   "primeiro_visto": "2026-12-22",
+   "primeiro_visto": "2026-12-23",
    "historico_precos": [
     {
-     "data": "2026-12-22",
+     "data": "2026-12-23",
      "preco": 400
     }
    ],
@@ -20947,7 +21272,7 @@
   },
   {
    "fonte": "Superbid",
-   "id": "superbid-5150773",
+   "id": "superbid-5147751",
    "titulo": "MÁQUINAS DE CORTAR CABELO WAHL, BABYLISS E ANDIS E CHAPINHA (05 PC)",
    "categoria": "Eletroportáteis",
    "lance_atual": 400,
@@ -20955,7 +21280,7 @@
    "cidade": "São Paulo",
    "uf": "SP",
    "publico": "PF e PJ",
-   "link": "https://www.superbid.net/oferta/maquinas-de-cortar-cabelo-wahl-babyliss-e-andis-e-chapinha-05-pc-5150773",
+   "link": "https://www.superbid.net/oferta/maquinas-de-cortar-cabelo-wahl-babyliss-e-andis-e-chapinha-05-pc-5147751",
    "valor_avaliacao": null,
    "imagem": "https://ms.sbwebservices.net/photos/d7d31612-8ac9-4405-ab55-e8a130d94c9e.jpg",
    "observacoes": [
@@ -20969,10 +21294,10 @@
    "prioridade": false,
    "destaque": true,
    "coletor": "Superbid",
-   "primeiro_visto": "2026-12-22",
+   "primeiro_visto": "2026-12-23",
    "historico_precos": [
     {
-     "data": "2026-12-22",
+     "data": "2026-12-23",
      "preco": 400
     }
    ],
@@ -21061,7 +21386,7 @@
   },
   {
    "fonte": "Superbid",
-   "id": "superbid-5146786",
+   "id": "superbid-5151739",
    "titulo": "CENTRAIS MULTIMÍDIA VEICULAR CIVIC, KICKS E UNIVERSAL (03 PC)",
    "categoria": "Eletrônicos",
    "lance_atual": 500,
@@ -21069,7 +21394,7 @@
    "cidade": "São Paulo",
    "uf": "SP",
    "publico": "PF e PJ",
-   "link": "https://www.superbid.net/oferta/centrais-multimidia-veicular-civic-kicks-e-universal-03-pc-5146786",
+   "link": "https://www.superbid.net/oferta/centrais-multimidia-veicular-civic-kicks-e-universal-03-pc-5151739",
    "valor_avaliacao": null,
    "imagem": "https://ms.sbwebservices.net/photos/a637c56f-8b9a-4660-ac94-8642f134b595.jpg",
    "observacoes": [
@@ -21083,10 +21408,10 @@
    "prioridade": false,
    "destaque": true,
    "coletor": "Superbid",
-   "primeiro_visto": "2026-12-22",
+   "primeiro_visto": "2026-12-23",
    "historico_precos": [
     {
-     "data": "2026-12-22",
+     "data": "2026-12-23",
      "preco": 500
     }
    ],
@@ -21137,7 +21462,7 @@
   },
   {
    "fonte": "Superbid",
-   "id": "superbid-5150770",
+   "id": "superbid-5147749",
    "titulo": "CENTRAIS MULTIMÍDIA VEICULAR CRUZE, CAPTIVA E UNIVERSAL (03 PC)",
    "categoria": "Eletrônicos",
    "lance_atual": 500,
@@ -21145,7 +21470,7 @@
    "cidade": "São Paulo",
    "uf": "SP",
    "publico": "PF e PJ",
-   "link": "https://www.superbid.net/oferta/centrais-multimidia-veicular-cruze-captiva-e-universal-03-pc-5150770",
+   "link": "https://www.superbid.net/oferta/centrais-multimidia-veicular-cruze-captiva-e-universal-03-pc-5147749",
    "valor_avaliacao": null,
    "imagem": "https://ms.sbwebservices.net/photos/9e40bfdb-52b0-4d3f-9f90-2286668988c9.jpg",
    "observacoes": [
@@ -21159,10 +21484,10 @@
    "prioridade": false,
    "destaque": true,
    "coletor": "Superbid",
-   "primeiro_visto": "2026-12-22",
+   "primeiro_visto": "2026-12-23",
    "historico_precos": [
     {
-     "data": "2026-12-22",
+     "data": "2026-12-23",
      "preco": 500
     }
    ],
@@ -21213,7 +21538,7 @@
   },
   {
    "fonte": "Superbid",
-   "id": "superbid-5146785",
+   "id": "superbid-5147748",
    "titulo": "09 CAIXAS DE CARTUCHOS DE TINTA RECARREGÁVEIS PARA IMPRESSORA",
    "categoria": "Informática",
    "lance_atual": 500,
@@ -21221,7 +21546,7 @@
    "cidade": "São Paulo",
    "uf": "SP",
    "publico": "PF e PJ",
-   "link": "https://www.superbid.net/oferta/09-caixas-de-cartuchos-de-tinta-recarregaveis-para-impressora-5146785",
+   "link": "https://www.superbid.net/oferta/09-caixas-de-cartuchos-de-tinta-recarregaveis-para-impressora-5147748",
    "valor_avaliacao": null,
    "imagem": "https://ms.sbwebservices.net/photos/009e7fa4-6c89-42c1-9c77-e22ba51cef3c.jpg",
    "observacoes": [
@@ -21235,10 +21560,10 @@
    "prioridade": false,
    "destaque": true,
    "coletor": "Superbid",
-   "primeiro_visto": "2026-12-22",
+   "primeiro_visto": "2026-12-23",
    "historico_precos": [
     {
-     "data": "2026-12-22",
+     "data": "2026-12-23",
      "preco": 500
     }
    ],
@@ -21289,7 +21614,7 @@
   },
   {
    "fonte": "Superbid",
-   "id": "superbid-5150769",
+   "id": "superbid-5151738",
    "titulo": "03 EQUIPAMENTOS DE SEGURANÇA DE REDE CYBEROAM",
    "categoria": "Informática",
    "lance_atual": 150,
@@ -21297,7 +21622,7 @@
    "cidade": "São Paulo",
    "uf": "SP",
    "publico": "PF e PJ",
-   "link": "https://www.superbid.net/oferta/03-equipamentos-de-seguranca-de-rede-cyberoam-5150769",
+   "link": "https://www.superbid.net/oferta/03-equipamentos-de-seguranca-de-rede-cyberoam-5151738",
    "valor_avaliacao": null,
    "imagem": "https://ms.sbwebservices.net/photos/8cfa917c-f57d-4ea0-b790-81a5bca8a7ab.jpg",
    "observacoes": [
@@ -21311,10 +21636,10 @@
    "prioridade": false,
    "destaque": true,
    "coletor": "Superbid",
-   "primeiro_visto": "2026-12-22",
+   "primeiro_visto": "2026-12-23",
    "historico_precos": [
     {
-     "data": "2026-12-22",
+     "data": "2026-12-23",
      "preco": 150
     }
    ],
@@ -21365,7 +21690,7 @@
   },
   {
    "fonte": "Superbid",
-   "id": "superbid-5150768",
+   "id": "superbid-5147747",
    "titulo": "RECEPTORA DE MONITORAMENTO PARADOX IPR512, VIDEO RECORDERS E DVRS (09 PC)",
    "categoria": "Eletrônicos",
    "lance_atual": 400,
@@ -21373,7 +21698,7 @@
    "cidade": "São Paulo",
    "uf": "SP",
    "publico": "PF e PJ",
-   "link": "https://www.superbid.net/oferta/receptora-de-monitoramento-paradox-ipr512-video-recorders-e-dvrs-09-pc-5150768",
+   "link": "https://www.superbid.net/oferta/receptora-de-monitoramento-paradox-ipr512-video-recorders-e-dvrs-09-pc-5147747",
    "valor_avaliacao": null,
    "imagem": "https://ms.sbwebservices.net/photos/aa465370-d334-4a6e-a86e-44f7433bf15f.jpg",
    "observacoes": [
@@ -21387,10 +21712,10 @@
    "prioridade": false,
    "destaque": true,
    "coletor": "Superbid",
-   "primeiro_visto": "2026-12-22",
+   "primeiro_visto": "2026-12-23",
    "historico_precos": [
     {
-     "data": "2026-12-22",
+     "data": "2026-12-23",
      "preco": 400
     }
    ],
@@ -21444,7 +21769,7 @@
    "id": "superbid-5150831",
    "titulo": "23 POWER BANKS VARIADOS",
    "categoria": "Telefonia",
-   "lance_atual": 100,
+   "lance_atual": 150,
    "encerramento": "2027-01-05 17:02",
    "cidade": "São Paulo",
    "uf": "SP",
@@ -21456,7 +21781,7 @@
     "Confirme nas condições do leilão se aceita pessoa física"
    ],
    "detalhes": {
-    "lances": 1,
+    "lances": 2,
     "leiloeiro": "SOLD",
     "leilao": "Compartilhado Reversa"
    },
@@ -21468,14 +21793,19 @@
     {
      "data": "2026-12-22",
      "preco": 100
+    },
+    {
+     "data": "2026-12-23",
+     "preco": 150
     }
    ],
-   "preco_anterior": null,
-   "variacao": null,
-   "variacao_pct": null,
-   "variacao_em": null,
+   "preco_anterior": 100,
+   "variacao": 50,
+   "variacao_pct": 50.0,
+   "variacao_em": "2026-12-23",
+   "variacao_total_pct": 50.0,
    "baixou_preco": false,
-   "subiu_preco": false
+   "subiu_preco": true
   },
   {
    "fonte": "Superbid",
@@ -22875,7 +23205,7 @@
    "imagem": "https://cdn.kwara.com.br/lot-images/f5298e32-06c5-4620-94df-9fb4535b76f3.thumbnail.jpg",
    "observacoes": [],
    "detalhes": {
-    "lances": 0,
+    "lances": 1,
     "vendedor": "Armazém 7"
    },
    "prioridade": false,
@@ -22985,7 +23315,7 @@
    "imagem": "https://cdn.kwara.com.br/lot-images/4e3a1138-a1d8-4056-9666-d78f62494bea.thumbnail.jpg",
    "observacoes": [],
    "detalhes": {
-    "lances": 0,
+    "lances": 1,
     "vendedor": "Armazém 7"
    },
    "prioridade": false,
@@ -25630,7 +25960,7 @@
    "id": "superbid-5128007",
    "titulo": "COMBO 7 PEÇAS ELETROS: LIQUIDIFICADORES (4), ASPIRADOR DE PÓ (1), PIPOQUEIRAS (2) - CÓDIGO:15201",
    "categoria": "Eletroportáteis",
-   "lance_atual": 200,
+   "lance_atual": 250,
    "encerramento": "2027-01-07 14:06",
    "cidade": "São Paulo",
    "uf": "SP",
@@ -25642,7 +25972,7 @@
     "Confirme nas condições do leilão se aceita pessoa física"
    ],
    "detalhes": {
-    "lances": 2,
+    "lances": 3,
     "leiloeiro": "ECONEXSI",
     "leilao": "Casa Show - Logística Reversa"
    },
@@ -25658,13 +25988,17 @@
     {
      "data": "2026-12-15",
      "preco": 200
+    },
+    {
+     "data": "2026-12-23",
+     "preco": 250
     }
    ],
-   "preco_anterior": 150,
+   "preco_anterior": 200,
    "variacao": 50,
-   "variacao_pct": 33.3,
-   "variacao_em": "2026-12-15",
-   "variacao_total_pct": 33.3,
+   "variacao_pct": 25.0,
+   "variacao_em": "2026-12-23",
+   "variacao_total_pct": 66.7,
    "baixou_preco": false,
    "subiu_preco": true
   },
@@ -27094,7 +27428,7 @@
    "id": "superbid-5131876",
    "titulo": "REFRIGERADOR SIDE BY SIDE ELECTROLUX INVERTER TECHNOLOGY - 4 PORTAS- 581L  -MEDIDAS APROX.1870X840X740MM - CÓDIGO:15178",
    "categoria": "Refrigeradores",
-   "lance_atual": 1100,
+   "lance_atual": 1200,
    "encerramento": "2027-01-07 14:18",
    "cidade": "São Paulo",
    "uf": "SP",
@@ -27106,7 +27440,7 @@
     "Confirme nas condições do leilão se aceita pessoa física"
    ],
    "detalhes": {
-    "lances": 2,
+    "lances": 3,
     "leiloeiro": "ECONEXSI",
     "leilao": "Casa Show - Logística Reversa"
    },
@@ -27122,13 +27456,17 @@
     {
      "data": "2026-12-21",
      "preco": 1100
+    },
+    {
+     "data": "2026-12-23",
+     "preco": 1200
     }
    ],
-   "preco_anterior": 1000,
+   "preco_anterior": 1100,
    "variacao": 100,
-   "variacao_pct": 10.0,
-   "variacao_em": "2026-12-21",
-   "variacao_total_pct": 10.0,
+   "variacao_pct": 9.1,
+   "variacao_em": "2026-12-23",
+   "variacao_total_pct": 20.0,
    "baixou_preco": false,
    "subiu_preco": true
   },
@@ -34365,7 +34703,7 @@
     "Confirme nas condições do leilão se aceita pessoa física"
    ],
    "detalhes": {
-    "lances": 0,
+    "lances": 1,
     "leiloeiro": "NEXT LEILÕES",
     "leilao": "Leilão de Informatica e diversos itens"
    },
@@ -39426,7 +39764,7 @@
    "id": "hisa-65601",
    "titulo": "APROXIMADAMENTE 5 ELETRODOMÉSTICOS: UNIDADE EXTERNA SPLIT HW, CONDENSADORA SAMSUNG 9....",
    "categoria": "Eletrônicos e eletrodomésticos",
-   "lance_atual": 1107.9,
+   "lance_atual": 1207.9,
    "encerramento": "2027-01-13 14:00",
    "cidade": "Sao Caetano do Sul",
    "uf": "SP",
@@ -39444,14 +39782,19 @@
     {
      "data": "2026-12-15",
      "preco": 1107.9
+    },
+    {
+     "data": "2026-12-23",
+     "preco": 1207.9
     }
    ],
-   "preco_anterior": null,
-   "variacao": null,
-   "variacao_pct": null,
-   "variacao_em": null,
+   "preco_anterior": 1107.9,
+   "variacao": 100.0,
+   "variacao_pct": 9.0,
+   "variacao_em": "2026-12-23",
+   "variacao_total_pct": 9.0,
    "baixou_preco": false,
-   "subiu_preco": false
+   "subiu_preco": true
   },
   {
    "fonte": "Hisa Leilões",
@@ -40066,7 +40409,7 @@
     "Confirme nas condições do leilão se aceita pessoa física"
    ],
    "detalhes": {
-    "lances": 0,
+    "lances": 1,
     "leiloeiro": "ECONEXSI",
     "leilao": "Materiais de Limpeza e Escritório"
    },
@@ -41874,6 +42217,44 @@
   },
   {
    "fonte": "Superbid",
+   "id": "superbid-5151707",
+   "titulo": "19 LAVADORAS DE ALTA PRESSÃO (Ref.: DAQ)",
+   "categoria": "Limpeza",
+   "lance_atual": 1400,
+   "encerramento": "2027-01-13 16:07",
+   "cidade": "Mairinque",
+   "uf": "SP",
+   "publico": "PF e PJ",
+   "link": "https://www.superbid.net/oferta/19-lavadoras-de-alta-pressao-ref-daq-5151707",
+   "valor_avaliacao": null,
+   "imagem": "https://ms.sbwebservices.net/photos/32c59f35-0b67-4493-9c30-ebb8f578ff41.jpg",
+   "observacoes": [
+    "Confirme nas condições do leilão se aceita pessoa física"
+   ],
+   "detalhes": {
+    "lances": 0,
+    "leiloeiro": "SOLD",
+    "leilao": "MONTCALM"
+   },
+   "prioridade": false,
+   "destaque": true,
+   "coletor": "Superbid",
+   "primeiro_visto": "2026-12-23",
+   "historico_precos": [
+    {
+     "data": "2026-12-23",
+     "preco": 1400
+    }
+   ],
+   "preco_anterior": null,
+   "variacao": null,
+   "variacao_pct": null,
+   "variacao_em": null,
+   "baixou_preco": false,
+   "subiu_preco": false
+  },
+  {
+   "fonte": "Superbid",
    "id": "superbid-5146027",
    "titulo": "CPU DELL VOSTRO - CÓDIGOS: 15377",
    "categoria": "Informática",
@@ -42015,6 +42396,44 @@
     {
      "data": "2026-12-19",
      "preco": 500
+    }
+   ],
+   "preco_anterior": null,
+   "variacao": null,
+   "variacao_pct": null,
+   "variacao_em": null,
+   "baixou_preco": false,
+   "subiu_preco": false
+  },
+  {
+   "fonte": "Superbid",
+   "id": "superbid-5147719",
+   "titulo": "APROX.: 50 NOTEBOOKS (Ref.: DBG)",
+   "categoria": "Informática",
+   "lance_atual": 7000,
+   "encerramento": "2027-01-13 16:15",
+   "cidade": "Mairinque",
+   "uf": "SP",
+   "publico": "PF e PJ",
+   "link": "https://www.superbid.net/oferta/aprox-50-notebooks-ref-dbg-5147719",
+   "valor_avaliacao": null,
+   "imagem": "https://ms.sbwebservices.net/photos/0dc291b0-0942-455a-abfa-558335dffb1b.jpg",
+   "observacoes": [
+    "Confirme nas condições do leilão se aceita pessoa física"
+   ],
+   "detalhes": {
+    "lances": 0,
+    "leiloeiro": "SOLD",
+    "leilao": "MONTCALM"
+   },
+   "prioridade": false,
+   "destaque": true,
+   "coletor": "Superbid",
+   "primeiro_visto": "2026-12-23",
+   "historico_precos": [
+    {
+     "data": "2026-12-23",
+     "preco": 7000
     }
    ],
    "preco_anterior": null,
@@ -48715,7 +49134,7 @@
    "id": "superbid-5149015",
    "titulo": "MINI DESKTOP DELL OPTIPLEX 7070 (10 UN) (REF.:SB0000348)",
    "categoria": "Informática",
-   "lance_atual": 600,
+   "lance_atual": 700,
    "encerramento": "2027-01-14 15:35",
    "cidade": "Embu das Artes",
    "uf": "SP",
@@ -48727,7 +49146,7 @@
     "Confirme nas condições do leilão se aceita pessoa física"
    ],
    "detalhes": {
-    "lances": 2,
+    "lances": 3,
     "leiloeiro": "SOLD",
     "leilao": "SBM Offshore"
    },
@@ -48743,13 +49162,17 @@
     {
      "data": "2026-12-21",
      "preco": 600
+    },
+    {
+     "data": "2026-12-23",
+     "preco": 700
     }
    ],
-   "preco_anterior": 500,
+   "preco_anterior": 600,
    "variacao": 100,
-   "variacao_pct": 20.0,
-   "variacao_em": "2026-12-21",
-   "variacao_total_pct": 20.0,
+   "variacao_pct": 16.7,
+   "variacao_em": "2026-12-23",
+   "variacao_total_pct": 40.0,
    "baixou_preco": false,
    "subiu_preco": true
   },
@@ -50820,6 +51243,44 @@
     {
      "data": "2026-12-22",
      "preco": 120.0
+    }
+   ],
+   "preco_anterior": null,
+   "variacao": null,
+   "variacao_pct": null,
+   "variacao_em": null,
+   "baixou_preco": false,
+   "subiu_preco": false
+  },
+  {
+   "fonte": "Superbid",
+   "id": "superbid-5147777",
+   "titulo": "MÁQUINA DE LAVAR MALTEC LEF21R (Ref.: REF_30)",
+   "categoria": "Limpeza",
+   "lance_atual": 2000,
+   "encerramento": "2027-01-19 15:01",
+   "cidade": "Barrocas",
+   "uf": "BA",
+   "publico": "PF e PJ",
+   "link": "https://www.superbid.net/oferta/maquina-de-lavar-maltec-lef21r-ref-ref-30-5147777",
+   "valor_avaliacao": null,
+   "imagem": "https://ms.sbwebservices.net/photos/f4cbc8f0-3156-43df-ad06-49b5144bb0b3.jpg",
+   "observacoes": [
+    "Confirme nas condições do leilão se aceita pessoa física"
+   ],
+   "detalhes": {
+    "lances": 0,
+    "leiloeiro": "SOLD",
+    "leilao": "Cmoc"
+   },
+   "prioridade": false,
+   "destaque": true,
+   "coletor": "Superbid",
+   "primeiro_visto": "2026-12-23",
+   "historico_precos": [
+    {
+     "data": "2026-12-23",
+     "preco": 2000
     }
    ],
    "preco_anterior": null,
@@ -65338,7 +65799,7 @@
   {
    "fonte": "Superbid",
    "id": "superbid-5146478",
-   "titulo": "SCANNER DE DOCUMENTOS HP SCANJET PROFESSIONAL 3000 ¿ COM FONTE DE ALIMENTAÇÃO, CABOS, ACESSÓRIOS E CAIXA ORIGINAL",
+   "titulo": "SCANNER DE DOCUMENTOS HP SCANJET PROFESSIONAL 3000  COM FONTE DE ALIMENTAÇÃO, CABOS, ACESSÓRIOS E CAIXA ORIGINAL",
    "categoria": "Informática",
    "lance_atual": 250,
    "encerramento": "2027-02-11 10:00",
@@ -65347,7 +65808,7 @@
    "publico": "PF e PJ",
    "link": "https://www.superbid.net/oferta/scanner-de-documentos-hp-scanjet-professional-3000-com-fonte-de-alimentacao-cabo-5146478",
    "valor_avaliacao": null,
-   "imagem": "https://ms.sbwebservices.net/photos/9a91f282-c6ee-49d7-ad4e-16dc16beda83.jpg",
+   "imagem": "https://ms.sbwebservices.net/photos/0a1ffa7a-e3d0-42bf-9de8-23a63d1ded9a.jpg",
    "observacoes": [
     "Confirme nas condições do leilão se aceita pessoa física"
    ],
@@ -65603,6 +66064,234 @@
   },
   {
    "fonte": "Superbid",
+   "id": "superbid-5147539",
+   "titulo": "50 Fontes de Alimentação para Computadores ATX, OEM e Gamer  HP, Delta, FSP, DraXen, Lite-On e Outras  Até 600W",
+   "categoria": "Informática",
+   "lance_atual": 250,
+   "encerramento": "2027-02-11 10:00",
+   "cidade": "Louveira",
+   "uf": "SP",
+   "publico": "PF e PJ",
+   "link": "https://www.superbid.net/oferta/50-fontes-de-alimentacao-para-computadores-atx-oem-e-gamer-hp-delta-fsp-draxen-l-5147539",
+   "valor_avaliacao": null,
+   "imagem": "https://ms.sbwebservices.net/photos/77b73686-90d7-4f5f-baf2-508fe817ef5e.jpg",
+   "observacoes": [
+    "Confirme nas condições do leilão se aceita pessoa física"
+   ],
+   "detalhes": {
+    "lances": 0,
+    "leiloeiro": "SOLVED LEILÕES",
+    "leilao": "Um Presente de Leilão! Informatica, Telefonia..."
+   },
+   "prioridade": false,
+   "destaque": true,
+   "coletor": "Superbid",
+   "primeiro_visto": "2026-12-23",
+   "historico_precos": [
+    {
+     "data": "2026-12-23",
+     "preco": 250
+    }
+   ],
+   "preco_anterior": null,
+   "variacao": null,
+   "variacao_pct": null,
+   "variacao_em": null,
+   "baixou_preco": false,
+   "subiu_preco": false
+  },
+  {
+   "fonte": "Superbid",
+   "id": "superbid-5147551",
+   "titulo": "28 HDs SATA 3,5¿ ¿ 500GB, 320GB, 250GB, 200GB, 160GB e 80GB ¿ Western Digital, Samsung e Seagate",
+   "categoria": "Informática",
+   "lance_atual": 170,
+   "encerramento": "2027-02-11 10:00",
+   "cidade": "Louveira",
+   "uf": "SP",
+   "publico": "PF e PJ",
+   "link": "https://www.superbid.net/oferta/28-hds-sata-3-5-500gb-320gb-250gb-200gb-160gb-e-80gb-western-digital-samsung-e-s-5147551",
+   "valor_avaliacao": null,
+   "imagem": "https://ms.sbwebservices.net/photos/b4ca9bf4-c0cb-4352-9e81-4133c01e0378.jpg",
+   "observacoes": [
+    "Confirme nas condições do leilão se aceita pessoa física"
+   ],
+   "detalhes": {
+    "lances": 0,
+    "leiloeiro": "SOLVED LEILÕES",
+    "leilao": "Um Presente de Leilão! Informatica, Telefonia..."
+   },
+   "prioridade": false,
+   "destaque": true,
+   "coletor": "Superbid",
+   "primeiro_visto": "2026-12-23",
+   "historico_precos": [
+    {
+     "data": "2026-12-23",
+     "preco": 170
+    }
+   ],
+   "preco_anterior": null,
+   "variacao": null,
+   "variacao_pct": null,
+   "variacao_em": null,
+   "baixou_preco": false,
+   "subiu_preco": false
+  },
+  {
+   "fonte": "Superbid",
+   "id": "superbid-5147573",
+   "titulo": "Lote com Aproximadamente 28 HDs ¿ Western Digital, Samsung e Seagate ¿ Diversas Capacidades, Incluindo 750GB, 500GB e 320GB.",
+   "categoria": "Informática",
+   "lance_atual": 120,
+   "encerramento": "2027-02-11 10:00",
+   "cidade": "Louveira",
+   "uf": "SP",
+   "publico": "PF e PJ",
+   "link": "https://www.superbid.net/oferta/lote-com-aproximadamente-28-hds-western-digital-samsung-e-seagate-diversas-capac-5147573",
+   "valor_avaliacao": null,
+   "imagem": "https://ms.sbwebservices.net/photos/c56bf2be-ea96-47f9-9735-6d233ce2f688.jpg",
+   "observacoes": [
+    "Confirme nas condições do leilão se aceita pessoa física"
+   ],
+   "detalhes": {
+    "lances": 0,
+    "leiloeiro": "SOLVED LEILÕES",
+    "leilao": "Um Presente de Leilão! Informatica, Telefonia..."
+   },
+   "prioridade": false,
+   "destaque": true,
+   "coletor": "Superbid",
+   "primeiro_visto": "2026-12-23",
+   "historico_precos": [
+    {
+     "data": "2026-12-23",
+     "preco": 120
+    }
+   ],
+   "preco_anterior": null,
+   "variacao": null,
+   "variacao_pct": null,
+   "variacao_em": null,
+   "baixou_preco": false,
+   "subiu_preco": false
+  },
+  {
+   "fonte": "Superbid",
+   "id": "superbid-5147831",
+   "titulo": "06 HDs de 3,5¿ ¿ 01 Seagate 1 TB + 01 WD Purple 1 TB + 02 Seagate 750 GB + 01 IBM 160 GB + 01 IBM SAS 146,8 GB",
+   "categoria": "Informática",
+   "lance_atual": 100,
+   "encerramento": "2027-02-11 10:00",
+   "cidade": "Louveira",
+   "uf": "SP",
+   "publico": "PF e PJ",
+   "link": "https://www.superbid.net/oferta/06-hds-de-3-5-01-seagate-1-tb-01-wd-purple-1-tb-02-seagate-750-gb-01-ibm-160-gb--5147831",
+   "valor_avaliacao": null,
+   "imagem": "https://ms.sbwebservices.net/photos/bec99c33-21d2-42be-8a8b-d86309b50d6f.jpg",
+   "observacoes": [
+    "Confirme nas condições do leilão se aceita pessoa física"
+   ],
+   "detalhes": {
+    "lances": 0,
+    "leiloeiro": "SOLVED LEILÕES",
+    "leilao": "Um Presente de Leilão! Informatica, Telefonia..."
+   },
+   "prioridade": false,
+   "destaque": true,
+   "coletor": "Superbid",
+   "primeiro_visto": "2026-12-23",
+   "historico_precos": [
+    {
+     "data": "2026-12-23",
+     "preco": 100
+    }
+   ],
+   "preco_anterior": null,
+   "variacao": null,
+   "variacao_pct": null,
+   "variacao_em": null,
+   "baixou_preco": false,
+   "subiu_preco": false
+  },
+  {
+   "fonte": "Superbid",
+   "id": "superbid-5147845",
+   "titulo": "10 Smartphones LG G2 Mini 4G LTE, Android, Ligando, Sem Baterias e Acompanhados das Caixas Originais",
+   "categoria": "Informática",
+   "lance_atual": 200,
+   "encerramento": "2027-02-11 10:00",
+   "cidade": "Louveira",
+   "uf": "SP",
+   "publico": "PF e PJ",
+   "link": "https://www.superbid.net/oferta/10-smartphones-lg-g2-mini-4g-lte-android-ligando-sem-baterias-e-acompanhados-das-5147845",
+   "valor_avaliacao": null,
+   "imagem": "https://ms.sbwebservices.net/photos/c08e6f9f-395e-4877-acd8-65ec0add3cbb.jpg",
+   "observacoes": [
+    "Confirme nas condições do leilão se aceita pessoa física"
+   ],
+   "detalhes": {
+    "lances": 0,
+    "leiloeiro": "SOLVED LEILÕES",
+    "leilao": "Um Presente de Leilão! Informatica, Telefonia..."
+   },
+   "prioridade": false,
+   "destaque": true,
+   "coletor": "Superbid",
+   "primeiro_visto": "2026-12-23",
+   "historico_precos": [
+    {
+     "data": "2026-12-23",
+     "preco": 200
+    }
+   ],
+   "preco_anterior": null,
+   "variacao": null,
+   "variacao_pct": null,
+   "variacao_em": null,
+   "baixou_preco": false,
+   "subiu_preco": false
+  },
+  {
+   "fonte": "Superbid",
+   "id": "superbid-5147846",
+   "titulo": "10 Smartphones LG G2 Mini 4G LTE  02 Ligando e 08 Sem Inicialização Confirmada  Sem Baterias  Com Caixas Originais",
+   "categoria": "Telefonia",
+   "lance_atual": 150,
+   "encerramento": "2027-02-11 10:00",
+   "cidade": "Louveira",
+   "uf": "SP",
+   "publico": "PF e PJ",
+   "link": "https://www.superbid.net/oferta/10-smartphones-lg-g2-mini-4g-lte-02-ligando-e-08-sem-inicializacao-confirmada-se-5147846",
+   "valor_avaliacao": null,
+   "imagem": "https://ms.sbwebservices.net/photos/06120310-8d90-44b5-bc29-1ac6ab00273b.jpg",
+   "observacoes": [
+    "Confirme nas condições do leilão se aceita pessoa física"
+   ],
+   "detalhes": {
+    "lances": 0,
+    "leiloeiro": "SOLVED LEILÕES",
+    "leilao": "Um Presente de Leilão! Informatica, Telefonia..."
+   },
+   "prioridade": false,
+   "destaque": true,
+   "coletor": "Superbid",
+   "primeiro_visto": "2026-12-23",
+   "historico_precos": [
+    {
+     "data": "2026-12-23",
+     "preco": 150
+    }
+   ],
+   "preco_anterior": null,
+   "variacao": null,
+   "variacao_pct": null,
+   "variacao_em": null,
+   "baixou_preco": false,
+   "subiu_preco": false
+  },
+  {
+   "fonte": "Superbid",
    "id": "superbid-5150156",
    "titulo": "Estação de Trabalho HP Compaq Pro 6300 Core i5 3ª Geração, 4GB RAM, SSD 120GB, Monitor Acer LCD widescreen de 15,6 polegadas, Teclado e Mouse",
    "categoria": "Informática",
@@ -65793,44 +66482,6 @@
   },
   {
    "fonte": "Superbid",
-   "id": "superbid-5150438",
-   "titulo": "FONTES DE ALIMENTAÇÃO PARA COMPUTADORES, MARCAS HP, LITEON, ACBEL, FSP E C3TECH ¿ MODELOS E POTÊNCIAS DIVERSOS",
-   "categoria": "Informática",
-   "lance_atual": 50,
-   "encerramento": "2027-02-11 10:00",
-   "cidade": "Louveira",
-   "uf": "SP",
-   "publico": "PF e PJ",
-   "link": "https://www.superbid.net/oferta/fontes-de-alimentacao-para-computadores-marcas-hp-liteon-acbel-fsp-e-c3tech-mode-5150438",
-   "valor_avaliacao": null,
-   "imagem": "https://ms.sbwebservices.net/photos/81087667-bef4-4743-b7d7-a05e38dc5bb4.jpg",
-   "observacoes": [
-    "Confirme nas condições do leilão se aceita pessoa física"
-   ],
-   "detalhes": {
-    "lances": 0,
-    "leiloeiro": "SOLVED LEILÕES",
-    "leilao": "Um Presente de Leilão! Informatica, Telefonia..."
-   },
-   "prioridade": false,
-   "destaque": true,
-   "coletor": "Superbid",
-   "primeiro_visto": "2026-12-22",
-   "historico_precos": [
-    {
-     "data": "2026-12-22",
-     "preco": 50
-    }
-   ],
-   "preco_anterior": null,
-   "variacao": null,
-   "variacao_pct": null,
-   "variacao_em": null,
-   "baixou_preco": false,
-   "subiu_preco": false
-  },
-  {
-   "fonte": "Superbid",
    "id": "superbid-5150445",
    "titulo": "LOTE DE MONITORES LCD/LED DE DIVERSAS MARCAS, MODELOS E TAMANHOS ¿ SUCATA OU COM DEFEITO DE FUNCIONAMENTO ¿ SEM TESTES",
    "categoria": "Informática",
@@ -65858,6 +66509,44 @@
     {
      "data": "2026-12-22",
      "preco": 200
+    }
+   ],
+   "preco_anterior": null,
+   "variacao": null,
+   "variacao_pct": null,
+   "variacao_em": null,
+   "baixou_preco": false,
+   "subiu_preco": false
+  },
+  {
+   "fonte": "Superbid",
+   "id": "superbid-5150446",
+   "titulo": "3 SCANNERS DE DOCUMENTOS HP SCANJET PROFESSIONAL 3000  COM ALIMENTADOR AUTOMÁTICO (ADF)  SEM FONTES E CABOS",
+   "categoria": "Informática",
+   "lance_atual": 50,
+   "encerramento": "2027-02-11 10:00",
+   "cidade": "Louveira",
+   "uf": "SP",
+   "publico": "PF e PJ",
+   "link": "https://www.superbid.net/oferta/3-scanners-de-documentos-hp-scanjet-professional-3000-com-alimentador-automatico-5150446",
+   "valor_avaliacao": null,
+   "imagem": "https://ms.sbwebservices.net/photos/e4e8d017-aa88-4ca4-ad9e-ed3c9dee9a47.jpg",
+   "observacoes": [
+    "Confirme nas condições do leilão se aceita pessoa física"
+   ],
+   "detalhes": {
+    "lances": 0,
+    "leiloeiro": "SOLVED LEILÕES",
+    "leilao": "Um Presente de Leilão! Informatica, Telefonia..."
+   },
+   "prioridade": false,
+   "destaque": true,
+   "coletor": "Superbid",
+   "primeiro_visto": "2026-12-23",
+   "historico_precos": [
+    {
+     "data": "2026-12-23",
+     "preco": 50
     }
    ],
    "preco_anterior": null,
@@ -66022,7 +66711,7 @@
   {
    "fonte": "Superbid",
    "id": "superbid-5150865",
-   "titulo": "10 Smartphones LG G2 Mini 4G LTE ¿ Com Caixas e Baterias ¿ Ligando",
+   "titulo": "10 Smartphones LG G2 Mini 4G LTE  Com Caixas e Baterias  Ligando",
    "categoria": "Telefonia",
    "lance_atual": 350,
    "encerramento": "2027-02-11 10:00",
@@ -66031,7 +66720,7 @@
    "publico": "PF e PJ",
    "link": "https://www.superbid.net/oferta/10-smartphones-lg-g2-mini-4g-lte-com-caixas-e-baterias-ligando-5150865",
    "valor_avaliacao": null,
-   "imagem": "https://ms.sbwebservices.net/photos/80583e2e-9917-4120-9d14-7d2263f71cbc.jpg",
+   "imagem": "https://ms.sbwebservices.net/photos/7cf91098-41ac-40e1-bd90-2cdb10a382b4.jpg",
    "observacoes": [
     "Confirme nas condições do leilão se aceita pessoa física"
    ],
@@ -66059,17 +66748,17 @@
   },
   {
    "fonte": "Superbid",
-   "id": "superbid-5151102",
-   "titulo": "12 FONTES DE ALIMENTAÇÃO HP COMPAQ SFF PARA COMPUTADORES DESKTOP ¿ CABOS DE FORÇA NÃO INCLUSOS",
+   "id": "superbid-5151555",
+   "titulo": "19 HDs SATA 3,5¿ ¿ Sendo 03 de 500GB, 03 de 320GB, 05 de 250GB, 02 de 200GB e 06 de 160GB ¿ WD, Seagate, Samsung e Maxtor.",
    "categoria": "Informática",
-   "lance_atual": 20,
+   "lance_atual": 120,
    "encerramento": "2027-02-11 10:00",
    "cidade": "Louveira",
    "uf": "SP",
    "publico": "PF e PJ",
-   "link": "https://www.superbid.net/oferta/12-fontes-de-alimentacao-hp-compaq-sff-para-computadores-desktop-cabos-de-forca--5151102",
+   "link": "https://www.superbid.net/oferta/19-hds-sata-3-5-sendo-03-de-500gb-03-de-320gb-05-de-250gb-02-de-200gb-e-06-de-16-5151555",
    "valor_avaliacao": null,
-   "imagem": "https://ms.sbwebservices.net/photos/9890ae11-a556-49d6-8464-63715ead0fe9.jpg",
+   "imagem": "https://ms.sbwebservices.net/photos/7c17472d-f7ce-4404-9361-f68cc4d2bcea.jpg",
    "observacoes": [
     "Confirme nas condições do leilão se aceita pessoa física"
    ],
@@ -66081,11 +66770,11 @@
    "prioridade": false,
    "destaque": true,
    "coletor": "Superbid",
-   "primeiro_visto": "2026-12-22",
+   "primeiro_visto": "2026-12-23",
    "historico_precos": [
     {
-     "data": "2026-12-22",
-     "preco": 20
+     "data": "2026-12-23",
+     "preco": 120
     }
    ],
    "preco_anterior": null,
@@ -66546,163 +67235,32 @@
   },
   {
    "fonte": "Palácio dos Leilões",
-   "id": "palacio-1616761",
-   "titulo": "1 - LAVADORA DE ROUPAS ELECTROLUX LEC15 15KG ...",
+   "id": "palacio-1618924",
+   "titulo": "TANQUINHO SUGGAR 8KG BR 220V 1- FOGAO MONA...",
    "categoria": "Eletrônicos e eletrodomésticos",
-   "lance_atual": 600.0,
-   "encerramento": "2026-12-23 10:00",
+   "lance_atual": 16.0,
+   "encerramento": "2026-12-28 10:00",
    "cidade": "Juatuba",
    "uf": "MG",
    "publico": "PF e PJ",
-   "link": "https://www.palaciodosleiloes.com.br/site/index.php?leilao_pesquisa=9028",
+   "link": "https://www.palaciodosleiloes.com.br/site/index.php?leilao_pesquisa=9040",
    "valor_avaliacao": null,
-   "imagem": "https://www.palaciodosleiloes.com.br/site/imagens_lote/500375/002_c50f0131baeb5de75ac771520dcd1505.webp",
+   "imagem": "https://www.palaciodosleiloes.com.br/site/imagens_lote/500375/001_5edeaccd5dcfe38b27a23965b2dd1ac7.webp",
    "observacoes": [
-    "Lote 227 do leilão 9028 (horário aproximado; confira no site)"
+    "Lote 115 do leilão 9040 (horário aproximado; confira no site)"
    ],
    "detalhes": {
-    "comitente": "Aznatac",
-    "tipo_lance": "último lance"
-   },
-   "prioridade": false,
-   "destaque": false,
-   "coletor": "Palácio dos Leilões",
-   "primeiro_visto": "2026-12-21",
-   "historico_precos": [
-    {
-     "data": "2026-12-22",
-     "preco": 50.0
-    },
-    {
-     "data": "2026-12-23",
-     "preco": 600.0
-    }
-   ],
-   "preco_anterior": 50.0,
-   "variacao": 550.0,
-   "variacao_pct": 1100.0,
-   "variacao_em": "2026-12-23",
-   "variacao_total_pct": 1100.0,
-   "baixou_preco": false,
-   "subiu_preco": true
-  },
-  {
-   "fonte": "Palácio dos Leilões",
-   "id": "palacio-1617428",
-   "titulo": "FONE AIRPODS PRO 3 - 1- FONE AIWA HIGH PUR...",
-   "categoria": "Eletrônicos e eletrodomésticos",
-   "lance_atual": 650.0,
-   "encerramento": "2026-12-23 10:00",
-   "cidade": "Juatuba",
-   "uf": "MG",
-   "publico": "PF e PJ",
-   "link": "https://www.palaciodosleiloes.com.br/site/index.php?leilao_pesquisa=9028",
-   "valor_avaliacao": null,
-   "imagem": "https://www.palaciodosleiloes.com.br/site/imagens_lote/500375/001_0c557ba41cf0bda7d3aadd9107094749.webp",
-   "observacoes": [
-    "Lote 421 do leilão 9028 (horário aproximado; confira no site)"
-   ],
-   "detalhes": {
-    "comitente": "MDL",
+    "comitente": "V10 SOL Serv LTDA",
     "tipo_lance": "lance inicial"
    },
    "prioridade": false,
    "destaque": false,
    "coletor": "Palácio dos Leilões",
-   "primeiro_visto": "2026-12-22",
+   "primeiro_visto": "2026-12-23",
    "historico_precos": [
-    {
-     "data": "2026-12-22",
-     "preco": 50.0
-    },
-    {
-     "data": "2026-12-22",
-     "preco": 450.0
-    },
     {
      "data": "2026-12-23",
-     "preco": 650.0
-    }
-   ],
-   "preco_anterior": 450.0,
-   "variacao": 200.0,
-   "variacao_pct": 44.4,
-   "variacao_em": "2026-12-23",
-   "variacao_total_pct": 1200.0,
-   "baixou_preco": false,
-   "subiu_preco": true
-  },
-  {
-   "fonte": "Palácio dos Leilões",
-   "id": "palacio-1617652",
-   "titulo": "MAQUINA DE LAVAR BRASTEMP BWF14ABANA 22 , ...",
-   "categoria": "Eletrônicos e eletrodomésticos",
-   "lance_atual": 1050.0,
-   "encerramento": "2026-12-23 10:00",
-   "cidade": "Juatuba",
-   "uf": "MG",
-   "publico": "PF e PJ",
-   "link": "https://www.palaciodosleiloes.com.br/site/index.php?leilao_pesquisa=9028",
-   "valor_avaliacao": null,
-   "imagem": "https://www.palaciodosleiloes.com.br/site/imagens_lote/500375/001_661a57d0b328ab663ea2cbc923870653.webp",
-   "observacoes": [
-    "Lote 156 do leilão 9028 (horário aproximado; confira no site)"
-   ],
-   "detalhes": {
-    "comitente": "MDL",
-    "tipo_lance": "lance inicial"
-   },
-   "prioridade": false,
-   "destaque": false,
-   "coletor": "Palácio dos Leilões",
-   "primeiro_visto": "2026-12-22",
-   "historico_precos": [
-    {
-     "data": "2026-12-22",
-     "preco": 550.0
-    },
-    {
-     "data": "2026-12-23",
-     "preco": 1050.0
-    }
-   ],
-   "preco_anterior": 550.0,
-   "variacao": 500.0,
-   "variacao_pct": 90.9,
-   "variacao_em": "2026-12-23",
-   "variacao_total_pct": 90.9,
-   "baixou_preco": false,
-   "subiu_preco": true
-  },
-  {
-   "fonte": "Superbid",
-   "id": "superbid-5132017",
-   "titulo": "03 SWITCHES CISCO CATALYST",
-   "categoria": "Informática",
-   "lance_atual": 2550,
-   "encerramento": "2026-12-23 16:00",
-   "cidade": "Ibirité",
-   "uf": "MG",
-   "publico": "PF e PJ",
-   "link": "https://www.superbid.net/oferta/03-switches-cisco-catalyst-5132017",
-   "valor_avaliacao": null,
-   "imagem": "https://ms.sbwebservices.net/photos/23b04f4a-d98f-45b7-b156-b8784b489813.jpg",
-   "observacoes": [
-    "Confirme nas condições do leilão se aceita pessoa física"
-   ],
-   "detalhes": {
-    "lances": 0,
-    "leiloeiro": "SOLD",
-    "leilao": "Compartilhado Industrial & Bens de Consumo"
-   },
-   "prioridade": false,
-   "destaque": false,
-   "coletor": "Superbid",
-   "primeiro_visto": "2026-12-08",
-   "historico_precos": [
-    {
-     "data": "2026-12-08",
-     "preco": 2550
+     "preco": 16.0
     }
    ],
    "preco_anterior": null,
@@ -66713,34 +67271,842 @@
    "subiu_preco": false
   },
   {
-   "fonte": "Superbid",
-   "id": "superbid-5132018",
-   "titulo": "06 SWITCHES CISCO CATALYST 2960X (ACCESS), 48 PORTAS",
-   "categoria": "Informática",
-   "lance_atual": 9600,
-   "encerramento": "2026-12-23 16:00",
-   "cidade": "Ibirité",
+   "fonte": "Palácio dos Leilões",
+   "id": "palacio-1618938",
+   "titulo": "MICROONDAS ELECTROLUX MEO44 34L BR 110V 1-...",
+   "categoria": "Eletrônicos e eletrodomésticos",
+   "lance_atual": 200.0,
+   "encerramento": "2026-12-28 10:00",
+   "cidade": "Juatuba",
    "uf": "MG",
    "publico": "PF e PJ",
-   "link": "https://www.superbid.net/oferta/06-switches-cisco-catalyst-2960x-access-48-portas-5132018",
+   "link": "https://www.palaciodosleiloes.com.br/site/index.php?leilao_pesquisa=9040",
    "valor_avaliacao": null,
-   "imagem": "https://ms.sbwebservices.net/photos/6b180e77-12a8-46f7-9198-ebb0c67158b3.jpg",
+   "imagem": "https://www.palaciodosleiloes.com.br/site/imagens_lote/500375/002_4d050baea54349757aec93e49c3e55e7.webp",
    "observacoes": [
-    "Confirme nas condições do leilão se aceita pessoa física"
+    "Lote 101 do leilão 9040 (horário aproximado; confira no site)"
    ],
    "detalhes": {
-    "lances": 0,
-    "leiloeiro": "SOLD",
-    "leilao": "Compartilhado Industrial & Bens de Consumo"
+    "comitente": "Aznatac",
+    "tipo_lance": "último lance"
    },
    "prioridade": false,
    "destaque": false,
-   "coletor": "Superbid",
-   "primeiro_visto": "2026-12-08",
+   "coletor": "Palácio dos Leilões",
+   "primeiro_visto": "2026-12-23",
    "historico_precos": [
     {
-     "data": "2026-12-08",
-     "preco": 9600
+     "data": "2026-12-23",
+     "preco": 200.0
+    }
+   ],
+   "preco_anterior": null,
+   "variacao": null,
+   "variacao_pct": null,
+   "variacao_em": null,
+   "baixou_preco": false,
+   "subiu_preco": false
+  },
+  {
+   "fonte": "Palácio dos Leilões",
+   "id": "palacio-1618937",
+   "titulo": "LAVADORA BRITANIA BLRS120B SEMIAUTO 12KG B...",
+   "categoria": "Eletrônicos e eletrodomésticos",
+   "lance_atual": 100.0,
+   "encerramento": "2026-12-28 10:00",
+   "cidade": "Juatuba",
+   "uf": "MG",
+   "publico": "PF e PJ",
+   "link": "https://www.palaciodosleiloes.com.br/site/index.php?leilao_pesquisa=9040",
+   "valor_avaliacao": null,
+   "imagem": "https://www.palaciodosleiloes.com.br/site/imagens_lote/500375/002_99a4fec854fd5d90b2d7efceb145c333.webp",
+   "observacoes": [
+    "Lote 102 do leilão 9040 (horário aproximado; confira no site)"
+   ],
+   "detalhes": {
+    "comitente": "Aznatac",
+    "tipo_lance": "último lance"
+   },
+   "prioridade": false,
+   "destaque": false,
+   "coletor": "Palácio dos Leilões",
+   "primeiro_visto": "2026-12-23",
+   "historico_precos": [
+    {
+     "data": "2026-12-23",
+     "preco": 100.0
+    }
+   ],
+   "preco_anterior": null,
+   "variacao": null,
+   "variacao_pct": null,
+   "variacao_em": null,
+   "baixou_preco": false,
+   "subiu_preco": false
+  },
+  {
+   "fonte": "Palácio dos Leilões",
+   "id": "palacio-1618936",
+   "titulo": "BEBEDOURO ESMALTEC COL COMPR EGC35B P/I 11...",
+   "categoria": "Eletrônicos e eletrodomésticos",
+   "lance_atual": 300.0,
+   "encerramento": "2026-12-28 10:00",
+   "cidade": "Juatuba",
+   "uf": "MG",
+   "publico": "PF e PJ",
+   "link": "https://www.palaciodosleiloes.com.br/site/index.php?leilao_pesquisa=9040",
+   "valor_avaliacao": null,
+   "imagem": "https://www.palaciodosleiloes.com.br/site/imagens_lote/500375/001_5a992858a1ce8e24eb92abfe28ce2f81.webp",
+   "observacoes": [
+    "Lote 103 do leilão 9040 (horário aproximado; confira no site)"
+   ],
+   "detalhes": {
+    "comitente": "Aznatac",
+    "tipo_lance": "último lance"
+   },
+   "prioridade": false,
+   "destaque": false,
+   "coletor": "Palácio dos Leilões",
+   "primeiro_visto": "2026-12-23",
+   "historico_precos": [
+    {
+     "data": "2026-12-23",
+     "preco": 300.0
+    }
+   ],
+   "preco_anterior": null,
+   "variacao": null,
+   "variacao_pct": null,
+   "variacao_em": null,
+   "baixou_preco": false,
+   "subiu_preco": false
+  },
+  {
+   "fonte": "Palácio dos Leilões",
+   "id": "palacio-1618929",
+   "titulo": "TANQUINHO SUGGAR 8KG BR 220V 1- FOGAO BRAS...",
+   "categoria": "Eletrônicos e eletrodomésticos",
+   "lance_atual": 250.0,
+   "encerramento": "2026-12-28 10:00",
+   "cidade": "Juatuba",
+   "uf": "MG",
+   "publico": "PF e PJ",
+   "link": "https://www.palaciodosleiloes.com.br/site/index.php?leilao_pesquisa=9040",
+   "valor_avaliacao": null,
+   "imagem": "https://www.palaciodosleiloes.com.br/site/imagens_lote/500375/002_8612abbc472224ac4ac0d4a75da18be7.webp",
+   "observacoes": [
+    "Lote 110 do leilão 9040 (horário aproximado; confira no site)"
+   ],
+   "detalhes": {
+    "comitente": "V10 SOL Serv LTDA",
+    "tipo_lance": "último lance"
+   },
+   "prioridade": false,
+   "destaque": false,
+   "coletor": "Palácio dos Leilões",
+   "primeiro_visto": "2026-12-23",
+   "historico_precos": [
+    {
+     "data": "2026-12-23",
+     "preco": 250.0
+    }
+   ],
+   "preco_anterior": null,
+   "variacao": null,
+   "variacao_pct": null,
+   "variacao_em": null,
+   "baixou_preco": false,
+   "subiu_preco": false
+  },
+  {
+   "fonte": "Palácio dos Leilões",
+   "id": "palacio-1618926",
+   "titulo": "FOGAO AGILE GLASS 5BC PTO PRTO BIVOLT 1- P...",
+   "categoria": "Eletrônicos e eletrodomésticos",
+   "lance_atual": 550.0,
+   "encerramento": "2026-12-28 10:00",
+   "cidade": "Juatuba",
+   "uf": "MG",
+   "publico": "PF e PJ",
+   "link": "https://www.palaciodosleiloes.com.br/site/index.php?leilao_pesquisa=9040",
+   "valor_avaliacao": null,
+   "imagem": "https://www.palaciodosleiloes.com.br/site/imagens_lote/500375/001_be9a7e5e24ae7baea17f74fbe9d83392.webp",
+   "observacoes": [
+    "Lote 113 do leilão 9040 (horário aproximado; confira no site)"
+   ],
+   "detalhes": {
+    "comitente": "V10 SOL Serv LTDA",
+    "tipo_lance": "último lance"
+   },
+   "prioridade": false,
+   "destaque": false,
+   "coletor": "Palácio dos Leilões",
+   "primeiro_visto": "2026-12-23",
+   "historico_precos": [
+    {
+     "data": "2026-12-23",
+     "preco": 550.0
+    }
+   ],
+   "preco_anterior": null,
+   "variacao": null,
+   "variacao_pct": null,
+   "variacao_em": null,
+   "baixou_preco": false,
+   "subiu_preco": false
+  },
+  {
+   "fonte": "Palácio dos Leilões",
+   "id": "palacio-1618965",
+   "titulo": "- 1 MONITOR VIVIDO COM TELA EXIBINDO A MENSAG...",
+   "categoria": "Eletrônicos e eletrodomésticos",
+   "lance_atual": null,
+   "encerramento": "2026-12-28 10:00",
+   "cidade": "Juatuba",
+   "uf": "MG",
+   "publico": "PF e PJ",
+   "link": "https://www.palaciodosleiloes.com.br/site/index.php?leilao_pesquisa=9040",
+   "valor_avaliacao": null,
+   "imagem": "https://www.palaciodosleiloes.com.br/site/imagens_lote/500375/001_96c8de210814768cbcd08ec20134abc4.webp",
+   "observacoes": [
+    "Lote 15 do leilão 9040 (horário aproximado; confira no site)"
+   ],
+   "detalhes": {
+    "comitente": "MDL",
+    "tipo_lance": "lance inicial"
+   },
+   "prioridade": false,
+   "destaque": false,
+   "coletor": "Palácio dos Leilões",
+   "primeiro_visto": "2026-12-23",
+   "historico_precos": [],
+   "preco_anterior": null,
+   "variacao": null,
+   "variacao_pct": null,
+   "variacao_em": null,
+   "baixou_preco": false,
+   "subiu_preco": false
+  },
+  {
+   "fonte": "Palácio dos Leilões",
+   "id": "palacio-1618927",
+   "titulo": "PURIFICADOR DE AGUA CPC31AB NATURAL BR NA ...",
+   "categoria": "Eletrônicos e eletrodomésticos",
+   "lance_atual": 250.0,
+   "encerramento": "2026-12-28 10:00",
+   "cidade": "Juatuba",
+   "uf": "MG",
+   "publico": "PF e PJ",
+   "link": "https://www.palaciodosleiloes.com.br/site/index.php?leilao_pesquisa=9040",
+   "valor_avaliacao": null,
+   "imagem": "https://www.palaciodosleiloes.com.br/site/imagens_lote/500375/002_8e7e02e266d7d7dc4a4de24680e92961.webp",
+   "observacoes": [
+    "Lote 112 do leilão 9040 (horário aproximado; confira no site)"
+   ],
+   "detalhes": {
+    "comitente": "V10 SOL Serv LTDA",
+    "tipo_lance": "último lance"
+   },
+   "prioridade": false,
+   "destaque": false,
+   "coletor": "Palácio dos Leilões",
+   "primeiro_visto": "2026-12-23",
+   "historico_precos": [
+    {
+     "data": "2026-12-23",
+     "preco": 250.0
+    }
+   ],
+   "preco_anterior": null,
+   "variacao": null,
+   "variacao_pct": null,
+   "variacao_em": null,
+   "baixou_preco": false,
+   "subiu_preco": false
+  },
+  {
+   "fonte": "Palácio dos Leilões",
+   "id": "palacio-1618980",
+   "titulo": "- 1 FORNO ELÉTRICO DE EMBUTIR BRASTEMP, TIPO ...",
+   "categoria": "Eletrônicos e eletrodomésticos",
+   "lance_atual": 50.0,
+   "encerramento": "2026-12-28 10:00",
+   "cidade": "Juatuba",
+   "uf": "MG",
+   "publico": "PF e PJ",
+   "link": "https://www.palaciodosleiloes.com.br/site/index.php?leilao_pesquisa=9040",
+   "valor_avaliacao": null,
+   "imagem": "https://www.palaciodosleiloes.com.br/site/imagens_lote/500375/002_85bb267897fc0cf67d6dbdcfd96b2cf4.webp",
+   "observacoes": [
+    "Lote 17 do leilão 9040 (horário aproximado; confira no site)"
+   ],
+   "detalhes": {
+    "comitente": "MDL",
+    "tipo_lance": "lance inicial"
+   },
+   "prioridade": false,
+   "destaque": false,
+   "coletor": "Palácio dos Leilões",
+   "primeiro_visto": "2026-12-23",
+   "historico_precos": [
+    {
+     "data": "2026-12-23",
+     "preco": 50.0
+    }
+   ],
+   "preco_anterior": null,
+   "variacao": null,
+   "variacao_pct": null,
+   "variacao_em": null,
+   "baixou_preco": false,
+   "subiu_preco": false
+  },
+  {
+   "fonte": "Palácio dos Leilões",
+   "id": "palacio-1618935",
+   "titulo": "BEBEDOURO ESMALTEC COL COMPR EGC35B P/I 11...",
+   "categoria": "Eletrônicos e eletrodomésticos",
+   "lance_atual": 100.0,
+   "encerramento": "2026-12-28 10:00",
+   "cidade": "Juatuba",
+   "uf": "MG",
+   "publico": "PF e PJ",
+   "link": "https://www.palaciodosleiloes.com.br/site/index.php?leilao_pesquisa=9040",
+   "valor_avaliacao": null,
+   "imagem": "https://www.palaciodosleiloes.com.br/site/imagens_lote/500375/002_0f76f43ee077582498233efc76d7c933.webp",
+   "observacoes": [
+    "Lote 104 do leilão 9040 (horário aproximado; confira no site)"
+   ],
+   "detalhes": {
+    "comitente": "Aznatac",
+    "tipo_lance": "último lance"
+   },
+   "prioridade": false,
+   "destaque": false,
+   "coletor": "Palácio dos Leilões",
+   "primeiro_visto": "2026-12-23",
+   "historico_precos": [
+    {
+     "data": "2026-12-23",
+     "preco": 100.0
+    }
+   ],
+   "preco_anterior": null,
+   "variacao": null,
+   "variacao_pct": null,
+   "variacao_em": null,
+   "baixou_preco": false,
+   "subiu_preco": false
+  },
+  {
+   "fonte": "Palácio dos Leilões",
+   "id": "palacio-1618934",
+   "titulo": "FORNO ELETRICO PFE66 66LTS PRTO 110V 1- PU...",
+   "categoria": "Eletrônicos e eletrodomésticos",
+   "lance_atual": 350.0,
+   "encerramento": "2026-12-28 10:00",
+   "cidade": "Juatuba",
+   "uf": "MG",
+   "publico": "PF e PJ",
+   "link": "https://www.palaciodosleiloes.com.br/site/index.php?leilao_pesquisa=9040",
+   "valor_avaliacao": null,
+   "imagem": "https://www.palaciodosleiloes.com.br/site/imagens_lote/500375/002_48295d1741af2bbc156209b60adc3bb8.webp",
+   "observacoes": [
+    "Lote 105 do leilão 9040 (horário aproximado; confira no site)"
+   ],
+   "detalhes": {
+    "comitente": "Aznatac",
+    "tipo_lance": "último lance"
+   },
+   "prioridade": false,
+   "destaque": false,
+   "coletor": "Palácio dos Leilões",
+   "primeiro_visto": "2026-12-23",
+   "historico_precos": [
+    {
+     "data": "2026-12-23",
+     "preco": 350.0
+    }
+   ],
+   "preco_anterior": null,
+   "variacao": null,
+   "variacao_pct": null,
+   "variacao_em": null,
+   "baixou_preco": false,
+   "subiu_preco": false
+  },
+  {
+   "fonte": "Palácio dos Leilões",
+   "id": "palacio-1618960",
+   "titulo": "- 1 CÂMERA EXTERNA INTELIGENTE INTELBRAS IM9M...",
+   "categoria": "Eletrônicos e eletrodomésticos",
+   "lance_atual": 350.0,
+   "encerramento": "2026-12-28 10:00",
+   "cidade": "Juatuba",
+   "uf": "MG",
+   "publico": "PF e PJ",
+   "link": "https://www.palaciodosleiloes.com.br/site/index.php?leilao_pesquisa=9040",
+   "valor_avaliacao": null,
+   "imagem": "https://www.palaciodosleiloes.com.br/site/imagens_lote/500375/07e2c86dc7f9a568376175314125d165.webp",
+   "observacoes": [
+    "Lote 22 do leilão 9040 (horário aproximado; confira no site)"
+   ],
+   "detalhes": {
+    "comitente": "MDL",
+    "tipo_lance": "lance inicial"
+   },
+   "prioridade": false,
+   "destaque": false,
+   "coletor": "Palácio dos Leilões",
+   "primeiro_visto": "2026-12-23",
+   "historico_precos": [
+    {
+     "data": "2026-12-23",
+     "preco": 350.0
+    }
+   ],
+   "preco_anterior": null,
+   "variacao": null,
+   "variacao_pct": null,
+   "variacao_em": null,
+   "baixou_preco": false,
+   "subiu_preco": false
+  },
+  {
+   "fonte": "Palácio dos Leilões",
+   "id": "palacio-1618933",
+   "titulo": "PURIFICADOR ELECTROLUX MESA PC01B BR 110V ...",
+   "categoria": "Eletrônicos e eletrodomésticos",
+   "lance_atual": 300.0,
+   "encerramento": "2026-12-28 10:00",
+   "cidade": "Juatuba",
+   "uf": "MG",
+   "publico": "PF e PJ",
+   "link": "https://www.palaciodosleiloes.com.br/site/index.php?leilao_pesquisa=9040",
+   "valor_avaliacao": null,
+   "imagem": "https://www.palaciodosleiloes.com.br/site/imagens_lote/500375/001_8168fc1cfe6290cd0c6a5321bc0b4f46.webp",
+   "observacoes": [
+    "Lote 106 do leilão 9040 (horário aproximado; confira no site)"
+   ],
+   "detalhes": {
+    "comitente": "Aznatac",
+    "tipo_lance": "último lance"
+   },
+   "prioridade": false,
+   "destaque": false,
+   "coletor": "Palácio dos Leilões",
+   "primeiro_visto": "2026-12-23",
+   "historico_precos": [
+    {
+     "data": "2026-12-23",
+     "preco": 300.0
+    }
+   ],
+   "preco_anterior": null,
+   "variacao": null,
+   "variacao_pct": null,
+   "variacao_em": null,
+   "baixou_preco": false,
+   "subiu_preco": false
+  },
+  {
+   "fonte": "Palácio dos Leilões",
+   "id": "palacio-1618932",
+   "titulo": "MICROONDAS ELECTROLUX MTD30 20L BR 110V 1-...",
+   "categoria": "Eletrônicos e eletrodomésticos",
+   "lance_atual": 250.0,
+   "encerramento": "2026-12-28 10:00",
+   "cidade": "Juatuba",
+   "uf": "MG",
+   "publico": "PF e PJ",
+   "link": "https://www.palaciodosleiloes.com.br/site/index.php?leilao_pesquisa=9040",
+   "valor_avaliacao": null,
+   "imagem": "https://www.palaciodosleiloes.com.br/site/imagens_lote/500375/001_d523ef6e1930ae3467a7b177ae18b47f.webp",
+   "observacoes": [
+    "Lote 107 do leilão 9040 (horário aproximado; confira no site)"
+   ],
+   "detalhes": {
+    "comitente": "Aznatac",
+    "tipo_lance": "último lance"
+   },
+   "prioridade": false,
+   "destaque": false,
+   "coletor": "Palácio dos Leilões",
+   "primeiro_visto": "2026-12-23",
+   "historico_precos": [
+    {
+     "data": "2026-12-23",
+     "preco": 250.0
+    }
+   ],
+   "preco_anterior": null,
+   "variacao": null,
+   "variacao_pct": null,
+   "variacao_em": null,
+   "baixou_preco": false,
+   "subiu_preco": false
+  },
+  {
+   "fonte": "Palácio dos Leilões",
+   "id": "palacio-1618928",
+   "titulo": "AR CONDICIONADO PHILCO 12.000 BTUS FRIO BR...",
+   "categoria": "Eletrônicos e eletrodomésticos",
+   "lance_atual": 100.0,
+   "encerramento": "2026-12-28 10:00",
+   "cidade": "Juatuba",
+   "uf": "MG",
+   "publico": "PF e PJ",
+   "link": "https://www.palaciodosleiloes.com.br/site/index.php?leilao_pesquisa=9040",
+   "valor_avaliacao": null,
+   "imagem": "https://www.palaciodosleiloes.com.br/site/imagens_lote/500375/002_d8555e18f2a5e8e9db58fe6411d26213.webp",
+   "observacoes": [
+    "Lote 111 do leilão 9040 (horário aproximado; confira no site)"
+   ],
+   "detalhes": {
+    "comitente": "V10 SOL Serv LTDA",
+    "tipo_lance": "lance inicial"
+   },
+   "prioridade": false,
+   "destaque": false,
+   "coletor": "Palácio dos Leilões",
+   "primeiro_visto": "2026-12-23",
+   "historico_precos": [
+    {
+     "data": "2026-12-23",
+     "preco": 100.0
+    }
+   ],
+   "preco_anterior": null,
+   "variacao": null,
+   "variacao_pct": null,
+   "variacao_em": null,
+   "baixou_preco": false,
+   "subiu_preco": false
+  },
+  {
+   "fonte": "Palácio dos Leilões",
+   "id": "palacio-1618925",
+   "titulo": "FOGAO 4Q 1C FC4IB BR BIVOLT 1- COOKTOP CON...",
+   "categoria": "Eletrônicos e eletrodomésticos",
+   "lance_atual": 50.0,
+   "encerramento": "2026-12-28 10:00",
+   "cidade": "Juatuba",
+   "uf": "MG",
+   "publico": "PF e PJ",
+   "link": "https://www.palaciodosleiloes.com.br/site/index.php?leilao_pesquisa=9040",
+   "valor_avaliacao": null,
+   "imagem": "https://www.palaciodosleiloes.com.br/site/imagens_lote/500375/001_fe3f7cf55d54ea82747d10b778145b0f.webp",
+   "observacoes": [
+    "Lote 114 do leilão 9040 (horário aproximado; confira no site)"
+   ],
+   "detalhes": {
+    "comitente": "V10 SOL Serv LTDA",
+    "tipo_lance": "último lance"
+   },
+   "prioridade": false,
+   "destaque": false,
+   "coletor": "Palácio dos Leilões",
+   "primeiro_visto": "2026-12-23",
+   "historico_precos": [
+    {
+     "data": "2026-12-23",
+     "preco": 50.0
+    }
+   ],
+   "preco_anterior": null,
+   "variacao": null,
+   "variacao_pct": null,
+   "variacao_em": null,
+   "baixou_preco": false,
+   "subiu_preco": false
+  },
+  {
+   "fonte": "Palácio dos Leilões",
+   "id": "palacio-1618923",
+   "titulo": "1 - FOGAO GAS 4Q MONACO PLUS PRETO ATLAS - 1...",
+   "categoria": "Eletrônicos e eletrodomésticos",
+   "lance_atual": 250.0,
+   "encerramento": "2026-12-28 10:00",
+   "cidade": "Juatuba",
+   "uf": "MG",
+   "publico": "PF e PJ",
+   "link": "https://www.palaciodosleiloes.com.br/site/index.php?leilao_pesquisa=9040",
+   "valor_avaliacao": null,
+   "imagem": "https://www.palaciodosleiloes.com.br/site/imagens_lote/500375/001_d4211feb4e0d8c2d9b3b4da374fa9934.webp",
+   "observacoes": [
+    "Lote 116 do leilão 9040 (horário aproximado; confira no site)"
+   ],
+   "detalhes": {
+    "comitente": "DUX Eletro",
+    "tipo_lance": "último lance"
+   },
+   "prioridade": false,
+   "destaque": false,
+   "coletor": "Palácio dos Leilões",
+   "primeiro_visto": "2026-12-23",
+   "historico_precos": [
+    {
+     "data": "2026-12-23",
+     "preco": 250.0
+    }
+   ],
+   "preco_anterior": null,
+   "variacao": null,
+   "variacao_pct": null,
+   "variacao_em": null,
+   "baixou_preco": false,
+   "subiu_preco": false
+  },
+  {
+   "fonte": "Palácio dos Leilões",
+   "id": "palacio-1618950",
+   "titulo": "LAVA E SECA SMART MIDEA 11KG MF200D110WB T...",
+   "categoria": "Eletrônicos e eletrodomésticos",
+   "lance_atual": 300.0,
+   "encerramento": "2026-12-28 10:00",
+   "cidade": "Juatuba",
+   "uf": "MG",
+   "publico": "PF e PJ",
+   "link": "https://www.palaciodosleiloes.com.br/site/index.php?leilao_pesquisa=9040",
+   "valor_avaliacao": null,
+   "imagem": "https://www.palaciodosleiloes.com.br/site/imagens_lote/500375/001_86cbf86875f841aefa8abf34d4ea6943.webp",
+   "observacoes": [
+    "Lote 32 do leilão 9040 (horário aproximado; confira no site)"
+   ],
+   "detalhes": {
+    "comitente": "V10 SOL Serv LTDA",
+    "tipo_lance": "último lance"
+   },
+   "prioridade": false,
+   "destaque": false,
+   "coletor": "Palácio dos Leilões",
+   "primeiro_visto": "2026-12-23",
+   "historico_precos": [
+    {
+     "data": "2026-12-23",
+     "preco": 300.0
+    }
+   ],
+   "preco_anterior": null,
+   "variacao": null,
+   "variacao_pct": null,
+   "variacao_em": null,
+   "baixou_preco": false,
+   "subiu_preco": false
+  },
+  {
+   "fonte": "Palácio dos Leilões",
+   "id": "palacio-1618922",
+   "titulo": "FOGAO A GAS 4 BOCAS CLARICE DELICATO 1-LIQU...",
+   "categoria": "Eletrônicos e eletrodomésticos",
+   "lance_atual": 13.0,
+   "encerramento": "2026-12-28 10:00",
+   "cidade": "Juatuba",
+   "uf": "MG",
+   "publico": "PF e PJ",
+   "link": "https://www.palaciodosleiloes.com.br/site/index.php?leilao_pesquisa=9040",
+   "valor_avaliacao": null,
+   "imagem": null,
+   "observacoes": [
+    "Lote 117 do leilão 9040 (horário aproximado; confira no site)"
+   ],
+   "detalhes": {
+    "comitente": "DUX Eletro",
+    "tipo_lance": "lance inicial"
+   },
+   "prioridade": false,
+   "destaque": false,
+   "coletor": "Palácio dos Leilões",
+   "primeiro_visto": "2026-12-23",
+   "historico_precos": [
+    {
+     "data": "2026-12-23",
+     "preco": 13.0
+    }
+   ],
+   "preco_anterior": null,
+   "variacao": null,
+   "variacao_pct": null,
+   "variacao_em": null,
+   "baixou_preco": false,
+   "subiu_preco": false
+  },
+  {
+   "fonte": "Palácio dos Leilões",
+   "id": "palacio-1618944",
+   "titulo": "APROXIMADAMENTE 16 ELETRODOMÉSTICOS, CONTENDO...",
+   "categoria": "Eletrônicos e eletrodomésticos",
+   "lance_atual": 150.0,
+   "encerramento": "2026-12-28 10:00",
+   "cidade": "Juatuba",
+   "uf": "MG",
+   "publico": "PF e PJ",
+   "link": "https://www.palaciodosleiloes.com.br/site/index.php?leilao_pesquisa=9040",
+   "valor_avaliacao": null,
+   "imagem": null,
+   "observacoes": [
+    "Lote 51 do leilão 9040 (horário aproximado; confira no site)"
+   ],
+   "detalhes": {
+    "comitente": "Gamboa",
+    "tipo_lance": "lance inicial"
+   },
+   "prioridade": false,
+   "destaque": false,
+   "coletor": "Palácio dos Leilões",
+   "primeiro_visto": "2026-12-23",
+   "historico_precos": [
+    {
+     "data": "2026-12-23",
+     "preco": 150.0
+    }
+   ],
+   "preco_anterior": null,
+   "variacao": null,
+   "variacao_pct": null,
+   "variacao_em": null,
+   "baixou_preco": false,
+   "subiu_preco": false
+  },
+  {
+   "fonte": "Palácio dos Leilões",
+   "id": "palacio-1618942",
+   "titulo": "FORNO AIR FRYER FOGATTI PRETO 22 LITROS 1...",
+   "categoria": "Eletrônicos e eletrodomésticos",
+   "lance_atual": 100.0,
+   "encerramento": "2026-12-28 10:00",
+   "cidade": "Juatuba",
+   "uf": "MG",
+   "publico": "PF e PJ",
+   "link": "https://www.palaciodosleiloes.com.br/site/index.php?leilao_pesquisa=9040",
+   "valor_avaliacao": null,
+   "imagem": null,
+   "observacoes": [
+    "Lote 53 do leilão 9040 (horário aproximado; confira no site)"
+   ],
+   "detalhes": {
+    "comitente": "Mega Atacado",
+    "tipo_lance": "último lance"
+   },
+   "prioridade": false,
+   "destaque": false,
+   "coletor": "Palácio dos Leilões",
+   "primeiro_visto": "2026-12-23",
+   "historico_precos": [
+    {
+     "data": "2026-12-23",
+     "preco": 100.0
+    }
+   ],
+   "preco_anterior": null,
+   "variacao": null,
+   "variacao_pct": null,
+   "variacao_em": null,
+   "baixou_preco": false,
+   "subiu_preco": false
+  },
+  {
+   "fonte": "Palácio dos Leilões",
+   "id": "palacio-1618941",
+   "titulo": "4 - LAVADORAS LIBELL 20,5 KG VOLTAGENS DIVER...",
+   "categoria": "Eletrônicos e eletrodomésticos",
+   "lance_atual": 50.0,
+   "encerramento": "2026-12-28 10:00",
+   "cidade": "Juatuba",
+   "uf": "MG",
+   "publico": "PF e PJ",
+   "link": "https://www.palaciodosleiloes.com.br/site/index.php?leilao_pesquisa=9040",
+   "valor_avaliacao": null,
+   "imagem": "https://www.palaciodosleiloes.com.br/site/imagens_lote/500375/002_cf8fe2ada9d3978fd0e4dc2dcc6aa960.webp",
+   "observacoes": [
+    "Lote 54 do leilão 9040 (horário aproximado; confira no site)"
+   ],
+   "detalhes": {
+    "comitente": "Gamboa",
+    "tipo_lance": "último lance"
+   },
+   "prioridade": false,
+   "destaque": false,
+   "coletor": "Palácio dos Leilões",
+   "primeiro_visto": "2026-12-23",
+   "historico_precos": [
+    {
+     "data": "2026-12-23",
+     "preco": 50.0
+    }
+   ],
+   "preco_anterior": null,
+   "variacao": null,
+   "variacao_pct": null,
+   "variacao_em": null,
+   "baixou_preco": false,
+   "subiu_preco": false
+  },
+  {
+   "fonte": "Palácio dos Leilões",
+   "id": "palacio-1618940",
+   "titulo": "APROXIMADAMENTE 45 ITENS DE ELETRODOMÉSTICOS,...",
+   "categoria": "Eletrônicos e eletrodomésticos",
+   "lance_atual": 50.0,
+   "encerramento": "2026-12-28 10:00",
+   "cidade": "Juatuba",
+   "uf": "MG",
+   "publico": "PF e PJ",
+   "link": "https://www.palaciodosleiloes.com.br/site/index.php?leilao_pesquisa=9040",
+   "valor_avaliacao": null,
+   "imagem": null,
+   "observacoes": [
+    "Lote 55 do leilão 9040 (horário aproximado; confira no site)"
+   ],
+   "detalhes": {
+    "comitente": "Gamboa",
+    "tipo_lance": "lance inicial"
+   },
+   "prioridade": false,
+   "destaque": false,
+   "coletor": "Palácio dos Leilões",
+   "primeiro_visto": "2026-12-23",
+   "historico_precos": [
+    {
+     "data": "2026-12-23",
+     "preco": 50.0
+    }
+   ],
+   "preco_anterior": null,
+   "variacao": null,
+   "variacao_pct": null,
+   "variacao_em": null,
+   "baixou_preco": false,
+   "subiu_preco": false
+  },
+  {
+   "fonte": "Palácio dos Leilões",
+   "id": "palacio-1618939",
+   "titulo": "1 - LAVADORA COLORMAQ 127V 1 - LAVADORA LIBE...",
+   "categoria": "Eletrônicos e eletrodomésticos",
+   "lance_atual": 100.0,
+   "encerramento": "2026-12-28 10:00",
+   "cidade": "Juatuba",
+   "uf": "MG",
+   "publico": "PF e PJ",
+   "link": "https://www.palaciodosleiloes.com.br/site/index.php?leilao_pesquisa=9040",
+   "valor_avaliacao": null,
+   "imagem": null,
+   "observacoes": [
+    "Lote 56 do leilão 9040 (horário aproximado; confira no site)"
+   ],
+   "detalhes": {
+    "comitente": "Gamboa",
+    "tipo_lance": "último lance"
+   },
+   "prioridade": false,
+   "destaque": false,
+   "coletor": "Palácio dos Leilões",
+   "primeiro_visto": "2026-12-23",
+   "historico_precos": [
+    {
+     "data": "2026-12-23",
+     "preco": 100.0
     }
    ],
    "preco_anterior": null,
@@ -66800,7 +68166,7 @@
    "publico": "PF e PJ",
    "link": "https://www.palaciodosleiloes.com.br/site/index.php?leilao_pesquisa=9032",
    "valor_avaliacao": null,
-   "imagem": "https://www.palaciodosleiloes.com.br/site/imagens_lote/500375/6f6928191c4a4a6a84cc305d384793a6.webp",
+   "imagem": "https://www.palaciodosleiloes.com.br/site/imagens_lote/500375/cc83fcbd9a1710de8f8690a5b4361c5e.webp",
    "observacoes": [],
    "detalhes": {
     "comitente": "Outlet MIX",
@@ -66838,10 +68204,160 @@
   },
   {
    "fonte": "Palácio dos Leilões",
+   "id": "palacio-1618681",
+   "titulo": "2 - BALCÃO DE COZINHA PARA COOKTOP 4 BOCAS TU...",
+   "categoria": "Eletrônicos e eletrodomésticos",
+   "lance_atual": null,
+   "encerramento": "2026-12-29 10:00",
+   "cidade": "Juatuba",
+   "uf": "MG",
+   "publico": "PF e PJ",
+   "link": "https://www.palaciodosleiloes.com.br/site/index.php?leilao_pesquisa=9032",
+   "valor_avaliacao": null,
+   "imagem": null,
+   "observacoes": [],
+   "detalhes": {
+    "comitente": "",
+    "tipo_lance": "lance inicial"
+   },
+   "prioridade": false,
+   "destaque": false,
+   "coletor": "Palácio dos Leilões",
+   "primeiro_visto": "2026-12-23",
+   "historico_precos": [],
+   "preco_anterior": null,
+   "variacao": null,
+   "variacao_pct": null,
+   "variacao_em": null,
+   "baixou_preco": false,
+   "subiu_preco": false
+  },
+  {
+   "fonte": "Palácio dos Leilões",
+   "id": "palacio-1618683",
+   "titulo": "4 - BALCAO PARA COOKTOP VIOLETA 5 BOCAS BRANC...",
+   "categoria": "Eletrônicos e eletrodomésticos",
+   "lance_atual": null,
+   "encerramento": "2026-12-29 10:00",
+   "cidade": "Juatuba",
+   "uf": "MG",
+   "publico": "PF e PJ",
+   "link": "https://www.palaciodosleiloes.com.br/site/index.php?leilao_pesquisa=9032",
+   "valor_avaliacao": null,
+   "imagem": null,
+   "observacoes": [],
+   "detalhes": {
+    "comitente": "",
+    "tipo_lance": "lance inicial"
+   },
+   "prioridade": false,
+   "destaque": false,
+   "coletor": "Palácio dos Leilões",
+   "primeiro_visto": "2026-12-23",
+   "historico_precos": [],
+   "preco_anterior": null,
+   "variacao": null,
+   "variacao_pct": null,
+   "variacao_em": null,
+   "baixou_preco": false,
+   "subiu_preco": false
+  },
+  {
+   "fonte": "Palácio dos Leilões",
+   "id": "palacio-1618705",
+   "titulo": "1 - FORNO ELÉTRICO 66 LITROS PRETO BRANCO 127...",
+   "categoria": "Eletrônicos e eletrodomésticos",
+   "lance_atual": null,
+   "encerramento": "2026-12-29 10:00",
+   "cidade": "Juatuba",
+   "uf": "MG",
+   "publico": "PF e PJ",
+   "link": "https://www.palaciodosleiloes.com.br/site/index.php?leilao_pesquisa=9032",
+   "valor_avaliacao": null,
+   "imagem": null,
+   "observacoes": [],
+   "detalhes": {
+    "comitente": "",
+    "tipo_lance": "lance inicial"
+   },
+   "prioridade": false,
+   "destaque": false,
+   "coletor": "Palácio dos Leilões",
+   "primeiro_visto": "2026-12-23",
+   "historico_precos": [],
+   "preco_anterior": null,
+   "variacao": null,
+   "variacao_pct": null,
+   "variacao_em": null,
+   "baixou_preco": false,
+   "subiu_preco": false
+  },
+  {
+   "fonte": "Palácio dos Leilões",
+   "id": "palacio-1618714",
+   "titulo": "7 - BALCÃO DE COZINHA PARA COOKTOP 4 E 5 BOCA...",
+   "categoria": "Eletrônicos e eletrodomésticos",
+   "lance_atual": null,
+   "encerramento": "2026-12-29 10:00",
+   "cidade": "Juatuba",
+   "uf": "MG",
+   "publico": "PF e PJ",
+   "link": "https://www.palaciodosleiloes.com.br/site/index.php?leilao_pesquisa=9032",
+   "valor_avaliacao": null,
+   "imagem": null,
+   "observacoes": [],
+   "detalhes": {
+    "comitente": "",
+    "tipo_lance": "lance inicial"
+   },
+   "prioridade": false,
+   "destaque": false,
+   "coletor": "Palácio dos Leilões",
+   "primeiro_visto": "2026-12-23",
+   "historico_precos": [],
+   "preco_anterior": null,
+   "variacao": null,
+   "variacao_pct": null,
+   "variacao_em": null,
+   "baixou_preco": false,
+   "subiu_preco": false
+  },
+  {
+   "fonte": "Palácio dos Leilões",
+   "id": "palacio-1618715",
+   "titulo": "4 - BALCÃO DE COZINHA PARA COOKTOP 5 BOCAS TU...",
+   "categoria": "Eletrônicos e eletrodomésticos",
+   "lance_atual": null,
+   "encerramento": "2026-12-29 10:00",
+   "cidade": "Juatuba",
+   "uf": "MG",
+   "publico": "PF e PJ",
+   "link": "https://www.palaciodosleiloes.com.br/site/index.php?leilao_pesquisa=9032",
+   "valor_avaliacao": null,
+   "imagem": null,
+   "observacoes": [],
+   "detalhes": {
+    "comitente": "",
+    "tipo_lance": "lance inicial"
+   },
+   "prioridade": false,
+   "destaque": false,
+   "coletor": "Palácio dos Leilões",
+   "primeiro_visto": "2026-12-23",
+   "historico_precos": [],
+   "preco_anterior": null,
+   "variacao": null,
+   "variacao_pct": null,
+   "variacao_em": null,
+   "baixou_preco": false,
+   "subiu_preco": false
+  },
+  {
+   "fonte": "Palácio dos Leilões",
    "id": "palacio-1617447",
    "titulo": "- CONSOLE SONY PLAYSTATION 5 DIGITAL SLIM 1TB...",
    "categoria": "Eletrônicos e eletrodomésticos",
-   "lance_atual": 3500.0,
+   "lance_atual": 3550.0,
    "encerramento": "2026-12-29 10:00",
    "cidade": "Juatuba",
    "uf": "MG",
@@ -66870,13 +68386,17 @@
     {
      "data": "2026-12-23",
      "preco": 3500.0
+    },
+    {
+     "data": "2026-12-23",
+     "preco": 3550.0
     }
    ],
-   "preco_anterior": 3200.0,
-   "variacao": 300.0,
-   "variacao_pct": 9.4,
+   "preco_anterior": 3500.0,
+   "variacao": 50.0,
+   "variacao_pct": 1.4,
    "variacao_em": "2026-12-23",
-   "variacao_total_pct": 22.8,
+   "variacao_total_pct": 24.6,
    "baixou_preco": false,
    "subiu_preco": true
   },
@@ -66885,7 +68405,7 @@
    "id": "palacio-1617815",
    "titulo": "- 9 LIQUIDIFICADOR TURBO POWER,MONDIAL, COPO ...",
    "categoria": "Eletrônicos e eletrodomésticos",
-   "lance_atual": 200.0,
+   "lance_atual": 250.0,
    "encerramento": "2026-12-29 10:00",
    "cidade": "Juatuba",
    "uf": "MG",
@@ -66910,15 +68430,54 @@
     {
      "data": "2026-12-23",
      "preco": 200.0
+    },
+    {
+     "data": "2026-12-23",
+     "preco": 250.0
     }
    ],
-   "preco_anterior": 150.0,
+   "preco_anterior": 200.0,
    "variacao": 50.0,
-   "variacao_pct": 33.3,
+   "variacao_pct": 25.0,
    "variacao_em": "2026-12-23",
-   "variacao_total_pct": 33.3,
+   "variacao_total_pct": 66.7,
    "baixou_preco": false,
    "subiu_preco": true
+  },
+  {
+   "fonte": "Palácio dos Leilões",
+   "id": "palacio-1619296",
+   "titulo": "APPLE WATCH SE 3 GPS CAIXA ESTELAR DE ALUMÍN...",
+   "categoria": "Eletrônicos e eletrodomésticos",
+   "lance_atual": 150.0,
+   "encerramento": "2026-12-29 10:00",
+   "cidade": "Juatuba",
+   "uf": "MG",
+   "publico": "PF e PJ",
+   "link": "https://www.palaciodosleiloes.com.br/site/index.php?leilao_pesquisa=9032",
+   "valor_avaliacao": null,
+   "imagem": "https://www.palaciodosleiloes.com.br/site/imagens_lote/500375/001_db95e39efdc527efd70dfc9a198e2a00.webp",
+   "observacoes": [],
+   "detalhes": {
+    "comitente": "Outlet MIX",
+    "tipo_lance": "lance inicial"
+   },
+   "prioridade": false,
+   "destaque": false,
+   "coletor": "Palácio dos Leilões",
+   "primeiro_visto": "2026-12-23",
+   "historico_precos": [
+    {
+     "data": "2026-12-23",
+     "preco": 150.0
+    }
+   ],
+   "preco_anterior": null,
+   "variacao": null,
+   "variacao_pct": null,
+   "variacao_em": null,
+   "baixou_preco": false,
+   "subiu_preco": false
   },
   {
    "fonte": "Palácio dos Leilões",
@@ -66932,7 +68491,7 @@
    "publico": "PF e PJ",
    "link": "https://www.palaciodosleiloes.com.br/site/index.php?leilao_pesquisa=9032",
    "valor_avaliacao": null,
-   "imagem": "https://www.palaciodosleiloes.com.br/site/imagens_lote/500375/5ae003431ef1a42d72b78b14200a6e5a.webp",
+   "imagem": "https://www.palaciodosleiloes.com.br/site/imagens_lote/500375/fc046babd32af7dec9f69889fd1d7602.webp",
    "observacoes": [],
    "detalhes": {
     "comitente": "Outlet MIX",
@@ -66960,7 +68519,7 @@
    "id": "palacio-1618152",
    "titulo": "2 - LAVADORAS DE ALTA PRESSÃO WAP, WL1800 (12...",
    "categoria": "Eletrônicos e eletrodomésticos",
-   "lance_atual": 50.0,
+   "lance_atual": 100.0,
    "encerramento": "2026-12-29 10:00",
    "cidade": "Juatuba",
    "uf": "MG",
@@ -66981,21 +68540,26 @@
     {
      "data": "2026-12-23",
      "preco": 50.0
+    },
+    {
+     "data": "2026-12-23",
+     "preco": 100.0
     }
    ],
-   "preco_anterior": null,
-   "variacao": null,
-   "variacao_pct": null,
-   "variacao_em": null,
+   "preco_anterior": 50.0,
+   "variacao": 50.0,
+   "variacao_pct": 100.0,
+   "variacao_em": "2026-12-23",
+   "variacao_total_pct": 100.0,
    "baixou_preco": false,
-   "subiu_preco": false
+   "subiu_preco": true
   },
   {
    "fonte": "Palácio dos Leilões",
    "id": "palacio-1618256",
    "titulo": "- NOBREAK INTELBRAS XNB 600 VA MONOVOLT, 120 ...",
    "categoria": "Eletrônicos e eletrodomésticos",
-   "lance_atual": 50.0,
+   "lance_atual": 100.0,
    "encerramento": "2026-12-29 10:00",
    "cidade": "Juatuba",
    "uf": "MG",
@@ -67016,6 +68580,46 @@
     {
      "data": "2026-12-23",
      "preco": 50.0
+    },
+    {
+     "data": "2026-12-23",
+     "preco": 100.0
+    }
+   ],
+   "preco_anterior": 50.0,
+   "variacao": 50.0,
+   "variacao_pct": 100.0,
+   "variacao_em": "2026-12-23",
+   "variacao_total_pct": 100.0,
+   "baixou_preco": false,
+   "subiu_preco": true
+  },
+  {
+   "fonte": "Palácio dos Leilões",
+   "id": "palacio-1618479",
+   "titulo": "- LAVADORA DE ALTA PRESSÃO WAP WL 4500, SUPOR...",
+   "categoria": "Eletrônicos e eletrodomésticos",
+   "lance_atual": 150.0,
+   "encerramento": "2026-12-29 10:00",
+   "cidade": "Juatuba",
+   "uf": "MG",
+   "publico": "PF e PJ",
+   "link": "https://www.palaciodosleiloes.com.br/site/index.php?leilao_pesquisa=9032",
+   "valor_avaliacao": null,
+   "imagem": "https://www.palaciodosleiloes.com.br/site/imagens_lote/500375/3c8d146c1a3bf01dad2391a8ad6a8e0c.webp",
+   "observacoes": [],
+   "detalhes": {
+    "comitente": "Outlet MIX",
+    "tipo_lance": "lance inicial"
+   },
+   "prioridade": false,
+   "destaque": false,
+   "coletor": "Palácio dos Leilões",
+   "primeiro_visto": "2026-12-23",
+   "historico_precos": [
+    {
+     "data": "2026-12-23",
+     "preco": 150.0
     }
    ],
    "preco_anterior": null,
@@ -67027,17 +68631,17 @@
   },
   {
    "fonte": "Palácio dos Leilões",
-   "id": "palacio-1618479",
-   "titulo": "- LAVADORA DE ALTA PRESSÃO WAP WL 4500, SUPOR...",
+   "id": "palacio-1619159",
+   "titulo": "APROXIMADAMENTE 60 ITENS ELETRÔNICOS COMO: -...",
    "categoria": "Eletrônicos e eletrodomésticos",
-   "lance_atual": null,
+   "lance_atual": 50.0,
    "encerramento": "2026-12-29 10:00",
    "cidade": "Juatuba",
    "uf": "MG",
    "publico": "PF e PJ",
    "link": "https://www.palaciodosleiloes.com.br/site/index.php?leilao_pesquisa=9032",
    "valor_avaliacao": null,
-   "imagem": "https://www.palaciodosleiloes.com.br/site/imagens_lote/500375/ecf35f1f907b84c3844a07913c26b8ed.webp",
+   "imagem": null,
    "observacoes": [],
    "detalhes": {
     "comitente": "Outlet MIX",
@@ -67047,7 +68651,12 @@
    "destaque": false,
    "coletor": "Palácio dos Leilões",
    "primeiro_visto": "2026-12-23",
-   "historico_precos": [],
+   "historico_precos": [
+    {
+     "data": "2026-12-23",
+     "preco": 50.0
+    }
+   ],
    "preco_anterior": null,
    "variacao": null,
    "variacao_pct": null,
@@ -67160,7 +68769,7 @@
    "id": "palacio-1618008",
    "titulo": "SOUNDBAR SAMSUNG HW-Q800D,200W - (PODEN...",
    "categoria": "Eletrônicos e eletrodomésticos",
-   "lance_atual": 250.0,
+   "lance_atual": 350.0,
    "encerramento": "2026-12-29 10:00",
    "cidade": "Juatuba",
    "uf": "MG",
@@ -67185,13 +68794,17 @@
     {
      "data": "2026-12-23",
      "preco": 250.0
+    },
+    {
+     "data": "2026-12-23",
+     "preco": 350.0
     }
    ],
-   "preco_anterior": 150.0,
+   "preco_anterior": 250.0,
    "variacao": 100.0,
-   "variacao_pct": 66.7,
+   "variacao_pct": 40.0,
    "variacao_em": "2026-12-23",
-   "variacao_total_pct": 66.7,
+   "variacao_total_pct": 133.3,
    "baixou_preco": false,
    "subiu_preco": true
   },
@@ -67228,7 +68841,7 @@
   {
    "fonte": "Palácio dos Leilões",
    "id": "palacio-1618356",
-   "titulo": "4 ITENS: 2 SAMSUNG GALAXY TAB E- 1 SANSUNG G...",
+   "titulo": "4 ITENS: 2 SAMSUNG GALAXY TAB E- 1 SAMSUNG G...",
    "categoria": "Eletrônicos e eletrodomésticos",
    "lance_atual": 50.0,
    "encerramento": "2026-12-29 10:00",
@@ -67265,7 +68878,7 @@
    "id": "palacio-1618635",
    "titulo": "SOUNDBAR SAMSUNG HW-Q800D - (PODENDO ESTA...",
    "categoria": "Eletrônicos e eletrodomésticos",
-   "lance_atual": 50.0,
+   "lance_atual": 150.0,
    "encerramento": "2026-12-29 10:00",
    "cidade": "Juatuba",
    "uf": "MG",
@@ -67273,6 +68886,496 @@
    "link": "https://www.palaciodosleiloes.com.br/site/index.php?leilao_pesquisa=9032",
    "valor_avaliacao": null,
    "imagem": "https://www.palaciodosleiloes.com.br/site/imagens_lote/500375/001_535f3f69ce7007c716a8f9169d748b0d.webp",
+   "observacoes": [],
+   "detalhes": {
+    "comitente": "Ferreira Barbosa",
+    "tipo_lance": "lance inicial"
+   },
+   "prioridade": false,
+   "destaque": false,
+   "coletor": "Palácio dos Leilões",
+   "primeiro_visto": "2026-12-23",
+   "historico_precos": [
+    {
+     "data": "2026-12-23",
+     "preco": 50.0
+    },
+    {
+     "data": "2026-12-23",
+     "preco": 150.0
+    }
+   ],
+   "preco_anterior": 50.0,
+   "variacao": 100.0,
+   "variacao_pct": 200.0,
+   "variacao_em": "2026-12-23",
+   "variacao_total_pct": 200.0,
+   "baixou_preco": false,
+   "subiu_preco": true
+  },
+  {
+   "fonte": "Palácio dos Leilões",
+   "id": "palacio-1618702",
+   "titulo": "4 TABLET SAMSUNG: 2 TABLET SAMSUNG GALAXY TA...",
+   "categoria": "Eletrônicos e eletrodomésticos",
+   "lance_atual": null,
+   "encerramento": "2026-12-29 10:00",
+   "cidade": "Juatuba",
+   "uf": "MG",
+   "publico": "PF e PJ",
+   "link": "https://www.palaciodosleiloes.com.br/site/index.php?leilao_pesquisa=9032",
+   "valor_avaliacao": null,
+   "imagem": "https://www.palaciodosleiloes.com.br/site/imagens_lote/500375/001_c2971376b48b2ccf9e7a24b2587a5ade.webp",
+   "observacoes": [],
+   "detalhes": {
+    "comitente": "Ferreira Barbosa",
+    "tipo_lance": "lance inicial"
+   },
+   "prioridade": false,
+   "destaque": false,
+   "coletor": "Palácio dos Leilões",
+   "primeiro_visto": "2026-12-23",
+   "historico_precos": [],
+   "preco_anterior": null,
+   "variacao": null,
+   "variacao_pct": null,
+   "variacao_em": null,
+   "baixou_preco": false,
+   "subiu_preco": false
+  },
+  {
+   "fonte": "Palácio dos Leilões",
+   "id": "palacio-1618707",
+   "titulo": "4 TABLET SAMSUNG: 2 SAMSUNG GALAXY TAB E- 1 ...",
+   "categoria": "Eletrônicos e eletrodomésticos",
+   "lance_atual": null,
+   "encerramento": "2026-12-29 10:00",
+   "cidade": "Juatuba",
+   "uf": "MG",
+   "publico": "PF e PJ",
+   "link": "https://www.palaciodosleiloes.com.br/site/index.php?leilao_pesquisa=9032",
+   "valor_avaliacao": null,
+   "imagem": "https://www.palaciodosleiloes.com.br/site/imagens_lote/500375/001_c57466144362e476b61f5b2d84a7c777.webp",
+   "observacoes": [],
+   "detalhes": {
+    "comitente": "Ferreira Barbosa",
+    "tipo_lance": "lance inicial"
+   },
+   "prioridade": false,
+   "destaque": false,
+   "coletor": "Palácio dos Leilões",
+   "primeiro_visto": "2026-12-23",
+   "historico_precos": [],
+   "preco_anterior": null,
+   "variacao": null,
+   "variacao_pct": null,
+   "variacao_em": null,
+   "baixou_preco": false,
+   "subiu_preco": false
+  },
+  {
+   "fonte": "Palácio dos Leilões",
+   "id": "palacio-1618724",
+   "titulo": "4 TABLET SAMSUNG: 1 SAMSUNG GALAXY SM-P601 1 ...",
+   "categoria": "Eletrônicos e eletrodomésticos",
+   "lance_atual": null,
+   "encerramento": "2026-12-29 10:00",
+   "cidade": "Juatuba",
+   "uf": "MG",
+   "publico": "PF e PJ",
+   "link": "https://www.palaciodosleiloes.com.br/site/index.php?leilao_pesquisa=9032",
+   "valor_avaliacao": null,
+   "imagem": "https://www.palaciodosleiloes.com.br/site/imagens_lote/500375/001_cf95d8161e5e79598617309ed44a8471.webp",
+   "observacoes": [],
+   "detalhes": {
+    "comitente": "Ferreira Barbosa",
+    "tipo_lance": "lance inicial"
+   },
+   "prioridade": false,
+   "destaque": false,
+   "coletor": "Palácio dos Leilões",
+   "primeiro_visto": "2026-12-23",
+   "historico_precos": [],
+   "preco_anterior": null,
+   "variacao": null,
+   "variacao_pct": null,
+   "variacao_em": null,
+   "baixou_preco": false,
+   "subiu_preco": false
+  },
+  {
+   "fonte": "Palácio dos Leilões",
+   "id": "palacio-1618991",
+   "titulo": "4 ITENS: 2 SAMSUNG GALAXY TAB E- 1 SAMSUNG G...",
+   "categoria": "Eletrônicos e eletrodomésticos",
+   "lance_atual": 50.0,
+   "encerramento": "2026-12-29 10:00",
+   "cidade": "Juatuba",
+   "uf": "MG",
+   "publico": "PF e PJ",
+   "link": "https://www.palaciodosleiloes.com.br/site/index.php?leilao_pesquisa=9032",
+   "valor_avaliacao": null,
+   "imagem": "https://www.palaciodosleiloes.com.br/site/imagens_lote/500375/001_71cd3ed0d320524299df3c49e6912075.webp",
+   "observacoes": [],
+   "detalhes": {
+    "comitente": "Ferreira Barbosa",
+    "tipo_lance": "lance inicial"
+   },
+   "prioridade": false,
+   "destaque": false,
+   "coletor": "Palácio dos Leilões",
+   "primeiro_visto": "2026-12-23",
+   "historico_precos": [
+    {
+     "data": "2026-12-23",
+     "preco": 50.0
+    }
+   ],
+   "preco_anterior": null,
+   "variacao": null,
+   "variacao_pct": null,
+   "variacao_em": null,
+   "baixou_preco": false,
+   "subiu_preco": false
+  },
+  {
+   "fonte": "Palácio dos Leilões",
+   "id": "palacio-1618996",
+   "titulo": "4 ITENS: 2 SAMSUNG GALAXY TAB E- 1 SAMSUNG G...",
+   "categoria": "Eletrônicos e eletrodomésticos",
+   "lance_atual": null,
+   "encerramento": "2026-12-29 10:00",
+   "cidade": "Juatuba",
+   "uf": "MG",
+   "publico": "PF e PJ",
+   "link": "https://www.palaciodosleiloes.com.br/site/index.php?leilao_pesquisa=9032",
+   "valor_avaliacao": null,
+   "imagem": "https://www.palaciodosleiloes.com.br/site/imagens_lote/500375/001_9923f6da59522bde03581442594f815b.webp",
+   "observacoes": [],
+   "detalhes": {
+    "comitente": "Ferreira Barbosa",
+    "tipo_lance": "lance inicial"
+   },
+   "prioridade": false,
+   "destaque": false,
+   "coletor": "Palácio dos Leilões",
+   "primeiro_visto": "2026-12-23",
+   "historico_precos": [],
+   "preco_anterior": null,
+   "variacao": null,
+   "variacao_pct": null,
+   "variacao_em": null,
+   "baixou_preco": false,
+   "subiu_preco": false
+  },
+  {
+   "fonte": "Palácio dos Leilões",
+   "id": "palacio-1619114",
+   "titulo": "4 TABLET SAMSUNG: 1 SAMSUNG GALAXY SM-P601- 2...",
+   "categoria": "Eletrônicos e eletrodomésticos",
+   "lance_atual": null,
+   "encerramento": "2026-12-29 10:00",
+   "cidade": "Juatuba",
+   "uf": "MG",
+   "publico": "PF e PJ",
+   "link": "https://www.palaciodosleiloes.com.br/site/index.php?leilao_pesquisa=9032",
+   "valor_avaliacao": null,
+   "imagem": "https://www.palaciodosleiloes.com.br/site/imagens_lote/500375/001_9f5d722e42823e4ba1cea7f45d5ac0dd.webp",
+   "observacoes": [],
+   "detalhes": {
+    "comitente": "Ferreira Barbosa",
+    "tipo_lance": "lance inicial"
+   },
+   "prioridade": false,
+   "destaque": false,
+   "coletor": "Palácio dos Leilões",
+   "primeiro_visto": "2026-12-23",
+   "historico_precos": [],
+   "preco_anterior": null,
+   "variacao": null,
+   "variacao_pct": null,
+   "variacao_em": null,
+   "baixou_preco": false,
+   "subiu_preco": false
+  },
+  {
+   "fonte": "Palácio dos Leilões",
+   "id": "palacio-1619120",
+   "titulo": "4 ITENS: 2 SAMSUNG GALAXY TAB E- 1 SANSUNG G...",
+   "categoria": "Eletrônicos e eletrodomésticos",
+   "lance_atual": null,
+   "encerramento": "2026-12-29 10:00",
+   "cidade": "Juatuba",
+   "uf": "MG",
+   "publico": "PF e PJ",
+   "link": "https://www.palaciodosleiloes.com.br/site/index.php?leilao_pesquisa=9032",
+   "valor_avaliacao": null,
+   "imagem": "https://www.palaciodosleiloes.com.br/site/imagens_lote/500375/001_d5fcb65cb3b5dacf9812c4469f040180.webp",
+   "observacoes": [],
+   "detalhes": {
+    "comitente": "Ferreira Barbosa",
+    "tipo_lance": "lance inicial"
+   },
+   "prioridade": false,
+   "destaque": false,
+   "coletor": "Palácio dos Leilões",
+   "primeiro_visto": "2026-12-23",
+   "historico_precos": [],
+   "preco_anterior": null,
+   "variacao": null,
+   "variacao_pct": null,
+   "variacao_em": null,
+   "baixou_preco": false,
+   "subiu_preco": false
+  },
+  {
+   "fonte": "Palácio dos Leilões",
+   "id": "palacio-1619123",
+   "titulo": "4 ITENS: 2 SAMSUNG GALAXY TAB E- 1 SANSUNG G...",
+   "categoria": "Eletrônicos e eletrodomésticos",
+   "lance_atual": 50.0,
+   "encerramento": "2026-12-29 10:00",
+   "cidade": "Juatuba",
+   "uf": "MG",
+   "publico": "PF e PJ",
+   "link": "https://www.palaciodosleiloes.com.br/site/index.php?leilao_pesquisa=9032",
+   "valor_avaliacao": null,
+   "imagem": "https://www.palaciodosleiloes.com.br/site/imagens_lote/500375/001_b7b7cb961448994de55ab2d545edbb22.webp",
+   "observacoes": [],
+   "detalhes": {
+    "comitente": "Ferreira Barbosa",
+    "tipo_lance": "lance inicial"
+   },
+   "prioridade": false,
+   "destaque": false,
+   "coletor": "Palácio dos Leilões",
+   "primeiro_visto": "2026-12-23",
+   "historico_precos": [
+    {
+     "data": "2026-12-23",
+     "preco": 50.0
+    }
+   ],
+   "preco_anterior": null,
+   "variacao": null,
+   "variacao_pct": null,
+   "variacao_em": null,
+   "baixou_preco": false,
+   "subiu_preco": false
+  },
+  {
+   "fonte": "Palácio dos Leilões",
+   "id": "palacio-1619125",
+   "titulo": "4 ITENS: 2 SAMSUNG GALAXY TAB E- 1 SANSUNG G...",
+   "categoria": "Eletrônicos e eletrodomésticos",
+   "lance_atual": 50.0,
+   "encerramento": "2026-12-29 10:00",
+   "cidade": "Juatuba",
+   "uf": "MG",
+   "publico": "PF e PJ",
+   "link": "https://www.palaciodosleiloes.com.br/site/index.php?leilao_pesquisa=9032",
+   "valor_avaliacao": null,
+   "imagem": "https://www.palaciodosleiloes.com.br/site/imagens_lote/500375/001_f65a90f02b352e35cba0e28e94209820.webp",
+   "observacoes": [],
+   "detalhes": {
+    "comitente": "Ferreira Barbosa",
+    "tipo_lance": "lance inicial"
+   },
+   "prioridade": false,
+   "destaque": false,
+   "coletor": "Palácio dos Leilões",
+   "primeiro_visto": "2026-12-23",
+   "historico_precos": [
+    {
+     "data": "2026-12-23",
+     "preco": 50.0
+    }
+   ],
+   "preco_anterior": null,
+   "variacao": null,
+   "variacao_pct": null,
+   "variacao_em": null,
+   "baixou_preco": false,
+   "subiu_preco": false
+  },
+  {
+   "fonte": "Palácio dos Leilões",
+   "id": "palacio-1619155",
+   "titulo": "4 ITENS: 2 SAMSUNG GALAXY TAB E- 1 SANSUNG G...",
+   "categoria": "Eletrônicos e eletrodomésticos",
+   "lance_atual": null,
+   "encerramento": "2026-12-29 10:00",
+   "cidade": "Juatuba",
+   "uf": "MG",
+   "publico": "PF e PJ",
+   "link": "https://www.palaciodosleiloes.com.br/site/index.php?leilao_pesquisa=9032",
+   "valor_avaliacao": null,
+   "imagem": "https://www.palaciodosleiloes.com.br/site/imagens_lote/500375/001_7095a2906a6b782b834fbe6863231edc.webp",
+   "observacoes": [],
+   "detalhes": {
+    "comitente": "Ferreira Barbosa",
+    "tipo_lance": "lance inicial"
+   },
+   "prioridade": false,
+   "destaque": false,
+   "coletor": "Palácio dos Leilões",
+   "primeiro_visto": "2026-12-23",
+   "historico_precos": [],
+   "preco_anterior": null,
+   "variacao": null,
+   "variacao_pct": null,
+   "variacao_em": null,
+   "baixou_preco": false,
+   "subiu_preco": false
+  },
+  {
+   "fonte": "Palácio dos Leilões",
+   "id": "palacio-1619156",
+   "titulo": "4 ITENS: 2 SAMSUNG GALAXY TAB E- 1 SANSUNG G...",
+   "categoria": "Eletrônicos e eletrodomésticos",
+   "lance_atual": null,
+   "encerramento": "2026-12-29 10:00",
+   "cidade": "Juatuba",
+   "uf": "MG",
+   "publico": "PF e PJ",
+   "link": "https://www.palaciodosleiloes.com.br/site/index.php?leilao_pesquisa=9032",
+   "valor_avaliacao": null,
+   "imagem": "https://www.palaciodosleiloes.com.br/site/imagens_lote/500375/001_8c2e606331b4071aa7f6a2ad72bcdfb9.webp",
+   "observacoes": [],
+   "detalhes": {
+    "comitente": "Ferreira Barbosa",
+    "tipo_lance": "lance inicial"
+   },
+   "prioridade": false,
+   "destaque": false,
+   "coletor": "Palácio dos Leilões",
+   "primeiro_visto": "2026-12-23",
+   "historico_precos": [],
+   "preco_anterior": null,
+   "variacao": null,
+   "variacao_pct": null,
+   "variacao_em": null,
+   "baixou_preco": false,
+   "subiu_preco": false
+  },
+  {
+   "fonte": "Palácio dos Leilões",
+   "id": "palacio-1619160",
+   "titulo": "4 ITENS: 2 SAMSUNG GALAXY TAB E- 1 SANSUNG G...",
+   "categoria": "Eletrônicos e eletrodomésticos",
+   "lance_atual": 50.0,
+   "encerramento": "2026-12-29 10:00",
+   "cidade": "Juatuba",
+   "uf": "MG",
+   "publico": "PF e PJ",
+   "link": "https://www.palaciodosleiloes.com.br/site/index.php?leilao_pesquisa=9032",
+   "valor_avaliacao": null,
+   "imagem": "https://www.palaciodosleiloes.com.br/site/imagens_lote/500375/001_407a9107e17084adf7f8d085ca0e973a.webp",
+   "observacoes": [],
+   "detalhes": {
+    "comitente": "Ferreira Barbosa",
+    "tipo_lance": "lance inicial"
+   },
+   "prioridade": false,
+   "destaque": false,
+   "coletor": "Palácio dos Leilões",
+   "primeiro_visto": "2026-12-23",
+   "historico_precos": [
+    {
+     "data": "2026-12-23",
+     "preco": 50.0
+    }
+   ],
+   "preco_anterior": null,
+   "variacao": null,
+   "variacao_pct": null,
+   "variacao_em": null,
+   "baixou_preco": false,
+   "subiu_preco": false
+  },
+  {
+   "fonte": "Palácio dos Leilões",
+   "id": "palacio-1619169",
+   "titulo": "4 ITENS: 2 SAMSUNG GALAXY TAB E- 1 SANSUNG G...",
+   "categoria": "Eletrônicos e eletrodomésticos",
+   "lance_atual": 50.0,
+   "encerramento": "2026-12-29 10:00",
+   "cidade": "Juatuba",
+   "uf": "MG",
+   "publico": "PF e PJ",
+   "link": "https://www.palaciodosleiloes.com.br/site/index.php?leilao_pesquisa=9032",
+   "valor_avaliacao": null,
+   "imagem": "https://www.palaciodosleiloes.com.br/site/imagens_lote/500375/001_353f9bbd98374835884235f663b5f26c.webp",
+   "observacoes": [],
+   "detalhes": {
+    "comitente": "Ferreira Barbosa",
+    "tipo_lance": "lance inicial"
+   },
+   "prioridade": false,
+   "destaque": false,
+   "coletor": "Palácio dos Leilões",
+   "primeiro_visto": "2026-12-23",
+   "historico_precos": [
+    {
+     "data": "2026-12-23",
+     "preco": 50.0
+    }
+   ],
+   "preco_anterior": null,
+   "variacao": null,
+   "variacao_pct": null,
+   "variacao_em": null,
+   "baixou_preco": false,
+   "subiu_preco": false
+  },
+  {
+   "fonte": "Palácio dos Leilões",
+   "id": "palacio-1619173",
+   "titulo": "4 ITENS: 2 SAMSUNG GALAXY TAB E- 1 SANSUNG G...",
+   "categoria": "Eletrônicos e eletrodomésticos",
+   "lance_atual": 50.0,
+   "encerramento": "2026-12-29 10:00",
+   "cidade": "Juatuba",
+   "uf": "MG",
+   "publico": "PF e PJ",
+   "link": "https://www.palaciodosleiloes.com.br/site/index.php?leilao_pesquisa=9032",
+   "valor_avaliacao": null,
+   "imagem": "https://www.palaciodosleiloes.com.br/site/imagens_lote/500375/001_9041b3d0522662c607a22a144e74cb15.webp",
+   "observacoes": [],
+   "detalhes": {
+    "comitente": "Ferreira Barbosa",
+    "tipo_lance": "lance inicial"
+   },
+   "prioridade": false,
+   "destaque": false,
+   "coletor": "Palácio dos Leilões",
+   "primeiro_visto": "2026-12-23",
+   "historico_precos": [
+    {
+     "data": "2026-12-23",
+     "preco": 50.0
+    }
+   ],
+   "preco_anterior": null,
+   "variacao": null,
+   "variacao_pct": null,
+   "variacao_em": null,
+   "baixou_preco": false,
+   "subiu_preco": false
+  },
+  {
+   "fonte": "Palácio dos Leilões",
+   "id": "palacio-1619196",
+   "titulo": "4 ITENS: 2 SAMSUNG GALAXY TAB E- 1 SANSUNG G...",
+   "categoria": "Eletrônicos e eletrodomésticos",
+   "lance_atual": 50.0,
+   "encerramento": "2026-12-29 10:00",
+   "cidade": "Juatuba",
+   "uf": "MG",
+   "publico": "PF e PJ",
+   "link": "https://www.palaciodosleiloes.com.br/site/index.php?leilao_pesquisa=9032",
+   "valor_avaliacao": null,
+   "imagem": "https://www.palaciodosleiloes.com.br/site/imagens_lote/500375/001_8a45610a4fe8731eb6401e73d54984c4.webp",
    "observacoes": [],
    "detalhes": {
     "comitente": "Ferreira Barbosa",
@@ -67300,7 +69403,7 @@
    "id": "palacio-1618276",
    "titulo": "- APROXIMADAMENTE 30 ITENS; - VENTILADORES DE...",
    "categoria": "Eletrônicos e eletrodomésticos",
-   "lance_atual": 50.0,
+   "lance_atual": 100.0,
    "encerramento": "2026-12-29 10:00",
    "cidade": "Juatuba",
    "uf": "MG",
@@ -67321,14 +69424,19 @@
     {
      "data": "2026-12-23",
      "preco": 50.0
+    },
+    {
+     "data": "2026-12-23",
+     "preco": 100.0
     }
    ],
-   "preco_anterior": null,
-   "variacao": null,
-   "variacao_pct": null,
-   "variacao_em": null,
+   "preco_anterior": 50.0,
+   "variacao": 50.0,
+   "variacao_pct": 100.0,
+   "variacao_em": "2026-12-23",
+   "variacao_total_pct": 100.0,
    "baixou_preco": false,
-   "subiu_preco": false
+   "subiu_preco": true
   },
   {
    "fonte": "Palácio dos Leilões",
@@ -67418,6 +69526,41 @@
    "coletor": "Palácio dos Leilões",
    "primeiro_visto": "2026-12-23",
    "historico_precos": [],
+   "preco_anterior": null,
+   "variacao": null,
+   "variacao_pct": null,
+   "variacao_em": null,
+   "baixou_preco": false,
+   "subiu_preco": false
+  },
+  {
+   "fonte": "Palácio dos Leilões",
+   "id": "palacio-1618288",
+   "titulo": "- MONITOR LED BRX DE 23 POLEGADAS, MODELO MBR...",
+   "categoria": "Eletrônicos e eletrodomésticos",
+   "lance_atual": 50.0,
+   "encerramento": "2026-12-29 10:00",
+   "cidade": "Juatuba",
+   "uf": "MG",
+   "publico": "PF e PJ",
+   "link": "https://www.palaciodosleiloes.com.br/site/index.php?leilao_pesquisa=9032",
+   "valor_avaliacao": null,
+   "imagem": "https://www.palaciodosleiloes.com.br/site/imagens_lote/500375/7c10feaf10b15c49579a5933b56d2a0f.webp",
+   "observacoes": [],
+   "detalhes": {
+    "comitente": "Outlet MIX",
+    "tipo_lance": "lance inicial"
+   },
+   "prioridade": false,
+   "destaque": false,
+   "coletor": "Palácio dos Leilões",
+   "primeiro_visto": "2026-12-23",
+   "historico_precos": [
+    {
+     "data": "2026-12-23",
+     "preco": 50.0
+    }
+   ],
    "preco_anterior": null,
    "variacao": null,
    "variacao_pct": null,
@@ -67585,7 +69728,7 @@
    "id": "palacio-1618315",
    "titulo": "- 5 LIQUIDIFICADOR OSTER SUPER POTENTE 1400 W...",
    "categoria": "Eletrônicos e eletrodomésticos",
-   "lance_atual": null,
+   "lance_atual": 50.0,
    "encerramento": "2026-12-29 10:00",
    "cidade": "Juatuba",
    "uf": "MG",
@@ -67602,7 +69745,12 @@
    "destaque": false,
    "coletor": "Palácio dos Leilões",
    "primeiro_visto": "2026-12-23",
-   "historico_precos": [],
+   "historico_precos": [
+    {
+     "data": "2026-12-23",
+     "preco": 50.0
+    }
+   ],
    "preco_anterior": null,
    "variacao": null,
    "variacao_pct": null,
@@ -67645,7 +69793,7 @@
    "id": "palacio-1618322",
    "titulo": "- LAVADORA DE ALTA PRESSÃO WAP 5100 TURBO, 22...",
    "categoria": "Eletrônicos e eletrodomésticos",
-   "lance_atual": 50.0,
+   "lance_atual": 100.0,
    "encerramento": "2026-12-29 10:00",
    "cidade": "Juatuba",
    "uf": "MG",
@@ -67666,14 +69814,19 @@
     {
      "data": "2026-12-23",
      "preco": 50.0
+    },
+    {
+     "data": "2026-12-23",
+     "preco": 100.0
     }
    ],
-   "preco_anterior": null,
-   "variacao": null,
-   "variacao_pct": null,
-   "variacao_em": null,
+   "preco_anterior": 50.0,
+   "variacao": 50.0,
+   "variacao_pct": 100.0,
+   "variacao_em": "2026-12-23",
+   "variacao_total_pct": 100.0,
    "baixou_preco": false,
-   "subiu_preco": false
+   "subiu_preco": true
   },
   {
    "fonte": "Palácio dos Leilões",
@@ -67768,6 +69921,106 @@
    "coletor": "Palácio dos Leilões",
    "primeiro_visto": "2026-12-23",
    "historico_precos": [],
+   "preco_anterior": null,
+   "variacao": null,
+   "variacao_pct": null,
+   "variacao_em": null,
+   "baixou_preco": false,
+   "subiu_preco": false
+  },
+  {
+   "fonte": "Palácio dos Leilões",
+   "id": "palacio-1619130",
+   "titulo": "- 1 CAFETEIRA GAGGIA BESANA, MODELO RI8180, C...",
+   "categoria": "Eletrônicos e eletrodomésticos",
+   "lance_atual": null,
+   "encerramento": "2026-12-29 10:00",
+   "cidade": "Juatuba",
+   "uf": "MG",
+   "publico": "PF e PJ",
+   "link": "https://www.palaciodosleiloes.com.br/site/index.php?leilao_pesquisa=9032",
+   "valor_avaliacao": null,
+   "imagem": "https://www.palaciodosleiloes.com.br/site/imagens_lote/500375/4b92c97babf4069401f13c77281a6c63.webp",
+   "observacoes": [],
+   "detalhes": {
+    "comitente": "MDL",
+    "tipo_lance": "lance inicial"
+   },
+   "prioridade": false,
+   "destaque": false,
+   "coletor": "Palácio dos Leilões",
+   "primeiro_visto": "2026-12-23",
+   "historico_precos": [],
+   "preco_anterior": null,
+   "variacao": null,
+   "variacao_pct": null,
+   "variacao_em": null,
+   "baixou_preco": false,
+   "subiu_preco": false
+  },
+  {
+   "fonte": "Palácio dos Leilões",
+   "id": "palacio-1619106",
+   "titulo": "- APROXIMADAMENTE 45 ÍTENS ELETRÔNICOS; - CÂM...",
+   "categoria": "Eletrônicos e eletrodomésticos",
+   "lance_atual": 50.0,
+   "encerramento": "2026-12-29 10:00",
+   "cidade": "Juatuba",
+   "uf": "MG",
+   "publico": "PF e PJ",
+   "link": "https://www.palaciodosleiloes.com.br/site/index.php?leilao_pesquisa=9032",
+   "valor_avaliacao": null,
+   "imagem": "https://www.palaciodosleiloes.com.br/site/imagens_lote/500375/54f0dc0135a52100f75ef3fa737b9482.webp",
+   "observacoes": [],
+   "detalhes": {
+    "comitente": "Outlet MIX",
+    "tipo_lance": "lance inicial"
+   },
+   "prioridade": false,
+   "destaque": false,
+   "coletor": "Palácio dos Leilões",
+   "primeiro_visto": "2026-12-23",
+   "historico_precos": [
+    {
+     "data": "2026-12-23",
+     "preco": 50.0
+    }
+   ],
+   "preco_anterior": null,
+   "variacao": null,
+   "variacao_pct": null,
+   "variacao_em": null,
+   "baixou_preco": false,
+   "subiu_preco": false
+  },
+  {
+   "fonte": "Palácio dos Leilões",
+   "id": "palacio-1619109",
+   "titulo": "- COMPUTADOR MONTADO EM GABINETE, COM PLACA D...",
+   "categoria": "Eletrônicos e eletrodomésticos",
+   "lance_atual": 100.0,
+   "encerramento": "2026-12-29 10:00",
+   "cidade": "Juatuba",
+   "uf": "MG",
+   "publico": "PF e PJ",
+   "link": "https://www.palaciodosleiloes.com.br/site/index.php?leilao_pesquisa=9032",
+   "valor_avaliacao": null,
+   "imagem": null,
+   "observacoes": [],
+   "detalhes": {
+    "comitente": "MDL",
+    "tipo_lance": "lance inicial"
+   },
+   "prioridade": false,
+   "destaque": false,
+   "coletor": "Palácio dos Leilões",
+   "primeiro_visto": "2026-12-23",
+   "historico_precos": [
+    {
+     "data": "2026-12-23",
+     "preco": 100.0
+    }
+   ],
    "preco_anterior": null,
    "variacao": null,
    "variacao_pct": null,
@@ -67880,6 +70133,131 @@
     {
      "data": "2026-12-11",
      "preco": 300
+    }
+   ],
+   "preco_anterior": null,
+   "variacao": null,
+   "variacao_pct": null,
+   "variacao_em": null,
+   "baixou_preco": false,
+   "subiu_preco": false
+  },
+  {
+   "fonte": "Palácio dos Leilões",
+   "id": "palacio-1618793",
+   "titulo": "CAFETEIRA EXPRESSO OSTER PERFECT BREW, 22...",
+   "categoria": "Eletrônicos e eletrodomésticos",
+   "lance_atual": null,
+   "encerramento": "2026-12-30 10:00",
+   "cidade": "Juatuba",
+   "uf": "MG",
+   "publico": "PF e PJ",
+   "link": "https://www.palaciodosleiloes.com.br/site/index.php?leilao_pesquisa=9038",
+   "valor_avaliacao": null,
+   "imagem": null,
+   "observacoes": [],
+   "detalhes": {
+    "comitente": "MDL",
+    "tipo_lance": "lance inicial"
+   },
+   "prioridade": false,
+   "destaque": false,
+   "coletor": "Palácio dos Leilões",
+   "primeiro_visto": "2026-12-23",
+   "historico_precos": [],
+   "preco_anterior": null,
+   "variacao": null,
+   "variacao_pct": null,
+   "variacao_em": null,
+   "baixou_preco": false,
+   "subiu_preco": false
+  },
+  {
+   "fonte": "Palácio dos Leilões",
+   "id": "palacio-1618794",
+   "titulo": "- APROXIMADAMENTE 15 ITENS DE SOM - AMPLIFICA...",
+   "categoria": "Eletrônicos e eletrodomésticos",
+   "lance_atual": null,
+   "encerramento": "2026-12-30 10:00",
+   "cidade": "Juatuba",
+   "uf": "MG",
+   "publico": "PF e PJ",
+   "link": "https://www.palaciodosleiloes.com.br/site/index.php?leilao_pesquisa=9038",
+   "valor_avaliacao": null,
+   "imagem": null,
+   "observacoes": [],
+   "detalhes": {
+    "comitente": "MDL",
+    "tipo_lance": "lance inicial"
+   },
+   "prioridade": false,
+   "destaque": false,
+   "coletor": "Palácio dos Leilões",
+   "primeiro_visto": "2026-12-23",
+   "historico_precos": [],
+   "preco_anterior": null,
+   "variacao": null,
+   "variacao_pct": null,
+   "variacao_em": null,
+   "baixou_preco": false,
+   "subiu_preco": false
+  },
+  {
+   "fonte": "Palácio dos Leilões",
+   "id": "palacio-1618995",
+   "titulo": "- APROXIMADAMENTE 40 ITENS DE ELETRONICOS - ...",
+   "categoria": "Eletrônicos e eletrodomésticos",
+   "lance_atual": null,
+   "encerramento": "2026-12-30 10:00",
+   "cidade": "Juatuba",
+   "uf": "MG",
+   "publico": "PF e PJ",
+   "link": "https://www.palaciodosleiloes.com.br/site/index.php?leilao_pesquisa=9038",
+   "valor_avaliacao": null,
+   "imagem": null,
+   "observacoes": [],
+   "detalhes": {
+    "comitente": "MDL",
+    "tipo_lance": "lance inicial"
+   },
+   "prioridade": false,
+   "destaque": false,
+   "coletor": "Palácio dos Leilões",
+   "primeiro_visto": "2026-12-23",
+   "historico_precos": [],
+   "preco_anterior": null,
+   "variacao": null,
+   "variacao_pct": null,
+   "variacao_em": null,
+   "baixou_preco": false,
+   "subiu_preco": false
+  },
+  {
+   "fonte": "Palácio dos Leilões",
+   "id": "palacio-1619113",
+   "titulo": "- APROXIMADAMENTE 35 ITENS ELETRONICOS - ROTE...",
+   "categoria": "Eletrônicos e eletrodomésticos",
+   "lance_atual": 50.0,
+   "encerramento": "2026-12-30 10:00",
+   "cidade": "Juatuba",
+   "uf": "MG",
+   "publico": "PF e PJ",
+   "link": "https://www.palaciodosleiloes.com.br/site/index.php?leilao_pesquisa=9038",
+   "valor_avaliacao": null,
+   "imagem": null,
+   "observacoes": [],
+   "detalhes": {
+    "comitente": "MDL",
+    "tipo_lance": "lance inicial"
+   },
+   "prioridade": false,
+   "destaque": false,
+   "coletor": "Palácio dos Leilões",
+   "primeiro_visto": "2026-12-23",
+   "historico_precos": [
+    {
+     "data": "2026-12-23",
+     "preco": 50.0
     }
    ],
    "preco_anterior": null,
