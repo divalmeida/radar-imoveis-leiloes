@@ -1,22 +1,22 @@
 {
- "atualizado_em": "2026-12-26 21:53",
+ "atualizado_em": "2026-12-27 13:17",
  "fontes": {
   "Receita Federal": {
    "ok": true,
    "lotes": 0,
-   "segundos": 1
+   "segundos": 2
   },
   "Superbid": {
    "ok": true,
    "lotes": 1544,
-   "segundos": 14
+   "segundos": 13
   },
   "Caixa": {
    "ok": true,
    "lotes": 578,
    "dados_de": "2026-12-15 20:05",
    "local": true,
-   "segundos": 14
+   "segundos": 13
   },
   "Kwara": {
    "ok": true,
@@ -36,33 +36,29 @@
   "Palácio dos Leilões": {
    "ok": true,
    "lotes": 83,
-   "segundos": 30
+   "segundos": 45
   },
   "Parque dos Leilões": {
    "ok": true,
    "lotes": 1,
-   "segundos": 30
+   "segundos": 45
   },
   "João Emílio / Leilão Prime / Tudo Leilão": {
    "ok": true,
    "lotes": 56,
    "dados_de": "2026-12-27 11:18",
    "local": true,
-   "novos_pendentes": [],
-   "precos_pendentes": {
-    "tudoleilao-21035": 1049.5,
-    "tudoleilao-21037": 1759.96
-   }
+   "segundos": 45
   },
   "Bolsa de Leilões / Hisa": {
    "ok": true,
    "lotes": 91,
-   "segundos": 36
+   "segundos": 45
   },
   "Zuk / Frazão (imóveis BA)": {
    "ok": true,
    "lotes": 32,
-   "segundos": 36
+   "segundos": 45
   }
  },
  "lotes": [
@@ -278,6 +274,41 @@
   },
   {
    "fonte": "Frazão",
+   "id": "frazao-44679",
+   "titulo": "Apartamento em Valéria, Salvador BA",
+   "categoria": "Imóvel (Apartamento)",
+   "lance_atual": 81680.0,
+   "encerramento": "2026-12-14 11:00",
+   "cidade": "Salvador",
+   "uf": "BA",
+   "publico": "PF e PJ",
+   "link": "https://www.frazaoleiloes.com.br/lote/44679-apartamento-em-valeria-salvador-ba",
+   "valor_avaliacao": null,
+   "imagem": "https://cdn.frazaoleiloes.com.br/images/lot/21/56/350/215692.jpg",
+   "observacoes": [],
+   "detalhes": {
+    "area": 49.97,
+    "modalidade": "Leilão"
+   },
+   "prioridade": true,
+   "destaque": true,
+   "coletor": "Zuk / Frazão (imóveis BA)",
+   "primeiro_visto": "2026-12-04",
+   "historico_precos": [
+    {
+     "data": "2026-12-04",
+     "preco": 81680.0
+    }
+   ],
+   "preco_anterior": null,
+   "variacao": null,
+   "variacao_pct": null,
+   "variacao_em": null,
+   "baixou_preco": false,
+   "subiu_preco": false
+  },
+  {
+   "fonte": "Frazão",
    "id": "frazao-44560",
    "titulo": "Apartamento no Centro, Lauro de Freitas BA",
    "categoria": "Imóvel (Apartamento)",
@@ -337,41 +368,6 @@
     {
      "data": "2026-12-03",
      "preco": 39120.0
-    }
-   ],
-   "preco_anterior": null,
-   "variacao": null,
-   "variacao_pct": null,
-   "variacao_em": null,
-   "baixou_preco": false,
-   "subiu_preco": false
-  },
-  {
-   "fonte": "Frazão",
-   "id": "frazao-44679",
-   "titulo": "Apartamento em Valéria, Salvador BA",
-   "categoria": "Imóvel (Apartamento)",
-   "lance_atual": 81680.0,
-   "encerramento": "2026-12-14 11:00",
-   "cidade": "Salvador",
-   "uf": "BA",
-   "publico": "PF e PJ",
-   "link": "https://www.frazaoleiloes.com.br/lote/44679-apartamento-em-valeria-salvador-ba",
-   "valor_avaliacao": null,
-   "imagem": "https://cdn.frazaoleiloes.com.br/images/lot/21/56/350/215692.jpg",
-   "observacoes": [],
-   "detalhes": {
-    "area": 49.97,
-    "modalidade": "Leilão"
-   },
-   "prioridade": true,
-   "destaque": true,
-   "coletor": "Zuk / Frazão (imóveis BA)",
-   "primeiro_visto": "2026-12-04",
-   "historico_precos": [
-    {
-     "data": "2026-12-04",
-     "preco": 81680.0
     }
    ],
    "preco_anterior": null,
@@ -620,41 +616,6 @@
   },
   {
    "fonte": "Frazão",
-   "id": "frazao-44537",
-   "titulo": "Casa no Corte de Pedra, Presidente Tancredo Neves BA",
-   "categoria": "Imóvel (Casa)",
-   "lance_atual": 57520.0,
-   "encerramento": "2026-12-14 11:00",
-   "cidade": "Presidente Tancredo Neves",
-   "uf": "BA",
-   "publico": "PF e PJ",
-   "link": "https://www.frazaoleiloes.com.br/lote/44537-casa-no-corte-de-pedra-presidente-tancredo-neves-ba",
-   "valor_avaliacao": null,
-   "imagem": "https://cdn.frazaoleiloes.com.br/images/lot/21/41/350/214113.jpg",
-   "observacoes": [],
-   "detalhes": {
-    "area": 1005.51,
-    "modalidade": "Leilão"
-   },
-   "prioridade": false,
-   "destaque": true,
-   "coletor": "Zuk / Frazão (imóveis BA)",
-   "primeiro_visto": "2026-12-03",
-   "historico_precos": [
-    {
-     "data": "2026-12-03",
-     "preco": 57520.0
-    }
-   ],
-   "preco_anterior": null,
-   "variacao": null,
-   "variacao_pct": null,
-   "variacao_em": null,
-   "baixou_preco": false,
-   "subiu_preco": false
-  },
-  {
-   "fonte": "Frazão",
    "id": "frazao-44612",
    "titulo": "Casa em Guaí, Maragogipe BA",
    "categoria": "Imóvel (Casa)",
@@ -679,6 +640,41 @@
     {
      "data": "2026-12-03",
      "preco": 129120.0
+    }
+   ],
+   "preco_anterior": null,
+   "variacao": null,
+   "variacao_pct": null,
+   "variacao_em": null,
+   "baixou_preco": false,
+   "subiu_preco": false
+  },
+  {
+   "fonte": "Frazão",
+   "id": "frazao-44537",
+   "titulo": "Casa no Corte de Pedra, Presidente Tancredo Neves BA",
+   "categoria": "Imóvel (Casa)",
+   "lance_atual": 57520.0,
+   "encerramento": "2026-12-14 11:00",
+   "cidade": "Presidente Tancredo Neves",
+   "uf": "BA",
+   "publico": "PF e PJ",
+   "link": "https://www.frazaoleiloes.com.br/lote/44537-casa-no-corte-de-pedra-presidente-tancredo-neves-ba",
+   "valor_avaliacao": null,
+   "imagem": "https://cdn.frazaoleiloes.com.br/images/lot/21/41/350/214113.jpg",
+   "observacoes": [],
+   "detalhes": {
+    "area": 1005.51,
+    "modalidade": "Leilão"
+   },
+   "prioridade": false,
+   "destaque": true,
+   "coletor": "Zuk / Frazão (imóveis BA)",
+   "primeiro_visto": "2026-12-03",
+   "historico_precos": [
+    {
+     "data": "2026-12-03",
+     "preco": 57520.0
     }
    ],
    "preco_anterior": null,
@@ -768,7 +764,7 @@
    "id": "kwara-1779723052376917768",
    "titulo": "2 Smartphones - Samsung Galaxy A8 e iPhone SE",
    "categoria": "Eletrônicos e eletrodomésticos",
-   "lance_atual": 220.0,
+   "lance_atual": 240.0,
    "encerramento": "2026-12-28 09:31",
    "cidade": "Taboão da Serra",
    "uf": "SP",
@@ -778,7 +774,7 @@
    "imagem": "https://cdn.kwara.com.br/lot-images/0a9f7ccb-ec78-4c18-ac42-eec717cf965e.thumbnail.jpg",
    "observacoes": [],
    "detalhes": {
-    "lances": 1,
+    "lances": 2,
     "vendedor": "VOKE"
    },
    "prioridade": false,
@@ -789,14 +785,19 @@
     {
      "data": "2026-12-23",
      "preco": 220.0
+    },
+    {
+     "data": "2026-12-27",
+     "preco": 240.0
     }
    ],
-   "preco_anterior": null,
-   "variacao": null,
-   "variacao_pct": null,
-   "variacao_em": null,
+   "preco_anterior": 220.0,
+   "variacao": 20.0,
+   "variacao_pct": 9.1,
+   "variacao_em": "2026-12-27",
+   "variacao_total_pct": 9.1,
    "baixou_preco": false,
-   "subiu_preco": false
+   "subiu_preco": true
   },
   {
    "fonte": "Kwara",
@@ -1048,7 +1049,7 @@
    "id": "kwara-1779723052259477229",
    "titulo": "iPhone 13 128GB verde",
    "categoria": "Eletrônicos e eletrodomésticos",
-   "lance_atual": 918.0,
+   "lance_atual": 968.0,
    "encerramento": "2026-12-28 09:35",
    "cidade": "Taboão da Serra",
    "uf": "SP",
@@ -1058,7 +1059,7 @@
    "imagem": "https://cdn.kwara.com.br/lot-images/121f3b75-ded0-45f8-9c1d-a7a38e08e2c9.thumbnail.jpg",
    "observacoes": [],
    "detalhes": {
-    "lances": 5,
+    "lances": 6,
     "vendedor": "VOKE"
    },
    "prioridade": false,
@@ -1081,13 +1082,17 @@
     {
      "data": "2026-12-26",
      "preco": 918.0
+    },
+    {
+     "data": "2026-12-27",
+     "preco": 968.0
     }
    ],
-   "preco_anterior": 868.0,
+   "preco_anterior": 918.0,
    "variacao": 50.0,
-   "variacao_pct": 5.8,
-   "variacao_em": "2026-12-26",
-   "variacao_total_pct": 27.9,
+   "variacao_pct": 5.4,
+   "variacao_em": "2026-12-27",
+   "variacao_total_pct": 34.8,
    "baixou_preco": false,
    "subiu_preco": true
   },
@@ -1281,7 +1286,7 @@
    "imagem": "https://cdn.kwara.com.br/lot-images/765b0bbf-ccf0-4e86-8208-b98d8689131d.thumbnail.jpg",
    "observacoes": [],
    "detalhes": {
-    "lances": 0,
+    "lances": 1,
     "vendedor": "Assurant"
    },
    "prioridade": false,
@@ -3824,7 +3829,7 @@
    "id": "freitas-8233-22",
    "titulo": "LOTE COM 01 SMARTPHONE SAMSUNG GALAXY S24 ULTRA SM-S928B/DS 256GB 12GB...",
    "categoria": "Celulares / Tablets",
-   "lance_atual": 2060.0,
+   "lance_atual": 2140.0,
    "encerramento": "2026-12-28 16:00",
    "cidade": "Santo André",
    "uf": "SP",
@@ -3852,13 +3857,17 @@
     {
      "data": "2026-12-26",
      "preco": 2060.0
+    },
+    {
+     "data": "2026-12-27",
+     "preco": 2140.0
     }
    ],
-   "preco_anterior": 1980.0,
+   "preco_anterior": 2060.0,
    "variacao": 80.0,
-   "variacao_pct": 4.0,
-   "variacao_em": "2026-12-26",
-   "variacao_total_pct": 8.4,
+   "variacao_pct": 3.9,
+   "variacao_em": "2026-12-27",
+   "variacao_total_pct": 12.6,
    "baixou_preco": false,
    "subiu_preco": true
   },
@@ -5764,7 +5773,7 @@
    "id": "kwara-1776243700637107931",
    "titulo": "Forno e fryer multifunções",
    "categoria": "Eletrônicos e eletrodomésticos",
-   "lance_atual": 300.0,
+   "lance_atual": 340.0,
    "encerramento": "2026-12-29 09:32",
    "cidade": "Embu das Artes",
    "uf": "SP",
@@ -5774,7 +5783,7 @@
    "imagem": "https://cdn.kwara.com.br/lot-images/cc4dafa2-647a-4f38-97ce-b67e9c20cd21.thumbnail.jpg",
    "observacoes": [],
    "detalhes": {
-    "lances": 4,
+    "lances": 6,
     "vendedor": "Total Express"
    },
    "prioridade": false,
@@ -5793,13 +5802,17 @@
     {
      "data": "2026-12-18",
      "preco": 300.0
+    },
+    {
+     "data": "2026-12-27",
+     "preco": 340.0
     }
    ],
-   "preco_anterior": 280.0,
-   "variacao": 20.0,
-   "variacao_pct": 7.1,
-   "variacao_em": "2026-12-18",
-   "variacao_total_pct": 25.0,
+   "preco_anterior": 300.0,
+   "variacao": 40.0,
+   "variacao_pct": 13.3,
+   "variacao_em": "2026-12-27",
+   "variacao_total_pct": 41.7,
    "baixou_preco": false,
    "subiu_preco": true
   },
@@ -5808,7 +5821,7 @@
    "id": "kwara-1776243700620330712",
    "titulo": "Fritadeira oven digital",
    "categoria": "Eletrônicos e eletrodomésticos",
-   "lance_atual": 200.0,
+   "lance_atual": 280.0,
    "encerramento": "2026-12-29 09:33",
    "cidade": "Embu das Artes",
    "uf": "SP",
@@ -5818,7 +5831,7 @@
    "imagem": "https://cdn.kwara.com.br/lot-images/d402f067-6baa-4b7e-b61e-65b406c75f16.thumbnail.jpg",
    "observacoes": [],
    "detalhes": {
-    "lances": 6,
+    "lances": 11,
     "vendedor": "Total Express"
    },
    "prioridade": false,
@@ -5841,13 +5854,17 @@
     {
      "data": "2026-12-18",
      "preco": 200.0
+    },
+    {
+     "data": "2026-12-27",
+     "preco": 280.0
     }
    ],
-   "preco_anterior": 180.0,
-   "variacao": 20.0,
-   "variacao_pct": 11.1,
-   "variacao_em": "2026-12-18",
-   "variacao_total_pct": 100.0,
+   "preco_anterior": 200.0,
+   "variacao": 80.0,
+   "variacao_pct": 40.0,
+   "variacao_em": "2026-12-27",
+   "variacao_total_pct": 180.0,
    "baixou_preco": false,
    "subiu_preco": true
   },
@@ -5856,7 +5873,7 @@
    "id": "kwara-1776243700620330711",
    "titulo": "Televisor 40 polegadas",
    "categoria": "Eletrônicos e eletrodomésticos",
-   "lance_atual": 340.0,
+   "lance_atual": 380.0,
    "encerramento": "2026-12-29 09:33",
    "cidade": "Embu das Artes",
    "uf": "SP",
@@ -5866,7 +5883,7 @@
    "imagem": "https://cdn.kwara.com.br/lot-images/dcd5d5ad-c060-4f1c-838a-de00f9e9febb.thumbnail.jpg",
    "observacoes": [],
    "detalhes": {
-    "lances": 2,
+    "lances": 4,
     "vendedor": "Total Express"
    },
    "prioridade": false,
@@ -5877,21 +5894,26 @@
     {
      "data": "2026-12-23",
      "preco": 340.0
+    },
+    {
+     "data": "2026-12-27",
+     "preco": 380.0
     }
    ],
-   "preco_anterior": null,
-   "variacao": null,
-   "variacao_pct": null,
-   "variacao_em": null,
+   "preco_anterior": 340.0,
+   "variacao": 40.0,
+   "variacao_pct": 11.8,
+   "variacao_em": "2026-12-27",
+   "variacao_total_pct": 11.8,
    "baixou_preco": false,
-   "subiu_preco": false
+   "subiu_preco": true
   },
   {
    "fonte": "Kwara",
    "id": "kwara-1776243700620330710",
    "titulo": "Forno air fryer",
    "categoria": "Eletrônicos e eletrodomésticos",
-   "lance_atual": 159.2,
+   "lance_atual": 179.2,
    "encerramento": "2026-12-29 09:33",
    "cidade": "Embu das Artes",
    "uf": "SP",
@@ -5901,7 +5923,7 @@
    "imagem": "https://cdn.kwara.com.br/lot-images/5099ca88-4656-4961-ae94-72a3a7ea1444.thumbnail.jpg",
    "observacoes": [],
    "detalhes": {
-    "lances": 4,
+    "lances": 5,
     "vendedor": "Total Express"
    },
    "prioridade": false,
@@ -5924,13 +5946,17 @@
     {
      "data": "2026-12-19",
      "preco": 159.2
+    },
+    {
+     "data": "2026-12-27",
+     "preco": 179.2
     }
    ],
-   "preco_anterior": 139.2,
+   "preco_anterior": 159.2,
    "variacao": 20.0,
-   "variacao_pct": 14.4,
-   "variacao_em": "2026-12-19",
-   "variacao_total_pct": 60.5,
+   "variacao_pct": 12.6,
+   "variacao_em": "2026-12-27",
+   "variacao_total_pct": 80.6,
    "baixou_preco": false,
    "subiu_preco": true
   },
@@ -5939,7 +5965,7 @@
    "id": "kwara-1776243700611942101",
    "titulo": "Cafeteira espresso Oster",
    "categoria": "Eletrônicos e eletrodomésticos",
-   "lance_atual": 842.0,
+   "lance_atual": 892.0,
    "encerramento": "2026-12-29 09:33",
    "cidade": "Embu das Artes",
    "uf": "SP",
@@ -5949,7 +5975,7 @@
    "imagem": "https://cdn.kwara.com.br/lot-images/a8cca16c-2ebf-44b2-ab90-f863336c4721.thumbnail.jpg",
    "observacoes": [],
    "detalhes": {
-    "lances": 3,
+    "lances": 4,
     "vendedor": "Total Express"
    },
    "prioridade": false,
@@ -5960,21 +5986,26 @@
     {
      "data": "2026-12-22",
      "preco": 842.0
+    },
+    {
+     "data": "2026-12-27",
+     "preco": 892.0
     }
    ],
-   "preco_anterior": null,
-   "variacao": null,
-   "variacao_pct": null,
-   "variacao_em": null,
+   "preco_anterior": 842.0,
+   "variacao": 50.0,
+   "variacao_pct": 5.9,
+   "variacao_em": "2026-12-27",
+   "variacao_total_pct": 5.9,
    "baixou_preco": false,
-   "subiu_preco": false
+   "subiu_preco": true
   },
   {
    "fonte": "Kwara",
    "id": "kwara-1776243700611942100",
    "titulo": "9 Itens: sanduicheira elétrica Click",
    "categoria": "Eletrônicos e eletrodomésticos",
-   "lance_atual": 222.0,
+   "lance_atual": 302.0,
    "encerramento": "2026-12-29 09:34",
    "cidade": "Embu das Artes",
    "uf": "SP",
@@ -5984,7 +6015,7 @@
    "imagem": "https://cdn.kwara.com.br/lot-images/1ea3254e-9ab9-47a4-8fe0-a32cf8608eb5.thumbnail.jpg",
    "observacoes": [],
    "detalhes": {
-    "lances": 5,
+    "lances": 9,
     "vendedor": "Total Express"
    },
    "prioridade": false,
@@ -5999,13 +6030,17 @@
     {
      "data": "2026-12-26",
      "preco": 222.0
+    },
+    {
+     "data": "2026-12-27",
+     "preco": 302.0
     }
    ],
-   "preco_anterior": 202.0,
-   "variacao": 20.0,
-   "variacao_pct": 9.9,
-   "variacao_em": "2026-12-26",
-   "variacao_total_pct": 9.9,
+   "preco_anterior": 222.0,
+   "variacao": 80.0,
+   "variacao_pct": 36.0,
+   "variacao_em": "2026-12-27",
+   "variacao_total_pct": 49.5,
    "baixou_preco": false,
    "subiu_preco": true
   },
@@ -6014,7 +6049,7 @@
    "id": "kwara-1776243700611942099",
    "titulo": "Air fryer Electrolux",
    "categoria": "Eletrônicos e eletrodomésticos",
-   "lance_atual": 248.0,
+   "lance_atual": 268.0,
    "encerramento": "2026-12-29 09:34",
    "cidade": "Embu das Artes",
    "uf": "SP",
@@ -6024,7 +6059,7 @@
    "imagem": "https://cdn.kwara.com.br/lot-images/70dbcf4e-530d-4c7a-9a4a-8c11c45fea3d.thumbnail.jpg",
    "observacoes": [],
    "detalhes": {
-    "lances": 8,
+    "lances": 9,
     "vendedor": "Total Express"
    },
    "prioridade": false,
@@ -6051,13 +6086,17 @@
     {
      "data": "2026-12-25",
      "preco": 248.0
+    },
+    {
+     "data": "2026-12-27",
+     "preco": 268.0
     }
    ],
-   "preco_anterior": 208.0,
-   "variacao": 40.0,
-   "variacao_pct": 19.2,
-   "variacao_em": "2026-12-25",
-   "variacao_total_pct": 129.6,
+   "preco_anterior": 248.0,
+   "variacao": 20.0,
+   "variacao_pct": 8.1,
+   "variacao_em": "2026-12-27",
+   "variacao_total_pct": 148.1,
    "baixou_preco": false,
    "subiu_preco": true
   },
@@ -6066,7 +6105,7 @@
    "id": "kwara-1776243700578387665",
    "titulo": "3 Itens: cafeteiras Oster",
    "categoria": "Eletrônicos e eletrodomésticos",
-   "lance_atual": 344.0,
+   "lance_atual": 364.0,
    "encerramento": "2026-12-29 09:34",
    "cidade": "Embu das Artes",
    "uf": "SP",
@@ -6076,7 +6115,7 @@
    "imagem": "https://cdn.kwara.com.br/lot-images/cd826cc6-1b4f-48a3-9515-a6c6b1106503.thumbnail.jpg",
    "observacoes": [],
    "detalhes": {
-    "lances": 8,
+    "lances": 9,
     "vendedor": "Total Express"
    },
    "prioridade": false,
@@ -6091,13 +6130,17 @@
     {
      "data": "2026-12-26",
      "preco": 344.0
+    },
+    {
+     "data": "2026-12-27",
+     "preco": 364.0
     }
    ],
-   "preco_anterior": 324.0,
+   "preco_anterior": 344.0,
    "variacao": 20.0,
-   "variacao_pct": 6.2,
-   "variacao_em": "2026-12-26",
-   "variacao_total_pct": 6.2,
+   "variacao_pct": 5.8,
+   "variacao_em": "2026-12-27",
+   "variacao_total_pct": 12.3,
    "baixou_preco": false,
    "subiu_preco": true
   },
@@ -6106,7 +6149,7 @@
    "id": "kwara-1776243700578387664",
    "titulo": "Televisão Samsung 32 polegadas",
    "categoria": "Eletrônicos e eletrodomésticos",
-   "lance_atual": 291.6,
+   "lance_atual": 331.6,
    "encerramento": "2026-12-29 09:35",
    "cidade": "Embu das Artes",
    "uf": "SP",
@@ -6116,7 +6159,7 @@
    "imagem": "https://cdn.kwara.com.br/lot-images/4e3548f2-db97-4b5d-a72a-7a96b59099d0.thumbnail.jpg",
    "observacoes": [],
    "detalhes": {
-    "lances": 4,
+    "lances": 6,
     "vendedor": "Total Express"
    },
    "prioridade": false,
@@ -6131,13 +6174,17 @@
     {
      "data": "2026-12-26",
      "preco": 291.6
+    },
+    {
+     "data": "2026-12-27",
+     "preco": 331.6
     }
    ],
-   "preco_anterior": 251.6,
+   "preco_anterior": 291.6,
    "variacao": 40.0,
-   "variacao_pct": 15.9,
-   "variacao_em": "2026-12-26",
-   "variacao_total_pct": 15.9,
+   "variacao_pct": 13.7,
+   "variacao_em": "2026-12-27",
+   "variacao_total_pct": 31.8,
    "baixou_preco": false,
    "subiu_preco": true
   },
@@ -6146,7 +6193,7 @@
    "id": "kwara-1776243700569999055",
    "titulo": "3 Itens: cafeteiras Oster",
    "categoria": "Eletrônicos e eletrodomésticos",
-   "lance_atual": 304.0,
+   "lance_atual": 364.0,
    "encerramento": "2026-12-29 09:35",
    "cidade": "Embu das Artes",
    "uf": "SP",
@@ -6156,7 +6203,7 @@
    "imagem": "https://cdn.kwara.com.br/lot-images/063a667a-3c9f-4442-b170-2e056ff6bbe9.thumbnail.jpg",
    "observacoes": [],
    "detalhes": {
-    "lances": 6,
+    "lances": 9,
     "vendedor": "Total Express"
    },
    "prioridade": false,
@@ -6167,14 +6214,19 @@
     {
      "data": "2026-12-22",
      "preco": 304.0
+    },
+    {
+     "data": "2026-12-27",
+     "preco": 364.0
     }
    ],
-   "preco_anterior": null,
-   "variacao": null,
-   "variacao_pct": null,
-   "variacao_em": null,
+   "preco_anterior": 304.0,
+   "variacao": 60.0,
+   "variacao_pct": 19.7,
+   "variacao_em": "2026-12-27",
+   "variacao_total_pct": 19.7,
    "baixou_preco": false,
-   "subiu_preco": false
+   "subiu_preco": true
   },
   {
    "fonte": "Kwara",
@@ -6261,7 +6313,7 @@
    "imagem": "https://cdn.kwara.com.br/lot-images/93fa48cd-6627-4efc-a6ab-f30d3cee76d6.thumbnail.jpg",
    "observacoes": [],
    "detalhes": {
-    "lances": 0,
+    "lances": 1,
     "vendedor": "Total Express"
    },
    "prioridade": false,
@@ -6286,7 +6338,7 @@
    "id": "kwara-1776243700536444614",
    "titulo": "Forno elétrico Oster",
    "categoria": "Eletrônicos e eletrodomésticos",
-   "lance_atual": 202.0,
+   "lance_atual": 222.0,
    "encerramento": "2026-12-29 09:37",
    "cidade": "Embu das Artes",
    "uf": "SP",
@@ -6296,7 +6348,7 @@
    "imagem": "https://cdn.kwara.com.br/lot-images/77cb8bfb-ce1a-473d-a59f-8b584b6499ff.thumbnail.jpg",
    "observacoes": [],
    "detalhes": {
-    "lances": 4,
+    "lances": 5,
     "vendedor": "Total Express"
    },
    "prioridade": false,
@@ -6311,13 +6363,17 @@
     {
      "data": "2026-12-26",
      "preco": 202.0
+    },
+    {
+     "data": "2026-12-27",
+     "preco": 222.0
     }
    ],
-   "preco_anterior": 162.0,
-   "variacao": 40.0,
-   "variacao_pct": 24.7,
-   "variacao_em": "2026-12-26",
-   "variacao_total_pct": 24.7,
+   "preco_anterior": 202.0,
+   "variacao": 20.0,
+   "variacao_pct": 9.9,
+   "variacao_em": "2026-12-27",
+   "variacao_total_pct": 37.0,
    "baixou_preco": false,
    "subiu_preco": true
   },
@@ -6370,7 +6426,7 @@
    "id": "kwara-1776243700519667395",
    "titulo": "Forno elétrico Oster",
    "categoria": "Eletrônicos e eletrodomésticos",
-   "lance_atual": 222.0,
+   "lance_atual": 242.0,
    "encerramento": "2026-12-29 09:38",
    "cidade": "Embu das Artes",
    "uf": "SP",
@@ -6380,7 +6436,7 @@
    "imagem": "https://cdn.kwara.com.br/lot-images/c279e8db-6a0e-49aa-a9e4-7574cb437e8a.thumbnail.jpg",
    "observacoes": [],
    "detalhes": {
-    "lances": 5,
+    "lances": 6,
     "vendedor": "Total Express"
    },
    "prioridade": false,
@@ -6391,21 +6447,26 @@
     {
      "data": "2026-12-23",
      "preco": 222.0
+    },
+    {
+     "data": "2026-12-27",
+     "preco": 242.0
     }
    ],
-   "preco_anterior": null,
-   "variacao": null,
-   "variacao_pct": null,
-   "variacao_em": null,
+   "preco_anterior": 222.0,
+   "variacao": 20.0,
+   "variacao_pct": 9.0,
+   "variacao_em": "2026-12-27",
+   "variacao_total_pct": 9.0,
    "baixou_preco": false,
-   "subiu_preco": false
+   "subiu_preco": true
   },
   {
    "fonte": "Kwara",
    "id": "kwara-1776243700511278785",
    "titulo": "Cafeteira Philips",
    "categoria": "Eletrônicos e eletrodomésticos",
-   "lance_atual": 826.0,
+   "lance_atual": 846.0,
    "encerramento": "2026-12-29 09:38",
    "cidade": "Embu das Artes",
    "uf": "SP",
@@ -6415,7 +6476,7 @@
    "imagem": "https://cdn.kwara.com.br/lot-images/2982b306-3720-492e-b22c-b89d6470f2bc.thumbnail.jpg",
    "observacoes": [],
    "detalhes": {
-    "lances": 21,
+    "lances": 22,
     "vendedor": "Total Express"
    },
    "prioridade": false,
@@ -6434,13 +6495,17 @@
     {
      "data": "2026-12-26",
      "preco": 826.0
+    },
+    {
+     "data": "2026-12-27",
+     "preco": 846.0
     }
    ],
-   "preco_anterior": 666.0,
-   "variacao": 160.0,
-   "variacao_pct": 24.0,
-   "variacao_em": "2026-12-26",
-   "variacao_total_pct": 27.9,
+   "preco_anterior": 826.0,
+   "variacao": 20.0,
+   "variacao_pct": 2.4,
+   "variacao_em": "2026-12-27",
+   "variacao_total_pct": 31.0,
    "baixou_preco": false,
    "subiu_preco": true
   },
@@ -6449,7 +6514,7 @@
    "id": "kwara-1776243700502890175",
    "titulo": "4 Itens: chaleiras elétricas Mondial",
    "categoria": "Eletrônicos e eletrodomésticos",
-   "lance_atual": 60.0,
+   "lance_atual": 80.0,
    "encerramento": "2026-12-29 09:39",
    "cidade": "Embu das Artes",
    "uf": "SP",
@@ -6459,7 +6524,7 @@
    "imagem": "https://cdn.kwara.com.br/lot-images/556a8a38-1935-4d19-b9fa-d7a5a8fb2273.thumbnail.jpg",
    "observacoes": [],
    "detalhes": {
-    "lances": 3,
+    "lances": 4,
     "vendedor": "Total Express"
    },
    "prioridade": false,
@@ -6470,21 +6535,26 @@
     {
      "data": "2026-12-23",
      "preco": 60.0
+    },
+    {
+     "data": "2026-12-27",
+     "preco": 80.0
     }
    ],
-   "preco_anterior": null,
-   "variacao": null,
-   "variacao_pct": null,
-   "variacao_em": null,
+   "preco_anterior": 60.0,
+   "variacao": 20.0,
+   "variacao_pct": 33.3,
+   "variacao_em": "2026-12-27",
+   "variacao_total_pct": 33.3,
    "baixou_preco": false,
-   "subiu_preco": false
+   "subiu_preco": true
   },
   {
    "fonte": "Kwara",
    "id": "kwara-1776243700502890174",
    "titulo": "Coifa de ilha Oster",
    "categoria": "Eletrônicos e eletrodomésticos",
-   "lance_atual": 342.0,
+   "lance_atual": 362.0,
    "encerramento": "2026-12-29 09:39",
    "cidade": "Embu das Artes",
    "uf": "SP",
@@ -6494,7 +6564,7 @@
    "imagem": "https://cdn.kwara.com.br/lot-images/b269b547-fc06-40fe-b034-7b9e0375f1c9.thumbnail.jpg",
    "observacoes": [],
    "detalhes": {
-    "lances": 1,
+    "lances": 2,
     "vendedor": "Total Express"
    },
    "prioridade": false,
@@ -6505,21 +6575,26 @@
     {
      "data": "2026-12-23",
      "preco": 342.0
+    },
+    {
+     "data": "2026-12-27",
+     "preco": 362.0
     }
    ],
-   "preco_anterior": null,
-   "variacao": null,
-   "variacao_pct": null,
-   "variacao_em": null,
+   "preco_anterior": 342.0,
+   "variacao": 20.0,
+   "variacao_pct": 5.8,
+   "variacao_em": "2026-12-27",
+   "variacao_total_pct": 5.8,
    "baixou_preco": false,
-   "subiu_preco": false
+   "subiu_preco": true
   },
   {
    "fonte": "Kwara",
    "id": "kwara-1776243700494501565",
    "titulo": "4 Itens: fritadeiras Cadence",
    "categoria": "Eletrônicos e eletrodomésticos",
-   "lance_atual": 280.0,
+   "lance_atual": 300.0,
    "encerramento": "2026-12-29 09:39",
    "cidade": "Embu das Artes",
    "uf": "SP",
@@ -6529,7 +6604,7 @@
    "imagem": "https://cdn.kwara.com.br/lot-images/2191a3d2-c550-41eb-855e-220eb41a28fa.thumbnail.jpg",
    "observacoes": [],
    "detalhes": {
-    "lances": 3,
+    "lances": 4,
     "vendedor": "Total Express"
    },
    "prioridade": false,
@@ -6548,13 +6623,17 @@
     {
      "data": "2026-12-25",
      "preco": 280.0
+    },
+    {
+     "data": "2026-12-27",
+     "preco": 300.0
     }
    ],
-   "preco_anterior": 260.0,
+   "preco_anterior": 280.0,
    "variacao": 20.0,
-   "variacao_pct": 7.7,
-   "variacao_em": "2026-12-25",
-   "variacao_total_pct": 16.7,
+   "variacao_pct": 7.1,
+   "variacao_em": "2026-12-27",
+   "variacao_total_pct": 25.0,
    "baixou_preco": false,
    "subiu_preco": true
   },
@@ -6563,7 +6642,7 @@
    "id": "kwara-1776243700494501564",
    "titulo": "Purificador de água",
    "categoria": "Eletrônicos e eletrodomésticos",
-   "lance_atual": 128.0,
+   "lance_atual": 228.0,
    "encerramento": "2026-12-29 09:40",
    "cidade": "Embu das Artes",
    "uf": "SP",
@@ -6573,7 +6652,7 @@
    "imagem": "https://cdn.kwara.com.br/lot-images/87b0518e-93ec-4a2a-aa43-72340d780c82.thumbnail.jpg",
    "observacoes": [],
    "detalhes": {
-    "lances": 5,
+    "lances": 10,
     "vendedor": "Total Express"
    },
    "prioridade": false,
@@ -6592,13 +6671,17 @@
     {
      "data": "2026-12-26",
      "preco": 128.0
+    },
+    {
+     "data": "2026-12-27",
+     "preco": 228.0
     }
    ],
-   "preco_anterior": 108.0,
-   "variacao": 20.0,
-   "variacao_pct": 18.5,
-   "variacao_em": "2026-12-26",
-   "variacao_total_pct": 45.5,
+   "preco_anterior": 128.0,
+   "variacao": 100.0,
+   "variacao_pct": 78.1,
+   "variacao_em": "2026-12-27",
+   "variacao_total_pct": 159.1,
    "baixou_preco": false,
    "subiu_preco": true
   },
@@ -6607,7 +6690,7 @@
    "id": "kwara-1776243700486112953",
    "titulo": "Climatizador de ar Oster",
    "categoria": "Eletrônicos e eletrodomésticos",
-   "lance_atual": 146.0,
+   "lance_atual": 186.0,
    "encerramento": "2026-12-29 09:40",
    "cidade": "Embu das Artes",
    "uf": "SP",
@@ -6617,7 +6700,7 @@
    "imagem": "https://cdn.kwara.com.br/lot-images/08cec830-cc9b-48ac-98d8-1a4417a713d8.thumbnail.jpg",
    "observacoes": [],
    "detalhes": {
-    "lances": 3,
+    "lances": 5,
     "vendedor": "Total Express"
    },
    "prioridade": false,
@@ -6632,13 +6715,17 @@
     {
      "data": "2026-12-22",
      "preco": 146.0
+    },
+    {
+     "data": "2026-12-27",
+     "preco": 186.0
     }
    ],
-   "preco_anterior": 126.0,
-   "variacao": 20.0,
-   "variacao_pct": 15.9,
-   "variacao_em": "2026-12-22",
-   "variacao_total_pct": 15.9,
+   "preco_anterior": 146.0,
+   "variacao": 40.0,
+   "variacao_pct": 27.4,
+   "variacao_em": "2026-12-27",
+   "variacao_total_pct": 47.6,
    "baixou_preco": false,
    "subiu_preco": true
   },
@@ -6647,7 +6734,7 @@
    "id": "kwara-1776243700477724342",
    "titulo": "Forno fritadeira Oster",
    "categoria": "Eletrônicos e eletrodomésticos",
-   "lance_atual": 282.0,
+   "lance_atual": 302.0,
    "encerramento": "2026-12-29 09:41",
    "cidade": "Embu das Artes",
    "uf": "SP",
@@ -6657,7 +6744,7 @@
    "imagem": "https://cdn.kwara.com.br/lot-images/b6f29644-8754-4ec2-aa91-ed23374e3792.thumbnail.jpg",
    "observacoes": [],
    "detalhes": {
-    "lances": 7,
+    "lances": 8,
     "vendedor": "Total Express"
    },
    "prioridade": false,
@@ -6692,13 +6779,17 @@
     {
      "data": "2026-12-26",
      "preco": 282.0
+    },
+    {
+     "data": "2026-12-27",
+     "preco": 302.0
     }
    ],
-   "preco_anterior": 262.0,
+   "preco_anterior": 282.0,
    "variacao": 20.0,
-   "variacao_pct": 7.6,
-   "variacao_em": "2026-12-26",
-   "variacao_total_pct": 74.1,
+   "variacao_pct": 7.1,
+   "variacao_em": "2026-12-27",
+   "variacao_total_pct": 86.4,
    "baixou_preco": false,
    "subiu_preco": true
   },
@@ -6707,7 +6798,7 @@
    "id": "kwara-1776243700452558513",
    "titulo": "Fritadeira Mondial",
    "categoria": "Eletrônicos e eletrodomésticos",
-   "lance_atual": 112.0,
+   "lance_atual": 132.0,
    "encerramento": "2026-12-29 09:42",
    "cidade": "Embu das Artes",
    "uf": "SP",
@@ -6717,7 +6808,7 @@
    "imagem": "https://cdn.kwara.com.br/lot-images/d30564ff-c357-4a37-8407-310d35c00613.thumbnail.jpg",
    "observacoes": [],
    "detalhes": {
-    "lances": 2,
+    "lances": 3,
     "vendedor": "Total Express"
    },
    "prioridade": false,
@@ -6732,13 +6823,17 @@
     {
      "data": "2026-12-21",
      "preco": 112.0
+    },
+    {
+     "data": "2026-12-27",
+     "preco": 132.0
     }
    ],
-   "preco_anterior": 92.0,
+   "preco_anterior": 112.0,
    "variacao": 20.0,
-   "variacao_pct": 21.7,
-   "variacao_em": "2026-12-21",
-   "variacao_total_pct": 21.7,
+   "variacao_pct": 17.9,
+   "variacao_em": "2026-12-27",
+   "variacao_total_pct": 43.5,
    "baixou_preco": false,
    "subiu_preco": true
   },
@@ -6747,7 +6842,7 @@
    "id": "kwara-1776243700444169904",
    "titulo": "Forno e fritadeira Oster",
    "categoria": "Eletrônicos e eletrodomésticos",
-   "lance_atual": 302.0,
+   "lance_atual": 322.0,
    "encerramento": "2026-12-29 09:43",
    "cidade": "Embu das Artes",
    "uf": "SP",
@@ -6757,7 +6852,7 @@
    "imagem": "https://cdn.kwara.com.br/lot-images/71d73481-5acb-4e32-aa29-144c398f4d66.thumbnail.jpg",
    "observacoes": [],
    "detalhes": {
-    "lances": 8,
+    "lances": 9,
     "vendedor": "Total Express"
    },
    "prioridade": false,
@@ -6788,13 +6883,17 @@
     {
      "data": "2026-12-26",
      "preco": 302.0
+    },
+    {
+     "data": "2026-12-27",
+     "preco": 322.0
     }
    ],
-   "preco_anterior": 282.0,
+   "preco_anterior": 302.0,
    "variacao": 20.0,
-   "variacao_pct": 7.1,
-   "variacao_em": "2026-12-26",
-   "variacao_total_pct": 86.4,
+   "variacao_pct": 6.6,
+   "variacao_em": "2026-12-27",
+   "variacao_total_pct": 98.8,
    "baixou_preco": false,
    "subiu_preco": true
   },
@@ -6803,7 +6902,7 @@
    "id": "kwara-1776243700410615466",
    "titulo": "Fritadeira Oster Oven Fryer",
    "categoria": "Eletrônicos e eletrodomésticos",
-   "lance_atual": 208.0,
+   "lance_atual": 248.0,
    "encerramento": "2026-12-29 09:44",
    "cidade": "Embu das Artes",
    "uf": "SP",
@@ -6813,7 +6912,7 @@
    "imagem": "https://cdn.kwara.com.br/lot-images/ed828799-490e-4683-832f-24d8c112a262.thumbnail.jpg",
    "observacoes": [],
    "detalhes": {
-    "lances": 6,
+    "lances": 9,
     "vendedor": "Total Express"
    },
    "prioridade": false,
@@ -6832,13 +6931,17 @@
     {
      "data": "2026-12-20",
      "preco": 208.0
+    },
+    {
+     "data": "2026-12-27",
+     "preco": 248.0
     }
    ],
-   "preco_anterior": 128.0,
-   "variacao": 80.0,
-   "variacao_pct": 62.5,
-   "variacao_em": "2026-12-20",
-   "variacao_total_pct": 92.6,
+   "preco_anterior": 208.0,
+   "variacao": 40.0,
+   "variacao_pct": 19.2,
+   "variacao_em": "2026-12-27",
+   "variacao_total_pct": 129.6,
    "baixou_preco": false,
    "subiu_preco": true
   },
@@ -6847,7 +6950,7 @@
    "id": "kwara-1776243700360283805",
    "titulo": "4 Itens: climatizadores de ar portáteis",
    "categoria": "Eletrônicos e eletrodomésticos",
-   "lance_atual": 484.0,
+   "lance_atual": 664.0,
    "encerramento": "2026-12-29 09:47",
    "cidade": "Embu das Artes",
    "uf": "SP",
@@ -6857,7 +6960,7 @@
    "imagem": "https://cdn.kwara.com.br/lot-images/b95447ec-8a5c-4686-894d-ec37f12233d0.thumbnail.jpg",
    "observacoes": [],
    "detalhes": {
-    "lances": 6,
+    "lances": 19,
     "vendedor": "Total Express"
    },
    "prioridade": false,
@@ -6872,13 +6975,17 @@
     {
      "data": "2026-12-26",
      "preco": 484.0
+    },
+    {
+     "data": "2026-12-27",
+     "preco": 664.0
     }
    ],
-   "preco_anterior": 464.0,
-   "variacao": 20.0,
-   "variacao_pct": 4.3,
-   "variacao_em": "2026-12-26",
-   "variacao_total_pct": 4.3,
+   "preco_anterior": 484.0,
+   "variacao": 180.0,
+   "variacao_pct": 37.2,
+   "variacao_em": "2026-12-27",
+   "variacao_total_pct": 43.1,
    "baixou_preco": false,
    "subiu_preco": true
   },
@@ -6887,7 +6994,7 @@
    "id": "kwara-1776243700335117976",
    "titulo": "Fritadeira digital Oster",
    "categoria": "Eletrônicos e eletrodomésticos",
-   "lance_atual": 156.0,
+   "lance_atual": 196.0,
    "encerramento": "2026-12-29 09:49",
    "cidade": "Embu das Artes",
    "uf": "SP",
@@ -6897,7 +7004,7 @@
    "imagem": "https://cdn.kwara.com.br/lot-images/7a97bcc1-2556-4133-85c0-21f6aaffd5ac.thumbnail.jpg",
    "observacoes": [],
    "detalhes": {
-    "lances": 4,
+    "lances": 6,
     "vendedor": "Total Express"
    },
    "prioridade": false,
@@ -6920,13 +7027,17 @@
     {
      "data": "2026-12-26",
      "preco": 156.0
+    },
+    {
+     "data": "2026-12-27",
+     "preco": 196.0
     }
    ],
-   "preco_anterior": 136.0,
-   "variacao": 20.0,
-   "variacao_pct": 14.7,
-   "variacao_em": "2026-12-26",
-   "variacao_total_pct": 62.5,
+   "preco_anterior": 156.0,
+   "variacao": 40.0,
+   "variacao_pct": 25.6,
+   "variacao_em": "2026-12-27",
+   "variacao_total_pct": 104.2,
    "baixou_preco": false,
    "subiu_preco": true
   },
@@ -6935,7 +7046,7 @@
    "id": "kwara-1776243700284786321",
    "titulo": "Fritadeira Oven Fryer Oster",
    "categoria": "Eletrônicos e eletrodomésticos",
-   "lance_atual": 208.0,
+   "lance_atual": 248.0,
    "encerramento": "2026-12-29 09:50",
    "cidade": "Embu das Artes",
    "uf": "SP",
@@ -6945,7 +7056,7 @@
    "imagem": "https://cdn.kwara.com.br/lot-images/65f21ea6-9b1c-4b25-b423-89578bb75861.thumbnail.jpg",
    "observacoes": [],
    "detalhes": {
-    "lances": 6,
+    "lances": 9,
     "vendedor": "Total Express"
    },
    "prioridade": false,
@@ -6972,13 +7083,17 @@
     {
      "data": "2026-12-20",
      "preco": 208.0
+    },
+    {
+     "data": "2026-12-27",
+     "preco": 248.0
     }
    ],
-   "preco_anterior": 168.0,
+   "preco_anterior": 208.0,
    "variacao": 40.0,
-   "variacao_pct": 23.8,
-   "variacao_em": "2026-12-20",
-   "variacao_total_pct": 92.6,
+   "variacao_pct": 19.2,
+   "variacao_em": "2026-12-27",
+   "variacao_total_pct": 129.6,
    "baixou_preco": false,
    "subiu_preco": true
   },
@@ -6987,7 +7102,7 @@
    "id": "kwara-1776243700259620495",
    "titulo": "Condensadora Philco",
    "categoria": "Eletrônicos e eletrodomésticos",
-   "lance_atual": 249.8,
+   "lance_atual": 269.8,
    "encerramento": "2026-12-29 09:51",
    "cidade": "Embu das Artes",
    "uf": "SP",
@@ -6997,7 +7112,7 @@
    "imagem": "https://cdn.kwara.com.br/lot-images/ee66f8a3-cadd-4fe1-bab8-88bd7946a05a.thumbnail.jpg",
    "observacoes": [],
    "detalhes": {
-    "lances": 1,
+    "lances": 2,
     "vendedor": "Total Express"
    },
    "prioridade": false,
@@ -7008,21 +7123,26 @@
     {
      "data": "2026-12-21",
      "preco": 249.8
+    },
+    {
+     "data": "2026-12-27",
+     "preco": 269.8
     }
    ],
-   "preco_anterior": null,
-   "variacao": null,
-   "variacao_pct": null,
-   "variacao_em": null,
+   "preco_anterior": 249.8,
+   "variacao": 20.0,
+   "variacao_pct": 8.0,
+   "variacao_em": "2026-12-27",
+   "variacao_total_pct": 8.0,
    "baixou_preco": false,
-   "subiu_preco": false
+   "subiu_preco": true
   },
   {
    "fonte": "Kwara",
    "id": "kwara-1777703412138247245",
    "titulo": "5 itens: Climatizador",
    "categoria": "Eletrônicos e eletrodomésticos",
-   "lance_atual": 565.0,
+   "lance_atual": 825.0,
    "encerramento": "2026-12-29 09:56",
    "cidade": "Embu das Artes",
    "uf": "SP",
@@ -7032,7 +7152,7 @@
    "imagem": "https://cdn.kwara.com.br/lot-images/2743b478-814e-41a2-b3d5-c9c99d7ba254.thumbnail.jpg",
    "observacoes": [],
    "detalhes": {
-    "lances": 20,
+    "lances": 35,
     "vendedor": "Total Express"
    },
    "prioridade": false,
@@ -7063,13 +7183,17 @@
     {
      "data": "2026-12-26",
      "preco": 565.0
+    },
+    {
+     "data": "2026-12-27",
+     "preco": 825.0
     }
    ],
-   "preco_anterior": 545.0,
-   "variacao": 20.0,
-   "variacao_pct": 3.7,
-   "variacao_em": "2026-12-26",
-   "variacao_total_pct": 113.2,
+   "preco_anterior": 565.0,
+   "variacao": 260.0,
+   "variacao_pct": 46.0,
+   "variacao_em": "2026-12-27",
+   "variacao_total_pct": 211.3,
    "baixou_preco": false,
    "subiu_preco": true
   },
@@ -7183,7 +7307,7 @@
    "id": "kwara-1781115046152111515",
    "titulo": "Ventilador de teto",
    "categoria": "Eletrônicos e eletrodomésticos",
-   "lance_atual": 107.0,
+   "lance_atual": 167.0,
    "encerramento": "2026-12-29 10:13",
    "cidade": "Embu das Artes",
    "uf": "SP",
@@ -7193,7 +7317,7 @@
    "imagem": "https://cdn.kwara.com.br/lot-images/42abfda5-8f45-420e-bdcb-535e744b52db.thumbnail.jpg",
    "observacoes": [],
    "detalhes": {
-    "lances": 3,
+    "lances": 6,
     "vendedor": "Shopee"
    },
    "prioridade": false,
@@ -7212,13 +7336,17 @@
     {
      "data": "2026-12-25",
      "preco": 107.0
+    },
+    {
+     "data": "2026-12-27",
+     "preco": 167.0
     }
    ],
-   "preco_anterior": 87.0,
-   "variacao": 20.0,
-   "variacao_pct": 23.0,
-   "variacao_em": "2026-12-25",
-   "variacao_total_pct": 59.7,
+   "preco_anterior": 107.0,
+   "variacao": 60.0,
+   "variacao_pct": 56.1,
+   "variacao_em": "2026-12-27",
+   "variacao_total_pct": 149.3,
    "baixou_preco": false,
    "subiu_preco": true
   },
@@ -7227,7 +7355,7 @@
    "id": "kwara-1781115046085002631",
    "titulo": "Cafeteira expresso 3 Corações preta Lov 220V 20039022",
    "categoria": "Eletrônicos e eletrodomésticos",
-   "lance_atual": 85.0,
+   "lance_atual": 125.0,
    "encerramento": "2026-12-29 10:18",
    "cidade": "Embu das Artes",
    "uf": "SP",
@@ -7237,7 +7365,7 @@
    "imagem": "https://cdn.kwara.com.br/lot-images/1beadfd0-163d-4b47-934a-5ae661166440.thumbnail.jpg",
    "observacoes": [],
    "detalhes": {
-    "lances": 1,
+    "lances": 3,
     "vendedor": "Shopee"
    },
    "prioridade": false,
@@ -7248,14 +7376,19 @@
     {
      "data": "2026-12-23",
      "preco": 85.0
+    },
+    {
+     "data": "2026-12-27",
+     "preco": 125.0
     }
    ],
-   "preco_anterior": null,
-   "variacao": null,
-   "variacao_pct": null,
-   "variacao_em": null,
+   "preco_anterior": 85.0,
+   "variacao": 40.0,
+   "variacao_pct": 47.1,
+   "variacao_em": "2026-12-27",
+   "variacao_total_pct": 47.1,
    "baixou_preco": false,
-   "subiu_preco": false
+   "subiu_preco": true
   },
   {
    "fonte": "Kwara",
@@ -7272,7 +7405,7 @@
    "imagem": "https://cdn.kwara.com.br/lot-images/228c88b8-4f6e-4129-ac5c-5f8209e78aa4.thumbnail.jpg",
    "observacoes": [],
    "detalhes": {
-    "lances": 0,
+    "lances": 1,
     "vendedor": "Shopee"
    },
    "prioridade": false,
@@ -8309,7 +8442,7 @@
    "id": "kwara-1777679966750639599",
    "titulo": "Cafeteira Nespresso",
    "categoria": "Eletrônicos e eletrodomésticos",
-   "lance_atual": 220.0,
+   "lance_atual": 360.0,
    "encerramento": "2026-12-29 15:20",
    "cidade": "São Paulo",
    "uf": "SP",
@@ -8319,7 +8452,7 @@
    "imagem": "https://cdn.kwara.com.br/lot-images/7191eec5-ae51-458c-91c6-baa721b9687a.thumbnail.jpg",
    "observacoes": [],
    "detalhes": {
-    "lances": 6,
+    "lances": 12,
     "vendedor": "OLI CLINIQUE"
    },
    "prioridade": false,
@@ -8334,13 +8467,17 @@
     {
      "data": "2026-12-26",
      "preco": 220.0
+    },
+    {
+     "data": "2026-12-27",
+     "preco": 360.0
     }
    ],
-   "preco_anterior": 200.0,
-   "variacao": 20.0,
-   "variacao_pct": 10.0,
-   "variacao_em": "2026-12-26",
-   "variacao_total_pct": 10.0,
+   "preco_anterior": 220.0,
+   "variacao": 140.0,
+   "variacao_pct": 63.6,
+   "variacao_em": "2026-12-27",
+   "variacao_total_pct": 80.0,
    "baixou_preco": false,
    "subiu_preco": true
   },
@@ -17249,7 +17386,7 @@
    "id": "kwara-1775477803353900385",
    "titulo": "iPad Apple A-1395 - SCO3629",
    "categoria": "Eletrônicos e eletrodomésticos",
-   "lance_atual": 238.0,
+   "lance_atual": 258.0,
    "encerramento": "2027-01-05 11:00",
    "cidade": "São Paulo",
    "uf": "SP",
@@ -17259,7 +17396,7 @@
    "imagem": "https://cdn.kwara.com.br/lot-images/6d9b913e-9810-42a1-bbd4-a546d5850b82.thumbnail.jpg",
    "observacoes": [],
    "detalhes": {
-    "lances": 8,
+    "lances": 9,
     "vendedor": "MC Outlet"
    },
    "prioridade": false,
@@ -17298,13 +17435,17 @@
     {
      "data": "2026-12-26",
      "preco": 238.0
+    },
+    {
+     "data": "2026-12-27",
+     "preco": 258.0
     }
    ],
-   "preco_anterior": 218.0,
+   "preco_anterior": 238.0,
    "variacao": 20.0,
-   "variacao_pct": 9.2,
-   "variacao_em": "2026-12-26",
-   "variacao_total_pct": 142.9,
+   "variacao_pct": 8.4,
+   "variacao_em": "2026-12-27",
+   "variacao_total_pct": 163.3,
    "baixou_preco": false,
    "subiu_preco": true
   },
@@ -17497,7 +17638,7 @@
    "id": "kwara-1775477803328734553",
    "titulo": "iPad Apple Air A1474 - SCO3611",
    "categoria": "Eletrônicos e eletrodomésticos",
-   "lance_atual": 235.0,
+   "lance_atual": 255.0,
    "encerramento": "2027-01-05 11:02",
    "cidade": "São Paulo",
    "uf": "SP",
@@ -17507,7 +17648,7 @@
    "imagem": "https://cdn.kwara.com.br/lot-images/4def25cb-abdc-4d92-9d4b-69d1313cba3e.thumbnail.jpg",
    "observacoes": [],
    "detalhes": {
-    "lances": 4,
+    "lances": 5,
     "vendedor": "MC Outlet"
    },
    "prioridade": false,
@@ -17530,13 +17671,17 @@
     {
      "data": "2026-12-24",
      "preco": 235.0
+    },
+    {
+     "data": "2026-12-27",
+     "preco": 255.0
     }
    ],
-   "preco_anterior": 215.0,
+   "preco_anterior": 235.0,
    "variacao": 20.0,
-   "variacao_pct": 9.3,
-   "variacao_em": "2026-12-24",
-   "variacao_total_pct": 34.3,
+   "variacao_pct": 8.5,
+   "variacao_em": "2026-12-27",
+   "variacao_total_pct": 45.7,
    "baixou_preco": false,
    "subiu_preco": true
   },
@@ -17751,7 +17896,7 @@
    "id": "kwara-1775477803286791500",
    "titulo": "iPad Apple Air A1474 - SCO3613",
    "categoria": "Eletrônicos e eletrodomésticos",
-   "lance_atual": 235.0,
+   "lance_atual": 255.0,
    "encerramento": "2027-01-05 11:05",
    "cidade": "São Paulo",
    "uf": "SP",
@@ -17761,7 +17906,7 @@
    "imagem": "https://cdn.kwara.com.br/lot-images/e7e6c578-ef77-4811-ae9d-ff112509b336.thumbnail.jpg",
    "observacoes": [],
    "detalhes": {
-    "lances": 4,
+    "lances": 5,
     "vendedor": "MC Outlet"
    },
    "prioridade": false,
@@ -17784,13 +17929,17 @@
     {
      "data": "2026-12-22",
      "preco": 235.0
+    },
+    {
+     "data": "2026-12-27",
+     "preco": 255.0
     }
    ],
-   "preco_anterior": 215.0,
+   "preco_anterior": 235.0,
    "variacao": 20.0,
-   "variacao_pct": 9.3,
-   "variacao_em": "2026-12-22",
-   "variacao_total_pct": 34.3,
+   "variacao_pct": 8.5,
+   "variacao_em": "2026-12-27",
+   "variacao_total_pct": 45.7,
    "baixou_preco": false,
    "subiu_preco": true
   },
@@ -23486,7 +23635,7 @@
    "id": "kwara-1775341831274366643",
    "titulo": "Aprox. 10 itens: Ventiladores Mondial diversos (Saldo D) - M 2248",
    "categoria": "Eletrônicos e eletrodomésticos",
-   "lance_atual": 392.0,
+   "lance_atual": 412.0,
    "encerramento": "2027-01-07 13:08",
    "cidade": "São Paulo",
    "uf": "SP",
@@ -23496,7 +23645,7 @@
    "imagem": "https://cdn.kwara.com.br/lot-images/084d5bca-b904-4a7f-a74a-6e8c1db127e1.thumbnail.jpg",
    "observacoes": [],
    "detalhes": {
-    "lances": 5,
+    "lances": 6,
     "vendedor": "Armazém 7"
    },
    "prioridade": false,
@@ -23515,13 +23664,17 @@
     {
      "data": "2026-12-26",
      "preco": 392.0
+    },
+    {
+     "data": "2026-12-27",
+     "preco": 412.0
     }
    ],
-   "preco_anterior": 352.0,
-   "variacao": 40.0,
-   "variacao_pct": 11.4,
-   "variacao_em": "2026-12-26",
-   "variacao_total_pct": 18.1,
+   "preco_anterior": 392.0,
+   "variacao": 20.0,
+   "variacao_pct": 5.1,
+   "variacao_em": "2026-12-27",
+   "variacao_total_pct": 24.1,
    "baixou_preco": false,
    "subiu_preco": true
   },
@@ -23880,7 +24033,7 @@
    "id": "kwara-1775341830821381719",
    "titulo": "Aprox. 10 itens: Ventiladores Britânia diversos (Saldo D) - M 2266",
    "categoria": "Eletrônicos e eletrodomésticos",
-   "lance_atual": 312.0,
+   "lance_atual": 332.0,
    "encerramento": "2027-01-07 13:24",
    "cidade": "São Paulo",
    "uf": "SP",
@@ -23890,7 +24043,7 @@
    "imagem": "https://cdn.kwara.com.br/lot-images/741a24ff-020b-4346-92b2-130964429cd6.thumbnail.jpg",
    "observacoes": [],
    "detalhes": {
-    "lances": 1,
+    "lances": 2,
     "vendedor": "Armazém 7"
    },
    "prioridade": false,
@@ -23901,14 +24054,19 @@
     {
      "data": "2026-12-22",
      "preco": 312.0
+    },
+    {
+     "data": "2026-12-27",
+     "preco": 332.0
     }
    ],
-   "preco_anterior": null,
-   "variacao": null,
-   "variacao_pct": null,
-   "variacao_em": null,
+   "preco_anterior": 312.0,
+   "variacao": 20.0,
+   "variacao_pct": 6.4,
+   "variacao_em": "2026-12-27",
+   "variacao_total_pct": 6.4,
    "baixou_preco": false,
-   "subiu_preco": false
+   "subiu_preco": true
   },
   {
    "fonte": "Kwara",
@@ -67787,7 +67945,7 @@
    "id": "palacio-1618924",
    "titulo": "TANQUINHO SUGGAR 8KG BR 220V 1- FOGAO MONA...",
    "categoria": "Eletrônicos e eletrodomésticos",
-   "lance_atual": 300.0,
+   "lance_atual": 350.0,
    "encerramento": "2026-12-28 10:00",
    "cidade": "Juatuba",
    "uf": "MG",
@@ -67822,13 +67980,17 @@
     {
      "data": "2026-12-26",
      "preco": 300.0
+    },
+    {
+     "data": "2026-12-27",
+     "preco": 350.0
     }
    ],
-   "preco_anterior": 150.0,
-   "variacao": 150.0,
-   "variacao_pct": 100.0,
-   "variacao_em": "2026-12-26",
-   "variacao_total_pct": 1775.0,
+   "preco_anterior": 300.0,
+   "variacao": 50.0,
+   "variacao_pct": 16.7,
+   "variacao_em": "2026-12-27",
+   "variacao_total_pct": 2087.5,
    "baixou_preco": false,
    "subiu_preco": true
   },
@@ -67837,7 +67999,7 @@
    "id": "palacio-1618938",
    "titulo": "MICROONDAS ELECTROLUX MEO44 34L BR 110V 1-...",
    "categoria": "Eletrônicos e eletrodomésticos",
-   "lance_atual": 700.0,
+   "lance_atual": 750.0,
    "encerramento": "2026-12-28 10:00",
    "cidade": "Juatuba",
    "uf": "MG",
@@ -67876,13 +68038,17 @@
     {
      "data": "2026-12-26",
      "preco": 700.0
+    },
+    {
+     "data": "2026-12-27",
+     "preco": 750.0
     }
    ],
-   "preco_anterior": 600.0,
-   "variacao": 100.0,
-   "variacao_pct": 16.7,
-   "variacao_em": "2026-12-26",
-   "variacao_total_pct": 250.0,
+   "preco_anterior": 700.0,
+   "variacao": 50.0,
+   "variacao_pct": 7.1,
+   "variacao_em": "2026-12-27",
+   "variacao_total_pct": 275.0,
    "baixou_preco": false,
    "subiu_preco": true
   },
@@ -68099,7 +68265,7 @@
    "id": "palacio-1618965",
    "titulo": "- 1 MONITOR VIVIDO COM TELA EXIBINDO A MENSAG...",
    "categoria": "Eletrônicos e eletrodomésticos",
-   "lance_atual": 200.0,
+   "lance_atual": 250.0,
    "encerramento": "2026-12-28 10:00",
    "cidade": "Juatuba",
    "uf": "MG",
@@ -68130,13 +68296,17 @@
     {
      "data": "2026-12-25",
      "preco": 200.0
+    },
+    {
+     "data": "2026-12-27",
+     "preco": 250.0
     }
    ],
-   "preco_anterior": 150.0,
+   "preco_anterior": 200.0,
    "variacao": 50.0,
-   "variacao_pct": 33.3,
-   "variacao_em": "2026-12-25",
-   "variacao_total_pct": 100.0,
+   "variacao_pct": 25.0,
+   "variacao_em": "2026-12-27",
+   "variacao_total_pct": 150.0,
    "baixou_preco": false,
    "subiu_preco": true
   },
@@ -68145,7 +68315,7 @@
    "id": "palacio-1618927",
    "titulo": "PURIFICADOR DE AGUA CPC31AB NATURAL BR NA ...",
    "categoria": "Eletrônicos e eletrodomésticos",
-   "lance_atual": 650.0,
+   "lance_atual": 850.0,
    "encerramento": "2026-12-28 10:00",
    "cidade": "Juatuba",
    "uf": "MG",
@@ -68180,13 +68350,17 @@
     {
      "data": "2026-12-26",
      "preco": 650.0
+    },
+    {
+     "data": "2026-12-27",
+     "preco": 850.0
     }
    ],
-   "preco_anterior": 550.0,
-   "variacao": 100.0,
-   "variacao_pct": 18.2,
-   "variacao_em": "2026-12-26",
-   "variacao_total_pct": 160.0,
+   "preco_anterior": 650.0,
+   "variacao": 200.0,
+   "variacao_pct": 30.8,
+   "variacao_em": "2026-12-27",
+   "variacao_total_pct": 240.0,
    "baixou_preco": false,
    "subiu_preco": true
   },
@@ -68195,7 +68369,7 @@
    "id": "palacio-1618980",
    "titulo": "- 1 FORNO ELÉTRICO DE EMBUTIR BRASTEMP, TIPO ...",
    "categoria": "Eletrônicos e eletrodomésticos",
-   "lance_atual": 350.0,
+   "lance_atual": 700.0,
    "encerramento": "2026-12-28 10:00",
    "cidade": "Juatuba",
    "uf": "MG",
@@ -68230,13 +68404,17 @@
     {
      "data": "2026-12-25",
      "preco": 350.0
+    },
+    {
+     "data": "2026-12-27",
+     "preco": 700.0
     }
    ],
-   "preco_anterior": 150.0,
-   "variacao": 200.0,
-   "variacao_pct": 133.3,
-   "variacao_em": "2026-12-25",
-   "variacao_total_pct": 600.0,
+   "preco_anterior": 350.0,
+   "variacao": 350.0,
+   "variacao_pct": 100.0,
+   "variacao_em": "2026-12-27",
+   "variacao_total_pct": 1300.0,
    "baixou_preco": false,
    "subiu_preco": true
   },
@@ -68391,7 +68569,7 @@
    "id": "palacio-1618933",
    "titulo": "PURIFICADOR ELECTROLUX MESA PC01B BR 110V ...",
    "categoria": "Eletrônicos e eletrodomésticos",
-   "lance_atual": 450.0,
+   "lance_atual": 500.0,
    "encerramento": "2026-12-28 10:00",
    "cidade": "Juatuba",
    "uf": "MG",
@@ -68418,13 +68596,17 @@
     {
      "data": "2026-12-24",
      "preco": 450.0
+    },
+    {
+     "data": "2026-12-27",
+     "preco": 500.0
     }
    ],
-   "preco_anterior": 300.0,
-   "variacao": 150.0,
-   "variacao_pct": 50.0,
-   "variacao_em": "2026-12-24",
-   "variacao_total_pct": 50.0,
+   "preco_anterior": 450.0,
+   "variacao": 50.0,
+   "variacao_pct": 11.1,
+   "variacao_em": "2026-12-27",
+   "variacao_total_pct": 66.7,
    "baixou_preco": false,
    "subiu_preco": true
   },
@@ -68645,7 +68827,7 @@
    "id": "palacio-1618950",
    "titulo": "LAVA E SECA SMART MIDEA 11KG MF200D110WB T...",
    "categoria": "Eletrônicos e eletrodomésticos",
-   "lance_atual": 1350.0,
+   "lance_atual": 1400.0,
    "encerramento": "2026-12-28 10:00",
    "cidade": "Juatuba",
    "uf": "MG",
@@ -68688,13 +68870,17 @@
     {
      "data": "2026-12-26",
      "preco": 1350.0
+    },
+    {
+     "data": "2026-12-27",
+     "preco": 1400.0
     }
    ],
-   "preco_anterior": 1100.0,
-   "variacao": 250.0,
-   "variacao_pct": 22.7,
-   "variacao_em": "2026-12-26",
-   "variacao_total_pct": 350.0,
+   "preco_anterior": 1350.0,
+   "variacao": 50.0,
+   "variacao_pct": 3.7,
+   "variacao_em": "2026-12-27",
+   "variacao_total_pct": 366.7,
    "baixou_preco": false,
    "subiu_preco": true
   },
@@ -68740,7 +68926,7 @@
    "id": "palacio-1618944",
    "titulo": "APROXIMADAMENTE 16 ELETRODOMÉSTICOS, CONTENDO...",
    "categoria": "Eletrônicos e eletrodomésticos",
-   "lance_atual": 550.0,
+   "lance_atual": 800.0,
    "encerramento": "2026-12-28 10:00",
    "cidade": "Juatuba",
    "uf": "MG",
@@ -68779,13 +68965,17 @@
     {
      "data": "2026-12-26",
      "preco": 550.0
+    },
+    {
+     "data": "2026-12-27",
+     "preco": 800.0
     }
    ],
-   "preco_anterior": 500.0,
-   "variacao": 50.0,
-   "variacao_pct": 10.0,
-   "variacao_em": "2026-12-26",
-   "variacao_total_pct": 266.7,
+   "preco_anterior": 550.0,
+   "variacao": 250.0,
+   "variacao_pct": 45.5,
+   "variacao_em": "2026-12-27",
+   "variacao_total_pct": 433.3,
    "baixou_preco": false,
    "subiu_preco": true
   },
@@ -68794,7 +68984,7 @@
    "id": "palacio-1618942",
    "titulo": "FORNO AIR FRYER FOGATTI PRETO 22 LITROS 1...",
    "categoria": "Eletrônicos e eletrodomésticos",
-   "lance_atual": 350.0,
+   "lance_atual": 400.0,
    "encerramento": "2026-12-28 10:00",
    "cidade": "Juatuba",
    "uf": "MG",
@@ -68829,13 +69019,17 @@
     {
      "data": "2026-12-26",
      "preco": 350.0
+    },
+    {
+     "data": "2026-12-27",
+     "preco": 400.0
     }
    ],
-   "preco_anterior": 200.0,
-   "variacao": 150.0,
-   "variacao_pct": 75.0,
-   "variacao_em": "2026-12-26",
-   "variacao_total_pct": 250.0,
+   "preco_anterior": 350.0,
+   "variacao": 50.0,
+   "variacao_pct": 14.3,
+   "variacao_em": "2026-12-27",
+   "variacao_total_pct": 300.0,
    "baixou_preco": false,
    "subiu_preco": true
   },
@@ -68898,7 +69092,7 @@
    "id": "palacio-1618940",
    "titulo": "APROXIMADAMENTE 45 ITENS DE ELETRODOMÉSTICOS,...",
    "categoria": "Eletrônicos e eletrodomésticos",
-   "lance_atual": 500.0,
+   "lance_atual": 800.0,
    "encerramento": "2026-12-28 10:00",
    "cidade": "Juatuba",
    "uf": "MG",
@@ -68933,13 +69127,17 @@
     {
      "data": "2026-12-26",
      "preco": 500.0
+    },
+    {
+     "data": "2026-12-27",
+     "preco": 800.0
     }
    ],
-   "preco_anterior": 300.0,
-   "variacao": 200.0,
-   "variacao_pct": 66.7,
-   "variacao_em": "2026-12-26",
-   "variacao_total_pct": 900.0,
+   "preco_anterior": 500.0,
+   "variacao": 300.0,
+   "variacao_pct": 60.0,
+   "variacao_em": "2026-12-27",
+   "variacao_total_pct": 1500.0,
    "baixou_preco": false,
    "subiu_preco": true
   },
@@ -68948,7 +69146,7 @@
    "id": "palacio-1618939",
    "titulo": "1 - LAVADORA COLORMAQ 127V 1 - LAVADORA LIBE...",
    "categoria": "Eletrônicos e eletrodomésticos",
-   "lance_atual": 500.0,
+   "lance_atual": 650.0,
    "encerramento": "2026-12-28 10:00",
    "cidade": "Juatuba",
    "uf": "MG",
@@ -68987,13 +69185,17 @@
     {
      "data": "2026-12-26",
      "preco": 500.0
+    },
+    {
+     "data": "2026-12-27",
+     "preco": 650.0
     }
    ],
-   "preco_anterior": 450.0,
-   "variacao": 50.0,
-   "variacao_pct": 11.1,
-   "variacao_em": "2026-12-26",
-   "variacao_total_pct": 400.0,
+   "preco_anterior": 500.0,
+   "variacao": 150.0,
+   "variacao_pct": 30.0,
+   "variacao_em": "2026-12-27",
+   "variacao_total_pct": 550.0,
    "baixou_preco": false,
    "subiu_preco": true
   },
@@ -69100,7 +69302,7 @@
    "id": "palacio-1618681",
    "titulo": "2 - BALCÃO DE COZINHA PARA COOKTOP 4 BOCAS TU...",
    "categoria": "Eletrônicos e eletrodomésticos",
-   "lance_atual": null,
+   "lance_atual": 50.0,
    "encerramento": "2026-12-29 10:00",
    "cidade": "Juatuba",
    "uf": "MG",
@@ -69117,7 +69319,12 @@
    "destaque": false,
    "coletor": "Palácio dos Leilões",
    "primeiro_visto": "2026-12-23",
-   "historico_precos": [],
+   "historico_precos": [
+    {
+     "data": "2026-12-27",
+     "preco": 50.0
+    }
+   ],
    "preco_anterior": null,
    "variacao": null,
    "variacao_pct": null,
@@ -69130,7 +69337,7 @@
    "id": "palacio-1618683",
    "titulo": "4 - BALCAO PARA COOKTOP VIOLETA 5 BOCAS BRANC...",
    "categoria": "Eletrônicos e eletrodomésticos",
-   "lance_atual": null,
+   "lance_atual": 50.0,
    "encerramento": "2026-12-29 10:00",
    "cidade": "Juatuba",
    "uf": "MG",
@@ -69147,7 +69354,12 @@
    "destaque": false,
    "coletor": "Palácio dos Leilões",
    "primeiro_visto": "2026-12-23",
-   "historico_precos": [],
+   "historico_precos": [
+    {
+     "data": "2026-12-27",
+     "preco": 50.0
+    }
+   ],
    "preco_anterior": null,
    "variacao": null,
    "variacao_pct": null,
@@ -69160,7 +69372,7 @@
    "id": "palacio-1618705",
    "titulo": "1 - FORNO ELÉTRICO 66 LITROS PRETO BRANCO 127...",
    "categoria": "Eletrônicos e eletrodomésticos",
-   "lance_atual": null,
+   "lance_atual": 50.0,
    "encerramento": "2026-12-29 10:00",
    "cidade": "Juatuba",
    "uf": "MG",
@@ -69177,7 +69389,12 @@
    "destaque": false,
    "coletor": "Palácio dos Leilões",
    "primeiro_visto": "2026-12-23",
-   "historico_precos": [],
+   "historico_precos": [
+    {
+     "data": "2026-12-27",
+     "preco": 50.0
+    }
+   ],
    "preco_anterior": null,
    "variacao": null,
    "variacao_pct": null,
@@ -69190,7 +69407,7 @@
    "id": "palacio-1618714",
    "titulo": "7 - BALCÃO DE COZINHA PARA COOKTOP 4 E 5 BOCA...",
    "categoria": "Eletrônicos e eletrodomésticos",
-   "lance_atual": null,
+   "lance_atual": 50.0,
    "encerramento": "2026-12-29 10:00",
    "cidade": "Juatuba",
    "uf": "MG",
@@ -69207,7 +69424,12 @@
    "destaque": false,
    "coletor": "Palácio dos Leilões",
    "primeiro_visto": "2026-12-23",
-   "historico_precos": [],
+   "historico_precos": [
+    {
+     "data": "2026-12-27",
+     "preco": 50.0
+    }
+   ],
    "preco_anterior": null,
    "variacao": null,
    "variacao_pct": null,
@@ -69220,7 +69442,7 @@
    "id": "palacio-1618715",
    "titulo": "4 - BALCÃO DE COZINHA PARA COOKTOP 5 BOCAS TU...",
    "categoria": "Eletrônicos e eletrodomésticos",
-   "lance_atual": null,
+   "lance_atual": 50.0,
    "encerramento": "2026-12-29 10:00",
    "cidade": "Juatuba",
    "uf": "MG",
@@ -69237,7 +69459,12 @@
    "destaque": false,
    "coletor": "Palácio dos Leilões",
    "primeiro_visto": "2026-12-23",
-   "historico_precos": [],
+   "historico_precos": [
+    {
+     "data": "2026-12-27",
+     "preco": 50.0
+    }
+   ],
    "preco_anterior": null,
    "variacao": null,
    "variacao_pct": null,
@@ -69418,7 +69645,7 @@
    "id": "palacio-1618260",
    "titulo": "- MONITOR LED TRONOS TRS-20W DE 20 POLEGADAS,...",
    "categoria": "Eletrônicos e eletrodomésticos",
-   "lance_atual": 400.0,
+   "lance_atual": 450.0,
    "encerramento": "2026-12-29 10:00",
    "cidade": "Juatuba",
    "uf": "MG",
@@ -69451,13 +69678,17 @@
     {
      "data": "2026-12-26",
      "preco": 400.0
+    },
+    {
+     "data": "2026-12-27",
+     "preco": 450.0
     }
    ],
-   "preco_anterior": 350.0,
+   "preco_anterior": 400.0,
    "variacao": 50.0,
-   "variacao_pct": 14.3,
-   "variacao_em": "2026-12-26",
-   "variacao_total_pct": 700.0,
+   "variacao_pct": 12.5,
+   "variacao_em": "2026-12-27",
+   "variacao_total_pct": 800.0,
    "baixou_preco": false,
    "subiu_preco": true
   },
@@ -69466,7 +69697,7 @@
    "id": "palacio-1618152",
    "titulo": "2 - LAVADORAS DE ALTA PRESSÃO WAP, WL1800 (12...",
    "categoria": "Eletrônicos e eletrodomésticos",
-   "lance_atual": 250.0,
+   "lance_atual": 400.0,
    "encerramento": "2026-12-29 10:00",
    "cidade": "Juatuba",
    "uf": "MG",
@@ -69503,13 +69734,17 @@
     {
      "data": "2026-12-26",
      "preco": 250.0
+    },
+    {
+     "data": "2026-12-27",
+     "preco": 400.0
     }
    ],
-   "preco_anterior": 200.0,
-   "variacao": 50.0,
-   "variacao_pct": 25.0,
-   "variacao_em": "2026-12-26",
-   "variacao_total_pct": 400.0,
+   "preco_anterior": 250.0,
+   "variacao": 150.0,
+   "variacao_pct": 60.0,
+   "variacao_em": "2026-12-27",
+   "variacao_total_pct": 700.0,
    "baixou_preco": false,
    "subiu_preco": true
   },
@@ -69562,7 +69797,7 @@
    "id": "palacio-1618479",
    "titulo": "- LAVADORA DE ALTA PRESSÃO WAP WL 4500, SUPOR...",
    "categoria": "Eletrônicos e eletrodomésticos",
-   "lance_atual": 650.0,
+   "lance_atual": 800.0,
    "encerramento": "2026-12-29 10:00",
    "cidade": "Juatuba",
    "uf": "MG",
@@ -69591,13 +69826,17 @@
     {
      "data": "2026-12-26",
      "preco": 650.0
+    },
+    {
+     "data": "2026-12-27",
+     "preco": 800.0
     }
    ],
-   "preco_anterior": 600.0,
-   "variacao": 50.0,
-   "variacao_pct": 8.3,
-   "variacao_em": "2026-12-26",
-   "variacao_total_pct": 333.3,
+   "preco_anterior": 650.0,
+   "variacao": 150.0,
+   "variacao_pct": 23.1,
+   "variacao_em": "2026-12-27",
+   "variacao_total_pct": 433.3,
    "baixou_preco": false,
    "subiu_preco": true
   },
@@ -69606,7 +69845,7 @@
    "id": "palacio-1619159",
    "titulo": "APROXIMADAMENTE 60 ITENS ELETRÔNICOS COMO: -...",
    "categoria": "Eletrônicos e eletrodomésticos",
-   "lance_atual": 150.0,
+   "lance_atual": 200.0,
    "encerramento": "2026-12-29 10:00",
    "cidade": "Juatuba",
    "uf": "MG",
@@ -69635,13 +69874,17 @@
     {
      "data": "2026-12-26",
      "preco": 150.0
+    },
+    {
+     "data": "2026-12-27",
+     "preco": 200.0
     }
    ],
-   "preco_anterior": 100.0,
+   "preco_anterior": 150.0,
    "variacao": 50.0,
-   "variacao_pct": 50.0,
-   "variacao_em": "2026-12-26",
-   "variacao_total_pct": 200.0,
+   "variacao_pct": 33.3,
+   "variacao_em": "2026-12-27",
+   "variacao_total_pct": 300.0,
    "baixou_preco": false,
    "subiu_preco": true
   },
@@ -69694,7 +69937,7 @@
    "id": "palacio-1617824",
    "titulo": "486 CARREGADORES UNIVERSAL DE BATERIA CELULAR...",
    "categoria": "Eletrônicos e eletrodomésticos",
-   "lance_atual": null,
+   "lance_atual": 50.0,
    "encerramento": "2026-12-29 10:00",
    "cidade": "Juatuba",
    "uf": "MG",
@@ -69711,7 +69954,12 @@
    "destaque": false,
    "coletor": "Palácio dos Leilões",
    "primeiro_visto": "2026-12-22",
-   "historico_precos": [],
+   "historico_precos": [
+    {
+     "data": "2026-12-27",
+     "preco": 50.0
+    }
+   ],
    "preco_anterior": null,
    "variacao": null,
    "variacao_pct": null,
@@ -69764,7 +70012,7 @@
    "id": "palacio-1618008",
    "titulo": "SOUNDBAR SAMSUNG HW-Q800D,200W - (PODEN...",
    "categoria": "Eletrônicos e eletrodomésticos",
-   "lance_atual": 500.0,
+   "lance_atual": 550.0,
    "encerramento": "2026-12-29 10:00",
    "cidade": "Juatuba",
    "uf": "MG",
@@ -69805,13 +70053,17 @@
     {
      "data": "2026-12-26",
      "preco": 500.0
+    },
+    {
+     "data": "2026-12-27",
+     "preco": 550.0
     }
    ],
-   "preco_anterior": 450.0,
+   "preco_anterior": 500.0,
    "variacao": 50.0,
-   "variacao_pct": 11.1,
-   "variacao_em": "2026-12-26",
-   "variacao_total_pct": 233.3,
+   "variacao_pct": 10.0,
+   "variacao_em": "2026-12-27",
+   "variacao_total_pct": 266.7,
    "baixou_preco": false,
    "subiu_preco": true
   },
@@ -69900,7 +70152,7 @@
    "id": "palacio-1618635",
    "titulo": "SOUNDBAR SAMSUNG HW-Q800D - (PODENDO ESTA...",
    "categoria": "Eletrônicos e eletrodomésticos",
-   "lance_atual": 450.0,
+   "lance_atual": 560.0,
    "encerramento": "2026-12-29 10:00",
    "cidade": "Juatuba",
    "uf": "MG",
@@ -69937,13 +70189,17 @@
     {
      "data": "2026-12-26",
      "preco": 450.0
+    },
+    {
+     "data": "2026-12-27",
+     "preco": 560.0
     }
    ],
-   "preco_anterior": 350.0,
-   "variacao": 100.0,
-   "variacao_pct": 28.6,
-   "variacao_em": "2026-12-26",
-   "variacao_total_pct": 800.0,
+   "preco_anterior": 450.0,
+   "variacao": 110.0,
+   "variacao_pct": 24.4,
+   "variacao_em": "2026-12-27",
+   "variacao_total_pct": 1020.0,
    "baixou_preco": false,
    "subiu_preco": true
   },
@@ -70027,7 +70283,7 @@
    "id": "palacio-1618724",
    "titulo": "4 TABLET SAMSUNG: 1 SAMSUNG GALAXY SM-P601 1 ...",
    "categoria": "Eletrônicos e eletrodomésticos",
-   "lance_atual": 50.0,
+   "lance_atual": 100.0,
    "encerramento": "2026-12-29 10:00",
    "cidade": "Juatuba",
    "uf": "MG",
@@ -70048,14 +70304,19 @@
     {
      "data": "2026-12-24",
      "preco": 50.0
+    },
+    {
+     "data": "2026-12-27",
+     "preco": 100.0
     }
    ],
-   "preco_anterior": null,
-   "variacao": null,
-   "variacao_pct": null,
-   "variacao_em": null,
+   "preco_anterior": 50.0,
+   "variacao": 50.0,
+   "variacao_pct": 100.0,
+   "variacao_em": "2026-12-27",
+   "variacao_total_pct": 100.0,
    "baixou_preco": false,
-   "subiu_preco": false
+   "subiu_preco": true
   },
   {
    "fonte": "Palácio dos Leilões",
@@ -70536,7 +70797,7 @@
    "id": "palacio-1618278",
    "titulo": "- LAVADORA BRASTEMP ATIVE 11 KG, MODELO BWK11...",
    "categoria": "Eletrônicos e eletrodomésticos",
-   "lance_atual": 100.0,
+   "lance_atual": 200.0,
    "encerramento": "2026-12-29 10:00",
    "cidade": "Juatuba",
    "uf": "MG",
@@ -70561,13 +70822,17 @@
     {
      "data": "2026-12-26",
      "preco": 100.0
+    },
+    {
+     "data": "2026-12-27",
+     "preco": 200.0
     }
    ],
-   "preco_anterior": 50.0,
-   "variacao": 50.0,
+   "preco_anterior": 100.0,
+   "variacao": 100.0,
    "variacao_pct": 100.0,
-   "variacao_em": "2026-12-26",
-   "variacao_total_pct": 100.0,
+   "variacao_em": "2026-12-27",
+   "variacao_total_pct": 300.0,
    "baixou_preco": false,
    "subiu_preco": true
   },
@@ -70576,7 +70841,7 @@
    "id": "palacio-1618279",
    "titulo": "- 1 LAVADORA DE ALTA PRESSÃO MICHELIN MPX 130...",
    "categoria": "Eletrônicos e eletrodomésticos",
-   "lance_atual": 200.0,
+   "lance_atual": 250.0,
    "encerramento": "2026-12-29 10:00",
    "cidade": "Juatuba",
    "uf": "MG",
@@ -70605,13 +70870,17 @@
     {
      "data": "2026-12-26",
      "preco": 200.0
+    },
+    {
+     "data": "2026-12-27",
+     "preco": 250.0
     }
    ],
-   "preco_anterior": 150.0,
+   "preco_anterior": 200.0,
    "variacao": 50.0,
-   "variacao_pct": 33.3,
-   "variacao_em": "2026-12-26",
-   "variacao_total_pct": 300.0,
+   "variacao_pct": 25.0,
+   "variacao_em": "2026-12-27",
+   "variacao_total_pct": 400.0,
    "baixou_preco": false,
    "subiu_preco": true
   },
@@ -70829,7 +71098,7 @@
    "id": "palacio-1618314",
    "titulo": "APROXIMADAMENTE 100 ITENS ELETRÔNICOS COMO: -...",
    "categoria": "Eletrônicos e eletrodomésticos",
-   "lance_atual": 150.0,
+   "lance_atual": 200.0,
    "encerramento": "2026-12-29 10:00",
    "cidade": "Juatuba",
    "uf": "MG",
@@ -70854,13 +71123,17 @@
     {
      "data": "2026-12-26",
      "preco": 150.0
+    },
+    {
+     "data": "2026-12-27",
+     "preco": 200.0
     }
    ],
-   "preco_anterior": 50.0,
-   "variacao": 100.0,
-   "variacao_pct": 200.0,
-   "variacao_em": "2026-12-26",
-   "variacao_total_pct": 200.0,
+   "preco_anterior": 150.0,
+   "variacao": 50.0,
+   "variacao_pct": 33.3,
+   "variacao_em": "2026-12-27",
+   "variacao_total_pct": 300.0,
    "baixou_preco": false,
    "subiu_preco": true
   },
@@ -71189,7 +71462,7 @@
    "id": "palacio-1619109",
    "titulo": "- COMPUTADOR MONTADO EM GABINETE, COM PLACA D...",
    "categoria": "Eletrônicos e eletrodomésticos",
-   "lance_atual": 1050.0,
+   "lance_atual": 1200.0,
    "encerramento": "2026-12-29 10:00",
    "cidade": "Juatuba",
    "uf": "MG",
@@ -71230,13 +71503,17 @@
     {
      "data": "2026-12-26",
      "preco": 1050.0
+    },
+    {
+     "data": "2026-12-27",
+     "preco": 1200.0
     }
    ],
-   "preco_anterior": 850.0,
-   "variacao": 200.0,
-   "variacao_pct": 23.5,
-   "variacao_em": "2026-12-26",
-   "variacao_total_pct": 950.0,
+   "preco_anterior": 1050.0,
+   "variacao": 150.0,
+   "variacao_pct": 14.3,
+   "variacao_em": "2026-12-27",
+   "variacao_total_pct": 1100.0,
    "baixou_preco": false,
    "subiu_preco": true
   },
@@ -71359,7 +71636,7 @@
    "id": "palacio-1618793",
    "titulo": "CAFETEIRA EXPRESSO OSTER PERFECT BREW, 22...",
    "categoria": "Eletrônicos e eletrodomésticos",
-   "lance_atual": null,
+   "lance_atual": 50.0,
    "encerramento": "2026-12-30 10:00",
    "cidade": "Juatuba",
    "uf": "MG",
@@ -71376,7 +71653,12 @@
    "destaque": false,
    "coletor": "Palácio dos Leilões",
    "primeiro_visto": "2026-12-23",
-   "historico_precos": [],
+   "historico_precos": [
+    {
+     "data": "2026-12-27",
+     "preco": 50.0
+    }
+   ],
    "preco_anterior": null,
    "variacao": null,
    "variacao_pct": null,
