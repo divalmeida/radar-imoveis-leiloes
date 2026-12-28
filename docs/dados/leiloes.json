@@ -45,10 +45,22 @@
   },
   "João Emílio / Leilão Prime / Tudo Leilão": {
    "ok": true,
-   "lotes": 172,
-   "dados_de": "2026-12-28 08:14",
+   "lotes": 170,
+   "dados_de": "2026-12-28 19:18",
    "local": true,
-   "segundos": 48
+   "novos_pendentes": [
+    "joaoemilio-214873"
+   ],
+   "precos_pendentes": {
+    "tudoleilao-21016": 1049.5,
+    "tudoleilao-21023": 1662.45,
+    "tudoleilao-21024": 1662.45,
+    "tudoleilao-21029": 1394.5,
+    "tudoleilao-21032": 1998.01,
+    "tudoleilao-21033": 1759.96,
+    "tudoleilao-21034": 1049.5,
+    "tudoleilao-21042": 1759.96
+   }
   },
   "Bolsa de Leilões / Hisa": {
    "ok": true,
@@ -104363,75 +104375,7 @@
   },
   {
    "fonte": "João Emílio",
-   "id": "joaoemilio-214457",
-   "titulo": "1 UN. IMPRESSORA KYOCERA, COM DEFEITO, VENDA NO ESTADO DE CONSERVAÇÃO.",
-   "categoria": "Eletrônicos e eletrodomésticos",
-   "lance_atual": 50.0,
-   "encerramento": "2026-12-30 11:10",
-   "cidade": "Volta Redonda",
-   "uf": "RJ",
-   "publico": "PF e PJ",
-   "link": "https://www.joaoemilio.com.br/item/214457/detalhes",
-   "valor_avaliacao": null,
-   "imagem": "https://d8ed0d6197eff01b.cdn.gocache.net/bens/0000349753/img-349753-6ad21d1f3fdc2.jpg",
-   "observacoes": [
-    "Comissão do leiloeiro: 5%"
-   ],
-   "detalhes": {},
-   "prioridade": false,
-   "destaque": true,
-   "coletor": "João Emílio / Leilão Prime / Tudo Leilão",
-   "primeiro_visto": "2026-12-28",
-   "historico_precos": [
-    {
-     "data": "2026-12-28",
-     "preco": 50.0
-    }
-   ],
-   "preco_anterior": null,
-   "variacao": null,
-   "variacao_pct": null,
-   "variacao_em": null,
-   "baixou_preco": false,
-   "subiu_preco": false
-  },
-  {
-   "fonte": "João Emílio",
-   "id": "joaoemilio-214458",
-   "titulo": "03 SOFÁ DIVERSOS, 1 UN. DE MICROONDAS (COM DEFEITO), NO ESTADO DE CONSERVAÇÃO.",
-   "categoria": "Eletrônicos e eletrodomésticos",
-   "lance_atual": 50.0,
-   "encerramento": "2026-12-30 11:10",
-   "cidade": "Volta Redonda",
-   "uf": "RJ",
-   "publico": "PF e PJ",
-   "link": "https://www.joaoemilio.com.br/item/214458/detalhes",
-   "valor_avaliacao": null,
-   "imagem": "https://d8ed0d6197eff01b.cdn.gocache.net/bens/0000346584/img-346584-6a4bd1221e084.jpg",
-   "observacoes": [
-    "Comissão do leiloeiro: 5%"
-   ],
-   "detalhes": {},
-   "prioridade": false,
-   "destaque": true,
-   "coletor": "João Emílio / Leilão Prime / Tudo Leilão",
-   "primeiro_visto": "2026-12-28",
-   "historico_precos": [
-    {
-     "data": "2026-12-28",
-     "preco": 50.0
-    }
-   ],
-   "preco_anterior": null,
-   "variacao": null,
-   "variacao_pct": null,
-   "variacao_em": null,
-   "baixou_preco": false,
-   "subiu_preco": false
-  },
-  {
-   "fonte": "João Emílio",
-   "id": "joaoemilio-214831",
+   "id": "joaoemilio-214873",
    "titulo": "1 UN. SUPORTE EXPOSITOR, 2 UN. CADEIRAS DE BANHO, 1 UN. ESTRUTURA DE CADEIRA DE COLETA, 1 UN. MESA DE REFEIÇÃO, 1 UN. FRIGOBAR E 1 UN. MESA DE ESCRITÓRIO. ITENS OBSOLETOS, VENDA NO ESTADO.",
    "categoria": "Eletrônicos e eletrodomésticos",
    "lance_atual": 60.0,
@@ -104439,7 +104383,7 @@
    "cidade": "Volta Redonda",
    "uf": "RJ",
    "publico": "PF e PJ",
-   "link": "https://www.joaoemilio.com.br/item/214831/detalhes",
+   "link": "https://www.joaoemilio.com.br/item/214873/detalhes",
    "valor_avaliacao": null,
    "imagem": "https://d8ed0d6197eff01b.cdn.gocache.net/bens/0000350032/img-350032-6ae388f619b1a.jpg",
    "observacoes": [
@@ -106824,7 +106768,7 @@
    "id": "tudoleilao-21016",
    "titulo": "LOTE. 2 1 Freezer Vertical Midea 196L 2 em 1 Inverter Branco Bivolt Itens provenientes de logística reversa. Produtos NÃO TESTADOS e podem apresentar avarias e falta de peças e acessórios. Não fazemos entregas.",
    "categoria": "Eletrônicos e eletrodomésticos",
-   "lance_atual": 1049.5,
+   "lance_atual": 1149.5,
    "encerramento": "2026-12-29 11:00",
    "cidade": "Arujá",
    "uf": "SP",
@@ -106844,14 +106788,19 @@
     {
      "data": "2026-12-21",
      "preco": 1049.5
+    },
+    {
+     "data": "2026-12-28",
+     "preco": 1149.5
     }
    ],
-   "preco_anterior": null,
-   "variacao": null,
-   "variacao_pct": null,
-   "variacao_em": null,
+   "preco_anterior": 1049.5,
+   "variacao": 100.0,
+   "variacao_pct": 9.5,
+   "variacao_em": "2026-12-28",
+   "variacao_total_pct": 9.5,
    "baixou_preco": false,
-   "subiu_preco": false
+   "subiu_preco": true
   },
   {
    "fonte": "Tudo Leilão",
@@ -107067,7 +107016,7 @@
    "id": "tudoleilao-21023",
    "titulo": "LOTE. 9 1 Refrigerador Midea MD-RT650EVD463 Frost Free Duplex 491L Inverter Inox Bivolt Itens provenientes de logística reversa. Produtos NÃO TESTADOS e podem apresentar avarias e falta de peças e acessórios. Não fazemos entregas.",
    "categoria": "Eletrônicos e eletrodomésticos",
-   "lance_atual": 1662.45,
+   "lance_atual": 1762.45,
    "encerramento": "2026-12-29 11:00",
    "cidade": "Arujá",
    "uf": "SP",
@@ -107087,21 +107036,26 @@
     {
      "data": "2026-12-21",
      "preco": 1662.45
+    },
+    {
+     "data": "2026-12-28",
+     "preco": 1762.45
     }
    ],
-   "preco_anterior": null,
-   "variacao": null,
-   "variacao_pct": null,
-   "variacao_em": null,
+   "preco_anterior": 1662.45,
+   "variacao": 100.0,
+   "variacao_pct": 6.0,
+   "variacao_em": "2026-12-28",
+   "variacao_total_pct": 6.0,
    "baixou_preco": false,
-   "subiu_preco": false
+   "subiu_preco": true
   },
   {
    "fonte": "Tudo Leilão",
    "id": "tudoleilao-21024",
    "titulo": "LOTE. 10 1 Refrigerador Midea MD-RT650EVD463 Frost Free Duplex 491L Inverter Inox Bivolt Itens provenientes de logística reversa. Produtos NÃO TESTADOS e podem apresentar avarias e falta de peças e acessórios. Não fazemos entregas.",
    "categoria": "Eletrônicos e eletrodomésticos",
-   "lance_atual": 1662.45,
+   "lance_atual": 1762.45,
    "encerramento": "2026-12-29 11:00",
    "cidade": "Arujá",
    "uf": "SP",
@@ -107121,14 +107075,19 @@
     {
      "data": "2026-12-21",
      "preco": 1662.45
+    },
+    {
+     "data": "2026-12-28",
+     "preco": 1762.45
     }
    ],
-   "preco_anterior": null,
-   "variacao": null,
-   "variacao_pct": null,
-   "variacao_em": null,
+   "preco_anterior": 1662.45,
+   "variacao": 100.0,
+   "variacao_pct": 6.0,
+   "variacao_em": "2026-12-28",
+   "variacao_total_pct": 6.0,
    "baixou_preco": false,
-   "subiu_preco": false
+   "subiu_preco": true
   },
   {
    "fonte": "Tudo Leilão",
@@ -107271,7 +107230,7 @@
    "id": "tudoleilao-21029",
    "titulo": "LOTE. 15 1 Refrigerador Midea MD-RT580MTA461 Frost Free 411L Inox 110V Itens provenientes de logística reversa. Produtos NÃO TESTADOS e podem apresentar avarias e falta de peças e acessórios. Não fazemos entregas.",
    "categoria": "Eletrônicos e eletrodomésticos",
-   "lance_atual": 1394.5,
+   "lance_atual": 1494.5,
    "encerramento": "2026-12-29 11:00",
    "cidade": "Arujá",
    "uf": "SP",
@@ -107291,14 +107250,19 @@
     {
      "data": "2026-12-21",
      "preco": 1394.5
+    },
+    {
+     "data": "2026-12-28",
+     "preco": 1494.5
     }
    ],
-   "preco_anterior": null,
-   "variacao": null,
-   "variacao_pct": null,
-   "variacao_em": null,
+   "preco_anterior": 1394.5,
+   "variacao": 100.0,
+   "variacao_pct": 7.2,
+   "variacao_em": "2026-12-28",
+   "variacao_total_pct": 7.2,
    "baixou_preco": false,
-   "subiu_preco": false
+   "subiu_preco": true
   },
   {
    "fonte": "Tudo Leilão",
@@ -107373,7 +107337,7 @@
    "id": "tudoleilao-21032",
    "titulo": "LOTE. 18 1 Refrigerador Philco PRF53A Frost Free French Door Inox 523L 110V Itens provenientes de logística reversa. Produtos NÃO TESTADOS e podem apresentar avarias e falta de peças e acessórios. Não fazemos entregas.",
    "categoria": "Eletrônicos e eletrodomésticos",
-   "lance_atual": 1998.01,
+   "lance_atual": 2098.01,
    "encerramento": "2026-12-29 11:00",
    "cidade": "Arujá",
    "uf": "SP",
@@ -107393,21 +107357,26 @@
     {
      "data": "2026-12-21",
      "preco": 1998.01
+    },
+    {
+     "data": "2026-12-28",
+     "preco": 2098.01
     }
    ],
-   "preco_anterior": null,
-   "variacao": null,
-   "variacao_pct": null,
-   "variacao_em": null,
+   "preco_anterior": 1998.01,
+   "variacao": 100.0,
+   "variacao_pct": 5.0,
+   "variacao_em": "2026-12-28",
+   "variacao_total_pct": 5.0,
    "baixou_preco": false,
-   "subiu_preco": false
+   "subiu_preco": true
   },
   {
    "fonte": "Tudo Leilão",
    "id": "tudoleilao-21033",
    "titulo": "LOTE. 19 1 Refrigerador Philco PRF43A Frost Free Side By Side Preto 434L 110V Itens provenientes de logística reversa. Produtos NÃO TESTADOS e podem apresentar avarias e falta de peças e acessórios. Não fazemos entregas.",
    "categoria": "Eletrônicos e eletrodomésticos",
-   "lance_atual": 1759.96,
+   "lance_atual": 1859.96,
    "encerramento": "2026-12-29 11:00",
    "cidade": "Arujá",
    "uf": "SP",
@@ -107427,21 +107396,26 @@
     {
      "data": "2026-12-21",
      "preco": 1759.96
+    },
+    {
+     "data": "2026-12-28",
+     "preco": 1859.96
     }
    ],
-   "preco_anterior": null,
-   "variacao": null,
-   "variacao_pct": null,
-   "variacao_em": null,
+   "preco_anterior": 1759.96,
+   "variacao": 100.0,
+   "variacao_pct": 5.7,
+   "variacao_em": "2026-12-28",
+   "variacao_total_pct": 5.7,
    "baixou_preco": false,
-   "subiu_preco": false
+   "subiu_preco": true
   },
   {
    "fonte": "Tudo Leilão",
    "id": "tudoleilao-21034",
    "titulo": "LOTE. 20 1 Freezer Vertical Midea 196L 2 em 1 Inverter Branco Bivolt Itens provenientes de logística reversa. Produtos NÃO TESTADOS e podem apresentar avarias e falta de peças e acessórios. Não fazemos entregas.",
    "categoria": "Eletrônicos e eletrodomésticos",
-   "lance_atual": 1049.5,
+   "lance_atual": 1149.5,
    "encerramento": "2026-12-29 11:00",
    "cidade": "Arujá",
    "uf": "SP",
@@ -107461,14 +107435,19 @@
     {
      "data": "2026-12-21",
      "preco": 1049.5
+    },
+    {
+     "data": "2026-12-28",
+     "preco": 1149.5
     }
    ],
-   "preco_anterior": null,
-   "variacao": null,
-   "variacao_pct": null,
-   "variacao_em": null,
+   "preco_anterior": 1049.5,
+   "variacao": 100.0,
+   "variacao_pct": 9.5,
+   "variacao_em": "2026-12-28",
+   "variacao_total_pct": 9.5,
    "baixou_preco": false,
-   "subiu_preco": false
+   "subiu_preco": true
   },
   {
    "fonte": "Tudo Leilão",
@@ -107723,7 +107702,7 @@
    "id": "tudoleilao-21042",
    "titulo": "LOTE. 28 1 Refrigerador Philco PRF43A Frost Free Side By Side Preto 434L 110V Itens provenientes de logística reversa. Produtos NÃO TESTADOS e podem apresentar avarias e falta de peças e acessórios. Não fazemos entregas.Itens provenientes de logístic",
    "categoria": "Eletrônicos e eletrodomésticos",
-   "lance_atual": 1759.96,
+   "lance_atual": 1859.96,
    "encerramento": "2026-12-29 11:00",
    "cidade": "Arujá",
    "uf": "SP",
@@ -107743,14 +107722,19 @@
     {
      "data": "2026-12-21",
      "preco": 1759.96
+    },
+    {
+     "data": "2026-12-28",
+     "preco": 1859.96
     }
    ],
-   "preco_anterior": null,
-   "variacao": null,
-   "variacao_pct": null,
-   "variacao_em": null,
+   "preco_anterior": 1759.96,
+   "variacao": 100.0,
+   "variacao_pct": 5.7,
+   "variacao_em": "2026-12-28",
+   "variacao_total_pct": 5.7,
    "baixou_preco": false,
-   "subiu_preco": false
+   "subiu_preco": true
   },
   {
    "fonte": "Tudo Leilão",
